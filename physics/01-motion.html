@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>물리 1장 운동의 기술</title>
+<meta name="claude:search" content="중·고등 과정 물리 교재의 1장. 위치와 변위, 속도, 가속도, 운동 그래프, 등가속도 운동 공식의 유도, 자유 낙하를 수식과 풀이가 있는 예제로 설명한다. 처음 속도와 가속도를 바꾸며 속도-시간, 위치-시간 그래프를 보는 도구가 있다. 흰 바탕에 남색과 붉은색을 쓴 교과서, 역학 개념서.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1622);--ink:light-dark(#121a24,#eaf0f6);--soft:light-dark(#4a5866,#adbccb);--navy:#0b2f5c;--mark:light-dark(#0b4a9e,#7db8ff);--red:light-dark(#c2311a,#ff8a6b);--pale:light-dark(#e8eef5,#18273a);--line:light-dark(#9aa9b8,#52667c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "Noto Sans KR",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px)}.in{max-width:860px;margin:auto}.wide{max-width:1120px}
+h1,h2,h3{font-family:"Noto Serif KR",serif;font-weight:700;line-height:1.3;margin:0 0 12px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.1}h2{font-size:clamp(25px,3.2vw,33px);margin-top:8px}h3{font-size:20px;margin-top:28px}
+p{margin:0 0 14px}a{color:var(--mark)}b{font-weight:700}
+.top{background:var(--navy);color:#fff}.top a{color:#fff}.top p{max-width:60ch}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center}
+.scroll{overflow-x:auto}nav.scroll{display:flex;gap:6px 22px;font-size:15px;margin-top:18px}nav a{flex:none;min-height:44px;display:flex;align-items:center}
+svg{display:block;width:100%;height:auto}svg text{font:500 20px "Noto Sans KR",sans-serif}
+.pale{background:var(--pale)}
+.box{background:var(--pale);padding:18px 22px;border-radius:10px;margin:18px 0}.pale .box{background:var(--bg)}.box>:last-child{margin-bottom:0}.box h3{margin-top:0}
+.eq{overflow-x:auto;overflow-y:hidden;padding:4px 0;margin:0 0 14px}
+details{border-top:2px solid var(--line);padding:4px 0}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--mark)}
+.tool{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px}
+.ctl{display:grid;grid-template-columns:7em minmax(0,1fr) 5.5em;gap:4px 12px;align-items:center}
+input[type=range]{width:100%;height:44px;accent-color:var(--mark)}
+.out{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0}.out b{display:block;font-size:clamp(18px,2.1vw,23px);line-height:1.3;white-space:nowrap}.out span{font-size:14px;color:var(--soft)}
+table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;padding:9px 12px 9px 0;border-top:1px solid var(--line);vertical-align:top}th{font-weight:700}
+.note{font-size:14px;color:var(--soft)}:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
+@media(max-width:760px){.hero,.tool{grid-template-columns:minmax(0,1fr)}.out{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{border:0;padding:2px 0}}
+</style></head><body>
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p style="margin-bottom:6px">물리 · 1부 힘과 운동 · 1장</p>
+<h1>운동의 기술</h1>
+<p style="margin-top:16px">물체가 왜 그렇게 움직이는지를 묻기 전에, 어떻게 움직이는지를 정확히 말할 수 있어야 한다. 이 장에서는 위치, 속도, 가속도라는 세 가지 양으로 운동을 기술하고, 그래프와 식으로 미래의 위치를 예측하는 방법을 세운다.</p>
+</div><div>
+<svg id="strobe" viewBox="0 0 560 385" role="img" aria-label="같은 시간 간격으로 찍은 두 공. 등속 운동하는 공은 간격이 일정하고, 떨어지는 공은 간격이 1, 3, 5, 7의 비로 늘어난다."></svg>
+<p class="note" style="color:#d5e2f0;margin:8px 0 0">같은 시간 간격으로 찍은 두 공의 위치. 위는 속도가 일정한 운동, 아래는 가만히 놓아 떨어뜨린 운동이다. 간격의 차이가 이 장의 주제다.</p></div></div>
+<nav class="scroll" aria-label="이 장의 차례"><a href="#s1">1 위치와 변위</a><a href="#s2">2 속도</a><a href="#s3">3 가속도</a><a href="#s4">4 그래프</a><a href="#s5">5 등가속도 운동</a><a href="#s6">6 자유 낙하</a><a href="#s7">7 예제</a><a href="#s8">8 오개념</a><a href="#s9">9 미적분과의 연결</a><a href="#toc">물리 전체 차례</a></nav>
+</div></header>
+<main>
+<section class="band" id="s1"><div class="in"><h2>1. 위치와 변위</h2>
+<p>운동은 시간에 따라 위치가 변하는 현상이다. 위치를 말하려면 먼저 <b>기준점</b>(원점)과 <b>방향</b>을 정해야 한다. 직선 위의 운동이라면 직선 위의 한 점을 원점으로 잡고 한쪽을 양(+)의 방향으로 정한다. 그러면 물체의 위치는 부호가 있는 수 \(x\) 하나로 나타낼 수 있다. 원점과 양의 방향은 마음대로 정해도 되지만, 한번 정하면 끝까지 유지해야 한다.</p>
+<p>시각 \(t_1\)에 위치가 \(x_1\), 시각 \(t_2\)에 위치가 \(x_2\)라면 그 사이의 <b>변위</b>는 다음과 같다.</p>
+<div class="eq">\[\Delta x = x_2 - x_1\]</div>
+<p>변위는 처음 위치에서 나중 위치까지의 직선 변화량이며 부호(방향)를 가진다. 반면 <b>이동 거리</b>는 실제로 지나간 경로의 길이이며 항상 0 이상이다. 원점에서 출발해 \(+5\ \text{m}\)까지 갔다가 \(+2\ \text{m}\)로 돌아왔다면 변위는 \(+2\ \text{m}\)이고 이동 거리는 \(5+3=8\ \text{m}\)다. 방향을 바꾸지 않고 한쪽으로만 움직일 때에만 둘의 크기가 같다.</p>
+<div class="box"><h3>벡터와 스칼라</h3><p>변위, 속도, 가속도처럼 크기와 방향을 함께 가지는 양을 벡터라 하고, 이동 거리, 속력, 시간, 질량처럼 크기만 가지는 양을 스칼라라 한다. 직선 운동에서는 방향이 둘뿐이므로 벡터의 방향을 부호로 나타낸다. 이 장에서 부호에 계속 주의를 기울이는 까닭이다.</p></div>
+</div></section>
+
+<section class="band pale" id="s2"><div class="in"><h2>2. 속도</h2>
+<p><b>평균 속도</b>는 변위를 걸린 시간으로 나눈 값이다. <b>평균 속력</b>은 이동 거리를 걸린 시간으로 나눈 값이다.</p>
+<div class="eq">\[\bar v = \frac{\Delta x}{\Delta t} = \frac{x_2-x_1}{t_2-t_1}\qquad\text{(평균 속도)}\]</div>
+<p>400 m 트랙을 80초에 한 바퀴 돌아 제자리에 왔다면 평균 속력은 \(5\ \text{m/s}\)지만 변위가 0이므로 평균 속도는 0이다. 평균 속도는 출발점과 도착점만 보기 때문에 도중의 움직임은 알려 주지 않는다.</p>
+<h3>순간 속도</h3>
+<p>자동차 속도계가 보여 주는 값은 어느 구간의 평균이 아니라 바로 그 순간의 빠르기다. 이것을 정의하려면 시간 간격 \(\Delta t\)를 점점 줄여 가며 평균 속도가 어떤 값에 가까워지는지를 본다.</p>
+<div class="eq">\[v = \lim_{\Delta t\to 0}\frac{\Delta x}{\Delta t}\]</div>
+<p>예를 들어 위치가 \(x = 5t^2\) (단위: m, s)로 변하는 물체의 \(t=1\ \text{s}\)에서의 순간 속도를 구해 보자. \(t=1\)부터 \(1+\Delta t\)까지의 평균 속도는</p>
+<div class="eq">\[\frac{5(1+\Delta t)^2-5\cdot 1^2}{\Delta t}=\frac{10\,\Delta t+5(\Delta t)^2}{\Delta t}=10+5\,\Delta t\]</div>
+<p>이다. \(\Delta t\)가 1초이면 15, 0.1초이면 10.5, 0.01초이면 10.05로, 간격을 줄일수록 \(10\ \text{m/s}\)에 한없이 가까워진다. 이 값이 \(t=1\ \text{s}\)에서의 순간 속도다. 위치-시간 그래프에서 평균 속도는 두 점을 잇는 직선의 기울기이고, 순간 속도는 그 점에서 그은 <b>접선의 기울기</b>다.</p>
+<p>순간 속도의 크기를 <b>속력</b>이라 한다. 앞으로 그냥 '속도'라고 하면 순간 속도를 뜻한다.</p>
+<div class="box"><h3>단위 환산</h3><p>\(1\ \text{km/h}=\dfrac{1000\ \text{m}}{3600\ \text{s}}\)이므로 km/h를 m/s로 바꿀 때는 3.6으로 나눈다. \(72\ \text{km/h}=20\ \text{m/s}\), \(100\ \text{km/h}\approx 27.8\ \text{m/s}\)다. 계산은 항상 m, s, m/s로 통일한 뒤에 한다.</p></div>
+</div></section>
+
+<section class="band" id="s3"><div class="in"><h2>3. 가속도</h2>
+<p>속도가 시간에 따라 변하는 정도를 <b>가속도</b>라 한다. 평균 가속도는 속도 변화량을 걸린 시간으로 나눈 값이다.</p>
+<div class="eq">\[\bar a=\frac{\Delta v}{\Delta t}=\frac{v_2-v_1}{t_2-t_1}\]</div>
+<p>단위는 \((\text{m/s})/\text{s}=\text{m/s}^2\)다. \(2\ \text{m/s}^2\)는 1초마다 속도가 \(2\ \text{m/s}\)씩 변한다는 뜻이다. 순간 가속도는 속도와 마찬가지로 \(\Delta t\)를 0에 가깝게 보낸 극한이며, 속도-시간 그래프의 접선 기울기다.</p>
+<h3>가속도의 부호</h3>
+<p>가속도의 부호는 빨라지는지 느려지는지를 직접 말해 주지 않는다. 부호는 <b>속도가 변하는 방향</b>을 나타낼 뿐이다. 빨라지는지 느려지는지는 속도와 가속도의 부호를 함께 봐야 알 수 있다.</p>
+<div class="scroll"><table><thead><tr><th>속도</th><th>가속도</th><th>운동</th><th>예</th></tr></thead><tbody>
+<tr><td>+</td><td>+</td><td>양의 방향으로 빨라진다</td><td>\(+5\to+9\ \text{m/s}\)</td></tr>
+<tr><td>+</td><td>−</td><td>양의 방향으로 가며 느려진다</td><td>\(+9\to+5\ \text{m/s}\)</td></tr>
+<tr><td>−</td><td>−</td><td>음의 방향으로 빨라진다</td><td>\(-5\to-9\ \text{m/s}\)</td></tr>
+<tr><td>−</td><td>+</td><td>음의 방향으로 가며 느려진다</td><td>\(-9\to-5\ \text{m/s}\)</td></tr></tbody></table></div>
+<p style="margin-top:14px">즉 속도와 가속도의 부호가 같으면 속력이 커지고, 다르면 속력이 줄어든다. 가속도가 음수인데도 빨라질 수 있다는 점(셋째 줄)을 기억해 두자.</p>
+</div></section>
+
+<section class="band pale" id="s4"><div class="in wide"><div class="in" style="margin-left:0"><h2>4. 그래프로 읽는 운동</h2>
+<p>운동 그래프에서 읽어야 할 것은 두 가지, 기울기와 넓이다.</p>
+<ul><li>위치-시간 그래프의 <b>기울기</b>는 속도다.</li><li>속도-시간 그래프의 <b>기울기</b>는 가속도다.</li><li>속도-시간 그래프와 시간축 사이의 <b>넓이</b>는 변위다.</li></ul>
+<p>앞의 둘은 정의에서 바로 나온다. 셋째는 이유를 따져 볼 만하다. 속도가 일정하면 변위는 \(v\,\Delta t\)이고, 이는 속도-시간 그래프에서 높이 \(v\), 밑변 \(\Delta t\)인 직사각형의 넓이다. 속도가 변하는 경우에는 시간을 아주 짧은 구간으로 잘게 나눈다. 각 구간에서는 속도가 거의 일정하므로 그 구간의 변위는 가느다란 직사각형 하나의 넓이와 같다. 이 직사각형들을 모두 더하면 전체 변위가 되고, 구간을 한없이 잘게 나누면 그 합은 그래프 아래의 넓이와 정확히 같아진다.</p>
+<p>그래프가 시간축 아래에 있는 구간(속도가 음수)의 넓이는 음의 변위로 센다. 변위는 부호를 살려 더한 값이고, 이동 거리는 부호 없이 모두 더한 값이다.</p></div>
+<h3>직접 바꿔 보기</h3>
+<div class="tool"><div><svg id="vt" viewBox="0 0 520 330" role="img" aria-label="속도-시간 그래프"></svg></div><div><svg id="xt" viewBox="0 0 520 330" role="img" aria-label="위치-시간 그래프"></svg></div></div>
+<div class="tool" style="margin-top:12px"><div class="ctl"><label for="v0">처음 속도</label><input type="range" id="v0" min="-20" max="20" value="12"><b id="v0v"></b><label for="a">가속도</label><input type="range" id="a" min="-5" max="5" step="0.5" value="-3"><b id="av"></b><label for="t">시각</label><input type="range" id="t" min="0" max="8" step="0.1" value="6"><b id="tv"></b></div>
+<div><div class="out"><div><b id="o1"></b><span>속도</span></div><div><b id="o2"></b><span>위치(변위)</span></div><div><b id="o3"></b><span>이동 거리</span></div><div><b id="o4"></b><span>방향 전환</span></div></div><p class="note" id="say" aria-live="polite"></p></div></div>
+<p class="note">원점에서 출발한 등가속도 직선 운동이다. 왼쪽 그래프의 색칠한 넓이(시간축 위는 +, 아래는 −)가 오른쪽 그래프의 위치와 같고, 오른쪽 그래프의 접선 기울기가 왼쪽 그래프의 속도와 같다.</p>
+</div></section>
+
+<section class="band" id="s5"><div class="in"><h2>5. 등가속도 직선 운동</h2>
+<p>가속도가 일정한 직선 운동을 등가속도 직선 운동이라 한다. 마찰이 없는 빗면을 내려가는 물체, 공기 저항을 무시한 낙하, 일정하게 브레이크를 밟은 자동차가 근사적으로 여기에 해당한다. 이 운동은 세 개의 식으로 완전히 기술되는데, 외우기 전에 어디에서 나오는지를 보자. 시각 0일 때 위치를 0, 속도를 \(v_0\)라 하고, 시각 \(t\)일 때 위치(변위)를 \(x\), 속도를 \(v\)라 한다.</p>
+<h3>첫째 식: 속도와 시간</h3>
+<p>가속도가 일정하면 평균 가속도와 순간 가속도가 같다. 가속도의 정의 \(a=\dfrac{v-v_0}{t-0}\)를 \(v\)에 대해 풀면 된다.</p>
+<div class="eq">\[v=v_0+at\tag{1}\]</div>
+<h3>둘째 식: 변위와 시간</h3>
+<p>식 (1)에 따르면 속도-시간 그래프는 높이 \(v_0\)에서 시작해 기울기 \(a\)로 올라가는 직선이다. 시각 \(t\)까지의 변위는 이 직선 아래의 넓이, 곧 윗변 \(v_0\), 아랫변 \(v\), 높이 \(t\)인 사다리꼴의 넓이다.</p>
+<div class="eq">\[x=\frac{(v_0+v)}{2}\,t=\frac{v_0+(v_0+at)}{2}\,t=v_0t+\frac12at^2\tag{2}\]</div>
+<p>이 식은 두 부분으로 읽을 수 있다. \(v_0t\)는 가속이 없었다면 갔을 거리(직사각형)이고, \(\tfrac12at^2\)는 가속 때문에 더해진 거리(삼각형)다. 또 중간 단계에서 알 수 있듯이 등가속도 운동의 평균 속도는 처음 속도와 나중 속도의 평균 \(\dfrac{v_0+v}{2}\)이다. 이 성질은 가속도가 일정할 때에만 성립한다.</p>
+<h3>셋째 식: 속도와 변위</h3>
+<p>시간을 모르거나 필요 없을 때 쓰는 식이다. 식 (1)에서 \(t=\dfrac{v-v_0}{a}\)를 얻어 \(x=\dfrac{v_0+v}{2}\,t\)에 넣는다.</p>
+<div class="eq">\[x=\frac{(v+v_0)}{2}\cdot\frac{(v-v_0)}{a}=\frac{v^2-v_0^2}{2a}\quad\Longrightarrow\quad v^2-v_0^2=2ax\tag{3}\]</div>
+<div class="box"><h3>식을 고르는 기준</h3><p>문제에 나오는 양은 \(v_0, v, a, t, x\)의 다섯 가지다. 식 (1)에는 \(x\)가 없고, 식 (2)에는 \(v\)가 없고, 식 (3)에는 \(t\)가 없다. 주어지지도 않고 구할 필요도 없는 양이 빠진 식을 고르면 된다. 식을 쓰기 전에 반드시 양의 방향을 정하고, 모든 양에 부호를 붙인다.</p></div>
+<h3>간격의 비 1 : 3 : 5 : 7</h3>
+<p>정지 상태에서 출발한(\(v_0=0\)) 등가속도 운동에서 시간 \(T, 2T, 3T, 4T\)까지의 변위는 식 (2)에 의해 \(\tfrac12aT^2\)의 1배, 4배, 9배, 16배다. 따라서 같은 시간 간격마다 이동한 거리는 그 차이인 1, 3, 5, 7의 비가 된다. 이 장 첫머리의 그림에서 떨어지는 공의 간격이 바로 이 비로 늘어난다. 갈릴레이는 빗면 실험에서 이 규칙을 확인하고 낙하가 등가속도 운동임을 밝혔다.</p>
+</div></section>
+
+<section class="band pale" id="s6"><div class="in"><h2>6. 자유 낙하와 연직 운동</h2>
+<p>공기 저항을 무시할 수 있을 때, 지표 근처에서 떨어지는 모든 물체는 질량에 관계없이 같은 가속도로 떨어진다. 이 가속도를 <b>중력 가속도</b>라 하고 \(g\)로 쓴다. 크기는 약 \(9.8\ \text{m/s}^2\)이고 방향은 연직 아래쪽이다. 위치에 따라 조금씩 달라서 적도에서는 약 9.78, 극에서는 약 9.83이다.</p>
+<h3>왜 질량과 무관한가</h3>
+<p>무거운 물체가 더 빨리 떨어진다는 생각은 오랫동안 상식이었다. 갈릴레이는 다음과 같은 사고 실험으로 이 생각이 스스로 모순됨을 보였다. 무거운 돌이 가벼운 돌보다 빨리 떨어진다고 하자. 두 돌을 끈으로 묶으면, 느린 가벼운 돌이 무거운 돌을 붙잡으므로 묶음은 무거운 돌 하나보다 느리게 떨어져야 한다. 그런데 묶음은 무거운 돌보다 더 무거우므로 더 빨리 떨어져야 하기도 한다. 같은 가정에서 정반대의 결론이 나오므로 가정이 틀렸다. 모순이 없으려면 모든 물체가 같은 빠르기로 떨어져야 한다.</p>
+<p>일상에서 깃털이 돌보다 늦게 떨어지는 것은 공기 저항 때문이다. 공기를 뺀 관 속에서는, 그리고 공기가 없는 달 표면에서는 깃털과 쇠망치가 동시에 떨어진다. 질량과 무관한 이유를 힘의 관점에서 설명하는 것은 2장(힘과 운동 법칙)에서 다룬다.</p>
+<h3>식으로 쓰기</h3>
+<p>위쪽을 양의 방향으로 정하면 가속도는 \(a=-g\)다. 등가속도 운동의 식에 그대로 넣으면 된다. 처음 높이를 원점으로 하고 위치를 \(y\)로 쓰면</p>
+<div class="eq">\[v=v_0-gt,\qquad y=v_0t-\frac12gt^2,\qquad v^2-v_0^2=-2gy\]</div>
+<p>이다. 가만히 놓은 물체는 \(v_0=0\), 위로 던진 물체는 \(v_0&gt;0\), 아래로 던진 물체는 \(v_0&lt;0\)일 뿐, 모두 같은 식을 따른다.</p>
+<h3>연직 위로 던진 물체</h3>
+<p>속도 \(v_0\)로 위로 던진 물체를 생각하자.</p>
+<ul><li><b>최고점.</b> 올라가는 동안 속도는 1초에 9.8 m/s씩 줄어 최고점에서 0이 된다. \(0=v_0-gt\)에서 걸린 시간은 \(t=\dfrac{v_0}{g}\), 셋째 식에서 최고 높이는 \(H=\dfrac{v_0^2}{2g}\)다.</li>
+<li><b>최고점에서의 가속도.</b> 최고점에서 속도는 0이지만 가속도는 0이 아니다. 여전히 \(-g\)다. 가속도가 0이라면 속도가 변하지 않으므로 물체는 그 자리에 계속 떠 있어야 한다.</li>
+<li><b>대칭성.</b> 같은 높이를 지날 때 올라갈 때와 내려올 때의 속력이 같고, 올라가는 시간과 내려오는 시간이 같다. 던진 높이로 돌아왔을 때의 속도는 \(-v_0\), 전체 시간은 \(\dfrac{2v_0}{g}\)다.</li></ul>
+</div></section>
+
+<section class="band" id="s7"><div class="in"><h2>7. 예제</h2>
+<p>풀이의 순서는 항상 같다. ① 양의 방향과 원점을 정한다. ② 주어진 양을 부호와 단위를 붙여 적는다. ③ 구할 양과 빠져도 되는 양을 보고 식을 고른다. ④ 계산하고, 답의 부호와 크기가 상식에 맞는지 확인한다.</p>
+<details open><summary>예제 1. 제동 거리</summary>
+<p>72 km/h로 달리던 자동차가 브레이크를 밟아 \(5\ \text{m/s}^2\)의 일정한 크기로 감속한다. 멈출 때까지 이동한 거리는? 속력이 2배라면 어떻게 되는가?</p>
+<p><b>풀이.</b> 진행 방향을 +로 한다. \(v_0=20\ \text{m/s}\), \(v=0\), \(a=-5\ \text{m/s}^2\). 시간이 필요 없으므로 식 (3)을 쓴다.</p>
+<div class="eq">\[x=\frac{v^2-v_0^2}{2a}=\frac{0-20^2}{2\times(-5)}=40\ \text{m}\]</div>
+<p>속력이 2배인 \(40\ \text{m/s}\)(144 km/h)라면 \(x=\dfrac{40^2}{10}=160\ \text{m}\)다. 제동 거리는 속력의 제곱에 비례하므로 속력이 2배가 되면 4배가 된다. 과속이 위험한 물리적 이유다.</p></details>
+<details><summary>예제 2. 위로 던진 공</summary>
+<p>지면에서 공을 \(19.6\ \text{m/s}\)로 연직 위로 던졌다. 최고 높이, 최고점까지 걸린 시간, 다시 지면에 닿을 때까지의 시간과 그때의 속도를 구하라. (\(g=9.8\ \text{m/s}^2\))</p>
+<p><b>풀이.</b> 위쪽을 +로 한다. \(v_0=+19.6\), \(a=-9.8\).</p>
+<div class="eq">\[t_{\text{최고}}=\frac{v_0}{g}=\frac{19.6}{9.8}=2\ \text{s},\qquad H=\frac{v_0^2}{2g}=\frac{19.6^2}{2\times 9.8}=19.6\ \text{m}\]</div>
+<p>지면에 돌아오는 시각은 \(y=0\)에서 \(0=19.6t-4.9t^2=4.9t(4-t)\)이므로 \(t=4\ \text{s}\)(\(t=0\)은 던진 순간)다. 그때의 속도는 \(v=19.6-9.8\times4=-19.6\ \text{m/s}\), 곧 아래 방향으로 던질 때와 같은 속력이다.</p></details>
+<details><summary>예제 3. 따라잡기</summary>
+<p>신호등 앞에 정지해 있던 자동차 A가 신호가 바뀌는 순간 \(2\ \text{m/s}^2\)로 출발한다. 같은 순간 자전거 B가 \(10\ \text{m/s}\)의 일정한 속도로 A의 옆을 지나간다. A는 언제, 어디에서 B를 따라잡는가? 그때 A의 속도는?</p>
+<p><b>풀이.</b> 출발점을 원점으로 하면 \(x_A=\tfrac12\cdot2\cdot t^2=t^2\), \(x_B=10t\)다. 따라잡는다는 것은 위치가 같아진다는 뜻이므로</p>
+<div class="eq">\[t^2=10t\ \Longrightarrow\ t=10\ \text{s},\qquad x=100\ \text{m},\qquad v_A=2\times10=20\ \text{m/s}\]</div>
+<p>따라잡는 순간 A의 속도는 B의 2배다. 우연이 아니다. 같은 시간 동안 같은 거리를 갔으므로 두 물체의 평균 속도가 같아야 하는데, A의 평균 속도는 \(\dfrac{0+v_A}{2}\)이기 때문이다. 또 두 물체 사이의 거리는 속도가 같아지는 \(t=5\ \text{s}\)에 가장 크다(25 m). 속도-시간 그래프를 그려 두 넓이를 비교하면 한눈에 보인다.</p></details>
+<details><summary>예제 4. 그래프 해석</summary>
+<p>어떤 물체의 속도가 0초에 \(+12\ \text{m/s}\)이고 \(-3\ \text{m/s}^2\)의 일정한 가속도로 변한다. 0초부터 6초까지의 변위와 이동 거리를 구하라.</p>
+<p><b>풀이.</b> 속도가 0이 되는 시각은 \(12-3t=0\)에서 \(t=4\ \text{s}\)다. 속도-시간 그래프에서 0~4초 구간은 시간축 위의 삼각형으로 넓이가 \(\tfrac12\times4\times12=24\ \text{m}\), 4~6초 구간은 시간축 아래의 삼각형으로 넓이가 \(\tfrac12\times2\times6=6\ \text{m}\)다(6초의 속도는 \(-6\ \text{m/s}\)).</p>
+<div class="eq">\[\text{변위}=24-6=+18\ \text{m},\qquad\text{이동 거리}=24+6=30\ \text{m}\]</div>
+<p>식 (2)로 확인하면 \(x=12\times6-\tfrac12\times3\times6^2=72-54=18\ \text{m}\)로 변위와 일치한다. 식 (2)가 주는 값은 이동 거리가 아니라 변위라는 점에 주의한다. 위의 그래프 도구의 처음 설정이 바로 이 운동이다.</p></details>
+</div></section>
+
+<section class="band pale" id="s8"><div class="in"><h2>8. 자주 하는 오해</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>오해</th><th>바른 이해</th></tr></thead><tbody>
+<tr><td><b>속도가 0이면 가속도도 0이다.</b></td><td>속도는 그 순간의 값이고 가속도는 변화율이다. 위로 던진 공은 최고점에서 속도가 0이지만 가속도는 \(-g\)다.</td></tr>
+<tr><td><b>가속도가 음수이면 느려진다.</b></td><td>가속도의 부호는 좌표축을 어떻게 잡았는지에 따라 달라진다. 속도와 부호가 같으면 빨라지고 다르면 느려진다.</td></tr>
+<tr><td><b>가속도가 크면 빠르다.</b></td><td>가속도는 빠르기가 아니라 속도가 변하는 정도다. 고속으로 일정하게 달리는 열차의 가속도는 0이고, 막 출발하는 자전거의 가속도는 0이 아니다.</td></tr>
+<tr><td><b>무거운 물체가 더 빨리 떨어진다.</b></td><td>공기 저항이 없으면 모든 물체의 낙하 가속도는 같다. 차이를 만드는 것은 공기 저항이다.</td></tr>
+<tr><td><b>평균 속도는 두 속도의 평균이다.</b></td><td>\(\dfrac{v_0+v}{2}\)는 등가속도일 때만 맞는다. 갈 때 40 km/h, 올 때 60 km/h로 같은 거리를 왕복하면 평균 속력은 50이 아니라 48 km/h다. 느린 구간에 더 오랜 시간을 쓰기 때문이다.</td></tr>
+<tr><td><b>위치-시간 그래프가 곧 이동 경로다.</b></td><td>그래프는 시간에 따른 위치를 나타낸 것이지 공간의 궤적이 아니다. 곡선 그래프라도 실제 운동은 직선 위에서 일어난다.</td></tr></tbody></table></div>
+</div></section>
+
+<section class="band" id="s9"><div class="in"><h2>9. 더 깊이: 미분과 적분</h2>
+<p>이 장에서 쓴 두 가지 생각, '간격을 한없이 줄인 기울기'와 '한없이 잘게 나눈 넓이의 합'은 수학에서 각각 미분과 적분이라 부른다. 뉴턴이 미적분을 만든 동기 가운데 하나가 바로 운동을 기술하는 일이었다. 고등학교 수학에서 미적분을 배우면 이 장의 내용을 다음과 같이 짧게 쓸 수 있다.</p>
+<div class="eq">\[v=\frac{dx}{dt},\qquad a=\frac{dv}{dt}=\frac{d^2x}{dt^2},\qquad x(t)=x_0+\int_0^t v\,dt\]</div>
+<p>가속도 \(a\)가 상수일 때 이를 적분하면 \(v=v_0+at\), 한 번 더 적분하면 \(x=x_0+v_0t+\tfrac12at^2\)가 된다. 5절에서 사다리꼴의 넓이로 얻은 결과와 같다. 2절에서 \(x=5t^2\)의 순간 속도를 극한으로 구한 것은 \(\dfrac{d}{dt}(5t^2)=10t\)라는 미분 계산이었다.</p>
+<p>가속도가 일정하지 않은 운동, 예컨대 공기 저항을 받는 낙하나 용수철에 매달린 물체의 진동에는 5절의 세 식을 쓸 수 없다. 그러나 '기울기는 변화율, 넓이는 누적량'이라는 관계는 어떤 운동에서도 성립한다. 공식보다 이 관계를 이해하는 것이 더 중요한 까닭이다.</p>
+<div class="box"><h3>이 장의 요약</h3><ul>
+<li>변위 \(\Delta x\)는 위치의 변화량으로 방향을 가진다. 이동 거리와 구별한다.</li>
+<li>속도는 위치의 시간 변화율, 가속도는 속도의 시간 변화율이다.</li>
+<li>위치-시간 그래프의 기울기는 속도, 속도-시간 그래프의 기울기는 가속도, 넓이는 변위다.</li>
+<li>등가속도 직선 운동: \(v=v_0+at\), \(x=v_0t+\tfrac12at^2\), \(v^2-v_0^2=2ax\).</li>
+<li>공기 저항이 없으면 모든 물체는 \(g\approx9.8\ \text{m/s}^2\)로 낙하한다.</li></ul></div>
+<h3>다음 장</h3><p>이 장에서는 가속도가 주어졌다고 보고 운동을 기술했다. 그렇다면 가속도는 무엇이 결정하는가? 2장에서는 힘과 질량이 가속도를 결정한다는 뉴턴의 운동 법칙을 다룬다.</p>
+</div></section>
+
+<section class="band pale" id="toc"><div class="in"><h2>물리 전체 차례 (안)</h2>
+<p>중학교 과학의 물리 단원에서 출발해 고등학교 통합과학과 물리학 선택 과목까지 이어지도록 주제별로 묶었다. 각 장은 중학교 수준에서 시작해 고등학교 수준까지 올라간다.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>장</th><th>내용</th><th>관련 교육과정 단원</th></tr></thead><tbody>
+<tr><td><b>1 운동의 기술</b></td><td>변위, 속도, 가속도, 그래프, 등가속도 운동, 자유 낙하</td><td>중3 운동과 에너지, 통합과학1, 물리학</td></tr>
+<tr><td>2 힘과 운동 법칙</td><td>여러 가지 힘, 힘의 합성, 뉴턴 운동 법칙</td><td>중1 힘의 작용, 물리학</td></tr>
+<tr><td>3 운동량과 충격량</td><td>운동량 보존, 충돌, 충격 완화</td><td>통합과학1, 물리학</td></tr>
+<tr><td>4 일과 에너지</td><td>일, 운동 에너지, 위치 에너지, 역학적 에너지 보존</td><td>중3 운동과 에너지, 물리학</td></tr>
+<tr><td>5 평면 운동과 중력</td><td>포물선 운동, 원운동, 만유인력, 행성의 운동</td><td>역학과 에너지</td></tr>
+<tr><td>6 열과 온도</td><td>열평형, 비열, 열의 이동, 열팽창</td><td>중1 열</td></tr>
+<tr><td>7 열역학</td><td>내부 에너지, 열역학 법칙, 열기관과 효율</td><td>물리학, 역학과 에너지</td></tr>
+<tr><td>8 전기</td><td>전하, 전기장, 전류, 전압, 저항, 회로</td><td>중2 전기와 자기, 물리학</td></tr>
+<tr><td>9 자기와 전자기 유도</td><td>자기장, 전류가 받는 힘, 전자기 유도, 발전과 송전</td><td>중2 전기와 자기, 통합과학2, 물리학</td></tr>
+<tr><td>10 파동과 소리</td><td>파동의 표현, 반사와 굴절, 간섭, 소리</td><td>중2 빛과 파동, 물리학</td></tr>
+<tr><td>11 빛</td><td>반사, 굴절, 렌즈, 색, 빛의 간섭과 회절</td><td>중2 빛과 파동, 물리학</td></tr>
+<tr><td>12 현대 물리</td><td>빛과 물질의 이중성, 원자와 에너지 준위, 상대성 이론</td><td>물리학, 전자기와 양자</td></tr></tbody></table></div>
+<p class="note" style="margin-top:14px">2022 개정 교육과정 기준이다. 단원 이름과 배치는 고시 원문이 아니라 이를 정리한 자료에서 확인했고, 고등학교 선택 과목과의 대응은 대략적이다. 교과서 차례와 대조해 조정할 수 있다.</p>
+</div></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{
+const $=i=>document.getElementById(i);
+try{renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})}catch(e){}
+{let s='<g fill="#d5e2f0"><text x="0" y="28">등속 운동</text><text x="0" y="135">자유 낙하</text></g><path d="M0 70H560" stroke="#ffffff55" stroke-width="2"/>';
+ for(let i=0;i<8;i++)s+=`<circle cx="${30+i*70}" cy="70" r="13" fill="#fff" opacity="${.35+i*.09}"/>`;
+ for(let i=0;i<5;i++)s+=`<circle cx="150" cy="${128+i*i*15}" r="11" fill="#ff8a6b" opacity="${.4+i*.15}"/>`;
+ [1,3,5,7].forEach((k,i)=>{const y1=128+i*i*15,y2=128+(i+1)*(i+1)*15;s+=`<path d="M190 ${y1}V${y2}M182 ${y1}h16M182 ${y2}h16" stroke="#fff" stroke-width="2"/><text x="210" y="${(y1+y2)/2+7}" fill="#fff">${k}</text>`});
+ $('strobe').innerHTML=s}
+const f=(x,d=1)=>(Math.abs(x)<.05?0:x).toFixed(d).replace('-','−');
+const nice=m=>{const p=10**Math.floor(Math.log10(m)),r=m/p;return (r<=1?1:r<=2?2:r<=5?5:10)*p};
+function chart(el,fn,ym,t,title,unit,extra){const X=s=>60+s*55,Y=v=>165-v*(135/ym);let p='';
+ for(let i=0;i<=80;i++)p+=(i?'L':'M')+X(i/10).toFixed(1)+' '+Y(fn(i/10)).toFixed(1);
+ el.innerHTML=`<g stroke="var(--line)"><path d="M60 20V310M60 165H510" fill="none" stroke-width="2"/>${[-1,-.5,.5,1].map(k=>`<path d="M60 ${Y(k*ym)}H510" stroke-width="1" opacity=".45"/>`).join('')}</g>
+ <g fill="var(--soft)" style="font-size:18px">${[-1,1].map(k=>`<text x="52" y="${Y(k*ym)+6}" text-anchor="end">${f(k*ym,0)}</text>`).join('')}<text x="52" y="171" text-anchor="end">0</text>${[2,4,6,8].map(s=>`<text x="${X(s)}" y="190" text-anchor="middle">${s}</text>`).join('')}<text x="510" y="212" text-anchor="end">시간(s)</text><text x="68" y="18">${title} (${unit})</text></g>
+ ${extra(X,Y)}<path d="${p}" fill="none" stroke="var(--mark)" stroke-width="4" stroke-linejoin="round"/><circle cx="${X(t)}" cy="${Y(fn(t))}" r="8" fill="var(--red)"/>`}
+function draw(){const v0=+$('v0').value,a=+$('a').value,t=+$('t').value,v=s=>v0+a*s,x=s=>v0*s+a*s*s/2,ts=a&&-v0/a>0&&-v0/a<8?-v0/a:null;
+ $('v0v').textContent=f(v0,0)+' m/s';$('av').textContent=f(a)+' m/s²';$('tv').textContent=t.toFixed(1)+' s';
+ const turned=ts!==null&&ts<t,dist=turned?Math.abs(x(ts))+Math.abs(x(t)-x(ts)):Math.abs(x(t));
+ $('o1').textContent=f(v(t))+' m/s';$('o2').textContent=f(x(t))+' m';$('o3').textContent=f(dist)+' m';$('o4').textContent=ts===null?'없음':ts.toFixed(1)+' s';
+ $('say').textContent=!a?'가속도가 0이다. 속도-시간 그래프는 수평선이고 위치-시간 그래프는 직선이다.':turned?`${ts.toFixed(1)}초에 속도가 0이 되어 방향이 바뀌었다. 그 뒤의 넓이는 음으로 세므로 변위와 이동 거리가 달라진다.`:v(t)*a>0||!v(t)?'속도와 가속도의 부호가 같아 속력이 커지고 있다.':'속도와 가속도의 부호가 달라 속력이 줄고 있다.';
+ const vm=nice(Math.max(Math.abs(v0),Math.abs(v(8)),5)),xm=nice(Math.max(Math.abs(x(8)),ts===null?0:Math.abs(x(ts)),10));
+ chart($('vt'),v,vm,t,'속도','m/s',(X,Y)=>{const tri=(s1,s2)=>`<path d="M${X(s1)} ${Y(0)}L${X(s1)} ${Y(v(s1))}L${X(s2)} ${Y(v(s2))}L${X(s2)} ${Y(0)}z" fill="${v((s1+s2)/2)>=0?'var(--mark)':'var(--red)'}" opacity=".3"/>`;return turned?tri(0,ts)+tri(ts,t):tri(0,t)});
+ chart($('xt'),x,xm,t,'위치','m',(X,Y)=>{const k=v(t),d=1.2;return `<path d="M${X(t-d)} ${Y(x(t)-k*d)}L${X(t+d)} ${Y(x(t)+k*d)}" stroke="var(--red)" stroke-width="2.5"/>`})}
+['v0','a','t'].forEach(i=>$(i).oninput=draw);draw();
+}</script></body></html>
