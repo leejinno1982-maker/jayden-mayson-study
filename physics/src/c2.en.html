@@ -1,0 +1,292 @@
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>Physics · Part 1 Mechanics · Chapter 2</p>
+<h1>Vectors and motion in a plane</h1>
+<p style="margin-top:16px">A ball travels towards the basket while it rises and falls. A single clock keeps time for both motions. By following them separately we can predict just where the ball will be when it comes down.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="A ball at equal time intervals. Its horizontal steps stay equal as it rises and falls."><path d="M30 206Q250 -146 470 206" fill="none" stroke="#9bc5ef" stroke-width="3"/><path d="M30 206H470M85 129V206M140 74V206M195 41V206M250 30V206M305 41V206M360 74V206M415 129V206" stroke="#a8bfd9" stroke-dasharray="4 5"/><g fill="#ffc766"><circle cx="30" cy="206" r="6"/><circle cx="85" cy="129" r="6"/><circle cx="140" cy="74" r="6"/><circle cx="195" cy="41" r="6"/><circle cx="250" cy="30" r="6"/><circle cx="305" cy="41" r="6"/><circle cx="360" cy="74" r="6"/><circle cx="415" cy="129" r="6"/><circle cx="470" cy="206" r="6"/></g><g fill="#fff"><circle cx="85" cy="206" r="6"/><circle cx="140" cy="206" r="6"/><circle cx="195" cy="206" r="6"/><circle cx="250" cy="206" r="6"/><circle cx="305" cy="206" r="6"/><circle cx="360" cy="206" r="6"/><circle cx="415" cy="206" r="6"/></g></svg>
+</div></div></div></header>
+
+<section class="band" id="c2-1"><div class="in"><h2>1. A shortcut across the playground</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Walk from the school gate along one edge of the playground, turn left at the corner and walk along the next edge. A friend takes a straight shortcut across the grass. You meet at the same tree. Your friend has walked less far, yet the tree is just as far east and just as far north of the gate for both of you.</p></div>
+<p>In Chapter 1 the school gate stood on a straight road. East and west were the only choices. On the playground we can walk north as well. Draw a line east through the gate and another north. These two lines at right angles are our <b>axes</b>. They mark out a flat surface called a <b>plane</b>.</p>
+<div class="box">
+<h3>Maths you need · A pair of numbers</h3>
+<p>Call the eastward axis \(x\) and the northward axis \(y\). Write the two readings in that order, with a comma between them. In metres, \((40,30)\) means 40 east and 30 north. At \((-5,2)\) you are 5 west and 2 north. The gate, where both readings are zero, is the origin.</p>
+</div>
+<svg viewBox="0 0 560 300" role="img" aria-label="From gate O via corner A to tree B. The diagonal is the displacement."><g transform="translate(100 250) rotate(0.000)" fill="var(--mark)"><path d="M0 -2H268.00v4H0Z"/><path transform="translate(280.00)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(380 250) rotate(-90.000)" fill="var(--mark)"><path d="M0 -2H198.00v4H0Z"/><path transform="translate(210.00)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(100 250) rotate(-36.870)" fill="var(--red)"><path d="M0 -2H338.00v4H0Z"/><path transform="translate(350.00)" d="M0 0L-15 -7V7Z"/></g><path d="M360 250V230H380" fill="none" stroke="currentColor"/><g fill="currentColor" text-anchor="middle"><text x="80" y="265">O</text><text x="395" y="270">A</text><text x="396" y="32">B</text><text x="240" y="282">40 m</text><text x="420" y="153">30 m</text><text x="208" y="134">50 m</text></g></svg>
+<p class="note">O is the gate, A the corner and B the tree. The two blue arrows placed tip to tail have the same effect on position as the one red arrow.</p>
+<h3>What an arrow records</h3>
+<p>Draw an arrow from the starting point to the finish. Its length, drawn to scale, gives the <b>magnitude</b> of the displacement. Its tip tells the direction. A quantity with both is a <b>vector</b>. We write \(\vec d\) for the displacement arrow and \(d\) for its length. A distance or a time needs only a number and a unit. Such a quantity is a <b>scalar</b>.</p>
+<div class="box">
+<h3>Maths you need · The square on the longest side</h3>
+<p>The side opposite a right angle is the hypotenuse. Draw a square on each side of a right triangle. The area of the square on the hypotenuse equals the other two areas together. This is Pythagoras’ theorem. Here the two areas are \(40^2=1600\) and \(30^2=900\) square metres. Together they make 2500 square metres.</p>
+<p>The square root sign \(\sqrt{\phantom{9}}\) asks for the non-negative number whose square is inside. Since \(50\times50=2500\), \(\sqrt{2500}=50\). A calculator gives the root when the answer is less tidy.</p>
+</div>
+<p>The signed amounts along the axes are the <b>components</b> \(d_x\) and \(d_y\). To find the length, square both components, add and take the square root.</p>
+<div class="eq">\[d=\sqrt{d_x^2+d_y^2}=\sqrt{40^2+30^2}=50\ \text{m}\]</div>
+<p>You walked 70 m. Your friend walked 50 m. Both displacements were 50 m towards the tree. A walk back to the gate would bring the total displacement to zero. A zero vector has no particular direction.</p>
+</div></section>
+
+<section class="band pale" id="c2-2"><div class="in"><h2>2. Adding and subtracting arrows</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A delivery rider goes east for two blocks, then back west for one. A block of the outward trip has been undone. If the rider also turns north, that part of the journey stays on the map. Going west can undo a trip east, but it cannot undo a trip north.</p></div>
+<h3>Join tip to tail</h3>
+<p>A displacement can be copied anywhere on the map if its length and direction stay the same. To add \(\vec A\) and \(\vec B\), put the tail of the second at the tip of the first. Draw the sum from the first tail to the last tip. Each eastward step changes only the east reading. So add the horizontal components together and the vertical components together.</p>
+<div class="eq">\[\vec A+\vec B=(A_x+B_x,\ A_y+B_y)\]</div>
+<p>In metres, take \(\vec A=(6,2)\) and \(\vec B=(-3,2)\). The sum is \((6-3,2+2)=(3,4)\), of length 5 m. Swapping the order gives \((-3+6,2+2)\), the same answer. On a map the two routes form the four sides of a parallelogram. The sum is its diagonal.</p>
+<h3>Which arrow fills the gap?</h3>
+<p>To subtract \(\vec A\) from \(\vec B\), ask what must be added to \(\vec A\) to get \(\vec B\). Start the two arrows together. The missing arrow runs from the tip of A to the tip of B. You could also walk backwards along A, then forwards along B. Reversing an arrow changes both signs.</p>
+<div class="eq">\[\vec B-\vec A=(B_x-A_x,\ B_y-A_y)\]</div>
+<p>For the same pair this gives \((-3-6,2-2)=(-9,0)\) m. The tips lie at the same height, 9 m apart. As a check, add the difference back to A. Moving 9 m west from \((6,2)\) takes us to \((-3,2)\).</p>
+<svg viewBox="0 0 700 222" role="img" aria-label="Left, the sum along a diagonal. Right, the difference from the tip of A to the tip of B."><g transform="translate(115 175) rotate(-18.435)" fill="var(--mark)"><path d="M0 -2H177.74v4H0Z"/><path transform="translate(189.74)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(295 115) rotate(-146.310)" fill="var(--mark)"><path d="M0 -2H96.17v4H0Z"/><path transform="translate(108.17)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(115 175) rotate(-53.130)" fill="var(--red)"><path d="M0 -2H138.00v4H0Z"/><path transform="translate(150.00)" d="M0 0L-15 -7V7Z"/></g><path d="M115 175L25 115L205 55" stroke="currentColor" stroke-dasharray="5 5" fill="none"/><g transform="translate(470 175) rotate(-18.435)" fill="var(--mark)"><path d="M0 -2H177.74v4H0Z"/><path transform="translate(189.74)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(470 175) rotate(-146.310)" fill="var(--mark)"><path d="M0 -2H96.17v4H0Z"/><path transform="translate(108.17)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(650 115) rotate(180.000)" fill="var(--red)"><path d="M0 -2H258.00v4H0Z"/><path transform="translate(270.00)" d="M0 0L-15 -7V7Z"/></g><g fill="currentColor" text-anchor="middle"><text x="219" y="172">A</text><text x="266" y="74">B</text><text x="162" y="40">A + B</text><text x="410" y="171">B</text><text x="567" y="171">A</text><text x="515" y="94">B − A</text></g></svg>
+<p class="note">The blue arrows represent the same two displacements in both pictures. The red arrow changes with the calculation.</p>
+<div class="box">
+<h3>Stretching an arrow</h3>
+<p>Multiplying by a number multiplies each component. Twice \((6,2)\) is \((12,4)\). Multiplying by \(-\tfrac12\) gives \((-3,-1)\), half as long and pointing back. Dividing by a positive time works the same way. A displacement of \((6,2)\) m in 2 s gives an average velocity of \((3,1)\) m/s.</p>
+</div>
+</div></section>
+
+<section class="band" id="c2-3"><div class="in"><h2>3. Finding the components of a vector</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Lean a ladder against a wall. Slide its foot away from the wall and the top comes down. The ladder keeps its length. How much of that length helps you reach upwards depends on how steeply the ladder stands. The same is true of a ball thrown at an angle.</p></div>
+<div class="box">
+<h3>Maths you need · Angles and similar triangles</h3>
+<p>A full turn is divided into 360 degrees, written \(360^\circ\). A quarter turn is a right angle, \(90^\circ\). The Greek letter \(\theta\), read “theta”, stands for an angle. Here measure it upwards from the horizontal.</p>
+<p>A ladder 5 m long reaches 3 m up a wall when its foot is 4 m out. A photograph at half size halves all three lengths. The shape and the angles stay the same. Triangles of the same shape are <b>similar</b>. In either triangle the height divided by the long sloping side is three fifths. A quotient like this comparing two lengths is called a ratio.</p>
+</div>
+<svg viewBox="0 0 620 250" role="img" aria-label="Two right triangles with sides 4, 3, 5 and 8, 6, 10 share the same angle at the left."><path d="M45 205H245V55ZM245 205H225V185H245" fill="none" stroke="var(--mark)" stroke-width="3" transform="translate(8 82) scale(.6)"/><path d="M260 205H500V25ZM478 205V183H500M307 205A47 47 0 0 0 297.6 176.8" fill="none" stroke="var(--mark)" stroke-width="3"/><g fill="currentColor" text-anchor="middle"><text x="95" y="230">4</text><text x="174" y="166">3</text><text x="76" y="140">5</text><text x="380" y="233">8</text><text x="520" y="121">6</text><text x="362" y="100">10</text><text x="326" y="190">θ</text></g></svg>
+<h3>Two ratios that belong to the angle</h3>
+<p>For a right triangle with the angle at the left, the height divided by the hypotenuse is called the <b>sine</b> of the angle, written \(\sin\theta\). The base divided by the hypotenuse is the <b>cosine</b>, written \(\cos\theta\). In the drawing the sine is \(3/5=6/10=0.6\) and the cosine is \(4/5=8/10=0.8\). These names save us from drawing a new triangle each time.</p>
+<p>A velocity arrow of length \(v\) points up and to the right. Complete its right triangle. Multiply the speed by the horizontal fraction for the horizontal velocity, and by the vertical fraction for the vertical velocity.</p>
+<div class="eq">\[v_x=v\cos\theta,\qquad v_y=v\sin\theta\]</div>
+<p>At 10 m/s along the slope in the drawing the components are \(10\times0.8=8\) and \(10\times0.6=6\) m/s. Check the speed by putting them back together. \(\sqrt{8^2+6^2}=10\) m/s. If the arrow points up to the left at the same angle above the horizontal, the pair becomes \((-8,6)\) m/s.</p>
+<div class="box">
+<h3>Reading the angle from the components</h3>
+<p>The height divided by the base is the <b>tangent</b> of the angle. Here \(\tan\theta=6/8=0.75\). In degree mode (DEG), enter 0.75 and use the inverse tangent key, often labelled atan. It finds the angle with that ratio, about \(36.87^\circ\). For a leftward throw use the two positive lengths and report the angle above the leftward horizontal. The signs tell you which way to face.</p>
+</div>
+</div></section>
+
+<section class="band pale" id="c2-4"><div class="in"><h2>4. How velocity changes in a turn</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A cyclist takes a bend. The speedometer reads the same all the way round, yet the front wheel points a different way at the exit. Draw where the bicycle would go if it carried straight on at the entrance. Compare that with the road it actually takes. Something has changed even though the speedometer missed it.</p></div>
+<h3>Two records of one ride</h3>
+<p>A <b>position vector</b> \(\vec r\) is the arrow from the origin to the rider. Suppose the bicycle moves from \((2,1)\) m to \((10,7)\) m in 2 s. Subtract the old position from the new, then divide each component by the time.</p>
+<div class="eq">\[\vec v_{\rm av}=\frac{\Delta\vec r}{\Delta t}=\left(\frac{\Delta x}{\Delta t},\frac{\Delta y}{\Delta t}\right)\]</div>
+<p>The average velocity is \((8/2,6/2)=(4,3)\) m/s. Its magnitude is 5 m/s. If the road curved between the points the cyclist travelled more than 10 m, so the average <i>speed</i> exceeded 5 m/s.</p>
+<p>Mark two nearby positions on the bend and join them. As the marks come closer the line joining them follows the local direction of the road more closely. At a point on a smooth bend that direction is the <b>tangent</b> to the path. The instantaneous velocity points along it, forwards. Its components are the slopes of the two separate position–time graphs from Chapter 1.</p>
+<h3>Subtract the velocities before dividing</h3>
+<p>On another bend the bicycle enters heading east at 6 m/s and leaves heading north at 6 m/s, 3 s later. East is positive along the first axis and north along the second. The change points from the tip of the old velocity to the tip of the new one.</p>
+<div class="eq">\[\vec a_{\rm av}=\frac{\vec v_2-\vec v_1}{\Delta t}=\frac{(0,6)-(6,0)}{3}=(-2,2)\ \text{m/s}^2\]</div>
+<p>On average each second took away 2 m/s eastwards and added 2 m/s northwards. The average acceleration points north-west. Its magnitude is \(\sqrt{2^2+2^2}\approx2.83\ \text{m/s}^2\). The change in speed was zero. Subtracting the two speedometer readings would have lost the entire effect of turning.</p>
+<div class="box">
+<h3>When each component of acceleration stays constant</h3>
+<p>Use the straight-line rules of Chapter 1 once along each axis. For example, a cart starts at the origin moving east at 3 m/s and gains 2 m/s northwards every second. After 2 s its velocity is (3, 4) m/s. It has gone 6 m east. Its northward velocity averaged 2 m/s, taking it 4 m north. Its position is (6, 4) m. Both calculations must use the same 2 s.</p>
+</div>
+</div></section>
+
+<section class="band" id="c2-5"><div class="in"><h2>5. A ball rolling off a table</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>One ball rolls off a level table. At the same instant a second ball is let go beside it from the same height. Listen for the two sounds on the floor. They come together. The rolling ball has farther to travel, but all of its head start is sideways. It starts falling just like the other ball.</p></div>
+<p>An object moving freely after launch under gravity alone is a <b>projectile</b>. Throughout the flight examples take the ground to be level, neglect air resistance and treat gravity as constant and vertical. We round \(g\) from about 9.8 to \(10\ \text{m/s}^2\) for the arithmetic unless stated otherwise. Follow the centre of each ball.</p>
+<h3>What a camera sees every tenth of a second</h3>
+<p>Put the origin at the edge where the first ball leaves, with right and up positive. A speed of 2 m/s to the right stays unchanged because gravity has no horizontal component. Both balls start with zero vertical velocity. By Chapter 1 the vertical displacement is half the downward acceleration times the time squared.</p>
+<div class="eq">\[x=v_{0x}t,\qquad y=-\tfrac12gt^2\]</div>
+<p>The little \(0x\) means “initial, horizontal”. After 0.3 s the first ball is \(2\times0.3=0.60\) m out. Each ball has moved \(-5\times0.3^2=-0.45\) m vertically. The second ball stays directly below its starting point.</p>
+<div class="scroll"><table><thead><tr><th>Time (s)</th><th>First ball x (m)</th><th>Second ball x (m)</th><th>Both y (m)</th></tr></thead><tbody>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0.1</td><td>0.20</td><td>0</td><td>−0.05</td></tr>
+<tr><td>0.2</td><td>0.40</td><td>0</td><td>−0.20</td></tr>
+<tr><td>0.3</td><td>0.60</td><td>0</td><td>−0.45</td></tr>
+<tr><td>0.4</td><td>0.80</td><td>0</td><td>−0.80</td></tr>
+</tbody></table></div>
+<svg viewBox="0 0 560 356" role="img" aria-label="Side view with the two starting points lined up. Each dashed line joins positions at the same time."><path d="M30 22H110V310H440" stroke="currentColor" stroke-width="2" fill="none"/><path d="M110 40H182M110 94H254M110 184H326M110 310H398" fill="none" stroke="var(--soft)" stroke-dasharray="5 5"/><path d="M110 22Q254 22 398 310" fill="none" stroke="var(--mark)" stroke-width="2"/><g fill="var(--red)"><circle cx="110" cy="22" r="6"/><circle cx="110" cy="40" r="6"/><circle cx="110" cy="94" r="6"/><circle cx="110" cy="184" r="6"/><circle cx="110" cy="310" r="6"/></g><g fill="var(--mark)"><circle cx="182" cy="40" r="6"/><circle cx="254" cy="94" r="6"/><circle cx="326" cy="184" r="6"/><circle cx="398" cy="310" r="6"/></g><g fill="currentColor" text-anchor="middle"><text x="482" y="46">0.1 s</text><text x="482" y="100">0.2 s</text><text x="482" y="190">0.3 s</text><text x="482" y="316">0.4 s</text></g></svg>
+<p class="note">The side view lines up the starting points. Successive blue positions are equally spaced horizontally. The successive drops are 5, 15, 25 and 35 cm, the odd-number pattern from Chapter 1.</p>
+<h3>Where the ball lands</h3>
+<p>For a drop of height \(h\), put \(y=-h\). Doubling the drop and dividing by \(g\) gives the square of the time. Choose the positive square root because the flight takes time after release.</p>
+<div class="eq">\[t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2\times0.80}{10}}=0.40\ \text{s}\]</div>
+<p>In that time the first ball goes 0.80 m across. At twice the launch speed it would go 1.60 m across in the same 0.40 s. To double the time instead, the drop would have to grow fourfold, to 3.20 m.</p>
+</div></section>
+
+<section class="band pale" id="c2-6"><div class="in"><h2>6. A throw at an angle</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Watch a ball thrown over a net. As it climbs it gains less height with each passing moment. Just above the net it may seem to hang in the air. Watch it against the posts instead of the top of the net. It is still moving across at much the same pace.</p></div>
+<p>Launch from the origin with velocity \((8,15)\) m/s. Its speed is \(\sqrt{64+225}=17\) m/s. Right and up are positive. Now the vertical motion is the upward throw of Chapter 1. Gravity takes 10 m/s from the upward component every second. The horizontal component is unchanged.</p>
+<div class="eq">\[v_x=v_{0x},\qquad v_y=v_{0y}-gt\]</div>
+<p>After 1 s the velocity is \((8,15-10)=(8,5)\) m/s. After 2 s it is \((8,15-20)=(8,-5)\) m/s. The ball is moving down in the second case. Its speed at both instants is \(\sqrt{89}\approx9.43\) m/s.</p>
+<p>The horizontal displacement is the horizontal velocity times the time. Vertically the ball rises by what its launch velocity would give it, less the distance a dropped ball would fall.</p>
+<div class="eq">\[x=v_{0x}t,\qquad y=v_{0y}t-\tfrac12gt^2\]</div>
+<p>At 1 s the ball is 8 m out and \(15-5=10\) m up. At 2 s it is 16 m out and \(30-20=10\) m up. It passes the same height twice, once each way.</p>
+<div class="scroll"><table><thead><tr><th>Time (s)</th><th>x (m)</th><th>y (m)</th><th>Horizontal (m/s)</th><th>Vertical (m/s)</th></tr></thead><tbody>
+<tr><td>0</td><td>0</td><td>0</td><td>8</td><td>15</td></tr>
+<tr><td>0.5</td><td>4</td><td>6.25</td><td>8</td><td>10</td></tr>
+<tr><td>1</td><td>8</td><td>10</td><td>8</td><td>5</td></tr>
+<tr><td>1.5</td><td>12</td><td>11.25</td><td>8</td><td>0</td></tr>
+<tr><td>2</td><td>16</td><td>10</td><td>8</td><td>−5</td></tr>
+<tr><td>2.5</td><td>20</td><td>6.25</td><td>8</td><td>−10</td></tr>
+<tr><td>3</td><td>24</td><td>0</td><td>8</td><td>−15</td></tr>
+</tbody></table></div>
+<svg viewBox="0 0 580 315" role="img" aria-label="Path with tangent velocity arrows at one, one and a half and two seconds."><path d="M50 30V270H550" stroke="currentColor" fill="none"/><path d="M50 270Q290 -180 530 270" stroke="var(--mark)" stroke-width="3" fill="none"/><path d="M210 70H370M290 45V270" stroke="var(--soft)" stroke-dasharray="5 5"/><g fill="var(--mark)"><circle cx="50" cy="270" r="6"/><circle cx="130" cy="145" r="6"/><circle cx="210" cy="70" r="6"/><circle cx="290" cy="45" r="6"/><circle cx="370" cy="70" r="6"/><circle cx="450" cy="145" r="6"/><circle cx="530" cy="270" r="6"/></g><g transform="translate(210 70) rotate(-32.005)" fill="var(--red)"><path d="M0 -2H63.47v4H0Z"/><path transform="translate(75.47)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(290 45) rotate(0.000)" fill="var(--red)"><path d="M0 -2H52.00v4H0Z"/><path transform="translate(64.00)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(370 70) rotate(32.005)" fill="var(--red)"><path d="M0 -2H63.47v4H0Z"/><path transform="translate(75.47)" d="M0 0L-15 -7V7Z"/></g><g fill="currentColor" text-anchor="middle"><text x="25" y="29">y</text><text x="562" y="275">x</text><text x="50" y="297">0</text><text x="290" y="297">12 m</text><text x="516" y="297">24 m</text><text x="28" y="77">10</text></g></svg>
+<p class="note">The dots are half a second apart. Each red arrow shows velocity at its tail. The arrow at the top is the shortest and points horizontally.</p>
+<h3>Why the path is a parabola</h3>
+<p>The bottom axis here measures distance. To find the height at any horizontal position, replace the time by the horizontal distance divided by 8. For this throw, using metres and seconds,</p>
+<div class="eq">\[y=15\left(\frac{x}{8}\right)-5\left(\frac{x}{8}\right)^2\]</div>
+<p>At 12 m this gives \(15\times1.5-5\times1.5^2=11.25\) m. The first term alone draws a straight line. The amount below that line grows as the square of the horizontal distance. At 4 m the drop below the line is 1.25 m, at 8 m it is 5 m and at 12 m it is 11.25 m. This curve is a <b>parabola</b>.</p>
+<div class="box">
+<h3>At the top</h3>
+<p>Only the vertical velocity is zero. The ball still moves right at 8 m/s and accelerates downwards at 10 m/s². A tenth of a second later it has already gained 1 m/s downwards. Horizontal velocity and downward acceleration can exist at the very same instant.</p>
+</div>
+</div></section>
+
+<section class="band" id="c2-7"><div class="in"><h2>7. Height, flight time and range</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Point a garden hose almost straight ahead and the water soon hits the ground. Point it nearly straight up and the water stays in the air longer but lands near your feet. To reach a flower bed far away, the water needs time in the air and a good start towards the flowers.</p></div>
+<h3>Back to the launch height</h3>
+<p>Consider an upward and forward launch. At the top gravity has removed all the initial upward velocity. Divide that velocity by \(g\) for the time up. The descent to the same height takes just as long, by the symmetry in Chapter 1.</p>
+<div class="eq">\[t_{\rm up}=\frac{v_{0y}}{g},\qquad T=\frac{2v_{0y}}{g}\]</div>
+<p>For the throw in Section 6, the climb takes \(15/10=1.5\) s and the whole flight \(2\times1.5=3\) s. On the climb the average upward velocity is halfway between 15 and zero. Multiply that average by the time up to find the rise \(H\).</p>
+<div class="eq">\[H=\frac{v_{0y}}{2}\,\frac{v_{0y}}{g}=\frac{v_{0y}^2}{2g}\]</div>
+<p>Here \(7.5\times1.5=11.25\) m. The horizontal distance to the landing point, called the <b>range</b> \(R\), is the steady horizontal velocity multiplied by the <i>whole</i> flight time.</p>
+<div class="eq">\[R=v_{0x}T=\frac{2v_{0x}v_{0y}}{g}\]</div>
+<p>Here \(8\times3=24\) m. Exchange the two components and the speed is still 17 m/s. The time becomes \(2\times8/10=1.6\) s and the rise only 3.2 m, yet the range is \(15\times1.6=24\) m. A high arc and a low arc can reach the same point.</p>
+<svg viewBox="0 0 610 301" role="img" aria-label="Two throws with their launch components exchanged land at the same point at different times."><path d="M65 260H545" stroke="currentColor"/><path d="M65 260Q305 -190 545 260" fill="none" stroke="var(--mark)" stroke-width="4"/><path d="M65 260Q305 132 545 260" fill="none" stroke="var(--red)" stroke-width="4" stroke-dasharray="9 5"/><g fill="currentColor" text-anchor="middle"><text x="305" y="24">11.25 m</text><text x="305" y="180">3.2 m</text><text x="305" y="289">24 m</text></g></svg>
+<h3>Why forty-five degrees gives the longest range</h3>
+<div class="box">
+<h3>Maths you need · Squaring a difference</h3>
+<p>In \((a-b)(a-b)\) multiply each part of the first bracket by each part of the second. The products are \(a^2,-ab,-ab,b^2\). For 15 and 8 their sum is \(225-120-120+64=49\), the square of 7. A square is always zero or positive.</p>
+</div>
+<p>Call the two launch components \(a\) and \(b\) just for this argument. Their squares add to the square of the fixed launch speed \(v_0\). Rearrange the four products above to see how large twice their product can be.</p>
+<div class="eq">\[2ab=a^2+b^2-(a-b)^2=v_0^2-(a-b)^2\]</div>
+<p>With 15 and 8 the numerator of the range is \(289-49=240\). It is largest when we subtract zero. Equal components make a triangle with two equal legs, splitting a right angle in half. At \(45^\circ\) the range reaches \(289/10=28.9\) m. Air resistance or a different landing height changes the argument.</p>
+</div></section>
+
+<section class="band pale" id="c2-8"><div class="in"><h2>8. Going round a circle</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Two riders sit on the same merry-go-round. One sits near the middle and the other near the outside. They pass the ticket booth together on every turn. The rider near the outside travels a much longer way between visits to the booth. That rider must be moving faster.</p></div>
+<p>Motion around a circle at constant speed is called <b>uniform circular motion</b>. The time for one turn is the <b>period</b>, written T here. The number of turns per second is the <b>frequency</b>, measured in hertz (Hz). A wheel making 12 turns in 6 seconds makes 2 turns per second. Each takes half a second.</p>
+<div class="box">
+<h3>Maths you need · Measuring a circle</h3>
+<p>The radius \(r\) runs from the centre to the rim. The diameter goes all the way across through the centre, twice the radius. Wrap a tape around a round tin. The circumference divided by the diameter is always the same number, called pi, \(\pi\), about 3.14. At radius 2 m the circumference is \(2\pi r=4\pi\approx12.57\) m.</p>
+</div>
+<p>Divide one circumference by the time for one turn to get the speed. Divide one turn by the same time in seconds to get the frequency.</p>
+<div class="eq">\[v=\frac{2\pi r}{T},\qquad f=\frac{1}{T}\]</div>
+<p>For a period of 8 s and radius of 2 m the speed is \(4\pi/8\approx1.57\) m/s and the frequency is \(1/8=0.125\) Hz. At 4 m the speed doubles to about 3.14 m/s. The frequency stays at 0.125 Hz.</p>
+<h3>How quickly the radius turns</h3>
+<div class="box">
+<h3>Maths you need · Radians</h3>
+<p>A piece of the circumference is an <b>arc</b>. Mark off an arc as long as the radius. The angle it spans at the centre is one <b>radian</b> (rad). To measure any turn in radians, divide the arc length by the radius. On a circle of radius 2 m an arc of 3 m spans \(3/2=1.5\) rad. A full turn is \(2\pi r/r=2\pi\) rad, so a quarter turn is \(\pi/2\) rad, the same as 90 degrees.</p>
+</div>
+<p>The angle swept out per second is the <b>angular speed</b>, written \(\omega\) (omega). A full turn takes one period. Multiply the angle in radians swept out each second by the radius to recover the length travelled each second.</p>
+<div class="eq">\[\omega=\frac{2\pi}{T},\qquad v=r\omega\]</div>
+<p>Both riders turn through \(2\pi/8\approx0.785\) rad each second. At 2 m we get \(2\times0.785=1.57\) m/s again. The speed tells how much ground the rider covers. The angular speed tells how quickly the line to the centre turns.</p>
+</div></section>
+
+<section class="band" id="c2-9"><div class="in"><h2>9. Why acceleration points inwards</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Imagine a drop of water coming off the rim of a spinning bicycle wheel. At the moment it leaves, it heads along the direction the rim was moving. The rim keeps bending away from that straight path, towards the hub. Something has to keep changing the direction of the rim, even when the wheel turns steadily.</p></div>
+<h3>Two triangles turn through the same angle</h3>
+<p>Follow a point from A to B on a circle at constant speed. The straight segment joining them is a <b>chord</b>. It is the length of the displacement arrow. Draw the two velocities with their tails together on the right. Each velocity is at right angles to its own radius. Turning both radii through a quarter turn gives the directions of the velocities. The angle between the arrows is therefore unchanged.</p>
+<svg viewBox="0 0 700 310" role="img" aria-label="Radii from O to A and B on the right of a circle. Their upward tangents give a leftward velocity change from the first tip to the second."><circle cx="146" cy="155" r="125" fill="none" stroke="var(--line)" stroke-width="2"/><path d="M246 230L146 155L246 80M146 155H271" fill="none" stroke="currentColor" stroke-width="2"/><path d="M246 230V80" stroke="var(--red)" stroke-dasharray="6 4" stroke-width="3"/><g transform="translate(246 230) rotate(-53.130)" fill="var(--mark)"><path d="M0 -2H78.00v4H0Z"/><path transform="translate(90.00)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(246 80) rotate(-126.870)" fill="var(--mark)"><path d="M0 -2H78.00v4H0Z"/><path transform="translate(90.00)" d="M0 0L-15 -7V7Z"/></g><g fill="var(--mark)"><circle cx="246" cy="230" r="6"/><circle cx="246" cy="80" r="6"/></g><g transform="translate(510 250) rotate(-53.130)" fill="var(--mark)"><path d="M0 -2H188.00v4H0Z"/><path transform="translate(200.00)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(510 250) rotate(-126.870)" fill="var(--mark)"><path d="M0 -2H188.00v4H0Z"/><path transform="translate(200.00)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(630 90) rotate(180.000)" fill="var(--red)"><path d="M0 -2H228.00v4H0Z"/><path transform="translate(240.00)" d="M0 0L-15 -7V7Z"/></g><g fill="currentColor" text-anchor="middle"><text x="127" y="162">O</text><text x="246" y="259">A</text><text x="267" y="74">B</text><text x="189" y="104">r</text><text x="189" y="218">r</text><text x="604" y="179">v₁</text><text x="416" y="179">v₂</text><text x="510" y="70">Δv</text></g></svg>
+<p class="note">The left drawing uses a scale of length, the right a scale of speed. The dashed red chord on the left and the red change in velocity on the right are corresponding sides.</p>
+<p>Each triangle has two equal sides and the same angle between them. They are similar. The chord is the same fraction of the radius as the size of the velocity change is of the speed. The bars around an arrow mean its length.</p>
+<div class="eq">\[\frac{|\Delta\vec v|}{v}=\frac{|\Delta\vec r|}{r}\]</div>
+<p>For instance, take a radius of 5 m and a speed of 10 m/s. If the chord is 3 m, the change in velocity has magnitude \(10\times3/5=6\) m/s. This is a change of the arrow even though its length stays at 10 m/s.</p>
+<h3>Shorter pieces of the same circle</h3>
+<p>Divide the change in velocity by the elapsed time. The magnitude of the average acceleration equals the speed divided by the radius, multiplied by the chord length per second. For a quarter turn on this circle the chord is about 7.07 m and the time is about 0.785 s. The average acceleration has magnitude about 18.0 m/s². The time comes from the curved path.</p>
+<div class="box">
+<h3>Finding the chord in the table</h3>
+<p>Cut the triangle of radii in half down the middle. Each half has hypotenuse \(r\) and opposite side half the chord. Multiply the sine of half the angle by twice the radius. For a turn of \(60^\circ\), the chord is \(2\times5\times\sin30^\circ=5\) m. The arc is one sixth of the circumference, about 5.236 m. At 10 m/s that takes about 0.524 s.</p>
+</div>
+<div class="scroll"><table><thead><tr><th>Turn</th><th>Arc (m)</th><th>Chord (m)</th><th>Chord ÷ time (m/s)</th><th>Average acceleration magnitude (m/s²)</th></tr></thead><tbody>
+<tr><td>120°</td><td>10.472</td><td>8.660</td><td>8.270</td><td>16.540</td></tr>
+<tr><td>60°</td><td>5.236</td><td>5.000</td><td>9.549</td><td>19.099</td></tr>
+<tr><td>30°</td><td>2.618</td><td>2.588</td><td>9.886</td><td>19.772</td></tr>
+<tr><td>10°</td><td>0.873</td><td>0.872</td><td>9.987</td><td>19.975</td></tr>
+</tbody></table></div>
+<p class="note">The last two columns use the lengths before rounding. The speed along the arc is 10 m/s in every row.</p>
+<p>As we shorten the arc, the ratio of chord length to arc length gets closer and closer to one. The chord per second approaches the speed itself. So the instantaneous inward acceleration is the speed divided by the radius, times the speed. This is the <b>centripetal acceleration</b>.</p>
+<div class="eq">\[a_{\rm c}=\frac{v^2}{r}=r\omega^2\]</div>
+<p>Here \(10^2/5=20\ \text{m/s}^2\). The angular speed is \(10/5=2\) rad/s, so \(5\times2^2=20\) gives the same result. The change arrow in the picture points left, towards the centre from the middle of the arc. Move A and B equally close to that middle point and the direction stays inward. Repeat the drawing anywhere on the circle and it turns with the point.</p>
+<div class="box">
+<h3>When the speed changes too</h3>
+<p>A car gains 3 m/s each second on a circular bend. At the instant it moves at 10 m/s on a bend of radius 25 m, its inward acceleration is \(100/25=4\) m/s². Its <b>tangential acceleration</b>, along the road, is 3 m/s². These perpendicular components give a total of \(\sqrt{4^2+3^2}=5\) m/s², pointing forwards and inwards. Braking reverses the tangential part. The inward part at the same speed is unchanged.</p>
+</div>
+</div></section>
+
+<section class="band pale" id="c2-10"><div class="in"><h2>10. Relative velocity</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A train beside yours begins to slide backwards. For a moment you cannot tell which train has started. A lamp post on the platform settles the question. You have been watching the other train from your seat. The lamp post gives you another place from which to judge the motion.</p></div>
+<p>A <b>frame of reference</b> gives us an origin, axes and a way to measure time. Put one origin on the platform and one on your seat. Keep the axes parallel, with no turning. At everyday speeds both observers can use the same elapsed time. Write \(\vec v_{B/A}\) for the velocity of B as measured by A. The slash here names the observer.</p>
+<h3>Subtract the motion of the observer</h3>
+<p>Seen from the platform, your seat A moves east at 12 m/s and the other train B east at 9 m/s. Suppose B starts 20 m ahead. One second later B is at 29 m and A at 12 m, so B is 17 m ahead. The gap has changed by −3 m. The starting gap drops out when we take the change.</p>
+<p>In any time interval the change of the arrow from A to B is the displacement of B minus the displacement of A. Divide by that time, component by component. For the velocities at an instant the same subtraction holds.</p>
+<div class="eq">\[\vec v_{B/A}=\vec v_B-\vec v_A\]</div>
+<p>From your seat B moves at \(9-12=-3\) m/s, westwards. From B your seat moves at \(12-9=3\) m/s, eastwards. Both velocities on the right of the equation must have been measured in the same frame.</p>
+<h3>Crossing a river</h3>
+<p>A river 120 m wide flows east at 3 m/s. A boat can travel at 5 m/s relative to the water. The far bank is north. Each second the boat moves through the water and the water moves past the bank. Rearranging the subtraction rule gives an addition rule. B stands for boat, W for water and G for ground.</p>
+<div class="eq">\[\vec v_{B/G}=\vec v_{B/W}+\vec v_{W/G}\]</div>
+<p><b>Arrive as soon as possible.</b> Point north. In m/s the sum is \((0,5)+(3,0)=(3,5)\). No heading can give a northward component larger than 5. Crossing takes \(120/5=24\) s and the current carries the boat \(3\times24=72\) m east.</p>
+<p><b>Land directly opposite.</b> Aim upstream enough to supply 3 m/s westwards. The northward component left is \(\sqrt{5^2-3^2}=4\) m/s. Now \((-3,4)+(3,0)=(0,4)\) m/s. The crossing takes \(120/4=30\) s. The shorter path takes longer.</p>
+<svg viewBox="0 0 620 265" role="img" aria-label="Velocity triangles for the fastest crossing and for landing opposite. East points right."><g transform="translate(95 229) rotate(-90.000)" fill="var(--mark)"><path d="M0 -2H168.00v4H0Z"/><path transform="translate(180.00)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(95 49) rotate(0.000)" fill="var(--soft)"><path d="M0 -2H96.00v4H0Z"/><path transform="translate(108.00)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(95 229) rotate(-59.036)" fill="var(--red)"><path d="M0 -2H197.91v4H0Z"/><path transform="translate(209.91)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(500 229) rotate(-126.870)" fill="var(--mark)"><path d="M0 -2H168.00v4H0Z"/><path transform="translate(180.00)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(392 85) rotate(0.000)" fill="var(--soft)"><path d="M0 -2H96.00v4H0Z"/><path transform="translate(108.00)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(500 229) rotate(-90.000)" fill="var(--red)"><path d="M0 -2H132.00v4H0Z"/><path transform="translate(144.00)" d="M0 0L-15 -7V7Z"/></g><g fill="currentColor" text-anchor="middle"><text x="74" y="148">5</text><text x="149" y="36">3</text><text x="445" y="71">3</text><text x="424" y="175">5</text><text x="522" y="164">4</text><text x="95" y="257">24 s</text><text x="500" y="257">30 s</text></g></svg>
+<p class="note">Blue gives velocity through water, grey the current and red the result seen from the bank. The numbers beside the arrows are in m/s.</p>
+<div class="box">
+<h3>When the current is too strong</h3>
+<p>If the current reaches 5 m/s the boat must use its entire speed just to cancel the drift. Nothing remains for crossing. A still faster current carries the boat downstream whatever the heading. It can still cross if it may land downstream.</p>
+</div>
+</div></section>
+
+<section class="band" id="c2-11"><div class="in"><h2>11. Worked examples</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A passenger tosses a ball straight up inside a train running steadily along a straight track. It falls back into the same hand. Someone on the platform sees the ball move forward as it rises and falls. Both people agree on when it comes back to the hand. Choosing where to watch from can make a hard problem much easier.</p></div>
+<details open>
+<summary>Example 1. A throw from a balcony</summary>
+<p>A ball leaves a balcony 15 m above a courtyard with velocity (6, 10) m/s, right and up positive. Where does it land and with what velocity?</p>
+<p><b>Solution.</b> The return to launch height takes \(2\times10/10=2\) s. The ball is then still 15 m above the ground. Put the origin on the ground under the launch point. Add the initial height to the vertical displacement.</p>
+<div class="eq">\[y=15+10t-5t^2\]</div>
+<p>At 2 s this is \(15+20-20=15\) m. At 3 s it is \(15+30-45=0\). The ball has been falling since 1 s, so this is the landing. It travels \(6\times3=18\) m across. The vertical velocity is \(10-10\times3=-20\) m/s. The impact velocity is \((6,-20)\) m/s and its magnitude is \(\sqrt{436}\approx20.9\) m/s.</p>
+</details>
+<details>
+<summary>Example 2. A falling target</summary>
+<p>A small target hangs 12 m to the right and 9 m above a launcher. The launcher fires a soft ball straight towards the target at 15 m/s just as the target is released. Will they meet before either hits the floor? The launcher is 1 m above the floor. Treat both as points.</p>
+<p><b>Solution.</b> The initial gap is \(\sqrt{12^2+9^2}=15\) m. Both fall by exactly the same amount below the paths they would follow without gravity. As in Problem 4 of Chapter 1 their relative acceleration is zero. Seen from the target the ball covers the straight gap in \(15/15=1\) s.</p>
+<p>Check from the floor. The velocity components at launch are (12, 9) m/s. At 1 s the ball is 12 m across and \(1+9-5=5\) m above the floor. The target is \(10-5=5\) m up at the same place. They meet in the air. The floor check matters. A slow enough ball would leave the target time to hit the floor first.</p>
+</details>
+<details>
+<summary>Example 3. Two bends on a track</summary>
+<p>A bicycle takes a bend of radius 8 m at 4 m/s. A second bend has twice the radius. How fast must the bicycle go there for the same inward acceleration?</p>
+<p><b>Solution.</b> The first bend gives \(4^2/8=2\) m/s². On the second, the speed squared must be \(2\times16=32\), so the speed is \(\sqrt{32}\approx5.66\) m/s. Doubling the radius requires twice the <i>square</i> of the speed. At twice the speed the acceleration would also have doubled.</p>
+</details>
+<h3>Common mistakes</h3>
+<div class="scroll"><table class="stack"><tbody>
+<tr><td><b>A horizontal throw falls more slowly.</b></td><td>The horizontal head start never enters the vertical calculation. Compare the two balls in Section 5.</td></tr>
+<tr><td><b>A turning wheel has a constant acceleration vector at steady speed.</b></td><td>At opposite ends of a diameter the inward arrows point opposite ways. Only their lengths agree.</td></tr>
+<tr><td><b>The relative speed is the difference of the speeds.</b></td><td>Two cyclists riding east and north at 3 and 4 m/s have a relative speed of 5 m/s. Subtract arrows first.</td></tr>
+</tbody></table></div>
+<div class="box">
+<h3>Looking ahead</h3>
+<p>The ball accelerates downwards. The point on a wheel accelerates towards the hub. In both cases we began by describing the motion. What makes the acceleration point that way, and what sets its size? Chapter 3 takes up these questions with forces and Newton’s laws.</p>
+</div>
+</div></section>
+
+<section class="band pale" id="c2-12"><div class="in"><h2>12. Problems</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Picture a ball tossed by a passenger on a bus. Before doing any sums, decide whether you are sitting beside the passenger or standing at the bus stop. Then say which way the ball goes across and which way it goes up or down. A little drawing of those two motions is a good beginning even for the last problems.</p></div>
+<p>Use 10 m/s² for gravity and ignore air resistance. In each pair the horizontal component comes first. The last two problems combine ideas from different sections.</p>
+<h3>Foundation</h3>
+<p><b>Problem 1.</b> A walker goes 60 m east, 80 m north and 30 m west in 50 s. Find the distance, the displacement and the average velocity. How does the magnitude of the average velocity compare with the average speed?</p>
+<details><summary>Solution</summary>
+<p>The distance is \(60+80+30=170\) m. Take east and north as positive. The displacement is \((60-30,80)=(30,80)\) m. Divide by 50 s to get \((0.6,1.6)\) m/s. Its magnitude is \(\sqrt{0.36+2.56}\approx1.71\) m/s. The average speed is \(170/50=3.4\) m/s. The turns make the route longer than the straight shortcut.</p>
+</details>
+<p><b>Problem 2.</b> A ball rolls horizontally off a ledge and falls 1.25 m. It lands 1.5 m from the foot of the ledge. Find the time in the air, the launch speed and the velocity just before landing.</p>
+<details><summary>Solution</summary>
+<p>The fall takes \(\sqrt{2\times1.25/10}=0.5\) s. The horizontal speed is \(1.5/0.5=3\) m/s. Take forward and up as positive. The vertical velocity becomes \(-10\times0.5=-5\) m/s, so the velocity is \((3,-5)\) m/s.</p>
+</details>
+<h3>High school and CSAT level</h3>
+<p><b>Problem 3.</b> Two photographs show a ball at the same height 1 s and 3 s after launch. The second position is 12 m to the right of the first. Find the initial velocity, the greatest rise and the horizontal distance to the return to launch height.</p>
+<details><summary>Solution</summary>
+<p>The horizontal velocity is \(12/(3-1)=6\) m/s. By symmetry the top is halfway in time, at 2 s. Gravity has then removed \(10\times2=20\) m/s upwards, so the launch velocity was \((6,20)\) m/s. The rise is \(20^2/20=20\) m and the range is \(6\times4=24\) m. Check the two photographs. The heights above launch are \(20-5=15\) m and \(60-45=15\) m.</p>
+</details>
+<p><b>Problem 4.</b> Two dots P and Q are painted 10 cm and 30 cm from the centre of a disc. It turns uniformly once every 2 s. Compare their speeds and inward accelerations. Find the magnitude of Q’s average velocity for half a turn.</p>
+<details><summary>Solution</summary>
+<p>They share angular speed \(2\pi/2=\pi\) rad/s. Their speeds are \(0.10\pi\) and \(0.30\pi\) m/s. Their inward accelerations have magnitudes \(0.10\pi^2\) and \(0.30\pi^2\) m/s². Both are three times as large at Q. In 1 s Q moves to the opposite end of a diameter. Its displacement has length 0.60 m, giving 0.60 m/s for the magnitude of the average velocity, less than its speed of about 0.94 m/s.</p>
+</details>
+<h3>Combining motions</h3>
+<p><b>Problem 5.</b> A cart moves steadily to the right at 4 m/s. A passenger throws a ball at 3 m/s to the left and 10 m/s upwards relative to the cart. At release the point directly below the ball is marked on the cart. Where is the ball relative to this mark when it returns to its launch height? Is the ball ever moving left as seen from the ground?</p>
+<details><summary>Solution</summary>
+<p>In the cart frame the flight lasts \(2\times10/10=2\) s. The ball returns 6 m left of the mark. On the ground the horizontal velocity is \(-3+4=1\) m/s rightwards throughout. The ball goes 2 m right while the mark goes 8 m right. The difference \(2-8=-6\) m agrees. Both frames give the same acceleration because their velocities relative to each other stay constant.</p>
+</details>
+<p><b>Problem 6.</b> At noon boat B is 100 m east of boat A. A travels east at 4 m/s and B north at 3 m/s, both steadily. When are they closest, and how far apart are they then? Treat the boats as points.</p>
+<details><summary>Solution</summary>
+<p>Watch from A, with east and north positive. B starts at \((100,0)\) m and moves at \((0,3)-(4,0)=(-4,3)\) m/s. It follows a straight line at 5 m/s. The shortest segment from A to that line meets it at a right angle. Any other segment is the longer hypotenuse of a right triangle.</p>
+<svg viewBox="0 0 560 302" role="img" aria-label="A at the left, B initially at the right. The perpendicular from A meets the path at P."><path d="M68 254H468L212 62ZM202.4 74.8L215.2 84.4L224.8 71.6" fill="none" stroke="currentColor" stroke-width="2"/><g transform="translate(468 254) rotate(-143.130)" fill="var(--mark)"><path d="M0 -2H308.00v4H0Z"/><path transform="translate(320.00)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(68 254) rotate(-53.130)" fill="var(--red)"><path d="M0 -2H228.00v4H0Z"/><path transform="translate(240.00)" d="M0 0L-15 -7V7Z"/></g><g fill="currentColor" text-anchor="middle"><text x="50" y="261">A</text><text x="487" y="261">B</text><text x="212" y="46">P</text><text x="268" y="284">100 m</text><text x="371" y="147">80 m</text><text x="104" y="147">60 m</text></g></svg>
+<p>Starting at B, the path runs 4 units left for every 5 along it. In the large right triangle the side along the path is therefore four fifths of the 100 m hypotenuse. B travels \(100\times4/5=80\) m relative to A in \(80/5=16\) s. At 16 seconds past noon the separation is \(100\times3/5=60\) m. Check from shore. The gaps are \(100-4\times16=36\) m east and \(3\times16=48\) m north, giving \(\sqrt{36^2+48^2}=60\) m.</p>
+</details>
+</div></section>
