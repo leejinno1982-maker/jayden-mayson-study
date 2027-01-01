@@ -35,7 +35,7 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 #bar a{color:#fff;text-decoration:none;font:700 19px "Source Serif 4","Noto Serif KR",serif;margin-right:auto}
 #bar button{font:500 15px Inter,"Noto Sans KR",sans-serif;min-height:40px;padding:0 12px;border-radius:8px;border:1.5px solid #fff;background:transparent;color:#fff;cursor:pointer}
 #lang{display:flex;padding:0!important;overflow:hidden}#lang span{padding:0 12px;line-height:37px}#lang span.on{background:#fff;color:var(--navy);font-weight:700}
-#menu{display:none}
+#menu{display:none}#bar button{white-space:nowrap;flex:none}#bar i{font-style:normal}#bar .sm{display:none}@media(max-width:559px){#bar .lg{display:none}#bar .sm{display:inline}#bar{gap:8px}}
 #wrap{display:grid;grid-template-columns:clamp(200px,27vw,280px) minmax(0,1fr)}
 #side{border-right:1px solid var(--line);padding:18px 14px 40px 18px;font-size:15px;line-height:1.5}
 #side ul{list-style:none;padding:0;margin:0}#side li{margin:0}
@@ -56,7 +56,7 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 @media(max-width:800px){#side{padding:12px 8px 32px 10px;font-size:14px}#side ul ul{margin-left:6px;padding-left:6px}}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{border:0;padding:2px 0}}
 </style></head><body data-view="cover">
-<div id="bar"><button id="menu" aria-expanded="false" aria-controls="side"></button><a href="#cover" id="home"></a><button id="lang" aria-label="Switch language, 언어 전환"><span data-l="en">English</span><span data-l="ko">한국어</span></button></div>
+<div id="bar"><button id="menu" aria-expanded="false" aria-controls="side"></button><a href="#cover" id="home"></a><button id="theme"></button><button id="lang" aria-label="Switch language, 언어 전환"><span data-l="en"><i class="lg">English</i><i class="sm">EN</i></span><span data-l="ko"><i class="lg">한국어</i><i class="sm">한</i></span></button></div>
 <div id="wrap"><nav id="side" aria-label="Contents"></nav><main id="main"></main></div>
 <template id="c1-en">
 <header class="band top"><div class="in wide"><div class="hero"><div>
@@ -510,7 +510,11 @@ function route(){let h=location.hash.slice(1);const m=h.match(/^c(\d+)(?:-(\d+))
   main.insertAdjacentHTML('beforeend',`<nav class="pager">${pv?`<a href="#${pv.id}"><small>${T().prev}${pv.c!==ps[i].c?' · '+lab(pv):''}</small>${pv.t}</a>`:`<a href="#cover"><small>${T().prev}</small>${T().cover}</a>`}${nx?`<a href="#${nx.id}"><small>${T().next}${nx.c!==ps[i].c?' · '+lab(nx):''}</small>${nx.t}</a>`:''}</nav>`);
   document.title=`${T().book} ${lab(ps[i])}`;math();graph()}else{cover();document.title=T().book}
  strobe();tree(sec);$('main').scrollTo(0,0);scrollTo(0,0)}
-$('lang').onclick=()=>{L=L==='en'?'ko':'en';try{localStorage.setItem('phys-lang',L)}catch{}route()};
+let TH=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';try{const s=localStorage.getItem('phys-theme');if(s==='dark'||s==='light')TH=s}catch{}
+const TL={en:{light:'Dark mode',dark:'Day mode'},ko:{light:'다크 모드',dark:'데이 모드'}};
+function theme(){document.documentElement.dataset.theme=TH;$('theme').innerHTML=(TH==='dark'?'☀':'☾')+'<i class="lg"> '+TL[L][TH]+'</i>';$('theme').setAttribute('aria-label',TL[L][TH])}
+$('theme').onclick=()=>{TH=TH==='dark'?'light':'dark';try{localStorage.setItem('phys-theme',TH)}catch{}theme()};theme();
+$('lang').onclick=()=>{L=L==='en'?'ko':'en';try{localStorage.setItem('phys-lang',L)}catch{}route();theme()};
 $('menu').onclick=()=>{const o=document.body.classList.toggle('open');$('menu').setAttribute('aria-expanded',o)};
 $('side').onclick=e=>{if(e.target.closest('a'))document.body.classList.remove('open')};
 addEventListener('hashchange',route);route();
