@@ -69,7 +69,7 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <p class="note" style="color:#d5e2f0;margin:8px 0 0">Positions of two balls recorded at equal time intervals. Top: motion at constant velocity. Bottom: a ball released from rest. The difference in spacing is the subject of this chapter.</p></div></div>
 </div></header>
 <section class="band" id="c1-1"><div class="in"><h2>1. Position and displacement</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
-<div class="box"><h3>How to read this book</h3><p>Every section opens with a "Start here" paragraph in plain words. Read those first, all the way through the chapter if you like. The tags under each title show the level. Sections tagged Middle school need no earlier physics, and boxes titled "Maths you need" explain each new piece of mathematics where it first appears. Sections tagged High school · CSAT and University are there for later.</p></div>
+<div class="box"><h3>How to read this book</h3><p>Every section opens with a "Start here" paragraph in plain words. Read those first, all the way through the chapter if you like. The tags under each title show the level. Sections tagged Middle school need no earlier physics, and boxes titled "Maths you need" explain each new piece of mathematics where it first appears. Sections tagged High school · CSAT and University go further. They too are explained with words, tables and examples instead of advanced mathematics.</p></div>
 <div class="lead"><p class="lk">Start here</p><p>Imagine telling a friend where you are on a long straight road. "I'm 30 metres from the school gate" is not enough, because your friend doesn't know which way to walk. You need two things: a starting point that you both know, and a direction. This section shows how to say where something is with a single number, and how to say how much its position has changed.</p></div>
 <h3>Saying where something is</h3>
 <p>Motion is a change of position as time passes. To state a position, first choose a <b>reference point</b>, called the origin, and a <b>direction</b> to call positive (+). The opposite direction is then negative (−). Take a straight road with the school gate as the origin and east as the positive direction. A bakery 30 m east of the gate is at \(+30\ \text{m}\). A library 20 m west of it is at \(-20\ \text{m}\). One number with a sign is the whole position. The origin and the positive direction can be chosen freely, but once chosen they must be kept to the end.</p>
@@ -102,12 +102,8 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <tr><td>1.1 s</td><td>6.05 m</td><td>1.05 m</td><td>0.1 s</td><td>10.5 m/s</td></tr>
 <tr><td>1.01 s</td><td>5.1005 m</td><td>0.1005 m</td><td>0.01 s</td><td>10.05 m/s</td></tr>
 <tr><td>1.001 s</td><td>5.010005 m</td><td>0.010005 m</td><td>0.001 s</td><td>10.005 m/s</td></tr></tbody></table></div>
-<p style="margin-top:14px">The shorter the interval, the closer the average velocity gets to \(10\ \text{m/s}\). It never lands exactly on 10, but it heads for no other number. That number is the instantaneous velocity at 1 s. In symbols:</p>
-<div class="eq">\[v = \lim_{\Delta t\to 0}\frac{\Delta x}{\Delta t}\]</div>
-<p>The symbol \(\lim\) is short for limit. Read the line as: the velocity is the value that \(\dfrac{\Delta x}{\Delta t}\) closes in on as \(\Delta t\) is made smaller and smaller. We cannot simply put \(\Delta t=0\). If no time passes, nothing has moved either, and \(0\div0\) has no meaning.</p>
-<div class="box"><h3>The same result with algebra (high school)</h3><p>The average velocity from \(t=1\) to \(1+\Delta t\) is</p>
-<div class="eq">\[\frac{5(1+\Delta t)^2-5\cdot 1^2}{\Delta t}=\frac{10\,\Delta t+5(\Delta t)^2}{\Delta t}=10+5\,\Delta t\]</div>
-<p>As \(\Delta t\) shrinks, the \(5\,\Delta t\) part shrinks to nothing and 10 remains.</p></div>
+<p style="margin-top:14px">The shorter the interval, the closer the average velocity gets to \(10\ \text{m/s}\). It never lands exactly on 10, but it heads for no other number. That number is the instantaneous velocity at 1 s. Mathematics calls a value that is closed in on like this a <b>limit</b>.</p>
+<p>We cannot simply use an interval of zero. If no time passes, nothing has moved either, and \(0\div0\) has no meaning. Shrinking the interval and watching the values is the way around that.</p>
 <div class="box"><h3>Maths you need: slope</h3><p>Slope measures how steep a line on a graph is. It is how far the line rises divided by how far it runs across. A line that rises 6 while running 2 across has slope 3. A flat line has slope 0, and a line going downhill has a negative slope.</p><p>On a position-time graph the rise is a change in position and the run is a time taken, so the slope is a velocity. Average velocity is the slope of the straight line joining two points of the graph. Instantaneous velocity is the <b>slope of the tangent</b>. The tangent is the straight line that just touches the curve at one point and is exactly as steep as the curve there.</p></div>
 <p>The size of the instantaneous velocity is called <b>speed</b>. From here on, "velocity" means instantaneous velocity.</p>
 <div class="box"><h3>Converting units</h3><p>Since \(1\ \text{km/h}=\dfrac{1000\ \text{m}}{3600\ \text{s}}\), divide by 3.6 to convert km/h to m/s: \(72\ \text{km/h}=20\ \text{m/s}\) and \(100\ \text{km/h}\approx 27.8\ \text{m/s}\). Always convert everything to m, s and m/s before calculating.</p></div>
@@ -222,13 +218,19 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <tr><td><b>A position-time graph is the path of the object.</b></td><td>The graph shows position against time, not a trajectory in space. Even if the graph is curved, the actual motion takes place along a straight line.</td></tr></tbody></table></div>
 </div></section>
 
-<section class="band" id="c1-9"><div class="in"><h2>9. Going deeper: derivatives and integrals</h2><p class="lv"><span>High school · CSAT</span></p>
-<div class="lead"><p class="lk">Start here</p><p>This section looks ahead. It uses the notation of calculus, which is taught in the later years of high school mathematics, and Sections 1 to 8 can be understood without it. The ideas themselves are ones you have already met. A derivative is the slope of a graph at one instant. An integral is the area under a graph. Read it for the ideas now and come back for the symbols later.</p></div>
-<p>In the equations below, \(\dfrac{dx}{dt}\) is the slope of the position-time graph at one instant (the limit of Section 2), and \(\int\), a stretched S for "sum", is the area under a graph (Section 4).</p>
-<p>The two ideas used in this chapter, "the slope as the interval shrinks to nothing" and "the sum of areas cut infinitely fine", are called differentiation and integration in mathematics. One of Newton's motives for creating calculus was precisely to describe motion. Once you learn calculus in high school mathematics, the content of this chapter can be written compactly:</p>
-<div class="eq">\[v=\frac{dx}{dt},\qquad a=\frac{dv}{dt}=\frac{d^2x}{dt^2},\qquad x(t)=x_0+\int_0^t v\,dt\]</div>
-<p>If the acceleration \(a\) is constant, integrating it gives \(v=v_0+at\), and integrating once more gives \(x=x_0+v_0t+\tfrac12at^2\). This is the result obtained from the area of a trapezoid in Section 5. Finding the instantaneous velocity of \(x=5t^2\) by a limit in Section 2 was the derivative \(\dfrac{d}{dt}(5t^2)=10t\).</p>
-<p>The three equations of Section 5 cannot be used when the acceleration is not constant, as in a fall with air resistance or the oscillation of a mass on a spring. But the relations "slope is rate of change, area is accumulated amount" hold for any motion. That is why understanding these relations matters more than the formulas.</p>
+<section class="band" id="c1-9"><div class="in"><h2>9. The two big ideas: slope and area</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Look back over the chapter and only two ideas were doing the work. One is slope. How steeply a graph rises tells how fast something is changing. The other is area. The space under a graph tells how much has built up. Every equation in the chapter came from one of these two.</p></div>
+<h3>Slope: how fast is it changing?</h3>
+<p>A slope answers the question "how fast is this changing?" The slope of a position-time graph is velocity, which is how fast the position changes. The slope of a velocity-time graph is acceleration, which is how fast the velocity changes. When the graph was curved, we found the slope at one instant by shrinking the time interval, as in the table of Section 2.</p>
+<h3>Area: how much has built up?</h3>
+<p>An area answers the opposite question: "if it has been changing this fast, how much has it changed altogether?" The area under a velocity-time graph is displacement. We found it by cutting the time into thin strips, as in Section 4. In the same way, the area under an acceleration-time graph is the change in velocity.</p>
+<div class="scroll"><table><thead><tr><th>Graph</th><th>Its slope</th><th>The area under it</th></tr></thead><tbody>
+<tr><td>Position-time</td><td>Velocity</td><td>—</td></tr>
+<tr><td>Velocity-time</td><td>Acceleration</td><td>Displacement</td></tr>
+<tr><td>Acceleration-time</td><td>—</td><td>Change in velocity</td></tr></tbody></table></div>
+<h3>Each undoes the other</h3>
+<p style="margin-top:14px">Finding a slope and finding an area are opposite operations. Start with position, take the slope, and you have velocity. Start with velocity, take the area, and you are back at the change in position. Mathematics calls finding slopes differentiation and finding areas integration, and the two together are called calculus. One of Newton's motives for creating calculus was precisely to describe motion. Its notation is taught in high school, but the ideas are the ones you have already used in this chapter.</p>
+<p>The three equations of Section 5 work only when the acceleration is constant. Slope and area work for any motion at all. That is why understanding these two ideas matters more than memorizing the equations. Section 10 uses them on motion whose acceleration changes.</p>
 <div class="box"><h3>Chapter summary</h3><ul>
 <li>Displacement \(\Delta x\) is the change in position and has a direction. Distinguish it from distance traveled.</li>
 <li>Velocity is the rate of change of position; acceleration is the rate of change of velocity.</li>
@@ -237,36 +239,61 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <li>Without air resistance, all objects fall with \(g\approx9.8\ \text{m/s}^2\).</li></ul></div>
 <h3>Where this leads</h3><p>This chapter dealt with motion along a line. Chapter 2 extends the same ideas to a plane using vectors: projectiles, circular motion and relative velocity. In both chapters the acceleration is taken as given. What determines it is the subject of Chapter 3, Newton's laws of motion.</p>
 </div></section>
-<section class="band pale" id="c1-10"><div class="in"><h2>10. Kinematics with calculus</h2><p class="lv"><span>University</span></p>
-<div class="lead"><p class="lk">Start here</p><p>This section is university level and needs calculus from start to finish. Leave it until you have learned derivatives, integrals, the exponential function and the logarithm. The question it answers can still be said plainly. The three equations of Section 5 work only when the acceleration stays constant, and real accelerations often change. A raindrop speeds up as it starts to fall, but the faster it goes the harder the air pushes back, until it stops speeding up and falls at a steady speed. This section shows how to calculate motion like that.</p></div>
-<p>University physics treats the relations of Section 9 as the starting point rather than a summary. Position, velocity and acceleration are functions of time linked by differentiation in one direction and integration in the other:</p>
-<div class="eq">\[v(t)=\frac{dx}{dt},\qquad a(t)=\frac{dv}{dt},\qquad v(t)=v_0+\int_0^t a\,dt',\qquad x(t)=x_0+\int_0^t v\,dt'\]</div>
-<p>The three constant-acceleration equations are the special case in which \(a\) comes out of the integral. When \(a\) is not constant they fail, but the integrals still work. Acceleration may be given as a function of time, of velocity, or of position, and each case has its own method.</p>
-<h3>Acceleration given as a function of time</h3>
-<p>Integrate directly. Suppose a rocket sled starts from rest at the origin with \(a(t)=6t\) (m/s², with \(t\) in s). Then</p>
-<div class="eq">\[v(t)=\int_0^t 6t'\,dt'=3t^2,\qquad x(t)=\int_0^t 3t'^2\,dt'=t^3\]</div>
-<p>At \(t=2\ \text{s}\) the sled has \(v=12\ \text{m/s}\) and \(x=8\ \text{m}\). Applying \(x=\tfrac12at^2\) with the final acceleration \(12\ \text{m/s}^2\) would give 24 m, three times too large. The formulas of Section 5 must not be used outside their range.</p>
-<h3>Acceleration given as a function of position</h3>
-<p>When \(a\) depends on \(x\), time can be eliminated with the chain rule:</p>
-<div class="eq">\[a=\frac{dv}{dt}=\frac{dv}{dx}\frac{dx}{dt}=v\frac{dv}{dx}\quad\Longrightarrow\quad \int_{v_0}^{v}v\,dv=\int_{x_0}^{x}a\,dx\quad\Longrightarrow\quad \frac12v^2-\frac12v_0^2=\int_{x_0}^{x}a\,dx\]</div>
-<p>For constant \(a\) the right-hand side is \(a(x-x_0)\) and we recover \(v^2-v_0^2=2a\,\Delta x\), equation (3). The general form is more important than it looks: multiplied by the mass it becomes the work-energy theorem of Chapter 5, which says that the change in kinetic energy \(\tfrac12mv^2\) equals the work done by the net force.</p>
-<h3>Acceleration given as a function of velocity: falling with air resistance</h3>
-<p>A small object falling slowly through a fluid feels a drag roughly proportional to its speed. Taking downward as positive, its acceleration is</p>
-<div class="eq">\[\frac{dv}{dt}=g-kv\]</div>
-<p>where \(k\) (unit s⁻¹) measures the strength of the drag. This is a differential equation: an equation for an unknown function \(v(t)\) that involves its derivative. Two features can be read off before solving it. At the start \(v=0\), so the acceleration is \(g\), as in free fall. As \(v\) grows the acceleration shrinks, and it vanishes when</p>
-<div class="eq">\[v=v_T=\frac{g}{k}\qquad\text{(terminal velocity)}\]</div>
-<p>To solve, separate the variables, putting everything involving \(v\) on one side and \(t\) on the other, and integrate from the release (\(t=0,\ v=0\)):</p>
-<div class="eq">\[\int_0^v\frac{dv}{g-kv}=\int_0^t dt\quad\Longrightarrow\quad -\frac1k\ln\frac{g-kv}{g}=t\quad\Longrightarrow\quad v(t)=v_T\left(1-e^{-kt}\right)\]</div>
-<p>Integrating once more gives the distance fallen:</p>
-<div class="eq">\[x(t)=v_T\,t-\frac{v_T}{k}\left(1-e^{-kt}\right)\]</div>
-<p>The velocity approaches \(v_T\) exponentially. The quantity \(\tau=1/k\) is the time constant: after \(\tau\) the object has reached \(1-e^{-1}\approx 63\%\) of its terminal velocity, after \(3\tau\) about 95%. A good solution should also reduce to the known result in the appropriate limit. For times much shorter than \(\tau\), the expansion \(e^{-kt}\approx 1-kt+\tfrac12k^2t^2\) gives</p>
-<div class="eq">\[v\approx gt-\tfrac12gk\,t^2,\]</div>
-<p>which is free fall, \(v=gt\), with a small correction that grows with time. Checking limits like this is a standard habit in physics.</p>
-<div class="box"><h3>A note on the drag law</h3><p>Drag proportional to \(v\) holds for small, slow objects such as fog droplets or a bead sinking in oil. For a ball or a skydiver in air the drag is closer to proportional to \(v^2\). The method is the same (set the acceleration to zero for the terminal velocity, separate variables for the motion) but the solution involves the hyperbolic tangent instead of the exponential.</p></div>
+<section class="band pale" id="c1-10"><div class="in"><h2>10. When the acceleration changes</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>The three equations of Section 5 work only when the acceleration stays constant, and real accelerations often change. A raindrop speeds up as it starts to fall, but the faster it goes the harder the air pushes back, until it stops speeding up and falls at a steady speed. University physics handles motion like this with calculus. This section reaches the same results with tables, small steps and reasoning.</p></div>
+<h3>Small steps</h3>
+<p>The idea is the one used for areas in Section 4. Cut the time into short steps. During one short step the acceleration hardly changes, so treat it as constant for that step and use "velocity gained = acceleration × time". Then go on to the next step with the new acceleration.</p>
+<p>Here is an example. A rocket sled starts from rest and its acceleration grows steadily. It is \(6\ \text{m/s}^2\) after 1 s and \(12\ \text{m/s}^2\) after 2 s, always 6 times the time in seconds. How fast is the sled moving after 2 s?</p>
+<p>Take steps of 0.5 s, and in each step use the acceleration at its start.</p>
+<div class="scroll"><table><thead><tr><th>Step</th><th>Acceleration at its start</th><th>Velocity gained</th><th>Velocity at its end</th></tr></thead><tbody>
+<tr><td>0 to 0.5 s</td><td>0 m/s²</td><td>0 m/s</td><td>0 m/s</td></tr>
+<tr><td>0.5 to 1.0 s</td><td>3 m/s²</td><td>1.5 m/s</td><td>1.5 m/s</td></tr>
+<tr><td>1.0 to 1.5 s</td><td>6 m/s²</td><td>3.0 m/s</td><td>4.5 m/s</td></tr>
+<tr><td>1.5 to 2.0 s</td><td>9 m/s²</td><td>4.5 m/s</td><td>9.0 m/s</td></tr></tbody></table></div>
+<p style="margin-top:14px">The result is \(9\ \text{m/s}\), which is too low. Inside every step the acceleration was really climbing above the value it started with. Shorter steps make the error smaller.</p>
+<div class="scroll"><table><thead><tr><th>Length of each step</th><th>Velocity at 2 s</th></tr></thead><tbody>
+<tr><td>1 s</td><td>6 m/s</td></tr>
+<tr><td>0.5 s</td><td>9 m/s</td></tr>
+<tr><td>0.1 s</td><td>11.4 m/s</td></tr>
+<tr><td>0.01 s</td><td>11.94 m/s</td></tr>
+<tr><td>0.001 s</td><td>11.994 m/s</td></tr></tbody></table></div>
+<p style="margin-top:14px">The values close in on \(12\ \text{m/s}\). That limit is the true velocity, just as \(10\ \text{m/s}\) was in Section 2. The same method applied to the distance closes in on \(8\ \text{m}\).</p>
+<p>A picture gives a shortcut. The acceleration-time graph of the sled is a straight line rising from 0 to \(12\ \text{m/s}^2\) at 2 s. The change in velocity is the area under it, which is a triangle: \(\tfrac12\times2\times12=12\ \text{m/s}\). The area idea of Section 9 gives the same answer in one line.</p>
+<p>One warning. Putting the final acceleration, \(12\ \text{m/s}^2\), into \(x=\tfrac12at^2\) gives 24 m, three times too large. The equations of Section 5 must not be used when the acceleration changes.</p>
+<h3>Falling through air</h3>
+<p>Air resistance, also called drag, pushes against a moving object, and it pushes harder the faster the object moves. For a small object falling slowly, the drag is roughly proportional to the speed: twice the speed, twice the drag. So the acceleration of a falling object is not a constant \(g\). It is \(g\) minus an amount that grows with the speed.</p>
+<div class="eq">\[a=g-kv\]</div>
+<p>Here \(k\) is a number that says how strong the drag is for that object. The equation says that the faster the object falls (the larger \(v\) is), the smaller its acceleration.</p>
+<p>Follow the fall in words. At the moment of release the speed is zero, so there is no drag and the acceleration is the full \(g\). As the speed builds up, the drag grows and the acceleration shrinks. The object is still speeding up, but more and more gently. At one particular speed the drag cancels all of \(g\) and the acceleration is zero. From then on the speed does not change. This speed is called the <b>terminal velocity</b>.</p>
+<p>It is found by setting the acceleration to zero. From \(g-kv=0\),</p>
+<div class="eq">\[v_T=\frac{g}{k}\qquad\text{(terminal velocity)}\]</div>
+<p>For an object with \(k=0.5\) per second, \(v_T=9.8\div0.5=19.6\ \text{m/s}\). The table compares its fall with a fall in no air.</p>
+<div class="scroll"><table><thead><tr><th>Time</th><th>Speed with no air</th><th>Speed with drag</th></tr></thead><tbody>
+<tr><td>0 s</td><td>0 m/s</td><td>0 m/s</td></tr>
+<tr><td>1 s</td><td>9.8 m/s</td><td>7.7 m/s</td></tr>
+<tr><td>2 s</td><td>19.6 m/s</td><td>12.4 m/s</td></tr>
+<tr><td>3 s</td><td>29.4 m/s</td><td>15.2 m/s</td></tr>
+<tr><td>4 s</td><td>39.2 m/s</td><td>16.9 m/s</td></tr>
+<tr><td>6 s</td><td>58.8 m/s</td><td>18.6 m/s</td></tr>
+<tr><td>8 s</td><td>78.4 m/s</td><td>19.2 m/s</td></tr>
+<tr><td>10 s</td><td>98.0 m/s</td><td>19.5 m/s</td></tr></tbody></table></div>
+<p style="margin-top:14px">With no air the speed grows without end. With drag it bends over and levels off just below \(19.6\ \text{m/s}\).</p>
+<h3>The halving rule</h3>
+<p>The approach to the terminal velocity follows a simple rule. Look at the gap between the terminal velocity and the present speed. That gap halves every time the same amount of time passes. For \(k=0.5\) per second the halving time is about 1.4 s.</p>
+<div class="scroll"><table><thead><tr><th>Time</th><th>Gap left to terminal velocity</th><th>Speed</th></tr></thead><tbody>
+<tr><td>0 s</td><td>19.6 m/s</td><td>0 m/s</td></tr>
+<tr><td>1.4 s</td><td>9.8 m/s</td><td>9.8 m/s</td></tr>
+<tr><td>2.8 s</td><td>4.9 m/s</td><td>14.7 m/s</td></tr>
+<tr><td>4.2 s</td><td>2.45 m/s</td><td>17.15 m/s</td></tr>
+<tr><td>5.6 s</td><td>1.23 m/s</td><td>18.4 m/s</td></tr>
+<tr><td>7.0 s</td><td>0.61 m/s</td><td>19.0 m/s</td></tr></tbody></table></div>
+<p style="margin-top:14px">The gap never quite reaches zero, but after five halvings it is about 3% of the terminal velocity and no longer matters. Change in which a quantity halves in equal times is called exponential. The same rule appears in the cooling of a hot drink, the discharge of a capacitor and radioactive decay, all of which come later in this book. The halving time is about \(0.69\div k\).</p>
+<p>Why does the gap halve? Rewrite the acceleration as \(a=g-kv=k\,(v_T-v)\). It is proportional to the gap that is left. When the gap is half as large, it closes half as fast. Any quantity that shrinks at a rate proportional to its own size behaves in this way.</p>
+<div class="box"><h3>A note on the drag law</h3><p>Drag proportional to speed holds for small, slow objects such as fog droplets or a bead sinking in oil. For a ball or a skydiver in air the drag is closer to proportional to the square of the speed. The reasoning is the same: the terminal velocity is the speed at which drag cancels \(g\). Only the shape of the approach changes. A skydiver falling with arms and legs spread has a terminal velocity of about \(55\ \text{m/s}\), or 200 km/h.</p></div>
 </div></section>
 
 <section class="band" id="c1-11"><div class="in"><h2>11. Problems</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span><span>University</span></p>
-<div class="lead"><p class="lk">Start here</p><p>Problems 1 and 2 need only the ideas of Sections 1 to 6 and a little arithmetic. Problems 3 and 4 need the equations of Section 5 and some algebra. Problems 5 and 6 need calculus. Start with the ones you can do now and come back for the rest.</p></div>
+<div class="lead"><p class="lk">Start here</p><p>Problems 1 and 2 need only the ideas of Sections 1 to 6 and a little arithmetic. Problems 3 and 4 need the equations of Section 5 and some algebra. Problems 5 and 6 use the small steps and the halving rule of Section 10. Start with the ones you can do now and come back for the rest.</p></div>
 <p>The problems are arranged in three steps. Try each one before opening its solution. Use \(g=9.8\ \text{m/s}^2\).</p>
 <h3>Foundation</h3>
 <details><summary>Problem 1</summary><p>A car starts from rest and accelerates at \(3\ \text{m/s}^2\) for 6 s. Find its final speed and the distance covered.</p>
@@ -280,11 +307,12 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <details><summary>Problem 4</summary><p>Ball P is released from rest at a height of 40 m. At the same instant ball Q is thrown straight up from the ground directly below, at \(20\ \text{m/s}\). When and at what height do they meet?</p>
 <p><b>Solution.</b> Take upward as positive with the ground as origin. \(y_P=40-\tfrac12gt^2\) and \(y_Q=20t-\tfrac12gt^2\). Setting them equal, the \(\tfrac12gt^2\) terms cancel: \(40=20t\), so \(t=2\ \text{s}\). The height is \(y=20\times2-4.9\times4=20.4\ \text{m}\).</p>
 <p>The cancellation has a meaning. Both balls have the same acceleration, so their relative acceleration is zero and Q approaches P at a constant relative velocity of \(20\ \text{m/s}\). Seen from P, Q simply moves uniformly across the 40 m gap. Choosing a frame in which the motion is simple is a technique that returns in Chapter 2.</p></details>
-<h3>University level</h3>
-<details><summary>Problem 5</summary><p>A particle moves along the \(x\) axis with \(x(t)=t^3-6t^2+9t\) (m, s). (a) Find \(v(t)\) and \(a(t)\). (b) When does the particle reverse direction? (c) Find the displacement and the distance traveled from \(t=0\) to \(t=4\ \text{s}\). (d) When is the velocity a minimum, and what is it?</p>
-<p><b>Solution.</b> (a) \(v=3t^2-12t+9=3(t-1)(t-3)\), \(a=6t-12\). (b) \(v=0\) and changes sign at \(t=1\ \text{s}\) and \(t=3\ \text{s}\). (c) \(x(0)=0,\ x(1)=4,\ x(3)=0,\ x(4)=4\). Displacement: \(+4\ \text{m}\). Distance: \(4+4+4=12\ \text{m}\). (d) \(a=0\) at \(t=2\ \text{s}\), where \(v=-3\ \text{m/s}\); since \(a\) changes from negative to positive there, this is the minimum velocity.</p></details>
-<details><summary>Problem 6</summary><p>An object falling from rest experiences drag with \(k=0.50\ \text{s}^{-1}\) in the model of Section 10. Find (a) the terminal velocity, (b) the time to reach 95% of it, and (c) the distance fallen in that time. Compare with free fall for the same time.</p>
-<p><b>Solution.</b> (a) \(v_T=g/k=19.6\ \text{m/s}\). (b) \(1-e^{-kt}=0.95\) gives \(t=\dfrac{\ln 20}{k}=\dfrac{3.00}{0.50}=6.0\ \text{s}\). (c) \(x=v_Tt-\dfrac{v_T}{k}(0.95)=19.6\times6.0-39.2\times0.95\approx80\ \text{m}\). In free fall the object would have covered \(\tfrac12\times9.8\times6.0^2\approx176\ \text{m}\) and be moving at \(59\ \text{m/s}\).</p></details>
+<h3>Changing acceleration</h3>
+<details><summary>Problem 5</summary><p>As in Section 10, a sled starts from rest with an acceleration (in m/s²) equal to 6 times the time in seconds. Cut the first 2 s into four steps of 0.5 s. This time use the acceleration at the middle of each step, and find the velocity at 2 s. Compare with the result of Section 10.</p>
+<p><b>Solution.</b> The middles of the steps are at 0.25, 0.75, 1.25 and 1.75 s, where the acceleration is 1.5, 4.5, 7.5 and \(10.5\ \text{m/s}^2\). The velocity gained in each step is 0.75, 2.25, 3.75 and \(5.25\ \text{m/s}\), and the total is \(12\ \text{m/s}\).</p>
+<p>This equals the true value exactly. Using the acceleration at the middle of a step lets the first half of the step, where the acceleration was lower, balance the second half, where it was higher. When the graph is a straight line the balance is perfect.</p></details>
+<details><summary>Problem 6</summary><p>An object falling from rest experiences drag with \(k=0.50\) per second. (a) Find its terminal velocity. (b) Use the halving rule, with a halving time of 1.4 s, to find its speed after 4.2 s. (c) What would its speed be at that time with no air?</p>
+<p><b>Solution.</b> (a) \(v_T=9.8\div0.50=19.6\ \text{m/s}\). (b) 4.2 s is three halving times, so the gap is \(19.6\div8=2.45\ \text{m/s}\) and the speed is \(19.6-2.45\approx17.2\ \text{m/s}\). (c) \(9.8\times4.2\approx41.2\ \text{m/s}\), about 148 km/h. Drag has already taken away more than half of the speed.</p></details>
 </div></section>
 </template>
 <template id="c1-ko">
@@ -297,7 +325,7 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <p class="note" style="color:#d5e2f0;margin:8px 0 0">같은 시간 간격으로 찍은 두 공의 위치. 위는 속도가 일정한 운동, 아래는 가만히 놓아 떨어뜨린 운동이다. 간격의 차이가 이 장의 주제다.</p></div></div>
 </div></header>
 <section class="band" id="c1-1"><div class="in"><h2>1. 위치와 변위</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
-<div class="box"><h3>이 책을 읽는 법</h3><p>모든 절은 쉬운 말로 쓴 '먼저 읽기'로 시작한다. 먼저 이 부분만 골라 장 끝까지 읽어도 좋다. 제목 아래의 표시는 수준을 나타낸다. '중학교' 표시가 있는 절은 물리를 처음 배우는 사람도 읽을 수 있고, 새로운 수학이 처음 나오는 곳마다 '필요한 수학' 상자에서 설명한다. '고등학교 · 수능'과 '대학' 표시가 있는 절은 나중을 위한 것이다.</p></div>
+<div class="box"><h3>이 책을 읽는 법</h3><p>모든 절은 쉬운 말로 쓴 '먼저 읽기'로 시작한다. 먼저 이 부분만 골라 장 끝까지 읽어도 좋다. 제목 아래의 표시는 수준을 나타낸다. '중학교' 표시가 있는 절은 물리를 처음 배우는 사람도 읽을 수 있고, 새로운 수학이 처음 나오는 곳마다 '필요한 수학' 상자에서 설명한다. '고등학교 · 수능'과 '대학' 표시가 있는 절은 더 나아간 내용이다. 이 절들도 어려운 수학 대신 글과 표, 예시로 설명한다.</p></div>
 <div class="lead"><p class="lk">먼저 읽기</p><p>길고 곧은 길 위에서 친구에게 내가 어디 있는지 알려 준다고 하자. "교문에서 30미터 떨어져 있어"만으로는 부족하다. 친구는 어느 쪽으로 걸어가야 할지 모른다. 필요한 것은 두 가지, 둘 다 아는 출발점과 방향이다. 이 절에서는 물체가 어디 있는지를 수 하나로 말하는 방법과, 위치가 얼마나 바뀌었는지를 말하는 방법을 배운다.</p></div>
 <h3>위치를 말하는 법</h3>
 <p>운동은 시간이 흐르면서 위치가 변하는 현상이다. 위치를 말하려면 먼저 <b>기준점</b>(원점)을 정하고, 한쪽 <b>방향</b>을 양(+)의 방향으로 정한다. 그러면 반대쪽은 음(−)의 방향이 된다. 곧은 길에서 교문을 원점으로, 동쪽을 양의 방향으로 잡아 보자. 교문에서 동쪽으로 30 m 떨어진 빵집의 위치는 \(+30\ \text{m}\), 서쪽으로 20 m 떨어진 도서관의 위치는 \(-20\ \text{m}\)다. 부호가 붙은 수 하나가 위치의 전부다. 원점과 양의 방향은 마음대로 정해도 되지만, 한번 정하면 끝까지 유지해야 한다.</p>
@@ -330,12 +358,8 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <tr><td>1.1초</td><td>6.05 m</td><td>1.05 m</td><td>0.1초</td><td>10.5 m/s</td></tr>
 <tr><td>1.01초</td><td>5.1005 m</td><td>0.1005 m</td><td>0.01초</td><td>10.05 m/s</td></tr>
 <tr><td>1.001초</td><td>5.010005 m</td><td>0.010005 m</td><td>0.001초</td><td>10.005 m/s</td></tr></tbody></table></div>
-<p style="margin-top:14px">간격이 짧을수록 평균 속도는 \(10\ \text{m/s}\)에 가까워진다. 정확히 10이 되지는 않지만, 다른 어떤 수로도 향하지 않는다. 이 값이 1초인 순간의 순간 속도다. 기호로 쓰면 다음과 같다.</p>
-<div class="eq">\[v = \lim_{\Delta t\to 0}\frac{\Delta x}{\Delta t}\]</div>
-<p>\(\lim\)은 극한(limit)을 줄인 기호다. 이 식은 '\(\Delta t\)를 한없이 줄여 갈 때 \(\dfrac{\Delta x}{\Delta t}\)가 가까워지는 값이 속도'라고 읽는다. 처음부터 \(\Delta t=0\)을 넣을 수는 없다. 시간이 흐르지 않으면 움직인 거리도 0이어서 \(0\div0\)이 되는데, 이 계산은 뜻이 없다.</p>
-<div class="box"><h3>같은 결과를 식으로 (고등학교)</h3><p>\(t=1\)부터 \(1+\Delta t\)까지의 평균 속도는</p>
-<div class="eq">\[\frac{5(1+\Delta t)^2-5\cdot 1^2}{\Delta t}=\frac{10\,\Delta t+5(\Delta t)^2}{\Delta t}=10+5\,\Delta t\]</div>
-<p>이다. \(\Delta t\)가 줄어들면 \(5\,\Delta t\)는 0에 가까워지고 10만 남는다.</p></div>
+<p style="margin-top:14px">간격이 짧을수록 평균 속도는 \(10\ \text{m/s}\)에 가까워진다. 정확히 10이 되지는 않지만, 다른 어떤 수로도 향하지 않는다. 이 값이 1초인 순간의 순간 속도다. 이렇게 한없이 가까워지는 값을 수학에서는 <b>극한</b>이라 부른다.</p>
+<p>처음부터 시간 간격을 0으로 둘 수는 없다. 시간이 흐르지 않으면 움직인 거리도 0이어서 \(0\div0\)이 되는데, 이 계산은 뜻이 없다. 간격을 줄여 가며 값을 지켜보는 것은 이 문제를 피하는 방법이다.</p>
 <div class="box"><h3>필요한 수학: 기울기</h3><p>기울기는 그래프의 선이 얼마나 가파른지를 나타내는 수다. 위로 올라간 만큼을 옆으로 간 만큼으로 나눈 값이다. 옆으로 2만큼 가는 동안 위로 6만큼 올라가는 직선의 기울기는 3이다. 평평한 선의 기울기는 0이고, 내려가는 선의 기울기는 음수다.</p><p>위치-시간 그래프에서 위로 올라간 만큼은 위치 변화, 옆으로 간 만큼은 걸린 시간이므로 기울기가 곧 속도다. 평균 속도는 그래프 위의 두 점을 잇는 직선의 기울기다. 순간 속도는 <b>접선의 기울기</b>다. 접선은 곡선의 한 점에 살짝 닿으면서 그 점에서 곡선과 똑같이 가파른 직선이다.</p></div>
 <p>순간 속도의 크기를 <b>속력</b>이라 한다. 앞으로 그냥 '속도'라고 하면 순간 속도를 뜻한다.</p>
 <div class="box"><h3>단위 환산</h3><p>\(1\ \text{km/h}=\dfrac{1000\ \text{m}}{3600\ \text{s}}\)이므로 km/h를 m/s로 바꿀 때는 3.6으로 나눈다. \(72\ \text{km/h}=20\ \text{m/s}\), \(100\ \text{km/h}\approx 27.8\ \text{m/s}\)다. 계산은 항상 m, s, m/s로 통일한 뒤에 한다.</p></div>
@@ -450,13 +474,19 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <tr><td><b>위치-시간 그래프가 곧 이동 경로다.</b></td><td>그래프는 시간에 따른 위치를 나타낸 것이지 공간의 궤적이 아니다. 곡선 그래프라도 실제 운동은 직선 위에서 일어난다.</td></tr></tbody></table></div>
 </div></section>
 
-<section class="band" id="c1-9"><div class="in"><h2>9. 더 깊이: 미분과 적분</h2><p class="lv"><span>고등학교 · 수능</span></p>
-<div class="lead"><p class="lk">먼저 읽기</p><p>이 절은 앞으로 배울 내용을 미리 보는 곳이다. 고등학교 수학에서 배우는 미적분의 기호를 쓰며, 1절부터 8절까지는 이 절 없이도 이해할 수 있다. 생각 자체는 이미 만난 것들이다. 미분은 그래프의 한 순간의 기울기이고, 적분은 그래프 아래의 넓이다. 지금은 생각만 읽고, 기호는 나중에 다시 와서 보면 된다.</p></div>
-<p>아래 식에서 \(\dfrac{dx}{dt}\)는 위치-시간 그래프의 한 순간의 기울기(2절의 극한)이고, 합(sum)의 S를 길게 늘인 기호 \(\int\)은 그래프 아래의 넓이(4절)다.</p>
-<p>이 장에서 쓴 두 가지 생각, '간격을 한없이 줄인 기울기'와 '한없이 잘게 나눈 넓이의 합'은 수학에서 각각 미분과 적분이라 부른다. 뉴턴이 미적분을 만든 동기 가운데 하나가 바로 운동을 기술하는 일이었다. 고등학교 수학에서 미적분을 배우면 이 장의 내용을 다음과 같이 짧게 쓸 수 있다.</p>
-<div class="eq">\[v=\frac{dx}{dt},\qquad a=\frac{dv}{dt}=\frac{d^2x}{dt^2},\qquad x(t)=x_0+\int_0^t v\,dt\]</div>
-<p>가속도 \(a\)가 상수일 때 이를 적분하면 \(v=v_0+at\), 한 번 더 적분하면 \(x=x_0+v_0t+\tfrac12at^2\)가 된다. 5절에서 사다리꼴의 넓이로 얻은 결과와 같다. 2절에서 \(x=5t^2\)의 순간 속도를 극한으로 구한 것은 \(\dfrac{d}{dt}(5t^2)=10t\)라는 미분 계산이었다.</p>
-<p>가속도가 일정하지 않은 운동, 예컨대 공기 저항을 받는 낙하나 용수철에 매달린 물체의 진동에는 5절의 세 식을 쓸 수 없다. 그러나 '기울기는 변화율, 넓이는 누적량'이라는 관계는 어떤 운동에서도 성립한다. 공식보다 이 관계를 이해하는 것이 더 중요한 까닭이다.</p>
+<section class="band" id="c1-9"><div class="in"><h2>9. 두 가지 큰 생각: 기울기와 넓이</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>이 장을 돌아보면 실제로 일을 한 생각은 두 가지뿐이다. 하나는 기울기다. 그래프가 얼마나 가파르게 올라가는지가 무언가가 얼마나 빨리 변하는지를 알려 준다. 다른 하나는 넓이다. 그래프 아래의 넓이가 얼마나 쌓였는지를 알려 준다. 이 장의 모든 식은 이 둘 가운데 하나에서 나왔다.</p></div>
+<h3>기울기: 얼마나 빨리 변하는가</h3>
+<p>기울기는 '이것이 얼마나 빨리 변하고 있는가'라는 물음에 답한다. 위치-시간 그래프의 기울기는 속도, 곧 위치가 변하는 빠르기다. 속도-시간 그래프의 기울기는 가속도, 곧 속도가 변하는 빠르기다. 그래프가 곡선일 때는 2절의 표에서처럼 시간 간격을 줄여 가며 한 순간의 기울기를 구했다.</p>
+<h3>넓이: 얼마나 쌓였는가</h3>
+<p>넓이는 반대 물음에 답한다. '이런 빠르기로 변해 왔다면 모두 얼마나 변했는가'이다. 속도-시간 그래프 아래의 넓이는 변위다. 4절에서처럼 시간을 가느다란 띠로 잘라 넓이를 구했다. 같은 방법으로 가속도-시간 그래프 아래의 넓이는 속도 변화량이 된다.</p>
+<div class="scroll"><table><thead><tr><th>그래프</th><th>기울기</th><th>아래의 넓이</th></tr></thead><tbody>
+<tr><td>위치-시간</td><td>속도</td><td>—</td></tr>
+<tr><td>속도-시간</td><td>가속도</td><td>변위</td></tr>
+<tr><td>가속도-시간</td><td>—</td><td>속도 변화량</td></tr></tbody></table></div>
+<h3>둘은 서로 반대다</h3>
+<p style="margin-top:14px">기울기를 구하는 것과 넓이를 구하는 것은 서로 반대 방향의 계산이다. 위치에서 출발해 기울기를 구하면 속도가 되고, 속도에서 출발해 넓이를 구하면 다시 위치 변화로 돌아온다. 수학에서는 기울기를 구하는 계산을 미분, 넓이를 구하는 계산을 적분이라 하고, 둘을 합쳐 미적분이라 부른다. 뉴턴이 미적분을 만든 동기 가운데 하나가 바로 운동을 기술하는 일이었다. 기호는 고등학교에서 배우지만, 생각은 이 장에서 이미 써 본 그대로다.</p>
+<p>5절의 세 식은 가속도가 일정할 때만 쓸 수 있다. 기울기와 넓이는 어떤 운동에도 쓸 수 있다. 공식을 외우는 것보다 이 두 생각을 이해하는 것이 더 중요한 까닭이다. 10절에서는 이 생각으로 가속도가 변하는 운동을 다룬다.</p>
 <div class="box"><h3>이 장의 요약</h3><ul>
 <li>변위 \(\Delta x\)는 위치의 변화량으로 방향을 가진다. 이동 거리와 구별한다.</li>
 <li>속도는 위치의 시간 변화율, 가속도는 속도의 시간 변화율이다.</li>
@@ -465,36 +495,61 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <li>공기 저항이 없으면 모든 물체는 \(g\approx9.8\ \text{m/s}^2\)로 낙하한다.</li></ul></div>
 <h3>이어지는 내용</h3><p>이 장에서는 직선 위의 운동을 다루었다. 2장에서는 같은 생각을 벡터를 써서 평면으로 넓혀 포물선 운동, 원운동, 상대 속도를 다룬다. 두 장 모두 가속도가 주어졌다고 보고 운동을 기술한다. 가속도를 무엇이 결정하는지는 3장 뉴턴의 운동 법칙의 주제다.</p>
 </div></section>
-<section class="band pale" id="c1-10"><div class="in"><h2>10. 미적분으로 다루는 운동</h2><p class="lv"><span>대학</span></p>
-<div class="lead"><p class="lk">먼저 읽기</p><p>이 절은 대학 수준이며 처음부터 끝까지 미적분이 필요하다. 미분, 적분, 지수 함수, 로그를 배운 뒤에 읽으면 된다. 다만 이 절이 답하려는 질문은 쉽게 말할 수 있다. 5절의 세 식은 가속도가 일정할 때만 쓸 수 있는데, 실제로는 가속도가 변하는 경우가 많다. 빗방울은 떨어지기 시작할 때는 점점 빨라지지만, 빠를수록 공기가 더 세게 막아서 어느 순간부터는 더 빨라지지 않고 일정한 빠르기로 떨어진다. 이 절은 이런 운동을 계산하는 방법을 다룬다.</p></div>
-<p>대학 물리에서는 9절의 관계식을 요약이 아니라 출발점으로 삼는다. 위치, 속도, 가속도는 시간의 함수이며, 한 방향으로는 미분, 반대 방향으로는 적분으로 이어진다.</p>
-<div class="eq">\[v(t)=\frac{dx}{dt},\qquad a(t)=\frac{dv}{dt},\qquad v(t)=v_0+\int_0^t a\,dt',\qquad x(t)=x_0+\int_0^t v\,dt'\]</div>
-<p>등가속도 운동의 세 식은 \(a\)가 적분 기호 밖으로 나오는 특수한 경우다. \(a\)가 일정하지 않으면 그 식들은 성립하지 않지만 적분은 여전히 쓸 수 있다. 가속도는 시간의 함수, 속도의 함수, 위치의 함수로 주어질 수 있고, 경우마다 푸는 방법이 다르다.</p>
-<h3>가속도가 시간의 함수일 때</h3>
-<p>그대로 적분한다. 원점에 정지해 있던 로켓 썰매가 \(a(t)=6t\) (m/s², \(t\)는 s)로 출발한다면</p>
-<div class="eq">\[v(t)=\int_0^t 6t'\,dt'=3t^2,\qquad x(t)=\int_0^t 3t'^2\,dt'=t^3\]</div>
-<p>이다. \(t=2\ \text{s}\)일 때 \(v=12\ \text{m/s}\), \(x=8\ \text{m}\)다. 그 순간의 가속도 \(12\ \text{m/s}^2\)를 \(x=\tfrac12at^2\)에 넣으면 24 m가 나와 실제의 3배가 된다. 5절의 식은 적용 범위 밖에서 쓰면 안 된다.</p>
-<h3>가속도가 위치의 함수일 때</h3>
-<p>\(a\)가 \(x\)에 따라 달라질 때는 연쇄 법칙으로 시간을 소거할 수 있다.</p>
-<div class="eq">\[a=\frac{dv}{dt}=\frac{dv}{dx}\frac{dx}{dt}=v\frac{dv}{dx}\quad\Longrightarrow\quad \int_{v_0}^{v}v\,dv=\int_{x_0}^{x}a\,dx\quad\Longrightarrow\quad \frac12v^2-\frac12v_0^2=\int_{x_0}^{x}a\,dx\]</div>
-<p>\(a\)가 일정하면 우변이 \(a(x-x_0)\)가 되어 식 (3), \(v^2-v_0^2=2a\,\Delta x\)로 돌아간다. 이 일반형은 보기보다 중요하다. 양변에 질량을 곱하면 5장에서 다룰 일-운동 에너지 정리, 곧 운동 에너지 \(\tfrac12mv^2\)의 변화량이 알짜힘이 한 일과 같다는 정리가 된다.</p>
-<h3>가속도가 속도의 함수일 때: 공기 저항을 받는 낙하</h3>
-<p>유체 속을 천천히 떨어지는 작은 물체는 속력에 거의 비례하는 저항을 받는다. 아래쪽을 양의 방향으로 하면 가속도는</p>
-<div class="eq">\[\frac{dv}{dt}=g-kv\]</div>
-<p>이다. \(k\)(단위 s⁻¹)는 저항의 세기를 나타낸다. 이것은 미분 방정식, 곧 미지의 함수 \(v(t)\)와 그 도함수가 함께 들어 있는 방정식이다. 풀기 전에 두 가지를 읽어 낼 수 있다. 처음에는 \(v=0\)이므로 가속도가 \(g\)로 자유 낙하와 같다. \(v\)가 커질수록 가속도는 줄어들고, 다음 속도에서 0이 된다.</p>
-<div class="eq">\[v=v_T=\frac{g}{k}\qquad\text{(종단 속도)}\]</div>
-<p>풀이는 변수 분리로 한다. \(v\)가 들어간 것은 한쪽에, \(t\)는 다른 쪽에 모은 뒤 놓는 순간(\(t=0,\ v=0\))부터 적분한다.</p>
-<div class="eq">\[\int_0^v\frac{dv}{g-kv}=\int_0^t dt\quad\Longrightarrow\quad -\frac1k\ln\frac{g-kv}{g}=t\quad\Longrightarrow\quad v(t)=v_T\left(1-e^{-kt}\right)\]</div>
-<p>한 번 더 적분하면 낙하 거리를 얻는다.</p>
-<div class="eq">\[x(t)=v_T\,t-\frac{v_T}{k}\left(1-e^{-kt}\right)\]</div>
-<p>속도는 지수 함수적으로 \(v_T\)에 다가간다. \(\tau=1/k\)를 시간 상수라 하는데, \(\tau\)가 지나면 종단 속도의 \(1-e^{-1}\approx 63\%\), \(3\tau\)가 지나면 약 95%에 이른다. 올바른 해는 적절한 극한에서 이미 아는 결과로 돌아가야 한다. \(\tau\)보다 훨씬 짧은 시간에서는 전개식 \(e^{-kt}\approx 1-kt+\tfrac12k^2t^2\)에 의해</p>
-<div class="eq">\[v\approx gt-\tfrac12gk\,t^2\]</div>
-<p>가 되어, 자유 낙하 \(v=gt\)에 시간이 갈수록 커지는 작은 보정이 붙은 꼴이다. 이렇게 극한을 확인하는 것은 물리에서 늘 하는 점검이다.</p>
-<div class="box"><h3>저항 법칙에 대하여</h3><p>\(v\)에 비례하는 저항은 안개 물방울이나 기름 속에서 가라앉는 구슬처럼 작고 느린 물체에 맞는다. 공기 중의 공이나 스카이다이버가 받는 저항은 \(v^2\)에 비례하는 쪽에 가깝다. 방법은 같지만(가속도를 0으로 두어 종단 속도를 구하고, 변수 분리로 운동을 구한다) 해에는 지수 함수 대신 쌍곡탄젠트 함수가 나온다.</p></div>
+<section class="band pale" id="c1-10"><div class="in"><h2>10. 가속도가 변할 때</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>5절의 세 식은 가속도가 일정할 때만 쓸 수 있는데, 실제로는 가속도가 변하는 경우가 많다. 빗방울은 떨어지기 시작할 때는 점점 빨라지지만, 빠를수록 공기가 더 세게 막아서 어느 순간부터는 더 빨라지지 않고 일정한 빠르기로 떨어진다. 대학 물리에서는 이런 운동을 미적분으로 다룬다. 이 절에서는 표와 짧은 구간 계산, 그리고 추론으로 같은 결과에 이른다.</p></div>
+<h3>짧은 구간으로 나누기</h3>
+<p>4절에서 넓이를 구할 때 쓴 생각을 그대로 쓴다. 시간을 짧은 구간으로 자른다. 짧은 구간 하나 동안에는 가속도가 거의 변하지 않으므로, 그 구간에서는 가속도가 일정하다고 보고 '늘어난 속도 = 가속도 × 시간'으로 계산한다. 그런 다음 새 가속도로 다음 구간을 계산한다.</p>
+<p>예를 보자. 정지해 있던 로켓 썰매가 출발하는데, 가속도가 일정하게 커진다. 1초 뒤에는 \(6\ \text{m/s}^2\), 2초 뒤에는 \(12\ \text{m/s}^2\)로, 언제나 초 단위 시간의 6배다. 2초 뒤에 썰매는 얼마나 빠를까?</p>
+<p>구간을 0.5초로 잡고, 구간마다 그 구간이 시작할 때의 가속도를 쓴다.</p>
+<div class="scroll"><table><thead><tr><th>구간</th><th>시작할 때의 가속도</th><th>늘어난 속도</th><th>구간 끝의 속도</th></tr></thead><tbody>
+<tr><td>0~0.5초</td><td>0 m/s²</td><td>0 m/s</td><td>0 m/s</td></tr>
+<tr><td>0.5~1.0초</td><td>3 m/s²</td><td>1.5 m/s</td><td>1.5 m/s</td></tr>
+<tr><td>1.0~1.5초</td><td>6 m/s²</td><td>3.0 m/s</td><td>4.5 m/s</td></tr>
+<tr><td>1.5~2.0초</td><td>9 m/s²</td><td>4.5 m/s</td><td>9.0 m/s</td></tr></tbody></table></div>
+<p style="margin-top:14px">이렇게 구한 값은 \(9\ \text{m/s}\)인데, 실제보다 작다. 구간 안에서 가속도가 시작할 때의 값보다 계속 커지고 있었기 때문이다. 구간을 짧게 할수록 오차가 줄어든다.</p>
+<div class="scroll"><table><thead><tr><th>구간의 길이</th><th>2초 뒤의 속도</th></tr></thead><tbody>
+<tr><td>1초</td><td>6 m/s</td></tr>
+<tr><td>0.5초</td><td>9 m/s</td></tr>
+<tr><td>0.1초</td><td>11.4 m/s</td></tr>
+<tr><td>0.01초</td><td>11.94 m/s</td></tr>
+<tr><td>0.001초</td><td>11.994 m/s</td></tr></tbody></table></div>
+<p style="margin-top:14px">값은 \(12\ \text{m/s}\)에 가까워진다. 2절에서 \(10\ \text{m/s}\)가 그랬듯이 이 극한이 실제 속도다. 같은 방법을 거리에 쓰면 \(8\ \text{m}\)에 가까워진다.</p>
+<p>그림을 쓰면 지름길이 있다. 썰매의 가속도-시간 그래프는 0에서 출발해 2초일 때 \(12\ \text{m/s}^2\)까지 올라가는 직선이다. 속도 변화량은 그 아래의 넓이, 곧 삼각형의 넓이 \(\tfrac12\times2\times12=12\ \text{m/s}\)다. 9절의 넓이 생각으로 한 줄 만에 같은 답이 나온다.</p>
+<p>주의할 점이 하나 있다. 마지막 가속도 \(12\ \text{m/s}^2\)을 \(x=\tfrac12at^2\)에 넣으면 24 m가 나와 실제의 3배가 된다. 가속도가 변할 때 5절의 식을 쓰면 안 된다.</p>
+<h3>공기 속의 낙하</h3>
+<p>공기 저항은 움직이는 물체를 막는 힘이며, 물체가 빠를수록 더 세게 막는다. 작은 물체가 느리게 떨어질 때는 저항이 대략 속력에 비례한다. 속력이 두 배면 저항도 두 배다. 그래서 떨어지는 물체의 가속도는 일정한 \(g\)가 아니다. \(g\)에서 속력에 따라 커지는 양을 뺀 값이다.</p>
+<div class="eq">\[a=g-kv\]</div>
+<p>여기서 \(k\)는 그 물체가 받는 저항이 얼마나 센지를 나타내는 수다. 이 식은 물체가 빨리 떨어질수록(\(v\)가 클수록) 가속도가 작아진다고 말한다.</p>
+<p>낙하를 말로 따라가 보자. 놓는 순간에는 속력이 0이므로 저항이 없고 가속도는 \(g\) 그대로다. 속력이 붙으면 저항이 커지고 가속도는 줄어든다. 물체는 여전히 빨라지지만 점점 완만하게 빨라진다. 어떤 속력에 이르면 저항이 \(g\)를 모두 상쇄해 가속도가 0이 된다. 그 뒤로는 속력이 변하지 않는다. 이 속력을 <b>종단 속도</b>라 한다.</p>
+<p>종단 속도는 가속도를 0으로 두면 구해진다. \(g-kv=0\)에서</p>
+<div class="eq">\[v_T=\frac{g}{k}\qquad\text{(종단 속도)}\]</div>
+<p>이다. \(k=0.5\)(단위: 1/s)인 물체라면 \(v_T=9.8\div0.5=19.6\ \text{m/s}\)다. 이 물체의 낙하를 공기가 없을 때의 낙하와 비교하면 다음과 같다.</p>
+<div class="scroll"><table><thead><tr><th>시간</th><th>공기가 없을 때의 속력</th><th>저항이 있을 때의 속력</th></tr></thead><tbody>
+<tr><td>0초</td><td>0 m/s</td><td>0 m/s</td></tr>
+<tr><td>1초</td><td>9.8 m/s</td><td>7.7 m/s</td></tr>
+<tr><td>2초</td><td>19.6 m/s</td><td>12.4 m/s</td></tr>
+<tr><td>3초</td><td>29.4 m/s</td><td>15.2 m/s</td></tr>
+<tr><td>4초</td><td>39.2 m/s</td><td>16.9 m/s</td></tr>
+<tr><td>6초</td><td>58.8 m/s</td><td>18.6 m/s</td></tr>
+<tr><td>8초</td><td>78.4 m/s</td><td>19.2 m/s</td></tr>
+<tr><td>10초</td><td>98.0 m/s</td><td>19.5 m/s</td></tr></tbody></table></div>
+<p style="margin-top:14px">공기가 없으면 속력은 끝없이 커진다. 저항이 있으면 곡선이 휘어 \(19.6\ \text{m/s}\) 바로 아래에서 평평해진다.</p>
+<h3>절반 규칙</h3>
+<p>종단 속도에 다가가는 모습에는 단순한 규칙이 있다. 종단 속도와 지금 속력의 차이를 보자. 이 차이는 같은 시간이 지날 때마다 절반으로 줄어든다. \(k=0.5\)일 때 절반이 되는 데 걸리는 시간은 약 1.4초다.</p>
+<div class="scroll"><table><thead><tr><th>시간</th><th>종단 속도까지 남은 차이</th><th>속력</th></tr></thead><tbody>
+<tr><td>0초</td><td>19.6 m/s</td><td>0 m/s</td></tr>
+<tr><td>1.4초</td><td>9.8 m/s</td><td>9.8 m/s</td></tr>
+<tr><td>2.8초</td><td>4.9 m/s</td><td>14.7 m/s</td></tr>
+<tr><td>4.2초</td><td>2.45 m/s</td><td>17.15 m/s</td></tr>
+<tr><td>5.6초</td><td>1.23 m/s</td><td>18.4 m/s</td></tr>
+<tr><td>7.0초</td><td>0.61 m/s</td><td>19.0 m/s</td></tr></tbody></table></div>
+<p style="margin-top:14px">차이는 정확히 0이 되지는 않지만, 다섯 번 절반이 되면 종단 속도의 3%쯤이어서 더는 중요하지 않다. 같은 시간마다 절반이 되는 변화를 지수적 변화라 한다. 뜨거운 음료가 식는 것, 축전기의 방전, 방사성 붕괴에서도 같은 규칙이 나타나며, 이 책의 뒤쪽에서 다시 만난다. 절반이 되는 시간은 약 \(0.69\div k\)다.</p>
+<p>왜 절반씩 줄어들까? 가속도를 다시 쓰면 \(a=g-kv=k\,(v_T-v)\)로, 남은 차이에 비례한다. 차이가 절반이면 차이가 줄어드는 빠르기도 절반이다. 자기 크기에 비례하는 빠르기로 줄어드는 양은 언제나 이렇게 변한다.</p>
+<div class="box"><h3>저항 법칙에 대하여</h3><p>저항이 속력에 비례한다는 것은 안개 물방울이나 기름 속에서 가라앉는 구슬처럼 작고 느린 물체에 맞는다. 공이나 스카이다이버가 공기 속에서 받는 저항은 속력의 제곱에 비례하는 쪽에 가깝다. 추론은 같다. 저항이 \(g\)를 상쇄하는 속력이 종단 속도다. 다가가는 모습만 달라진다. 팔다리를 벌리고 떨어지는 스카이다이버의 종단 속도는 약 \(55\ \text{m/s}\), 시속 200 km쯤이다.</p></div>
 </div></section>
 
 <section class="band" id="c1-11"><div class="in"><h2>11. 연습 문제</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span><span>대학</span></p>
-<div class="lead"><p class="lk">먼저 읽기</p><p>문제 1과 2는 1절부터 6절까지의 내용과 간단한 계산만으로 풀 수 있다. 문제 3과 4는 5절의 식과 식을 다루는 계산이 필요하다. 문제 5와 6은 미적분이 필요하다. 지금 풀 수 있는 것부터 시작하고, 나머지는 나중에 돌아오면 된다.</p></div>
+<div class="lead"><p class="lk">먼저 읽기</p><p>문제 1과 2는 1절부터 6절까지의 내용과 간단한 계산만으로 풀 수 있다. 문제 3과 4는 5절의 식과 식을 다루는 계산이 필요하다. 문제 5와 6은 10절의 구간 계산과 절반 규칙을 쓴다. 지금 풀 수 있는 것부터 시작하고, 나머지는 나중에 돌아오면 된다.</p></div>
 <p>문제는 세 단계로 배열했다. 풀이를 열기 전에 먼저 풀어 본다. \(g=9.8\ \text{m/s}^2\)로 한다.</p>
 <h3>기본</h3>
 <details><summary>문제 1</summary><p>정지해 있던 자동차가 \(3\ \text{m/s}^2\)로 6초 동안 가속한다. 나중 속력과 이동 거리를 구하라.</p>
@@ -508,11 +563,12 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <details><summary>문제 4</summary><p>높이 40 m에서 공 P를 가만히 놓는 순간, 바로 아래 지면에서 공 Q를 \(20\ \text{m/s}\)로 연직 위로 던졌다. 두 공은 언제, 어느 높이에서 만나는가?</p>
 <p><b>풀이.</b> 지면을 원점, 위쪽을 양의 방향으로 한다. \(y_P=40-\tfrac12gt^2\), \(y_Q=20t-\tfrac12gt^2\). 둘을 같다고 놓으면 \(\tfrac12gt^2\) 항이 소거되어 \(40=20t\), 곧 \(t=2\ \text{s}\)다. 높이는 \(y=20\times2-4.9\times4=20.4\ \text{m}\).</p>
 <p>항이 소거되는 데에는 의미가 있다. 두 공의 가속도가 같으므로 상대 가속도는 0이고, Q는 \(20\ \text{m/s}\)의 일정한 상대 속도로 P에 다가간다. P에서 보면 Q는 40 m의 간격을 등속으로 지나올 뿐이다. 운동이 단순해지는 기준계를 고르는 방법은 2장에서 다시 다룬다.</p></details>
-<h3>대학 수준</h3>
-<details><summary>문제 5</summary><p>입자가 \(x\)축 위에서 \(x(t)=t^3-6t^2+9t\) (m, s)로 운동한다. (가) \(v(t)\)와 \(a(t)\)를 구하라. (나) 입자가 방향을 바꾸는 시각은? (다) \(t=0\)부터 \(t=4\ \text{s}\)까지의 변위와 이동 거리를 구하라. (라) 속도가 최소인 시각과 그 값은?</p>
-<p><b>풀이.</b> (가) \(v=3t^2-12t+9=3(t-1)(t-3)\), \(a=6t-12\). (나) \(t=1\ \text{s}\)와 \(t=3\ \text{s}\)에서 \(v=0\)이고 부호가 바뀐다. (다) \(x(0)=0,\ x(1)=4,\ x(3)=0,\ x(4)=4\). 변위는 \(+4\ \text{m}\), 이동 거리는 \(4+4+4=12\ \text{m}\). (라) \(t=2\ \text{s}\)에서 \(a=0\)이고 이때 \(v=-3\ \text{m/s}\)다. 그 시각에 \(a\)가 음에서 양으로 바뀌므로 이것이 속도의 최솟값이다.</p></details>
-<details><summary>문제 6</summary><p>정지 상태에서 떨어지는 물체가 10절의 모형에서 \(k=0.50\ \text{s}^{-1}\)인 저항을 받는다. (가) 종단 속도, (나) 종단 속도의 95%에 이르는 시간, (다) 그동안 떨어진 거리를 구하고, 같은 시간 동안의 자유 낙하와 비교하라.</p>
-<p><b>풀이.</b> (가) \(v_T=g/k=19.6\ \text{m/s}\). (나) \(1-e^{-kt}=0.95\)에서 \(t=\dfrac{\ln 20}{k}=\dfrac{3.00}{0.50}=6.0\ \text{s}\). (다) \(x=v_Tt-\dfrac{v_T}{k}(0.95)=19.6\times6.0-39.2\times0.95\approx80\ \text{m}\). 자유 낙하였다면 \(\tfrac12\times9.8\times6.0^2\approx176\ \text{m}\)를 떨어지고 속력은 \(59\ \text{m/s}\)였을 것이다.</p></details>
+<h3>가속도가 변하는 운동</h3>
+<details><summary>문제 5</summary><p>10절의 썰매처럼, 정지 상태에서 출발하고 가속도(m/s²)가 초 단위 시간의 6배인 썰매가 있다. 처음 2초를 0.5초 구간 네 개로 나눈다. 이번에는 각 구간 한가운데 시각의 가속도를 써서 2초 뒤의 속도를 구하여라. 10절의 결과와 비교하여라.</p>
+<p><b>풀이.</b> 구간의 한가운데 시각은 0.25, 0.75, 1.25, 1.75초이고, 그때의 가속도는 1.5, 4.5, 7.5, \(10.5\ \text{m/s}^2\)다. 구간마다 늘어난 속도는 0.75, 2.25, 3.75, \(5.25\ \text{m/s}\)이고 합은 \(12\ \text{m/s}\)다.</p>
+<p>실제 값과 정확히 같다. 구간 한가운데의 가속도를 쓰면, 가속도가 그보다 작았던 앞쪽 절반과 컸던 뒤쪽 절반이 서로 상쇄된다. 그래프가 직선이면 이 상쇄가 완전하다.</p></details>
+<details><summary>문제 6</summary><p>정지 상태에서 떨어지는 물체가 \(k=0.50\)(단위: 1/s)인 저항을 받는다. (가) 종단 속도를 구하여라. (나) 절반 규칙을 써서(절반이 되는 시간 1.4초) 4.2초 뒤의 속력을 구하여라. (다) 공기가 없다면 그때의 속력은 얼마인가?</p>
+<p><b>풀이.</b> (가) \(v_T=9.8\div0.50=19.6\ \text{m/s}\). (나) 4.2초는 절반이 되는 시간의 세 배이므로 남은 차이는 \(19.6\div8=2.45\ \text{m/s}\)이고 속력은 \(19.6-2.45\approx17.2\ \text{m/s}\)다. (다) \(9.8\times4.2\approx41.2\ \text{m/s}\), 시속 약 148 km다. 저항 때문에 속력이 이미 절반 아래로 줄었다.</p></details>
 </div></section>
 </template>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
@@ -521,7 +577,7 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 const $=i=>document.getElementById(i);
 const TOC=[
 {en:'Part 1 Mechanics',ko:'1부 역학',ch:[
- {n:1,en:'Describing motion',ko:'운동의 기술',den:'Displacement, velocity, acceleration, graphs, constant acceleration, free fall, kinematics with calculus',dko:'변위, 속도, 가속도, 그래프, 등가속도 운동, 자유 낙하, 미적분으로 다루는 운동',lv:'MHU'},
+ {n:1,en:'Describing motion',ko:'운동의 기술',den:'Displacement, velocity, acceleration, graphs, constant acceleration, free fall, changing acceleration',dko:'변위, 속도, 가속도, 그래프, 등가속도 운동, 자유 낙하, 가속도가 변하는 운동',lv:'MHU'},
  {n:2,en:'Vectors and motion in a plane',ko:'벡터와 평면 운동',den:'Vectors, projectile motion, circular motion, relative velocity',dko:'벡터, 포물선 운동, 원운동, 상대 속도',lv:'HU'},
  {n:3,en:'Force and the laws of motion',ko:'힘과 운동 법칙',den:'Kinds of force, free-body diagrams, Newton’s three laws',dko:'여러 가지 힘, 자유 물체 그림, 뉴턴의 세 법칙',lv:'MHU'},
  {n:4,en:'Applying Newton’s laws',ko:'운동 법칙의 적용',den:'Friction, tension, inclines, connected bodies, circular dynamics',dko:'마찰력, 장력, 빗면, 연결된 물체, 원운동의 동역학',lv:'HU'},
