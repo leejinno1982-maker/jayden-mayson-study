@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Physics 물리</title>
-<meta name="claude:search" content="A middle to high school physics textbook in English and Korean, 중·고등 과정 물리 교재. A cover page lists all chapters; each chapter has a contents tree on the left and a button that switches between English and Korean. Chapter 1 covers position, velocity, acceleration, motion graphs, constant-acceleration equations and free fall with derivations, worked examples and an interactive graph. White pages with navy and red, a mechanics textbook.">
+<meta name="claude:search" content="A physics textbook in English and Korean running from middle school through high school to first-year university general physics, 중학교부터 대학 일반물리까지의 물리 교재. A cover page lists all chapters; each chapter has a contents tree on the left and a button that switches between English and Korean. Chapter 1 covers position, velocity, acceleration, motion graphs, constant-acceleration equations and free fall with derivations, worked examples, graded problems and an interactive graph. White pages with navy and red, a mechanics textbook.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:wght@700&family=Inter:wght@400;500;700&display=swap">
 <style>
@@ -50,7 +50,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 /* cover */
 .cover h1{font-size:clamp(48px,9vw,96px)}
 .part{margin-top:34px}.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) minmax(0,1.3fr);gap:4px 24px;padding:12px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.6}
-.row b a{font-weight:700}.row .c{color:var(--soft);font-size:14px}.tag{font-size:13px;color:var(--soft);font-weight:400;white-space:nowrap}
+.row b a{font-weight:700}.lv{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;font-size:13px;line-height:1.4}.lv span{border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--soft);white-space:nowrap}.row .lv{margin:2px 0 0;align-content:start}.tag{font-size:13px;color:var(--soft);font-weight:400;white-space:nowrap}
 @media(max-width:760px){.hero,.tool{grid-template-columns:minmax(0,1fr)}.out{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{border:0;padding:2px 0}}
 </style></head><body data-view="cover">
@@ -65,7 +65,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <svg class="strobe" viewBox="0 0 560 385" role="img" aria-label="Two balls photographed at equal time intervals. The ball in uniform motion is evenly spaced; the falling ball's spacing grows in the ratio 1, 3, 5, 7."></svg>
 <p class="note" style="color:#d5e2f0;margin:8px 0 0">Positions of two balls recorded at equal time intervals. Top: motion at constant velocity. Bottom: a ball released from rest. The difference in spacing is the subject of this chapter.</p></div></div>
 </div></header>
-<section class="band" id="c1-1"><div class="in"><h2>1. Position and displacement</h2>
+<section class="band" id="c1-1"><div class="in"><h2>1. Position and displacement</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
 <p>Motion is a change of position with time. To state a position we first choose a <b>reference point</b> (the origin) and a <b>direction</b>. For motion along a straight line, pick one point on the line as the origin and call one side the positive (+) direction. The position of the object is then a single signed number \(x\). The origin and the positive direction can be chosen freely, but once chosen they must be kept to the end.</p>
 <p>If the position is \(x_1\) at time \(t_1\) and \(x_2\) at time \(t_2\), the <b>displacement</b> over that interval is</p>
 <div class="eq">\[\Delta x = x_2 - x_1\]</div>
@@ -73,7 +73,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <div class="box"><h3>Vectors and scalars</h3><p>Quantities with both size and direction, such as displacement, velocity and acceleration, are vectors. Quantities with size only, such as distance, speed, time and mass, are scalars. In straight-line motion there are only two directions, so the direction of a vector is carried by its sign. That is why this chapter keeps paying attention to signs.</p></div>
 </div></section>
 
-<section class="band pale" id="c1-2"><div class="in"><h2>2. Velocity</h2>
+<section class="band pale" id="c1-2"><div class="in"><h2>2. Velocity</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
 <p><b>Average velocity</b> is displacement divided by the time taken. <b>Average speed</b> is distance traveled divided by the time taken.</p>
 <div class="eq">\[\bar v = \frac{\Delta x}{\Delta t} = \frac{x_2-x_1}{t_2-t_1}\qquad\text{(average velocity)}\]</div>
 <p>A runner who completes one lap of a 400 m track in 80 s has an average speed of \(5\ \text{m/s}\), but because the displacement is zero the average velocity is zero. Average velocity looks only at the start and end points and says nothing about what happened in between.</p>
@@ -87,7 +87,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <div class="box"><h3>Converting units</h3><p>Since \(1\ \text{km/h}=\dfrac{1000\ \text{m}}{3600\ \text{s}}\), divide by 3.6 to convert km/h to m/s: \(72\ \text{km/h}=20\ \text{m/s}\) and \(100\ \text{km/h}\approx 27.8\ \text{m/s}\). Always convert everything to m, s and m/s before calculating.</p></div>
 </div></section>
 
-<section class="band" id="c1-3"><div class="in"><h2>3. Acceleration</h2>
+<section class="band" id="c1-3"><div class="in"><h2>3. Acceleration</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
 <p>The rate at which velocity changes with time is called <b>acceleration</b>. Average acceleration is the change in velocity divided by the time taken.</p>
 <div class="eq">\[\bar a=\frac{\Delta v}{\Delta t}=\frac{v_2-v_1}{t_2-t_1}\]</div>
 <p>Its unit is \((\text{m/s})/\text{s}=\text{m/s}^2\). An acceleration of \(2\ \text{m/s}^2\) means the velocity changes by \(2\ \text{m/s}\) every second. Instantaneous acceleration, like velocity, is the limit as \(\Delta t\) goes to zero, and it is the slope of the tangent to the velocity-time graph.</p>
@@ -101,7 +101,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <p style="margin-top:14px">In short, when velocity and acceleration have the same sign the speed increases, and when they have opposite signs the speed decreases. Note the third row: an object can speed up even though its acceleration is negative.</p>
 </div></section>
 
-<section class="band pale" id="c1-4"><div class="in wide"><div class="in" style="margin-left:0"><h2>4. Reading motion from graphs</h2>
+<section class="band pale" id="c1-4"><div class="in wide"><div class="in" style="margin-left:0"><h2>4. Reading motion from graphs</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
 <p>There are two things to read from a motion graph: slope and area.</p>
 <ul><li>The <b>slope</b> of a position-time graph is the velocity.</li><li>The <b>slope</b> of a velocity-time graph is the acceleration.</li><li>The <b>area</b> between a velocity-time graph and the time axis is the displacement.</li></ul>
 <p>The first two follow directly from the definitions. The third deserves an explanation. At constant velocity the displacement is \(v\,\Delta t\), which is the area of a rectangle of height \(v\) and base \(\Delta t\) on the velocity-time graph. When the velocity changes, cut the time into very short intervals. Within each one the velocity is nearly constant, so the displacement in that interval equals the area of one thin rectangle. Adding all the rectangles gives the total displacement, and as the intervals are made ever finer the sum becomes exactly the area under the graph.</p>
@@ -113,7 +113,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <p class="note">Uniformly accelerated motion along a line, starting from the origin. The shaded area on the left graph (+ above the time axis, − below) equals the position on the right graph, and the slope of the tangent on the right graph equals the velocity on the left graph.</p>
 </div></section>
 
-<section class="band" id="c1-5"><div class="in"><h2>5. Motion with constant acceleration</h2>
+<section class="band" id="c1-5"><div class="in"><h2>5. Motion with constant acceleration</h2><p class="lv"><span>High school · CSAT</span></p>
 <p>Straight-line motion with constant acceleration is called uniformly accelerated motion. An object sliding down a frictionless incline, a fall with air resistance ignored, and a car braking steadily are all close to it. This motion is completely described by three equations. Before memorizing them, see where they come from. Let the position be 0 and the velocity \(v_0\) at time 0, and let the position (displacement) be \(x\) and the velocity \(v\) at time \(t\).</p>
 <h3>First equation: velocity and time</h3>
 <p>When the acceleration is constant, average and instantaneous acceleration are the same. Solve the definition \(a=\dfrac{v-v_0}{t-0}\) for \(v\).</p>
@@ -130,11 +130,11 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <p>For uniformly accelerated motion starting from rest (\(v_0=0\)), equation (2) gives displacements at times \(T, 2T, 3T, 4T\) of 1, 4, 9 and 16 times \(\tfrac12aT^2\). The distances covered in successive equal time intervals are the differences: 1, 3, 5, 7. This is exactly how the spacing of the falling ball grows in the figure at the start of the chapter. Galileo confirmed this rule in his inclined-plane experiments and so showed that falling is uniformly accelerated motion.</p>
 </div></section>
 
-<section class="band pale" id="c1-6"><div class="in"><h2>6. Free fall and vertical motion</h2>
+<section class="band pale" id="c1-6"><div class="in"><h2>6. Free fall and vertical motion</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
 <p>When air resistance can be ignored, all objects near the Earth's surface fall with the same acceleration regardless of mass. This is the <b>acceleration due to gravity</b>, written \(g\). Its size is about \(9.8\ \text{m/s}^2\) and it points vertically downward. It varies slightly with location: about 9.78 at the equator and about 9.83 at the poles.</p>
 <h3>Why it does not depend on mass</h3>
 <p>For a long time it was common sense that heavier objects fall faster. Galileo showed with a thought experiment that this idea contradicts itself. Suppose a heavy stone falls faster than a light one. Tie the two together. The slower light stone should hold the heavy one back, so the pair should fall more slowly than the heavy stone alone. But the pair is heavier than the heavy stone, so it should also fall faster. The same assumption leads to opposite conclusions, so the assumption is wrong. To avoid the contradiction, all objects must fall at the same rate.</p>
-<p>In everyday life a feather falls more slowly than a stone because of air resistance. In a tube with the air pumped out, and on the airless surface of the Moon, a feather and a hammer fall together. The reason mass does not matter, explained in terms of forces, is taken up in Chapter 2 (Force and the laws of motion).</p>
+<p>In everyday life a feather falls more slowly than a stone because of air resistance. In a tube with the air pumped out, and on the airless surface of the Moon, a feather and a hammer fall together. The reason mass does not matter, explained in terms of forces, is taken up in Chapter 3 (Force and the laws of motion).</p>
 <h3>Writing the equations</h3>
 <p>Taking upward as positive, the acceleration is \(a=-g\). Simply put this into the equations for uniformly accelerated motion. With the starting height as the origin and the position written \(y\),</p>
 <div class="eq">\[v=v_0-gt,\qquad y=v_0t-\frac12gt^2,\qquad v^2-v_0^2=-2gy\]</div>
@@ -146,7 +146,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <li><b>Symmetry.</b> At any given height the speed is the same going up and coming down, and the time to rise equals the time to fall. Back at the launch height the velocity is \(-v_0\) and the total time is \(\dfrac{2v_0}{g}\).</li></ul>
 </div></section>
 
-<section class="band" id="c1-7"><div class="in"><h2>7. Worked examples</h2>
+<section class="band" id="c1-7"><div class="in"><h2>7. Worked examples</h2><p class="lv"><span>High school · CSAT</span></p>
 <p>The steps are always the same. ① Choose the positive direction and the origin. ② Write down the given quantities with signs and units. ③ See what is asked and what can be left out, and choose an equation. ④ Calculate, then check that the sign and size of the answer make sense.</p>
 <details open><summary>Example 1. Braking distance</summary>
 <p>A car traveling at 72 km/h brakes and slows down at a constant \(5\ \text{m/s}^2\). How far does it travel before stopping? What if its speed were doubled?</p>
@@ -170,7 +170,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <p>Checking with equation (2): \(x=12\times6-\tfrac12\times3\times6^2=72-54=18\ \text{m}\), which agrees with the displacement. Note that equation (2) gives displacement, not distance traveled. The graph tool above starts with exactly this motion.</p></details>
 </div></section>
 
-<section class="band pale" id="c1-8"><div class="in"><h2>8. Common misconceptions</h2>
+<section class="band pale" id="c1-8"><div class="in"><h2>8. Common misconceptions</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
 <div class="scroll"><table class="stack"><thead><tr><th>Misconception</th><th>Correct understanding</th></tr></thead><tbody>
 <tr><td><b>If the velocity is zero, the acceleration is zero.</b></td><td>Velocity is a value at an instant; acceleration is a rate of change. A ball thrown upward has zero velocity at the top, but its acceleration is \(-g\).</td></tr>
 <tr><td><b>Negative acceleration means slowing down.</b></td><td>The sign of acceleration depends on how the axis was chosen. The object speeds up when velocity and acceleration have the same sign and slows down when they differ.</td></tr>
@@ -180,7 +180,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <tr><td><b>A position-time graph is the path of the object.</b></td><td>The graph shows position against time, not a trajectory in space. Even if the graph is curved, the actual motion takes place along a straight line.</td></tr></tbody></table></div>
 </div></section>
 
-<section class="band" id="c1-9"><div class="in"><h2>9. Going deeper: derivatives and integrals</h2>
+<section class="band" id="c1-9"><div class="in"><h2>9. Going deeper: derivatives and integrals</h2><p class="lv"><span>High school · CSAT</span></p>
 <p>The two ideas used in this chapter, "the slope as the interval shrinks to nothing" and "the sum of areas cut infinitely fine", are called differentiation and integration in mathematics. One of Newton's motives for creating calculus was precisely to describe motion. Once you learn calculus in high school mathematics, the content of this chapter can be written compactly:</p>
 <div class="eq">\[v=\frac{dx}{dt},\qquad a=\frac{dv}{dt}=\frac{d^2x}{dt^2},\qquad x(t)=x_0+\int_0^t v\,dt\]</div>
 <p>If the acceleration \(a\) is constant, integrating it gives \(v=v_0+at\), and integrating once more gives \(x=x_0+v_0t+\tfrac12at^2\). This is the result obtained from the area of a trapezoid in Section 5. Finding the instantaneous velocity of \(x=5t^2\) by a limit in Section 2 was the derivative \(\dfrac{d}{dt}(5t^2)=10t\).</p>
@@ -191,7 +191,54 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <li>The slope of a position-time graph is velocity; the slope of a velocity-time graph is acceleration and its area is displacement.</li>
 <li>Uniformly accelerated motion: \(v=v_0+at\), \(x=v_0t+\tfrac12at^2\), \(v^2-v_0^2=2ax\).</li>
 <li>Without air resistance, all objects fall with \(g\approx9.8\ \text{m/s}^2\).</li></ul></div>
-<h3>Next chapter</h3><p>In this chapter the acceleration was taken as given. What, then, determines the acceleration? Chapter 2 covers Newton's laws of motion: force and mass determine acceleration.</p>
+<h3>Where this leads</h3><p>This chapter dealt with motion along a line. Chapter 2 extends the same ideas to a plane using vectors: projectiles, circular motion and relative velocity. In both chapters the acceleration is taken as given. What determines it is the subject of Chapter 3, Newton's laws of motion.</p>
+</div></section>
+<section class="band pale" id="c1-10"><div class="in"><h2>10. Kinematics with calculus</h2><p class="lv"><span>University</span></p>
+<p>University physics treats the relations of Section 9 as the starting point rather than a summary. Position, velocity and acceleration are functions of time linked by differentiation in one direction and integration in the other:</p>
+<div class="eq">\[v(t)=\frac{dx}{dt},\qquad a(t)=\frac{dv}{dt},\qquad v(t)=v_0+\int_0^t a\,dt',\qquad x(t)=x_0+\int_0^t v\,dt'\]</div>
+<p>The three constant-acceleration equations are the special case in which \(a\) comes out of the integral. When \(a\) is not constant they fail, but the integrals still work. Acceleration may be given as a function of time, of velocity, or of position, and each case has its own method.</p>
+<h3>Acceleration given as a function of time</h3>
+<p>Integrate directly. Suppose a rocket sled starts from rest at the origin with \(a(t)=6t\) (m/s², with \(t\) in s). Then</p>
+<div class="eq">\[v(t)=\int_0^t 6t'\,dt'=3t^2,\qquad x(t)=\int_0^t 3t'^2\,dt'=t^3\]</div>
+<p>At \(t=2\ \text{s}\) the sled has \(v=12\ \text{m/s}\) and \(x=8\ \text{m}\). Applying \(x=\tfrac12at^2\) with the final acceleration \(12\ \text{m/s}^2\) would give 24 m, three times too large. The formulas of Section 5 must not be used outside their range.</p>
+<h3>Acceleration given as a function of position</h3>
+<p>When \(a\) depends on \(x\), time can be eliminated with the chain rule:</p>
+<div class="eq">\[a=\frac{dv}{dt}=\frac{dv}{dx}\frac{dx}{dt}=v\frac{dv}{dx}\quad\Longrightarrow\quad \int_{v_0}^{v}v\,dv=\int_{x_0}^{x}a\,dx\quad\Longrightarrow\quad \frac12v^2-\frac12v_0^2=\int_{x_0}^{x}a\,dx\]</div>
+<p>For constant \(a\) the right-hand side is \(a(x-x_0)\) and we recover \(v^2-v_0^2=2a\,\Delta x\), equation (3). The general form is more important than it looks: multiplied by the mass it becomes the work-energy theorem of Chapter 5, which says that the change in kinetic energy \(\tfrac12mv^2\) equals the work done by the net force.</p>
+<h3>Acceleration given as a function of velocity: falling with air resistance</h3>
+<p>A small object falling slowly through a fluid feels a drag roughly proportional to its speed. Taking downward as positive, its acceleration is</p>
+<div class="eq">\[\frac{dv}{dt}=g-kv\]</div>
+<p>where \(k\) (unit s⁻¹) measures the strength of the drag. This is a differential equation: an equation for an unknown function \(v(t)\) that involves its derivative. Two features can be read off before solving it. At the start \(v=0\), so the acceleration is \(g\), as in free fall. As \(v\) grows the acceleration shrinks, and it vanishes when</p>
+<div class="eq">\[v=v_T=\frac{g}{k}\qquad\text{(terminal velocity)}\]</div>
+<p>To solve, separate the variables, putting everything involving \(v\) on one side and \(t\) on the other, and integrate from the release (\(t=0,\ v=0\)):</p>
+<div class="eq">\[\int_0^v\frac{dv}{g-kv}=\int_0^t dt\quad\Longrightarrow\quad -\frac1k\ln\frac{g-kv}{g}=t\quad\Longrightarrow\quad v(t)=v_T\left(1-e^{-kt}\right)\]</div>
+<p>Integrating once more gives the distance fallen:</p>
+<div class="eq">\[x(t)=v_T\,t-\frac{v_T}{k}\left(1-e^{-kt}\right)\]</div>
+<p>The velocity approaches \(v_T\) exponentially. The quantity \(\tau=1/k\) is the time constant: after \(\tau\) the object has reached \(1-e^{-1}\approx 63\%\) of its terminal velocity, after \(3\tau\) about 95%. A good solution should also reduce to the known result in the appropriate limit. For times much shorter than \(\tau\), the expansion \(e^{-kt}\approx 1-kt+\tfrac12k^2t^2\) gives</p>
+<div class="eq">\[v\approx gt-\tfrac12gk\,t^2,\]</div>
+<p>which is free fall, \(v=gt\), with a small correction that grows with time. Checking limits like this is a standard habit in physics.</p>
+<div class="box"><h3>A note on the drag law</h3><p>Drag proportional to \(v\) holds for small, slow objects such as fog droplets or a bead sinking in oil. For a ball or a skydiver in air the drag is closer to proportional to \(v^2\). The method is the same (set the acceleration to zero for the terminal velocity, separate variables for the motion) but the solution involves the hyperbolic tangent instead of the exponential.</p></div>
+</div></section>
+
+<section class="band" id="c1-11"><div class="in"><h2>11. Problems</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span><span>University</span></p>
+<p>The problems are arranged in three steps. Try each one before opening its solution. Use \(g=9.8\ \text{m/s}^2\).</p>
+<h3>Foundation</h3>
+<details><summary>Problem 1</summary><p>A car starts from rest and accelerates at \(3\ \text{m/s}^2\) for 6 s. Find its final speed and the distance covered.</p>
+<p><b>Solution.</b> \(v=0+3\times6=18\ \text{m/s}\). \(x=\tfrac12\times3\times6^2=54\ \text{m}\). Check: average velocity \(9\ \text{m/s}\) for 6 s gives 54 m.</p></details>
+<details><summary>Problem 2</summary><p>A stone is dropped from a bridge and hits the water 3.0 s later. How high is the bridge, and how fast is the stone moving at impact? Ignore air resistance.</p>
+<p><b>Solution.</b> \(h=\tfrac12gt^2=\tfrac12\times9.8\times3.0^2=44.1\ \text{m}\). \(v=gt=29.4\ \text{m/s}\), about 106 km/h.</p></details>
+<h3>High school and CSAT level</h3>
+<details><summary>Problem 3</summary><p>An object moving in a straight line with constant acceleration passes point A at \(4\ \text{m/s}\) and point B at \(10\ \text{m/s}\). The distance AB is 21 m. Find (a) the acceleration, (b) the time taken from A to B, and (c) the speed at the midpoint of AB.</p>
+<p><b>Solution.</b> (a) From \(v^2-v_0^2=2ax\): \(a=\dfrac{100-16}{2\times21}=2\ \text{m/s}^2\). (b) \(t=\dfrac{10-4}{2}=3\ \text{s}\). (c) Apply equation (3) over the first half, 10.5 m: \(v^2=16+2\times2\times10.5=58\), so \(v=\sqrt{58}\approx7.6\ \text{m/s}\).</p>
+<p>The midpoint speed is greater than the speed at the middle of the time interval, which is the average, \(7\ \text{m/s}\). The object is slower in the first half of the distance, so it spends more than half of the time there and has already passed \(7\ \text{m/s}\) when it reaches the midpoint. In general the speed at the midpoint of the distance is \(\sqrt{(v_0^2+v^2)/2}\).</p></details>
+<details><summary>Problem 4</summary><p>Ball P is released from rest at a height of 40 m. At the same instant ball Q is thrown straight up from the ground directly below, at \(20\ \text{m/s}\). When and at what height do they meet?</p>
+<p><b>Solution.</b> Take upward as positive with the ground as origin. \(y_P=40-\tfrac12gt^2\) and \(y_Q=20t-\tfrac12gt^2\). Setting them equal, the \(\tfrac12gt^2\) terms cancel: \(40=20t\), so \(t=2\ \text{s}\). The height is \(y=20\times2-4.9\times4=20.4\ \text{m}\).</p>
+<p>The cancellation has a meaning. Both balls have the same acceleration, so their relative acceleration is zero and Q approaches P at a constant relative velocity of \(20\ \text{m/s}\). Seen from P, Q simply moves uniformly across the 40 m gap. Choosing a frame in which the motion is simple is a technique that returns in Chapter 2.</p></details>
+<h3>University level</h3>
+<details><summary>Problem 5</summary><p>A particle moves along the \(x\) axis with \(x(t)=t^3-6t^2+9t\) (m, s). (a) Find \(v(t)\) and \(a(t)\). (b) When does the particle reverse direction? (c) Find the displacement and the distance traveled from \(t=0\) to \(t=4\ \text{s}\). (d) When is the velocity a minimum, and what is it?</p>
+<p><b>Solution.</b> (a) \(v=3t^2-12t+9=3(t-1)(t-3)\), \(a=6t-12\). (b) \(v=0\) and changes sign at \(t=1\ \text{s}\) and \(t=3\ \text{s}\). (c) \(x(0)=0,\ x(1)=4,\ x(3)=0,\ x(4)=4\). Displacement: \(+4\ \text{m}\). Distance: \(4+4+4=12\ \text{m}\). (d) \(a=0\) at \(t=2\ \text{s}\), where \(v=-3\ \text{m/s}\); since \(a\) changes from negative to positive there, this is the minimum velocity.</p></details>
+<details><summary>Problem 6</summary><p>An object falling from rest experiences drag with \(k=0.50\ \text{s}^{-1}\) in the model of Section 10. Find (a) the terminal velocity, (b) the time to reach 95% of it, and (c) the distance fallen in that time. Compare with free fall for the same time.</p>
+<p><b>Solution.</b> (a) \(v_T=g/k=19.6\ \text{m/s}\). (b) \(1-e^{-kt}=0.95\) gives \(t=\dfrac{\ln 20}{k}=\dfrac{3.00}{0.50}=6.0\ \text{s}\). (c) \(x=v_Tt-\dfrac{v_T}{k}(0.95)=19.6\times6.0-39.2\times0.95\approx80\ \text{m}\). In free fall the object would have covered \(\tfrac12\times9.8\times6.0^2\approx176\ \text{m}\) and be moving at \(59\ \text{m/s}\).</p></details>
 </div></section>
 </template>
 <template id="c1-ko">
@@ -203,7 +250,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <svg class="strobe" viewBox="0 0 560 385" role="img" aria-label="같은 시간 간격으로 찍은 두 공. 등속 운동하는 공은 간격이 일정하고, 떨어지는 공은 간격이 1, 3, 5, 7의 비로 늘어난다."></svg>
 <p class="note" style="color:#d5e2f0;margin:8px 0 0">같은 시간 간격으로 찍은 두 공의 위치. 위는 속도가 일정한 운동, 아래는 가만히 놓아 떨어뜨린 운동이다. 간격의 차이가 이 장의 주제다.</p></div></div>
 </div></header>
-<section class="band" id="c1-1"><div class="in"><h2>1. 위치와 변위</h2>
+<section class="band" id="c1-1"><div class="in"><h2>1. 위치와 변위</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
 <p>운동은 시간에 따라 위치가 변하는 현상이다. 위치를 말하려면 먼저 <b>기준점</b>(원점)과 <b>방향</b>을 정해야 한다. 직선 위의 운동이라면 직선 위의 한 점을 원점으로 잡고 한쪽을 양(+)의 방향으로 정한다. 그러면 물체의 위치는 부호가 있는 수 \(x\) 하나로 나타낼 수 있다. 원점과 양의 방향은 마음대로 정해도 되지만, 한번 정하면 끝까지 유지해야 한다.</p>
 <p>시각 \(t_1\)에 위치가 \(x_1\), 시각 \(t_2\)에 위치가 \(x_2\)라면 그 사이의 <b>변위</b>는 다음과 같다.</p>
 <div class="eq">\[\Delta x = x_2 - x_1\]</div>
@@ -211,7 +258,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <div class="box"><h3>벡터와 스칼라</h3><p>변위, 속도, 가속도처럼 크기와 방향을 함께 가지는 양을 벡터라 하고, 이동 거리, 속력, 시간, 질량처럼 크기만 가지는 양을 스칼라라 한다. 직선 운동에서는 방향이 둘뿐이므로 벡터의 방향을 부호로 나타낸다. 이 장에서 부호에 계속 주의를 기울이는 까닭이다.</p></div>
 </div></section>
 
-<section class="band pale" id="c1-2"><div class="in"><h2>2. 속도</h2>
+<section class="band pale" id="c1-2"><div class="in"><h2>2. 속도</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
 <p><b>평균 속도</b>는 변위를 걸린 시간으로 나눈 값이다. <b>평균 속력</b>은 이동 거리를 걸린 시간으로 나눈 값이다.</p>
 <div class="eq">\[\bar v = \frac{\Delta x}{\Delta t} = \frac{x_2-x_1}{t_2-t_1}\qquad\text{(평균 속도)}\]</div>
 <p>400 m 트랙을 80초에 한 바퀴 돌아 제자리에 왔다면 평균 속력은 \(5\ \text{m/s}\)지만 변위가 0이므로 평균 속도는 0이다. 평균 속도는 출발점과 도착점만 보기 때문에 도중의 움직임은 알려 주지 않는다.</p>
@@ -225,7 +272,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <div class="box"><h3>단위 환산</h3><p>\(1\ \text{km/h}=\dfrac{1000\ \text{m}}{3600\ \text{s}}\)이므로 km/h를 m/s로 바꿀 때는 3.6으로 나눈다. \(72\ \text{km/h}=20\ \text{m/s}\), \(100\ \text{km/h}\approx 27.8\ \text{m/s}\)다. 계산은 항상 m, s, m/s로 통일한 뒤에 한다.</p></div>
 </div></section>
 
-<section class="band" id="c1-3"><div class="in"><h2>3. 가속도</h2>
+<section class="band" id="c1-3"><div class="in"><h2>3. 가속도</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
 <p>속도가 시간에 따라 변하는 정도를 <b>가속도</b>라 한다. 평균 가속도는 속도 변화량을 걸린 시간으로 나눈 값이다.</p>
 <div class="eq">\[\bar a=\frac{\Delta v}{\Delta t}=\frac{v_2-v_1}{t_2-t_1}\]</div>
 <p>단위는 \((\text{m/s})/\text{s}=\text{m/s}^2\)다. \(2\ \text{m/s}^2\)는 1초마다 속도가 \(2\ \text{m/s}\)씩 변한다는 뜻이다. 순간 가속도는 속도와 마찬가지로 \(\Delta t\)를 0에 가깝게 보낸 극한이며, 속도-시간 그래프의 접선 기울기다.</p>
@@ -239,7 +286,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <p style="margin-top:14px">즉 속도와 가속도의 부호가 같으면 속력이 커지고, 다르면 속력이 줄어든다. 가속도가 음수인데도 빨라질 수 있다는 점(셋째 줄)을 기억해 두자.</p>
 </div></section>
 
-<section class="band pale" id="c1-4"><div class="in wide"><div class="in" style="margin-left:0"><h2>4. 그래프로 읽는 운동</h2>
+<section class="band pale" id="c1-4"><div class="in wide"><div class="in" style="margin-left:0"><h2>4. 그래프로 읽는 운동</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
 <p>운동 그래프에서 읽어야 할 것은 두 가지, 기울기와 넓이다.</p>
 <ul><li>위치-시간 그래프의 <b>기울기</b>는 속도다.</li><li>속도-시간 그래프의 <b>기울기</b>는 가속도다.</li><li>속도-시간 그래프와 시간축 사이의 <b>넓이</b>는 변위다.</li></ul>
 <p>앞의 둘은 정의에서 바로 나온다. 셋째는 이유를 따져 볼 만하다. 속도가 일정하면 변위는 \(v\,\Delta t\)이고, 이는 속도-시간 그래프에서 높이 \(v\), 밑변 \(\Delta t\)인 직사각형의 넓이다. 속도가 변하는 경우에는 시간을 아주 짧은 구간으로 잘게 나눈다. 각 구간에서는 속도가 거의 일정하므로 그 구간의 변위는 가느다란 직사각형 하나의 넓이와 같다. 이 직사각형들을 모두 더하면 전체 변위가 되고, 구간을 한없이 잘게 나누면 그 합은 그래프 아래의 넓이와 정확히 같아진다.</p>
@@ -251,7 +298,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <p class="note">원점에서 출발한 등가속도 직선 운동이다. 왼쪽 그래프의 색칠한 넓이(시간축 위는 +, 아래는 −)가 오른쪽 그래프의 위치와 같고, 오른쪽 그래프의 접선 기울기가 왼쪽 그래프의 속도와 같다.</p>
 </div></section>
 
-<section class="band" id="c1-5"><div class="in"><h2>5. 등가속도 직선 운동</h2>
+<section class="band" id="c1-5"><div class="in"><h2>5. 등가속도 직선 운동</h2><p class="lv"><span>고등학교 · 수능</span></p>
 <p>가속도가 일정한 직선 운동을 등가속도 직선 운동이라 한다. 마찰이 없는 빗면을 내려가는 물체, 공기 저항을 무시한 낙하, 일정하게 브레이크를 밟은 자동차가 근사적으로 여기에 해당한다. 이 운동은 세 개의 식으로 완전히 기술되는데, 외우기 전에 어디에서 나오는지를 보자. 시각 0일 때 위치를 0, 속도를 \(v_0\)라 하고, 시각 \(t\)일 때 위치(변위)를 \(x\), 속도를 \(v\)라 한다.</p>
 <h3>첫째 식: 속도와 시간</h3>
 <p>가속도가 일정하면 평균 가속도와 순간 가속도가 같다. 가속도의 정의 \(a=\dfrac{v-v_0}{t-0}\)를 \(v\)에 대해 풀면 된다.</p>
@@ -268,11 +315,11 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <p>정지 상태에서 출발한(\(v_0=0\)) 등가속도 운동에서 시간 \(T, 2T, 3T, 4T\)까지의 변위는 식 (2)에 의해 \(\tfrac12aT^2\)의 1배, 4배, 9배, 16배다. 따라서 같은 시간 간격마다 이동한 거리는 그 차이인 1, 3, 5, 7의 비가 된다. 이 장 첫머리의 그림에서 떨어지는 공의 간격이 바로 이 비로 늘어난다. 갈릴레이는 빗면 실험에서 이 규칙을 확인하고 낙하가 등가속도 운동임을 밝혔다.</p>
 </div></section>
 
-<section class="band pale" id="c1-6"><div class="in"><h2>6. 자유 낙하와 연직 운동</h2>
+<section class="band pale" id="c1-6"><div class="in"><h2>6. 자유 낙하와 연직 운동</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
 <p>공기 저항을 무시할 수 있을 때, 지표 근처에서 떨어지는 모든 물체는 질량에 관계없이 같은 가속도로 떨어진다. 이 가속도를 <b>중력 가속도</b>라 하고 \(g\)로 쓴다. 크기는 약 \(9.8\ \text{m/s}^2\)이고 방향은 연직 아래쪽이다. 위치에 따라 조금씩 달라서 적도에서는 약 9.78, 극에서는 약 9.83이다.</p>
 <h3>왜 질량과 무관한가</h3>
 <p>무거운 물체가 더 빨리 떨어진다는 생각은 오랫동안 상식이었다. 갈릴레이는 다음과 같은 사고 실험으로 이 생각이 스스로 모순됨을 보였다. 무거운 돌이 가벼운 돌보다 빨리 떨어진다고 하자. 두 돌을 끈으로 묶으면, 느린 가벼운 돌이 무거운 돌을 붙잡으므로 묶음은 무거운 돌 하나보다 느리게 떨어져야 한다. 그런데 묶음은 무거운 돌보다 더 무거우므로 더 빨리 떨어져야 하기도 한다. 같은 가정에서 정반대의 결론이 나오므로 가정이 틀렸다. 모순이 없으려면 모든 물체가 같은 빠르기로 떨어져야 한다.</p>
-<p>일상에서 깃털이 돌보다 늦게 떨어지는 것은 공기 저항 때문이다. 공기를 뺀 관 속에서는, 그리고 공기가 없는 달 표면에서는 깃털과 쇠망치가 동시에 떨어진다. 질량과 무관한 이유를 힘의 관점에서 설명하는 것은 2장(힘과 운동 법칙)에서 다룬다.</p>
+<p>일상에서 깃털이 돌보다 늦게 떨어지는 것은 공기 저항 때문이다. 공기를 뺀 관 속에서는, 그리고 공기가 없는 달 표면에서는 깃털과 쇠망치가 동시에 떨어진다. 질량과 무관한 이유를 힘의 관점에서 설명하는 것은 3장(힘과 운동 법칙)에서 다룬다.</p>
 <h3>식으로 쓰기</h3>
 <p>위쪽을 양의 방향으로 정하면 가속도는 \(a=-g\)다. 등가속도 운동의 식에 그대로 넣으면 된다. 처음 높이를 원점으로 하고 위치를 \(y\)로 쓰면</p>
 <div class="eq">\[v=v_0-gt,\qquad y=v_0t-\frac12gt^2,\qquad v^2-v_0^2=-2gy\]</div>
@@ -284,7 +331,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <li><b>대칭성.</b> 같은 높이를 지날 때 올라갈 때와 내려올 때의 속력이 같고, 올라가는 시간과 내려오는 시간이 같다. 던진 높이로 돌아왔을 때의 속도는 \(-v_0\), 전체 시간은 \(\dfrac{2v_0}{g}\)다.</li></ul>
 </div></section>
 
-<section class="band" id="c1-7"><div class="in"><h2>7. 예제</h2>
+<section class="band" id="c1-7"><div class="in"><h2>7. 예제</h2><p class="lv"><span>고등학교 · 수능</span></p>
 <p>풀이의 순서는 항상 같다. ① 양의 방향과 원점을 정한다. ② 주어진 양을 부호와 단위를 붙여 적는다. ③ 구할 양과 빠져도 되는 양을 보고 식을 고른다. ④ 계산하고, 답의 부호와 크기가 상식에 맞는지 확인한다.</p>
 <details open><summary>예제 1. 제동 거리</summary>
 <p>72 km/h로 달리던 자동차가 브레이크를 밟아 \(5\ \text{m/s}^2\)의 일정한 크기로 감속한다. 멈출 때까지 이동한 거리는? 속력이 2배라면 어떻게 되는가?</p>
@@ -308,7 +355,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <p>식 (2)로 확인하면 \(x=12\times6-\tfrac12\times3\times6^2=72-54=18\ \text{m}\)로 변위와 일치한다. 식 (2)가 주는 값은 이동 거리가 아니라 변위라는 점에 주의한다. 위의 그래프 도구의 처음 설정이 바로 이 운동이다.</p></details>
 </div></section>
 
-<section class="band pale" id="c1-8"><div class="in"><h2>8. 자주 하는 오해</h2>
+<section class="band pale" id="c1-8"><div class="in"><h2>8. 자주 하는 오해</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
 <div class="scroll"><table class="stack"><thead><tr><th>오해</th><th>바른 이해</th></tr></thead><tbody>
 <tr><td><b>속도가 0이면 가속도도 0이다.</b></td><td>속도는 그 순간의 값이고 가속도는 변화율이다. 위로 던진 공은 최고점에서 속도가 0이지만 가속도는 \(-g\)다.</td></tr>
 <tr><td><b>가속도가 음수이면 느려진다.</b></td><td>가속도의 부호는 좌표축을 어떻게 잡았는지에 따라 달라진다. 속도와 부호가 같으면 빨라지고 다르면 느려진다.</td></tr>
@@ -318,7 +365,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <tr><td><b>위치-시간 그래프가 곧 이동 경로다.</b></td><td>그래프는 시간에 따른 위치를 나타낸 것이지 공간의 궤적이 아니다. 곡선 그래프라도 실제 운동은 직선 위에서 일어난다.</td></tr></tbody></table></div>
 </div></section>
 
-<section class="band" id="c1-9"><div class="in"><h2>9. 더 깊이: 미분과 적분</h2>
+<section class="band" id="c1-9"><div class="in"><h2>9. 더 깊이: 미분과 적분</h2><p class="lv"><span>고등학교 · 수능</span></p>
 <p>이 장에서 쓴 두 가지 생각, '간격을 한없이 줄인 기울기'와 '한없이 잘게 나눈 넓이의 합'은 수학에서 각각 미분과 적분이라 부른다. 뉴턴이 미적분을 만든 동기 가운데 하나가 바로 운동을 기술하는 일이었다. 고등학교 수학에서 미적분을 배우면 이 장의 내용을 다음과 같이 짧게 쓸 수 있다.</p>
 <div class="eq">\[v=\frac{dx}{dt},\qquad a=\frac{dv}{dt}=\frac{d^2x}{dt^2},\qquad x(t)=x_0+\int_0^t v\,dt\]</div>
 <p>가속도 \(a\)가 상수일 때 이를 적분하면 \(v=v_0+at\), 한 번 더 적분하면 \(x=x_0+v_0t+\tfrac12at^2\)가 된다. 5절에서 사다리꼴의 넓이로 얻은 결과와 같다. 2절에서 \(x=5t^2\)의 순간 속도를 극한으로 구한 것은 \(\dfrac{d}{dt}(5t^2)=10t\)라는 미분 계산이었다.</p>
@@ -329,35 +376,96 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <li>위치-시간 그래프의 기울기는 속도, 속도-시간 그래프의 기울기는 가속도, 넓이는 변위다.</li>
 <li>등가속도 직선 운동: \(v=v_0+at\), \(x=v_0t+\tfrac12at^2\), \(v^2-v_0^2=2ax\).</li>
 <li>공기 저항이 없으면 모든 물체는 \(g\approx9.8\ \text{m/s}^2\)로 낙하한다.</li></ul></div>
-<h3>다음 장</h3><p>이 장에서는 가속도가 주어졌다고 보고 운동을 기술했다. 그렇다면 가속도는 무엇이 결정하는가? 2장에서는 힘과 질량이 가속도를 결정한다는 뉴턴의 운동 법칙을 다룬다.</p>
+<h3>이어지는 내용</h3><p>이 장에서는 직선 위의 운동을 다루었다. 2장에서는 같은 생각을 벡터를 써서 평면으로 넓혀 포물선 운동, 원운동, 상대 속도를 다룬다. 두 장 모두 가속도가 주어졌다고 보고 운동을 기술한다. 가속도를 무엇이 결정하는지는 3장 뉴턴의 운동 법칙의 주제다.</p>
+</div></section>
+<section class="band pale" id="c1-10"><div class="in"><h2>10. 미적분으로 다루는 운동</h2><p class="lv"><span>대학</span></p>
+<p>대학 물리에서는 9절의 관계식을 요약이 아니라 출발점으로 삼는다. 위치, 속도, 가속도는 시간의 함수이며, 한 방향으로는 미분, 반대 방향으로는 적분으로 이어진다.</p>
+<div class="eq">\[v(t)=\frac{dx}{dt},\qquad a(t)=\frac{dv}{dt},\qquad v(t)=v_0+\int_0^t a\,dt',\qquad x(t)=x_0+\int_0^t v\,dt'\]</div>
+<p>등가속도 운동의 세 식은 \(a\)가 적분 기호 밖으로 나오는 특수한 경우다. \(a\)가 일정하지 않으면 그 식들은 성립하지 않지만 적분은 여전히 쓸 수 있다. 가속도는 시간의 함수, 속도의 함수, 위치의 함수로 주어질 수 있고, 경우마다 푸는 방법이 다르다.</p>
+<h3>가속도가 시간의 함수일 때</h3>
+<p>그대로 적분한다. 원점에 정지해 있던 로켓 썰매가 \(a(t)=6t\) (m/s², \(t\)는 s)로 출발한다면</p>
+<div class="eq">\[v(t)=\int_0^t 6t'\,dt'=3t^2,\qquad x(t)=\int_0^t 3t'^2\,dt'=t^3\]</div>
+<p>이다. \(t=2\ \text{s}\)일 때 \(v=12\ \text{m/s}\), \(x=8\ \text{m}\)다. 그 순간의 가속도 \(12\ \text{m/s}^2\)를 \(x=\tfrac12at^2\)에 넣으면 24 m가 나와 실제의 3배가 된다. 5절의 식은 적용 범위 밖에서 쓰면 안 된다.</p>
+<h3>가속도가 위치의 함수일 때</h3>
+<p>\(a\)가 \(x\)에 따라 달라질 때는 연쇄 법칙으로 시간을 소거할 수 있다.</p>
+<div class="eq">\[a=\frac{dv}{dt}=\frac{dv}{dx}\frac{dx}{dt}=v\frac{dv}{dx}\quad\Longrightarrow\quad \int_{v_0}^{v}v\,dv=\int_{x_0}^{x}a\,dx\quad\Longrightarrow\quad \frac12v^2-\frac12v_0^2=\int_{x_0}^{x}a\,dx\]</div>
+<p>\(a\)가 일정하면 우변이 \(a(x-x_0)\)가 되어 식 (3), \(v^2-v_0^2=2a\,\Delta x\)로 돌아간다. 이 일반형은 보기보다 중요하다. 양변에 질량을 곱하면 5장에서 다룰 일-운동 에너지 정리, 곧 운동 에너지 \(\tfrac12mv^2\)의 변화량이 알짜힘이 한 일과 같다는 정리가 된다.</p>
+<h3>가속도가 속도의 함수일 때: 공기 저항을 받는 낙하</h3>
+<p>유체 속을 천천히 떨어지는 작은 물체는 속력에 거의 비례하는 저항을 받는다. 아래쪽을 양의 방향으로 하면 가속도는</p>
+<div class="eq">\[\frac{dv}{dt}=g-kv\]</div>
+<p>이다. \(k\)(단위 s⁻¹)는 저항의 세기를 나타낸다. 이것은 미분 방정식, 곧 미지의 함수 \(v(t)\)와 그 도함수가 함께 들어 있는 방정식이다. 풀기 전에 두 가지를 읽어 낼 수 있다. 처음에는 \(v=0\)이므로 가속도가 \(g\)로 자유 낙하와 같다. \(v\)가 커질수록 가속도는 줄어들고, 다음 속도에서 0이 된다.</p>
+<div class="eq">\[v=v_T=\frac{g}{k}\qquad\text{(종단 속도)}\]</div>
+<p>풀이는 변수 분리로 한다. \(v\)가 들어간 것은 한쪽에, \(t\)는 다른 쪽에 모은 뒤 놓는 순간(\(t=0,\ v=0\))부터 적분한다.</p>
+<div class="eq">\[\int_0^v\frac{dv}{g-kv}=\int_0^t dt\quad\Longrightarrow\quad -\frac1k\ln\frac{g-kv}{g}=t\quad\Longrightarrow\quad v(t)=v_T\left(1-e^{-kt}\right)\]</div>
+<p>한 번 더 적분하면 낙하 거리를 얻는다.</p>
+<div class="eq">\[x(t)=v_T\,t-\frac{v_T}{k}\left(1-e^{-kt}\right)\]</div>
+<p>속도는 지수 함수적으로 \(v_T\)에 다가간다. \(\tau=1/k\)를 시간 상수라 하는데, \(\tau\)가 지나면 종단 속도의 \(1-e^{-1}\approx 63\%\), \(3\tau\)가 지나면 약 95%에 이른다. 올바른 해는 적절한 극한에서 이미 아는 결과로 돌아가야 한다. \(\tau\)보다 훨씬 짧은 시간에서는 전개식 \(e^{-kt}\approx 1-kt+\tfrac12k^2t^2\)에 의해</p>
+<div class="eq">\[v\approx gt-\tfrac12gk\,t^2\]</div>
+<p>가 되어, 자유 낙하 \(v=gt\)에 시간이 갈수록 커지는 작은 보정이 붙은 꼴이다. 이렇게 극한을 확인하는 것은 물리에서 늘 하는 점검이다.</p>
+<div class="box"><h3>저항 법칙에 대하여</h3><p>\(v\)에 비례하는 저항은 안개 물방울이나 기름 속에서 가라앉는 구슬처럼 작고 느린 물체에 맞는다. 공기 중의 공이나 스카이다이버가 받는 저항은 \(v^2\)에 비례하는 쪽에 가깝다. 방법은 같지만(가속도를 0으로 두어 종단 속도를 구하고, 변수 분리로 운동을 구한다) 해에는 지수 함수 대신 쌍곡탄젠트 함수가 나온다.</p></div>
 </div></section>
 
+<section class="band" id="c1-11"><div class="in"><h2>11. 연습 문제</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span><span>대학</span></p>
+<p>문제는 세 단계로 배열했다. 풀이를 열기 전에 먼저 풀어 본다. \(g=9.8\ \text{m/s}^2\)로 한다.</p>
+<h3>기본</h3>
+<details><summary>문제 1</summary><p>정지해 있던 자동차가 \(3\ \text{m/s}^2\)로 6초 동안 가속한다. 나중 속력과 이동 거리를 구하라.</p>
+<p><b>풀이.</b> \(v=0+3\times6=18\ \text{m/s}\). \(x=\tfrac12\times3\times6^2=54\ \text{m}\). 확인: 평균 속도 \(9\ \text{m/s}\)로 6초이면 54 m다.</p></details>
+<details><summary>문제 2</summary><p>다리 위에서 가만히 놓은 돌이 3.0초 뒤 수면에 닿았다. 다리의 높이와 수면에 닿는 순간의 속력을 구하라. 공기 저항은 무시한다.</p>
+<p><b>풀이.</b> \(h=\tfrac12gt^2=\tfrac12\times9.8\times3.0^2=44.1\ \text{m}\). \(v=gt=29.4\ \text{m/s}\), 약 106 km/h다.</p></details>
+<h3>고등학교와 수능 수준</h3>
+<details><summary>문제 3</summary><p>등가속도 직선 운동을 하는 물체가 점 A를 \(4\ \text{m/s}\)로, 점 B를 \(10\ \text{m/s}\)로 지난다. A와 B 사이의 거리는 21 m다. (가) 가속도, (나) A에서 B까지 걸린 시간, (다) AB의 중점을 지날 때의 속력을 구하라.</p>
+<p><b>풀이.</b> (가) \(v^2-v_0^2=2ax\)에서 \(a=\dfrac{100-16}{2\times21}=2\ \text{m/s}^2\). (나) \(t=\dfrac{10-4}{2}=3\ \text{s}\). (다) 앞쪽 절반 10.5 m에 식 (3)을 쓰면 \(v^2=16+2\times2\times10.5=58\)이므로 \(v=\sqrt{58}\approx7.6\ \text{m/s}\).</p>
+<p>중점에서의 속력은 시간의 중간에서의 속력, 곧 평균인 \(7\ \text{m/s}\)보다 크다. 앞쪽 절반 거리에서 더 느리므로 전체 시간의 절반보다 긴 시간을 그곳에서 보내고, 중점에 이를 때는 이미 \(7\ \text{m/s}\)를 넘어섰기 때문이다. 일반적으로 거리의 중점에서의 속력은 \(\sqrt{(v_0^2+v^2)/2}\)다.</p></details>
+<details><summary>문제 4</summary><p>높이 40 m에서 공 P를 가만히 놓는 순간, 바로 아래 지면에서 공 Q를 \(20\ \text{m/s}\)로 연직 위로 던졌다. 두 공은 언제, 어느 높이에서 만나는가?</p>
+<p><b>풀이.</b> 지면을 원점, 위쪽을 양의 방향으로 한다. \(y_P=40-\tfrac12gt^2\), \(y_Q=20t-\tfrac12gt^2\). 둘을 같다고 놓으면 \(\tfrac12gt^2\) 항이 소거되어 \(40=20t\), 곧 \(t=2\ \text{s}\)다. 높이는 \(y=20\times2-4.9\times4=20.4\ \text{m}\).</p>
+<p>항이 소거되는 데에는 의미가 있다. 두 공의 가속도가 같으므로 상대 가속도는 0이고, Q는 \(20\ \text{m/s}\)의 일정한 상대 속도로 P에 다가간다. P에서 보면 Q는 40 m의 간격을 등속으로 지나올 뿐이다. 운동이 단순해지는 기준계를 고르는 방법은 2장에서 다시 다룬다.</p></details>
+<h3>대학 수준</h3>
+<details><summary>문제 5</summary><p>입자가 \(x\)축 위에서 \(x(t)=t^3-6t^2+9t\) (m, s)로 운동한다. (가) \(v(t)\)와 \(a(t)\)를 구하라. (나) 입자가 방향을 바꾸는 시각은? (다) \(t=0\)부터 \(t=4\ \text{s}\)까지의 변위와 이동 거리를 구하라. (라) 속도가 최소인 시각과 그 값은?</p>
+<p><b>풀이.</b> (가) \(v=3t^2-12t+9=3(t-1)(t-3)\), \(a=6t-12\). (나) \(t=1\ \text{s}\)와 \(t=3\ \text{s}\)에서 \(v=0\)이고 부호가 바뀐다. (다) \(x(0)=0,\ x(1)=4,\ x(3)=0,\ x(4)=4\). 변위는 \(+4\ \text{m}\), 이동 거리는 \(4+4+4=12\ \text{m}\). (라) \(t=2\ \text{s}\)에서 \(a=0\)이고 이때 \(v=-3\ \text{m/s}\)다. 그 시각에 \(a\)가 음에서 양으로 바뀌므로 이것이 속도의 최솟값이다.</p></details>
+<details><summary>문제 6</summary><p>정지 상태에서 떨어지는 물체가 10절의 모형에서 \(k=0.50\ \text{s}^{-1}\)인 저항을 받는다. (가) 종단 속도, (나) 종단 속도의 95%에 이르는 시간, (다) 그동안 떨어진 거리를 구하고, 같은 시간 동안의 자유 낙하와 비교하라.</p>
+<p><b>풀이.</b> (가) \(v_T=g/k=19.6\ \text{m/s}\). (나) \(1-e^{-kt}=0.95\)에서 \(t=\dfrac{\ln 20}{k}=\dfrac{3.00}{0.50}=6.0\ \text{s}\). (다) \(x=v_Tt-\dfrac{v_T}{k}(0.95)=19.6\times6.0-39.2\times0.95\approx80\ \text{m}\). 자유 낙하였다면 \(\tfrac12\times9.8\times6.0^2\approx176\ \text{m}\)를 떨어지고 속력은 \(59\ \text{m/s}\)였을 것이다.</p></details>
+</div></section>
 </template>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
 <script>{
 const $=i=>document.getElementById(i);
 const TOC=[
-{en:'Part 1 Force and motion',ko:'1부 힘과 운동',ch:[
- {n:1,en:'Describing motion',ko:'운동의 기술',den:'Displacement, velocity, acceleration, graphs, constant acceleration, free fall',dko:'변위, 속도, 가속도, 그래프, 등가속도 운동, 자유 낙하',cen:'Grade 9 Motion and energy · Integrated Science 1 · Physics',cko:'중3 운동과 에너지 · 통합과학1 · 물리학'},
- {n:2,en:'Force and the laws of motion',ko:'힘과 운동 법칙',den:'Kinds of force, adding forces, Newton’s laws',dko:'여러 가지 힘, 힘의 합성, 뉴턴 운동 법칙',cen:'Grade 7 Forces · Physics',cko:'중1 힘의 작용 · 물리학'},
- {n:3,en:'Momentum and impulse',ko:'운동량과 충격량',den:'Conservation of momentum, collisions, reducing impact',dko:'운동량 보존, 충돌, 충격 완화',cen:'Integrated Science 1 · Physics',cko:'통합과학1 · 물리학'},
- {n:4,en:'Work and energy',ko:'일과 에너지',den:'Work, kinetic and potential energy, conservation of mechanical energy',dko:'일, 운동 에너지, 위치 에너지, 역학적 에너지 보존',cen:'Grade 9 Motion and energy · Physics',cko:'중3 운동과 에너지 · 물리학'},
- {n:5,en:'Motion in a plane and gravity',ko:'평면 운동과 중력',den:'Projectiles, circular motion, universal gravitation, planetary motion',dko:'포물선 운동, 원운동, 만유인력, 행성의 운동',cen:'Mechanics and Energy',cko:'역학과 에너지'}]},
-{en:'Part 2 Heat and energy',ko:'2부 열과 에너지',ch:[
- {n:6,en:'Heat and temperature',ko:'열과 온도',den:'Thermal equilibrium, specific heat, heat transfer, thermal expansion',dko:'열평형, 비열, 열의 이동, 열팽창',cen:'Grade 7 Heat',cko:'중1 열'},
- {n:7,en:'Thermodynamics',ko:'열역학',den:'Internal energy, laws of thermodynamics, heat engines and efficiency',dko:'내부 에너지, 열역학 법칙, 열기관과 효율',cen:'Physics · Mechanics and Energy',cko:'물리학 · 역학과 에너지'}]},
-{en:'Part 3 Electricity and magnetism',ko:'3부 전기와 자기',ch:[
- {n:8,en:'Electricity',ko:'전기',den:'Charge, electric field, current, voltage, resistance, circuits',dko:'전하, 전기장, 전류, 전압, 저항, 회로',cen:'Grade 8 Electricity and magnetism · Physics',cko:'중2 전기와 자기 · 물리학'},
- {n:9,en:'Magnetism and induction',ko:'자기와 전자기 유도',den:'Magnetic field, force on a current, induction, generating and transmitting power',dko:'자기장, 전류가 받는 힘, 전자기 유도, 발전과 송전',cen:'Grade 8 Electricity and magnetism · Integrated Science 2 · Physics',cko:'중2 전기와 자기 · 통합과학2 · 물리학'}]},
-{en:'Part 4 Waves and light',ko:'4부 파동과 빛',ch:[
- {n:10,en:'Waves and sound',ko:'파동과 소리',den:'Describing waves, reflection and refraction, interference, sound',dko:'파동의 표현, 반사와 굴절, 간섭, 소리',cen:'Grade 8 Light and waves · Physics',cko:'중2 빛과 파동 · 물리학'},
- {n:11,en:'Light',ko:'빛',den:'Reflection, refraction, lenses, colour, interference and diffraction',dko:'반사, 굴절, 렌즈, 색, 빛의 간섭과 회절',cen:'Grade 8 Light and waves · Physics',cko:'중2 빛과 파동 · 물리학'}]},
-{en:'Part 5 Modern physics',ko:'5부 현대 물리',ch:[
- {n:12,en:'Modern physics',ko:'현대 물리',den:'Wave-particle duality, atoms and energy levels, relativity',dko:'빛과 물질의 이중성, 원자와 에너지 준위, 상대성 이론',cen:'Physics · Electromagnetism and Quantum',cko:'물리학 · 전자기와 양자'}]}];
-const UI={en:{book:'Physics',menu:'Contents',cover:'Cover',chap:n=>'Chapter '+n,soon:'in preparation',sub:'From middle school to high school',lead:'A textbook that follows the Korean national science curriculum from the middle school physics units through the high school physics electives. Each chapter starts at middle school level and climbs to high school level, with derivations and worked examples.',toc:'Contents',note:'Based on the 2022 revised national curriculum. Unit names and placement were checked against summaries, not the official notice itself, and the match with high school electives is approximate.',uni:'Uniform motion',fall:'Free fall',cap:'Two balls recorded at equal time intervals: constant velocity above, free fall below.',h:['Chapter','Topics','Curriculum units'],
+{en:'Part 1 Mechanics',ko:'1부 역학',ch:[
+ {n:1,en:'Describing motion',ko:'운동의 기술',den:'Displacement, velocity, acceleration, graphs, constant acceleration, free fall, kinematics with calculus',dko:'변위, 속도, 가속도, 그래프, 등가속도 운동, 자유 낙하, 미적분으로 다루는 운동',lv:'MHU'},
+ {n:2,en:'Vectors and motion in a plane',ko:'벡터와 평면 운동',den:'Vectors, projectile motion, circular motion, relative velocity',dko:'벡터, 포물선 운동, 원운동, 상대 속도',lv:'HU'},
+ {n:3,en:'Force and the laws of motion',ko:'힘과 운동 법칙',den:'Kinds of force, free-body diagrams, Newton’s three laws',dko:'여러 가지 힘, 자유 물체 그림, 뉴턴의 세 법칙',lv:'MHU'},
+ {n:4,en:'Applying Newton’s laws',ko:'운동 법칙의 적용',den:'Friction, tension, inclines, connected bodies, circular dynamics',dko:'마찰력, 장력, 빗면, 연결된 물체, 원운동의 동역학',lv:'HU'},
+ {n:5,en:'Work and energy',ko:'일과 에너지',den:'Work, kinetic and potential energy, conservation of energy, power',dko:'일, 운동 에너지, 위치 에너지, 에너지 보존, 일률',lv:'MHU'},
+ {n:6,en:'Momentum and collisions',ko:'운동량과 충돌',den:'Impulse, conservation of momentum, collisions, centre of mass',dko:'충격량, 운동량 보존, 충돌, 질량 중심',lv:'HU'},
+ {n:7,en:'Rotation',ko:'회전 운동',den:'Torque, moment of inertia, angular momentum, equilibrium of rigid bodies',dko:'돌림힘, 관성 모멘트, 각운동량, 강체의 평형',lv:'HU'},
+ {n:8,en:'Gravitation',ko:'중력',den:'Universal gravitation, Kepler’s laws, orbits, gravitational potential energy',dko:'만유인력, 케플러 법칙, 궤도, 중력 위치 에너지',lv:'HU'},
+ {n:9,en:'Oscillations',ko:'진동',den:'Simple harmonic motion, pendulum, damping and resonance',dko:'단진동, 진자, 감쇠와 공명',lv:'HU'},
+ {n:10,en:'Fluids',ko:'유체',den:'Pressure, buoyancy, continuity, Bernoulli’s equation',dko:'압력, 부력, 연속 방정식, 베르누이 방정식',lv:'MU'}]},
+{en:'Part 2 Thermal physics',ko:'2부 열물리',ch:[
+ {n:11,en:'Temperature and heat',ko:'온도와 열',den:'Thermal equilibrium, specific heat, heat transfer, thermal expansion',dko:'열평형, 비열, 열의 이동, 열팽창',lv:'MHU'},
+ {n:12,en:'Kinetic theory of gases',ko:'기체 분자 운동론',den:'Ideal gas law, molecular motion and temperature',dko:'이상 기체 법칙, 분자 운동과 온도',lv:'HU'},
+ {n:13,en:'Laws of thermodynamics',ko:'열역학 법칙',den:'Internal energy, first and second laws, heat engines, entropy',dko:'내부 에너지, 제1·제2 법칙, 열기관, 엔트로피',lv:'HU'}]},
+{en:'Part 3 Waves',ko:'3부 파동',ch:[
+ {n:14,en:'Waves and sound',ko:'파동과 소리',den:'Describing waves, superposition, standing waves, sound, Doppler effect',dko:'파동의 표현, 중첩, 정상파, 소리, 도플러 효과',lv:'MHU'}]},
+{en:'Part 4 Electricity and magnetism',ko:'4부 전기와 자기',ch:[
+ {n:15,en:'Electric charge and field',ko:'전하와 전기장',den:'Coulomb’s law, electric field, Gauss’s law',dko:'쿨롱 법칙, 전기장, 가우스 법칙',lv:'MHU'},
+ {n:16,en:'Electric potential and capacitance',ko:'전위와 축전기',den:'Potential energy, potential, capacitors, dielectrics',dko:'전기 위치 에너지, 전위, 축전기, 유전체',lv:'HU'},
+ {n:17,en:'Current and circuits',ko:'전류와 회로',den:'Current, resistance, Ohm’s law, power, Kirchhoff’s rules, RC circuits',dko:'전류, 저항, 옴의 법칙, 전력, 키르히호프 법칙, RC 회로',lv:'MHU'},
+ {n:18,en:'Magnetic fields',ko:'자기장',den:'Magnetic force, fields of currents, Biot-Savart and Ampère’s laws',dko:'자기력, 전류가 만드는 자기장, 비오-사바르 법칙과 앙페르 법칙',lv:'MHU'},
+ {n:19,en:'Electromagnetic induction',ko:'전자기 유도',den:'Faraday’s law, Lenz’s law, inductance, alternating current',dko:'패러데이 법칙, 렌츠 법칙, 인덕턴스, 교류',lv:'MHU'},
+ {n:20,en:'Maxwell’s equations and electromagnetic waves',ko:'맥스웰 방정식과 전자기파',den:'Displacement current, Maxwell’s equations, electromagnetic spectrum',dko:'변위 전류, 맥스웰 방정식, 전자기파 스펙트럼',lv:'HU'}]},
+{en:'Part 5 Optics',ko:'5부 광학',ch:[
+ {n:21,en:'Geometric optics',ko:'기하 광학',den:'Reflection, refraction, total internal reflection, mirrors and lenses',dko:'반사, 굴절, 전반사, 거울과 렌즈',lv:'MHU'},
+ {n:22,en:'Wave optics',ko:'파동 광학',den:'Interference, diffraction, polarization',dko:'간섭, 회절, 편광',lv:'HU'}]},
+{en:'Part 6 Modern physics',ko:'6부 현대 물리',ch:[
+ {n:23,en:'Special relativity',ko:'특수 상대성 이론',den:'Postulates, time dilation, length contraction, mass and energy',dko:'두 가정, 시간 지연, 길이 수축, 질량과 에너지',lv:'HU'},
+ {n:24,en:'Quantum physics',ko:'양자 물리',den:'Photons, photoelectric effect, matter waves, uncertainty principle',dko:'광자, 광전 효과, 물질파, 불확정성 원리',lv:'HU'},
+ {n:25,en:'Atoms, solids and nuclei',ko:'원자, 고체, 원자핵',den:'Energy levels and spectra, energy bands and semiconductors, radioactivity, fission and fusion',dko:'에너지 준위와 스펙트럼, 에너지띠와 반도체, 방사능, 핵분열과 핵융합',lv:'HU'}]}];
+const LV={en:{M:'Middle school',H:'High school · CSAT',U:'University'},ko:{M:'중학교',H:'고등학교 · 수능',U:'대학'}};
+const UI={en:{book:'Physics',menu:'Contents',cover:'Cover',chap:n=>'Chapter '+n,soon:'in preparation',sub:'From middle school to first-year university',lead:'One textbook that runs from the middle school physics units of the Korean curriculum, through high school physics and the CSAT, to first-year university general physics. Each chapter starts from the basics and climbs, with derivations, worked examples and problems at every level.',toc:'Contents',note:'The level marks show where each chapter has material: Korean middle school science, high school physics and the CSAT, and calculus-based university general physics. The school levels follow the 2022 revised national curriculum as described in summaries, not the official notice itself, so treat them as approximate.',uni:'Uniform motion',fall:'Free fall',cap:'Two balls recorded at equal time intervals: constant velocity above, free fall below.',h:['Chapter','Topics','Level'],
  vt:'Velocity',xt:'Position',time:'Time (s)',none:'none',s0:'The acceleration is zero. The velocity-time graph is a horizontal line and the position-time graph is a straight line.',s1:t=>`The velocity reached zero at ${t} s and the direction reversed. Area after that counts as negative, so displacement and distance traveled differ.`,s2:'Velocity and acceleration have the same sign, so the speed is increasing.',s3:'Velocity and acceleration have opposite signs, so the speed is decreasing.'},
-ko:{book:'물리',menu:'목차',cover:'표지',chap:n=>n+'장',soon:'준비 중',sub:'중학교에서 고등학교까지',lead:'중학교 과학의 물리 단원에서 출발해 고등학교 통합과학과 물리학 선택 과목까지 이어지는 교재다. 각 장은 중학교 수준에서 시작해 고등학교 수준까지 올라가며, 유도 과정과 풀이가 있는 예제를 담는다.',toc:'차례',note:'2022 개정 교육과정 기준이다. 단원 이름과 배치는 고시 원문이 아니라 이를 정리한 자료에서 확인했고, 고등학교 선택 과목과의 대응은 대략적이다.',uni:'등속 운동',fall:'자유 낙하',cap:'같은 시간 간격으로 기록한 두 공. 위는 등속 운동, 아래는 자유 낙하다.',h:['장','내용','관련 교육과정 단원'],
+ko:{book:'물리',menu:'목차',cover:'표지',chap:n=>n+'장',soon:'준비 중',sub:'중학교에서 대학 1학년까지',lead:'중학교 과학의 물리 단원에서 출발해 고등학교 물리와 수능을 거쳐 대학 1학년 일반물리학까지 이어지는 한 권의 교재다. 각 장은 기초에서 시작해 단계적으로 올라가며, 유도 과정, 풀이가 있는 예제, 수준별 문제를 담는다.',toc:'차례',note:'수준 표시는 각 장에 어느 단계의 내용이 들어 있는지를 나타낸다. 중학교 과학, 고등학교 물리와 수능, 미적분을 쓰는 대학 일반물리학의 세 단계다. 학교급 구분은 2022 개정 교육과정을 정리한 자료에 따른 것이며 고시 원문과 대조하지 않았으므로 대략적인 것으로 본다.',uni:'등속 운동',fall:'자유 낙하',cap:'같은 시간 간격으로 기록한 두 공. 위는 등속 운동, 아래는 자유 낙하다.',h:['장','내용','수준'],
  vt:'속도',xt:'위치',time:'시간(s)',none:'없음',s0:'가속도가 0이다. 속도-시간 그래프는 수평선이고 위치-시간 그래프는 직선이다.',s1:t=>`${t}초에 속도가 0이 되어 방향이 바뀌었다. 그 뒤의 넓이는 음으로 세므로 변위와 이동 거리가 달라진다.`,s2:'속도와 가속도의 부호가 같아 속력이 커지고 있다.',s3:'속도와 가속도의 부호가 달라 속력이 줄고 있다.'}};
 let L='en';try{const s=localStorage.getItem('phys-lang');if(s==='ko'||s==='en')L=s}catch{}
 let shown='';
@@ -367,7 +475,7 @@ function strobe(){document.querySelectorAll('svg.strobe').forEach(el=>{let s=`<g
  for(let i=0;i<5;i++)s+=`<circle cx="150" cy="${128+i*i*15}" r="11" fill="#ff8a6b" opacity="${.4+i*.15}"/>`;
  [1,3,5,7].forEach((k,i)=>{const y1=128+i*i*15,y2=128+(i+1)*(i+1)*15;s+=`<path d="M190 ${y1}V${y2}M182 ${y1}h16M182 ${y2}h16" stroke="#fff" stroke-width="2"/><text x="210" y="${(y1+y2)/2+7}" fill="#fff">${k}</text>`});el.innerHTML=s})}
 function cover(){$('main').innerHTML=`<header class="band top cover"><div class="in wide"><div class="hero"><div><h1>${T().book}</h1><p style="font-size:20px;margin-top:14px">${T().sub}</p><p>${T().lead}</p></div><div><svg class="strobe" viewBox="0 0 560 385" role="img" aria-label="${T().cap}"></svg><p class="note" style="color:#d5e2f0;margin:8px 0 0">${T().cap}</p></div></div></div></header>
-<section class="band"><div class="in wide"><h2>${T().toc}</h2>${TOC.map(p=>`<div class="part"><h3>${p[L]}</h3>${p.ch.map(c=>`<div class="row"><b>${has(c.n)?`<a href="#c${c.n}">${c.n}. ${c[L]}</a>`:`${c.n}. ${c[L]} <span class="tag">${T().soon}</span>`}</b><span>${c['d'+L]}</span><span class="c">${c['c'+L]}</span></div>`).join('')}</div>`).join('')}<p class="note" style="margin-top:24px">${T().note}</p></div></section>`}
+<section class="band"><div class="in wide"><h2>${T().toc}</h2>${TOC.map(p=>`<div class="part"><h3>${p[L]}</h3>${p.ch.map(c=>`<div class="row"><b>${has(c.n)?`<a href="#c${c.n}">${c.n}. ${c[L]}</a>`:`${c.n}. ${c[L]} <span class="tag">${T().soon}</span>`}</b><span>${c['d'+L]}</span><span class="lv">${[...c.lv].map(k=>`<span>${LV[L][k]}</span>`).join('')}</span></div>`).join('')}</div>`).join('')}<p class="note" style="margin-top:24px">${T().note}</p></div></section>`}
 function tree(cur){const secs=cur?[...$('main').querySelectorAll('section[id]')].map(s=>[s.id,s.querySelector('h2').textContent]):[];
  $('side').innerHTML=`<ul><li><a href="#cover">${T().cover}</a></li>${TOC.map(p=>`<li><details ${p.ch.some(c=>c.n===cur)?'open':''}><summary>${p[L]}</summary><ul>${p.ch.map(c=>has(c.n)?`<li><a href="#c${c.n}" ${c.n===cur?'aria-current="page" class="on"':''}>${c.n}. ${c[L]}</a>${c.n===cur?`<ul>${secs.map(s=>`<li><a href="#${s[0]}" data-s="${s[0]}">${s[1]}</a></li>`).join('')}</ul>`:''}</li>`:`<li><span class="off">${c.n}. ${c[L]}</span></li>`).join('')}</ul></details></li>`).join('')}</ul>`}
 let spy;

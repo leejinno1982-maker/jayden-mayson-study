@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Physics 물리</title>
-<meta name="claude:search" content="A middle to high school physics textbook in English and Korean, 중·고등 과정 물리 교재. A cover page lists all chapters; each chapter has a contents tree on the left and a button that switches between English and Korean. Chapter 1 covers position, velocity, acceleration, motion graphs, constant-acceleration equations and free fall with derivations, worked examples and an interactive graph. White pages with navy and red, a mechanics textbook.">
+<meta name="claude:search" content="A physics textbook in English and Korean running from middle school through high school to first-year university general physics, 중학교부터 대학 일반물리까지의 물리 교재. A cover page lists all chapters; each chapter has a contents tree on the left and a button that switches between English and Korean. Chapter 1 covers position, velocity, acceleration, motion graphs, constant-acceleration equations and free fall with derivations, worked examples, graded problems and an interactive graph. White pages with navy and red, a mechanics textbook.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:wght@700&family=Inter:wght@400;500;700&display=swap">
 <style>
@@ -50,7 +50,7 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 /* cover */
 .cover h1{font-size:clamp(48px,9vw,96px)}
 .part{margin-top:34px}.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) minmax(0,1.3fr);gap:4px 24px;padding:12px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.6}
-.row b a{font-weight:700}.row .c{color:var(--soft);font-size:14px}.tag{font-size:13px;color:var(--soft);font-weight:400;white-space:nowrap}
+.row b a{font-weight:700}.lv{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;font-size:13px;line-height:1.4}.lv span{border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--soft);white-space:nowrap}.row .lv{margin:2px 0 0;align-content:start}.tag{font-size:13px;color:var(--soft);font-weight:400;white-space:nowrap}
 @media(max-width:760px){.hero,.tool{grid-template-columns:minmax(0,1fr)}.out{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{border:0;padding:2px 0}}
 </style></head><body data-view="cover">
@@ -62,26 +62,41 @@ body[data-view=cover] #wrap{grid-template-columns:minmax(0,1fr)}body[data-view=c
 <script>{
 const $=i=>document.getElementById(i);
 const TOC=[
-{en:'Part 1 Force and motion',ko:'1부 힘과 운동',ch:[
- {n:1,en:'Describing motion',ko:'운동의 기술',den:'Displacement, velocity, acceleration, graphs, constant acceleration, free fall',dko:'변위, 속도, 가속도, 그래프, 등가속도 운동, 자유 낙하',cen:'Grade 9 Motion and energy · Integrated Science 1 · Physics',cko:'중3 운동과 에너지 · 통합과학1 · 물리학'},
- {n:2,en:'Force and the laws of motion',ko:'힘과 운동 법칙',den:'Kinds of force, adding forces, Newton’s laws',dko:'여러 가지 힘, 힘의 합성, 뉴턴 운동 법칙',cen:'Grade 7 Forces · Physics',cko:'중1 힘의 작용 · 물리학'},
- {n:3,en:'Momentum and impulse',ko:'운동량과 충격량',den:'Conservation of momentum, collisions, reducing impact',dko:'운동량 보존, 충돌, 충격 완화',cen:'Integrated Science 1 · Physics',cko:'통합과학1 · 물리학'},
- {n:4,en:'Work and energy',ko:'일과 에너지',den:'Work, kinetic and potential energy, conservation of mechanical energy',dko:'일, 운동 에너지, 위치 에너지, 역학적 에너지 보존',cen:'Grade 9 Motion and energy · Physics',cko:'중3 운동과 에너지 · 물리학'},
- {n:5,en:'Motion in a plane and gravity',ko:'평면 운동과 중력',den:'Projectiles, circular motion, universal gravitation, planetary motion',dko:'포물선 운동, 원운동, 만유인력, 행성의 운동',cen:'Mechanics and Energy',cko:'역학과 에너지'}]},
-{en:'Part 2 Heat and energy',ko:'2부 열과 에너지',ch:[
- {n:6,en:'Heat and temperature',ko:'열과 온도',den:'Thermal equilibrium, specific heat, heat transfer, thermal expansion',dko:'열평형, 비열, 열의 이동, 열팽창',cen:'Grade 7 Heat',cko:'중1 열'},
- {n:7,en:'Thermodynamics',ko:'열역학',den:'Internal energy, laws of thermodynamics, heat engines and efficiency',dko:'내부 에너지, 열역학 법칙, 열기관과 효율',cen:'Physics · Mechanics and Energy',cko:'물리학 · 역학과 에너지'}]},
-{en:'Part 3 Electricity and magnetism',ko:'3부 전기와 자기',ch:[
- {n:8,en:'Electricity',ko:'전기',den:'Charge, electric field, current, voltage, resistance, circuits',dko:'전하, 전기장, 전류, 전압, 저항, 회로',cen:'Grade 8 Electricity and magnetism · Physics',cko:'중2 전기와 자기 · 물리학'},
- {n:9,en:'Magnetism and induction',ko:'자기와 전자기 유도',den:'Magnetic field, force on a current, induction, generating and transmitting power',dko:'자기장, 전류가 받는 힘, 전자기 유도, 발전과 송전',cen:'Grade 8 Electricity and magnetism · Integrated Science 2 · Physics',cko:'중2 전기와 자기 · 통합과학2 · 물리학'}]},
-{en:'Part 4 Waves and light',ko:'4부 파동과 빛',ch:[
- {n:10,en:'Waves and sound',ko:'파동과 소리',den:'Describing waves, reflection and refraction, interference, sound',dko:'파동의 표현, 반사와 굴절, 간섭, 소리',cen:'Grade 8 Light and waves · Physics',cko:'중2 빛과 파동 · 물리학'},
- {n:11,en:'Light',ko:'빛',den:'Reflection, refraction, lenses, colour, interference and diffraction',dko:'반사, 굴절, 렌즈, 색, 빛의 간섭과 회절',cen:'Grade 8 Light and waves · Physics',cko:'중2 빛과 파동 · 물리학'}]},
-{en:'Part 5 Modern physics',ko:'5부 현대 물리',ch:[
- {n:12,en:'Modern physics',ko:'현대 물리',den:'Wave-particle duality, atoms and energy levels, relativity',dko:'빛과 물질의 이중성, 원자와 에너지 준위, 상대성 이론',cen:'Physics · Electromagnetism and Quantum',cko:'물리학 · 전자기와 양자'}]}];
-const UI={en:{book:'Physics',menu:'Contents',cover:'Cover',chap:n=>'Chapter '+n,soon:'in preparation',sub:'From middle school to high school',lead:'A textbook that follows the Korean national science curriculum from the middle school physics units through the high school physics electives. Each chapter starts at middle school level and climbs to high school level, with derivations and worked examples.',toc:'Contents',note:'Based on the 2022 revised national curriculum. Unit names and placement were checked against summaries, not the official notice itself, and the match with high school electives is approximate.',uni:'Uniform motion',fall:'Free fall',cap:'Two balls recorded at equal time intervals: constant velocity above, free fall below.',h:['Chapter','Topics','Curriculum units'],
+{en:'Part 1 Mechanics',ko:'1부 역학',ch:[
+ {n:1,en:'Describing motion',ko:'운동의 기술',den:'Displacement, velocity, acceleration, graphs, constant acceleration, free fall, kinematics with calculus',dko:'변위, 속도, 가속도, 그래프, 등가속도 운동, 자유 낙하, 미적분으로 다루는 운동',lv:'MHU'},
+ {n:2,en:'Vectors and motion in a plane',ko:'벡터와 평면 운동',den:'Vectors, projectile motion, circular motion, relative velocity',dko:'벡터, 포물선 운동, 원운동, 상대 속도',lv:'HU'},
+ {n:3,en:'Force and the laws of motion',ko:'힘과 운동 법칙',den:'Kinds of force, free-body diagrams, Newton’s three laws',dko:'여러 가지 힘, 자유 물체 그림, 뉴턴의 세 법칙',lv:'MHU'},
+ {n:4,en:'Applying Newton’s laws',ko:'운동 법칙의 적용',den:'Friction, tension, inclines, connected bodies, circular dynamics',dko:'마찰력, 장력, 빗면, 연결된 물체, 원운동의 동역학',lv:'HU'},
+ {n:5,en:'Work and energy',ko:'일과 에너지',den:'Work, kinetic and potential energy, conservation of energy, power',dko:'일, 운동 에너지, 위치 에너지, 에너지 보존, 일률',lv:'MHU'},
+ {n:6,en:'Momentum and collisions',ko:'운동량과 충돌',den:'Impulse, conservation of momentum, collisions, centre of mass',dko:'충격량, 운동량 보존, 충돌, 질량 중심',lv:'HU'},
+ {n:7,en:'Rotation',ko:'회전 운동',den:'Torque, moment of inertia, angular momentum, equilibrium of rigid bodies',dko:'돌림힘, 관성 모멘트, 각운동량, 강체의 평형',lv:'HU'},
+ {n:8,en:'Gravitation',ko:'중력',den:'Universal gravitation, Kepler’s laws, orbits, gravitational potential energy',dko:'만유인력, 케플러 법칙, 궤도, 중력 위치 에너지',lv:'HU'},
+ {n:9,en:'Oscillations',ko:'진동',den:'Simple harmonic motion, pendulum, damping and resonance',dko:'단진동, 진자, 감쇠와 공명',lv:'HU'},
+ {n:10,en:'Fluids',ko:'유체',den:'Pressure, buoyancy, continuity, Bernoulli’s equation',dko:'압력, 부력, 연속 방정식, 베르누이 방정식',lv:'MU'}]},
+{en:'Part 2 Thermal physics',ko:'2부 열물리',ch:[
+ {n:11,en:'Temperature and heat',ko:'온도와 열',den:'Thermal equilibrium, specific heat, heat transfer, thermal expansion',dko:'열평형, 비열, 열의 이동, 열팽창',lv:'MHU'},
+ {n:12,en:'Kinetic theory of gases',ko:'기체 분자 운동론',den:'Ideal gas law, molecular motion and temperature',dko:'이상 기체 법칙, 분자 운동과 온도',lv:'HU'},
+ {n:13,en:'Laws of thermodynamics',ko:'열역학 법칙',den:'Internal energy, first and second laws, heat engines, entropy',dko:'내부 에너지, 제1·제2 법칙, 열기관, 엔트로피',lv:'HU'}]},
+{en:'Part 3 Waves',ko:'3부 파동',ch:[
+ {n:14,en:'Waves and sound',ko:'파동과 소리',den:'Describing waves, superposition, standing waves, sound, Doppler effect',dko:'파동의 표현, 중첩, 정상파, 소리, 도플러 효과',lv:'MHU'}]},
+{en:'Part 4 Electricity and magnetism',ko:'4부 전기와 자기',ch:[
+ {n:15,en:'Electric charge and field',ko:'전하와 전기장',den:'Coulomb’s law, electric field, Gauss’s law',dko:'쿨롱 법칙, 전기장, 가우스 법칙',lv:'MHU'},
+ {n:16,en:'Electric potential and capacitance',ko:'전위와 축전기',den:'Potential energy, potential, capacitors, dielectrics',dko:'전기 위치 에너지, 전위, 축전기, 유전체',lv:'HU'},
+ {n:17,en:'Current and circuits',ko:'전류와 회로',den:'Current, resistance, Ohm’s law, power, Kirchhoff’s rules, RC circuits',dko:'전류, 저항, 옴의 법칙, 전력, 키르히호프 법칙, RC 회로',lv:'MHU'},
+ {n:18,en:'Magnetic fields',ko:'자기장',den:'Magnetic force, fields of currents, Biot-Savart and Ampère’s laws',dko:'자기력, 전류가 만드는 자기장, 비오-사바르 법칙과 앙페르 법칙',lv:'MHU'},
+ {n:19,en:'Electromagnetic induction',ko:'전자기 유도',den:'Faraday’s law, Lenz’s law, inductance, alternating current',dko:'패러데이 법칙, 렌츠 법칙, 인덕턴스, 교류',lv:'MHU'},
+ {n:20,en:'Maxwell’s equations and electromagnetic waves',ko:'맥스웰 방정식과 전자기파',den:'Displacement current, Maxwell’s equations, electromagnetic spectrum',dko:'변위 전류, 맥스웰 방정식, 전자기파 스펙트럼',lv:'HU'}]},
+{en:'Part 5 Optics',ko:'5부 광학',ch:[
+ {n:21,en:'Geometric optics',ko:'기하 광학',den:'Reflection, refraction, total internal reflection, mirrors and lenses',dko:'반사, 굴절, 전반사, 거울과 렌즈',lv:'MHU'},
+ {n:22,en:'Wave optics',ko:'파동 광학',den:'Interference, diffraction, polarization',dko:'간섭, 회절, 편광',lv:'HU'}]},
+{en:'Part 6 Modern physics',ko:'6부 현대 물리',ch:[
+ {n:23,en:'Special relativity',ko:'특수 상대성 이론',den:'Postulates, time dilation, length contraction, mass and energy',dko:'두 가정, 시간 지연, 길이 수축, 질량과 에너지',lv:'HU'},
+ {n:24,en:'Quantum physics',ko:'양자 물리',den:'Photons, photoelectric effect, matter waves, uncertainty principle',dko:'광자, 광전 효과, 물질파, 불확정성 원리',lv:'HU'},
+ {n:25,en:'Atoms, solids and nuclei',ko:'원자, 고체, 원자핵',den:'Energy levels and spectra, energy bands and semiconductors, radioactivity, fission and fusion',dko:'에너지 준위와 스펙트럼, 에너지띠와 반도체, 방사능, 핵분열과 핵융합',lv:'HU'}]}];
+const LV={en:{M:'Middle school',H:'High school · CSAT',U:'University'},ko:{M:'중학교',H:'고등학교 · 수능',U:'대학'}};
+const UI={en:{book:'Physics',menu:'Contents',cover:'Cover',chap:n=>'Chapter '+n,soon:'in preparation',sub:'From middle school to first-year university',lead:'One textbook that runs from the middle school physics units of the Korean curriculum, through high school physics and the CSAT, to first-year university general physics. Each chapter starts from the basics and climbs, with derivations, worked examples and problems at every level.',toc:'Contents',note:'The level marks show where each chapter has material: Korean middle school science, high school physics and the CSAT, and calculus-based university general physics. The school levels follow the 2022 revised national curriculum as described in summaries, not the official notice itself, so treat them as approximate.',uni:'Uniform motion',fall:'Free fall',cap:'Two balls recorded at equal time intervals: constant velocity above, free fall below.',h:['Chapter','Topics','Level'],
  vt:'Velocity',xt:'Position',time:'Time (s)',none:'none',s0:'The acceleration is zero. The velocity-time graph is a horizontal line and the position-time graph is a straight line.',s1:t=>`The velocity reached zero at ${t} s and the direction reversed. Area after that counts as negative, so displacement and distance traveled differ.`,s2:'Velocity and acceleration have the same sign, so the speed is increasing.',s3:'Velocity and acceleration have opposite signs, so the speed is decreasing.'},
-ko:{book:'물리',menu:'목차',cover:'표지',chap:n=>n+'장',soon:'준비 중',sub:'중학교에서 고등학교까지',lead:'중학교 과학의 물리 단원에서 출발해 고등학교 통합과학과 물리학 선택 과목까지 이어지는 교재다. 각 장은 중학교 수준에서 시작해 고등학교 수준까지 올라가며, 유도 과정과 풀이가 있는 예제를 담는다.',toc:'차례',note:'2022 개정 교육과정 기준이다. 단원 이름과 배치는 고시 원문이 아니라 이를 정리한 자료에서 확인했고, 고등학교 선택 과목과의 대응은 대략적이다.',uni:'등속 운동',fall:'자유 낙하',cap:'같은 시간 간격으로 기록한 두 공. 위는 등속 운동, 아래는 자유 낙하다.',h:['장','내용','관련 교육과정 단원'],
+ko:{book:'물리',menu:'목차',cover:'표지',chap:n=>n+'장',soon:'준비 중',sub:'중학교에서 대학 1학년까지',lead:'중학교 과학의 물리 단원에서 출발해 고등학교 물리와 수능을 거쳐 대학 1학년 일반물리학까지 이어지는 한 권의 교재다. 각 장은 기초에서 시작해 단계적으로 올라가며, 유도 과정, 풀이가 있는 예제, 수준별 문제를 담는다.',toc:'차례',note:'수준 표시는 각 장에 어느 단계의 내용이 들어 있는지를 나타낸다. 중학교 과학, 고등학교 물리와 수능, 미적분을 쓰는 대학 일반물리학의 세 단계다. 학교급 구분은 2022 개정 교육과정을 정리한 자료에 따른 것이며 고시 원문과 대조하지 않았으므로 대략적인 것으로 본다.',uni:'등속 운동',fall:'자유 낙하',cap:'같은 시간 간격으로 기록한 두 공. 위는 등속 운동, 아래는 자유 낙하다.',h:['장','내용','수준'],
  vt:'속도',xt:'위치',time:'시간(s)',none:'없음',s0:'가속도가 0이다. 속도-시간 그래프는 수평선이고 위치-시간 그래프는 직선이다.',s1:t=>`${t}초에 속도가 0이 되어 방향이 바뀌었다. 그 뒤의 넓이는 음으로 세므로 변위와 이동 거리가 달라진다.`,s2:'속도와 가속도의 부호가 같아 속력이 커지고 있다.',s3:'속도와 가속도의 부호가 달라 속력이 줄고 있다.'}};
 let L='en';try{const s=localStorage.getItem('phys-lang');if(s==='ko'||s==='en')L=s}catch{}
 let shown='';
@@ -91,7 +106,7 @@ function strobe(){document.querySelectorAll('svg.strobe').forEach(el=>{let s=`<g
  for(let i=0;i<5;i++)s+=`<circle cx="150" cy="${128+i*i*15}" r="11" fill="#ff8a6b" opacity="${.4+i*.15}"/>`;
  [1,3,5,7].forEach((k,i)=>{const y1=128+i*i*15,y2=128+(i+1)*(i+1)*15;s+=`<path d="M190 ${y1}V${y2}M182 ${y1}h16M182 ${y2}h16" stroke="#fff" stroke-width="2"/><text x="210" y="${(y1+y2)/2+7}" fill="#fff">${k}</text>`});el.innerHTML=s})}
 function cover(){$('main').innerHTML=`<header class="band top cover"><div class="in wide"><div class="hero"><div><h1>${T().book}</h1><p style="font-size:20px;margin-top:14px">${T().sub}</p><p>${T().lead}</p></div><div><svg class="strobe" viewBox="0 0 560 385" role="img" aria-label="${T().cap}"></svg><p class="note" style="color:#d5e2f0;margin:8px 0 0">${T().cap}</p></div></div></div></header>
-<section class="band"><div class="in wide"><h2>${T().toc}</h2>${TOC.map(p=>`<div class="part"><h3>${p[L]}</h3>${p.ch.map(c=>`<div class="row"><b>${has(c.n)?`<a href="#c${c.n}">${c.n}. ${c[L]}</a>`:`${c.n}. ${c[L]} <span class="tag">${T().soon}</span>`}</b><span>${c['d'+L]}</span><span class="c">${c['c'+L]}</span></div>`).join('')}</div>`).join('')}<p class="note" style="margin-top:24px">${T().note}</p></div></section>`}
+<section class="band"><div class="in wide"><h2>${T().toc}</h2>${TOC.map(p=>`<div class="part"><h3>${p[L]}</h3>${p.ch.map(c=>`<div class="row"><b>${has(c.n)?`<a href="#c${c.n}">${c.n}. ${c[L]}</a>`:`${c.n}. ${c[L]} <span class="tag">${T().soon}</span>`}</b><span>${c['d'+L]}</span><span class="lv">${[...c.lv].map(k=>`<span>${LV[L][k]}</span>`).join('')}</span></div>`).join('')}</div>`).join('')}<p class="note" style="margin-top:24px">${T().note}</p></div></section>`}
 function tree(cur){const secs=cur?[...$('main').querySelectorAll('section[id]')].map(s=>[s.id,s.querySelector('h2').textContent]):[];
  $('side').innerHTML=`<ul><li><a href="#cover">${T().cover}</a></li>${TOC.map(p=>`<li><details ${p.ch.some(c=>c.n===cur)?'open':''}><summary>${p[L]}</summary><ul>${p.ch.map(c=>has(c.n)?`<li><a href="#c${c.n}" ${c.n===cur?'aria-current="page" class="on"':''}>${c.n}. ${c[L]}</a>${c.n===cur?`<ul>${secs.map(s=>`<li><a href="#${s[0]}" data-s="${s[0]}">${s[1]}</a></li>`).join('')}</ul>`:''}</li>`:`<li><span class="off">${c.n}. ${c[L]}</span></li>`).join('')}</ul></details></li>`).join('')}</ul>`}
 let spy;
