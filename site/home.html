@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><!--HEAD-->
+<title>Study Room 공부방</title>
+<meta name="description" content="Textbooks in English and Korean, from middle school to first-year university. 중학교부터 대학 1학년까지의 교재.">
+<style>
+/*BASE.CSS*/
+.top .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.1;margin:0}.top p{font-size:18px;margin:8px 0 0}
+.subs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:24px;list-style:none;margin:0 auto;padding:0}
+.sub{display:flex;flex-direction:column;height:100%;border-radius:12px;overflow:hidden;border:1.5px solid var(--line);color:var(--ink);text-decoration:none;line-height:1.5;font-size:16px}
+.pic{display:grid;place-items:center;height:150px;background:var(--pale);color:var(--soft)}.pic svg{height:110px;width:auto;max-width:80%}
+a.sub .pic{background:var(--navy);color:#fff}a.sub{border-color:var(--mark)}a.sub:hover h2{text-decoration:underline}
+.txt{display:flex;flex-direction:column;flex:1;padding:18px 20px 20px}.sub h2{font-size:26px;margin:0 0 4px}.txt p{margin:0 0 16px}
+.state{margin-top:auto;font-weight:700;font-size:15px;color:var(--mark)}div.sub .state{color:var(--soft);font-weight:500}
+.meter{height:6px;border-radius:3px;background:var(--pale);margin-top:8px}.meter i{display:block;height:100%;border-radius:3px;background:var(--mark)}
+@media(max-width:600px){.subs{gap:14px}.sub{flex-direction:row}.pic{width:112px;height:auto;flex:none}.pic svg{height:auto;width:88px;max-width:none}.txt{padding:14px 16px}.sub h2{font-size:22px}.txt p{margin-bottom:10px}}
+</style></head><body>
+<div id="bar"><span id="path"></span><button id="theme"></button><button id="lang" aria-label="Switch language, 언어 전환"><span data-l="en"><i class="lg">English</i><i class="sm">EN</i></span><span data-l="ko"><i class="lg">한국어</i><i class="sm">한</i></span></button></div>
+<main id="main"></main>
+<script>{
+/*BASE.JS*/
+const SUBJECTS=/*SUBJECTS*/;
+const UI={en:{sub:'Choose a subject.',cont:'Continue reading',chap:n=>'Chapter '+n,count:(a,b)=>`${a} of ${b} chapters ready`,soon:'In preparation'},
+ko:{sub:'과목을 고른다.',cont:'이어서 읽기',chap:n=>n+'장',count:(a,b)=>`전체 ${b}장 중 ${a}장 완성`,soon:'준비 중'}};
+start(()=>{const t=UI[L],[sid,id]=last().split('/#'),s=SUBJECTS.find(s=>s.id===sid),sec=s&&s.secs&&Object.hasOwn(s.secs,id)&&s.secs[id];
+ document.title=SITE[L];
+ $('main').innerHTML=`<header class="band top"><div class="in wide"><div><h1>${SITE[L]}</h1><p>${t.sub}</p></div>${sec?`<a class="go" href="${sid}/#${id}"><small>${t.cont}</small><b>${sec[L]}</b><small>${s.name[L]}, ${t.chap(id.match(/\d+/)[0])}</small></a>`:''}</div></header>
+ <section class="band"><ul class="subs in wide">${SUBJECTS.map(s=>{const on=s.ready>0,tag=on?'a':'div';return `<li><${tag} class="sub"${on?` href="${s.id}/"`:''}><div class="pic"><svg viewBox="${s.picture.viewBox}" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${s.picture.svg}</svg></div><div class="txt"><h2>${s.name[L]}</h2><p class="soft">${s.about[L]}</p><div class="state">${on?t.count(s.ready,s.total)+`<div class="meter"><i style="width:${100*s.ready/s.total}%"></i></div>`:t.soon}</div></div></${tag}></li>`}).join('')}</ul></section>`});
+}</script></body></html>

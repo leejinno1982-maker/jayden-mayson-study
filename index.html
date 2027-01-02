@@ -1,117 +1,72 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Study Room 공부방</title>
-<meta name="description" content="Science textbooks in English and Korean, from middle school to first-year university. 중학교부터 대학 1학년까지의 과학 교재.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2f5c'/%3E%3Cpath d='M16 10v14M16 10c-3-2-6-2-10-2v14c4 0 7 0 10 2 3-2 6-2 10-2V8c-4 0-7 0-10 2z' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:wght@700&family=Inter:wght@400;500;700&display=swap">
+<script>try{const s=localStorage.getItem('phys-theme');if(s==='dark'||s==='light')document.documentElement.dataset.theme=s}catch{}</script>
+
+<title>Study Room 공부방</title>
+<meta name="description" content="Textbooks in English and Korean, from middle school to first-year university. 중학교부터 대학 1학년까지의 교재.">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1622);--ink:light-dark(#121a24,#eaf0f6);--soft:light-dark(#4a5866,#adbccb);--navy:#0b2f5c;--mark:light-dark(#0b4a9e,#7db8ff);--pale:light-dark(#e8eef5,#18273a);--line:light-dark(#9aa9b8,#52667c)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1622);--ink:light-dark(#121a24,#eaf0f6);--soft:light-dark(#4a5866,#adbccb);--navy:#0b2f5c;--mark:light-dark(#0b4a9e,#7db8ff);--red:light-dark(#c2311a,#ff8a6b);--pale:light-dark(#e8eef5,#18273a);--line:light-dark(#9aa9b8,#52667c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,"Noto Sans KR",sans-serif;overflow-wrap:break-word}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 Inter,"Noto Sans KR",sans-serif;overflow-x:clip;overflow-wrap:break-word}
 :lang(ko){word-break:keep-all}
-h1,h2,h3{font-family:"Source Serif 4","Noto Serif KR",serif;font-weight:700;line-height:1.25;margin:0}
-p{margin:0}a{color:var(--mark)}:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
-.in{max-width:1080px;margin:auto}.band{padding:clamp(32px,5vw,60px) max(4vw,16px)}
-.top{background:var(--navy);color:#fff}
-#bar{display:flex;justify-content:flex-end;align-items:center;gap:12px;height:52px;padding:0 max(2vw,12px);background:var(--navy);border-bottom:1px solid #ffffff33}
-#bar button{font:500 15px Inter,"Noto Sans KR",sans-serif;min-height:40px;padding:0 12px;border-radius:8px;border:1.5px solid #fff;background:transparent;color:#fff;cursor:pointer;white-space:nowrap}
+.band{padding:clamp(28px,4vw,52px) max(4vw,16px)}.in{max-width:820px;margin:auto}.wide{max-width:1080px}
+h1,h2,h3{font-family:"Source Serif 4","Noto Serif KR",serif;font-weight:700;line-height:1.3;margin:0 0 12px}
+p{margin:0 0 14px}a{color:var(--mark)}b{font-weight:700}
+.top{background:var(--navy);color:#fff}.top a{color:#fff}.top p{max-width:60ch}
+.soft{color:var(--soft)}:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+svg{display:block;width:100%;height:auto}
+.top .go{display:inline-block;background:#fff;color:#0b2f5c;text-decoration:none;border-radius:10px;padding:12px 20px;line-height:1.4}.go b{display:block;font-size:18px}.go small{display:block;font-size:14px}
+/* top bar: path on the left, buttons on the right */
+#bar{display:flex;align-items:center;gap:12px;height:52px;padding:0 max(2vw,12px);background:var(--navy);color:#fff;border-bottom:1px solid #ffffff33}
+#path{display:flex;align-items:center;margin-right:auto;font-size:15px;line-height:1.3;white-space:nowrap}
+#path a{display:flex;align-items:center;gap:6px;min-height:40px;color:#fff;text-decoration:none}#path a:hover{text-decoration:underline}#path a:last-child{font-weight:700}
+#path a span{overflow:hidden;text-overflow:ellipsis}#path a+a:before{content:"›";margin:0 4px 0 10px;opacity:.7;font-weight:400}#path svg{width:20px;flex:none}#path a:first-child{flex:none}
+#bar button{font:500 15px Inter,"Noto Sans KR",sans-serif;min-height:40px;padding:0 12px;border-radius:8px;border:1.5px solid #fff;background:transparent;color:#fff;cursor:pointer;white-space:nowrap;flex:none}
+#bar i{font-style:normal}#bar .sm{display:none}
 #lang{display:flex;padding:0!important;overflow:hidden}#lang span{padding:0 12px;line-height:37px}#lang span.on{background:#fff;color:var(--navy);font-weight:700}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:center}
-h1{font-size:clamp(44px,8vw,80px);line-height:1.05}.hero .sub{font-size:19px;margin:14px 0 26px;max-width:34ch}
-.go{display:inline-block;background:#fff;color:var(--navy);text-decoration:none;border-radius:10px;padding:13px 22px;line-height:1.4}.go b{display:block;font-size:18px}.go small{display:block;font-size:14px}
-svg{display:block;width:100%;height:auto}.cap{font-size:14px;color:#d5e2f0;margin-top:6px}
-.head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 24px}
-h2{font-size:clamp(28px,4vw,38px)}h2 a{color:inherit;text-decoration:none}h2 a:hover{text-decoration:underline}
-.soft{color:var(--soft)}.count{font-weight:700}
-.parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 32px;list-style:none;margin:24px 0 32px;padding:0;font-size:15px;line-height:1.4}
-.ticks{display:flex;gap:4px;margin-top:8px}.ticks i{height:8px;width:22px;border-radius:2px;box-shadow:inset 0 0 0 1.5px var(--line)}.ticks i.on{background:var(--mark);box-shadow:none}
-.chs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.ch{display:block;background:var(--pale);border-radius:10px;padding:18px 22px;color:var(--ink);text-decoration:none;line-height:1.55;font-size:16px}.ch:hover h3{text-decoration:underline}
-.ch h3{font-size:21px;color:var(--mark);margin-bottom:6px}
-.all{display:inline-block;margin-top:18px;padding:8px 0;font-weight:700}
-.next{border-top:1px solid var(--line)}.next h2{font-size:26px}
-.subs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:24px;font-size:15px;line-height:1.5}
-.subs svg{width:96px;color:var(--soft);margin-bottom:10px}.subs h3{font-size:20px;margin-bottom:4px}
-@media(max-width:860px){.subs{grid-template-columns:repeat(2,minmax(0,1fr))}.parts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.hero,.chs{grid-template-columns:minmax(0,1fr)}.parts{gap:16px 20px}.ticks i{flex:0 1 22px}}
-</style>
-<script>try{const s=localStorage.getItem('phys-theme');if(s==='dark'||s==='light')document.documentElement.dataset.theme=s}catch{}</script>
-</head><body>
-<div id="bar"><button id="theme"></button><button id="lang" aria-label="Switch language, 언어 전환"><span data-l="en">English</span><span data-l="ko">한국어</span></button></div>
+@media(max-width:700px){#bar .lg{display:none}#bar .sm{display:inline}#bar{gap:8px}#lang span{padding:0 9px}}
+
+.top .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.1;margin:0}.top p{font-size:18px;margin:8px 0 0}
+.subs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:24px;list-style:none;margin:0 auto;padding:0}
+.sub{display:flex;flex-direction:column;height:100%;border-radius:12px;overflow:hidden;border:1.5px solid var(--line);color:var(--ink);text-decoration:none;line-height:1.5;font-size:16px}
+.pic{display:grid;place-items:center;height:150px;background:var(--pale);color:var(--soft)}.pic svg{height:110px;width:auto;max-width:80%}
+a.sub .pic{background:var(--navy);color:#fff}a.sub{border-color:var(--mark)}a.sub:hover h2{text-decoration:underline}
+.txt{display:flex;flex-direction:column;flex:1;padding:18px 20px 20px}.sub h2{font-size:26px;margin:0 0 4px}.txt p{margin:0 0 16px}
+.state{margin-top:auto;font-weight:700;font-size:15px;color:var(--mark)}div.sub .state{color:var(--soft);font-weight:500}
+.meter{height:6px;border-radius:3px;background:var(--pale);margin-top:8px}.meter i{display:block;height:100%;border-radius:3px;background:var(--mark)}
+@media(max-width:600px){.subs{gap:14px}.sub{flex-direction:row}.pic{width:112px;height:auto;flex:none}.pic svg{height:auto;width:88px;max-width:none}.txt{padding:14px 16px}.sub h2{font-size:22px}.txt p{margin-bottom:10px}}
+</style></head><body>
+<div id="bar"><span id="path"></span><button id="theme"></button><button id="lang" aria-label="Switch language, 언어 전환"><span data-l="en"><i class="lg">English</i><i class="sm">EN</i></span><span data-l="ko"><i class="lg">한국어</i><i class="sm">한</i></span></button></div>
 <main id="main"></main>
-<noscript><p style="padding:24px"><a href="physics/">Physics 물리</a></p></noscript>
 <script>{
-const TOC=[
-{en:'Part 1 Mechanics',ko:'1부 역학',ch:[
- {n:1,en:'Describing motion',ko:'운동의 기술',den:'Displacement, velocity, acceleration, graphs, constant acceleration, free fall, changing acceleration',dko:'변위, 속도, 가속도, 그래프, 등가속도 운동, 자유 낙하, 가속도가 변하는 운동',lv:'MHU'},
- {n:2,en:'Vectors and motion in a plane',ko:'벡터와 평면 운동',den:'Vectors, projectile motion, circular motion, relative velocity',dko:'벡터, 포물선 운동, 원운동, 상대 속도',lv:'HU'},
- {n:3,en:'Force and the laws of motion',ko:'힘과 운동 법칙',den:'Kinds of force, free-body diagrams, Newton’s three laws',dko:'여러 가지 힘, 자유 물체 그림, 뉴턴의 세 법칙',lv:'MHU'},
- {n:4,en:'Applying Newton’s laws',ko:'운동 법칙의 적용',den:'Friction, tension, inclines, connected bodies, circular dynamics',dko:'마찰력, 장력, 빗면, 연결된 물체, 원운동의 동역학',lv:'HU'},
- {n:5,en:'Work and energy',ko:'일과 에너지',den:'Work, kinetic and potential energy, conservation of energy, power',dko:'일, 운동 에너지, 위치 에너지, 에너지 보존, 일률',lv:'MHU'},
- {n:6,en:'Momentum and collisions',ko:'운동량과 충돌',den:'Impulse, conservation of momentum, collisions, centre of mass',dko:'충격량, 운동량 보존, 충돌, 질량 중심',lv:'HU'},
- {n:7,en:'Rotation',ko:'회전 운동',den:'Torque, moment of inertia, angular momentum, equilibrium of rigid bodies',dko:'돌림힘, 관성 모멘트, 각운동량, 강체의 평형',lv:'HU'},
- {n:8,en:'Gravitation',ko:'중력',den:'Universal gravitation, Kepler’s laws, orbits, gravitational potential energy',dko:'만유인력, 케플러 법칙, 궤도, 중력 위치 에너지',lv:'HU'},
- {n:9,en:'Oscillations',ko:'진동',den:'Simple harmonic motion, pendulum, damping and resonance',dko:'단진동, 진자, 감쇠와 공명',lv:'HU'},
- {n:10,en:'Fluids',ko:'유체',den:'Pressure, buoyancy, continuity, Bernoulli’s equation',dko:'압력, 부력, 연속 방정식, 베르누이 방정식',lv:'MU'}]},
-{en:'Part 2 Thermal physics',ko:'2부 열물리',ch:[
- {n:11,en:'Temperature and heat',ko:'온도와 열',den:'Thermal equilibrium, specific heat, heat transfer, thermal expansion',dko:'열평형, 비열, 열의 이동, 열팽창',lv:'MHU'},
- {n:12,en:'Kinetic theory of gases',ko:'기체 분자 운동론',den:'Ideal gas law, molecular motion and temperature',dko:'이상 기체 법칙, 분자 운동과 온도',lv:'HU'},
- {n:13,en:'Laws of thermodynamics',ko:'열역학 법칙',den:'Internal energy, first and second laws, heat engines, entropy',dko:'내부 에너지, 제1·제2 법칙, 열기관, 엔트로피',lv:'HU'}]},
-{en:'Part 3 Waves',ko:'3부 파동',ch:[
- {n:14,en:'Waves and sound',ko:'파동과 소리',den:'Describing waves, superposition, standing waves, sound, Doppler effect',dko:'파동의 표현, 중첩, 정상파, 소리, 도플러 효과',lv:'MHU'}]},
-{en:'Part 4 Electricity and magnetism',ko:'4부 전기와 자기',ch:[
- {n:15,en:'Electric charge and field',ko:'전하와 전기장',den:'Coulomb’s law, electric field, Gauss’s law',dko:'쿨롱 법칙, 전기장, 가우스 법칙',lv:'MHU'},
- {n:16,en:'Electric potential and capacitance',ko:'전위와 축전기',den:'Potential energy, potential, capacitors, dielectrics',dko:'전기 위치 에너지, 전위, 축전기, 유전체',lv:'HU'},
- {n:17,en:'Current and circuits',ko:'전류와 회로',den:'Current, resistance, Ohm’s law, power, Kirchhoff’s rules, RC circuits',dko:'전류, 저항, 옴의 법칙, 전력, 키르히호프 법칙, RC 회로',lv:'MHU'},
- {n:18,en:'Magnetic fields',ko:'자기장',den:'Magnetic force, fields of currents, Biot-Savart and Ampère’s laws',dko:'자기력, 전류가 만드는 자기장, 비오-사바르 법칙과 앙페르 법칙',lv:'MHU'},
- {n:19,en:'Electromagnetic induction',ko:'전자기 유도',den:'Faraday’s law, Lenz’s law, inductance, alternating current',dko:'패러데이 법칙, 렌츠 법칙, 인덕턴스, 교류',lv:'MHU'},
- {n:20,en:'Maxwell’s equations and electromagnetic waves',ko:'맥스웰 방정식과 전자기파',den:'Displacement current, Maxwell’s equations, electromagnetic spectrum',dko:'변위 전류, 맥스웰 방정식, 전자기파 스펙트럼',lv:'HU'}]},
-{en:'Part 5 Optics',ko:'5부 광학',ch:[
- {n:21,en:'Geometric optics',ko:'기하 광학',den:'Reflection, refraction, total internal reflection, mirrors and lenses',dko:'반사, 굴절, 전반사, 거울과 렌즈',lv:'MHU'},
- {n:22,en:'Wave optics',ko:'파동 광학',den:'Interference, diffraction, polarization',dko:'간섭, 회절, 편광',lv:'HU'}]},
-{en:'Part 6 Modern physics',ko:'6부 현대 물리',ch:[
- {n:23,en:'Special relativity',ko:'특수 상대성 이론',den:'Postulates, time dilation, length contraction, mass and energy',dko:'두 가정, 시간 지연, 길이 수축, 질량과 에너지',lv:'HU'},
- {n:24,en:'Quantum physics',ko:'양자 물리',den:'Photons, photoelectric effect, matter waves, uncertainty principle',dko:'광자, 광전 효과, 물질파, 불확정성 원리',lv:'HU'},
- {n:25,en:'Atoms, solids and nuclei',ko:'원자, 고체, 원자핵',den:'Energy levels and spectra, energy bands and semiconductors, radioactivity, fission and fusion',dko:'에너지 준위와 스펙트럼, 에너지띠와 반도체, 방사능, 핵분열과 핵융합',lv:'HU'}]}];
-const SECS={"c1-1": {"en": "1. Position and displacement", "ko": "1. 위치와 변위"}, "c1-2": {"en": "2. Velocity", "ko": "2. 속도"}, "c1-3": {"en": "3. Acceleration", "ko": "3. 가속도"}, "c1-4": {"en": "4. Reading motion from graphs", "ko": "4. 그래프로 읽는 운동"}, "c1-5": {"en": "5. Motion with constant acceleration", "ko": "5. 등가속도 직선 운동"}, "c1-6": {"en": "6. Free fall and vertical motion", "ko": "6. 자유 낙하와 연직 운동"}, "c1-7": {"en": "7. Worked examples", "ko": "7. 예제"}, "c1-8": {"en": "8. Common misconceptions", "ko": "8. 자주 하는 오해"}, "c1-9": {"en": "9. The two big ideas: slope and area", "ko": "9. 두 가지 큰 생각: 기울기와 넓이"}, "c1-10": {"en": "10. When the acceleration changes", "ko": "10. 가속도가 변할 때"}, "c1-11": {"en": "11. Problems", "ko": "11. 연습 문제"}, "c2-1": {"en": "1. A shortcut across the playground", "ko": "1. 운동장을 가로지르는 지름길"}, "c2-2": {"en": "2. Adding and subtracting arrows", "ko": "2. 벡터의 덧셈과 뺄셈"}, "c2-3": {"en": "3. Finding the components of a vector", "ko": "3. 벡터를 성분으로 나누기"}, "c2-4": {"en": "4. How velocity changes in a turn", "ko": "4. 방향이 바뀔 때의 가속도"}, "c2-5": {"en": "5. A ball rolling off a table", "ko": "5. 탁자 끝에서 떨어지는 공"}, "c2-6": {"en": "6. A throw at an angle", "ko": "6. 비스듬히 던진 공의 운동"}, "c2-7": {"en": "7. Height, flight time and range", "ko": "7. 최고 높이와 비행 시간과 수평 도달 거리"}, "c2-8": {"en": "8. Going round a circle", "ko": "8. 원을 따라 도는 운동"}, "c2-9": {"en": "9. Why acceleration points inwards", "ko": "9. 가속도가 중심을 향하는 까닭"}, "c2-10": {"en": "10. Relative velocity", "ko": "10. 상대 속도"}, "c2-11": {"en": "11. Worked examples", "ko": "11. 예제"}, "c2-12": {"en": "12. Problems", "ko": "12. 연습 문제"}};
+// Shared by the home page and every subject page: language, day/dark mode, the place last read.
 const $=i=>document.getElementById(i);
-const UI={
-en:{title:'Study Room',sub:'Textbooks to read at your own pace, in English and Korean.',start:'Start reading physics',cont:'Continue reading',chap:n=>`Chapter ${n}`,cap:'A thrown ball, recorded at equal time intervals.',
- phys:'Physics',physSub:'From middle school to first-year university',count:(a,b)=>`${a} of ${b} chapters ready`,tick:(a,b)=>`${a} of ${b} ready`,all:'Open the physics book',next:'In preparation'},
-ko:{title:'공부방',sub:'자기 속도로 읽는 교재. 영어와 한국어로 볼 수 있다.',start:'물리 읽기 시작',cont:'이어서 읽기',chap:n=>`${n}장`,cap:'던진 공을 같은 시간 간격으로 기록한 모습.',
- phys:'물리',physSub:'중학교에서 대학 1학년까지',count:(a,b)=>`전체 ${b}장 중 ${a}장 완성`,tick:(a,b)=>`${b}장 중 ${a}장 완성`,all:'물리 교재 열기',next:'준비 중'}};
-const fig=s=>`<svg viewBox="0 0 96 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${s}</svg>`;
-const SUBS=[
- {en:['Chemistry','Matter, atoms, bonds and reactions'],ko:['화학','물질, 원자, 결합, 화학 반응'],f:'<circle cx="48" cy="30" r="20"/><circle cx="21" cy="56" r="12"/><circle cx="75" cy="56" r="12"/>'},
- {en:['Life science','Cells, the body, heredity and ecosystems'],ko:['생명과학','세포, 우리 몸, 유전, 생태계'],f:'<ellipse cx="48" cy="40" rx="42" ry="32"/><circle cx="38" cy="38" r="12"/><circle cx="38" cy="38" r="3" fill="currentColor"/><ellipse cx="69" cy="30" rx="9" ry="5"/><ellipse cx="64" cy="55" rx="9" ry="5"/>'},
- {en:['Earth science','The Earth, its air and oceans, and space'],ko:['지구과학','지구, 대기와 바다, 우주'],f:'<circle cx="48" cy="40" r="36"/><circle cx="48" cy="40" r="19.7"/><circle cx="48" cy="40" r="6.9" fill="currentColor"/>'},
- {en:['Social studies','Comes after the sciences'],ko:['사회','과학 다음에 시작한다'],f:'<path d="M8 16l27-8 26 8 27-8v56l-27 8-26-8-27 8zM35 8v56M61 16v56"/>'}];
-// 9 positions of a projectile, equal time steps: equal steps across, height falling behind the straight line as the square of the step
-const ball=()=>{let s='<path d="M10 232H510" stroke="#ffffff88" stroke-width="2"/>';for(let i=0;i<=8;i++)s+=`<circle cx="${36+i*56}" cy="${218-12*i*(8-i)}" r="12" fill="${i===8?'#ff8a6b':'#fff'}" opacity="${i===8?1:.35+i*.07}"/>`;return s};
-let L='en';try{const s=localStorage.getItem('phys-lang');if(s==='ko'||s==='en')L=s}catch{}
-let last='';try{last=localStorage.getItem('phys-last')||''}catch{}
-const ready=n=>!!SECS['c'+n+'-1'],CH=TOC.flatMap(p=>p.ch),done=CH.filter(c=>ready(c.n));
-function draw(){const t=UI[L],sec=Object.hasOwn(SECS,last)&&SECS[last],c=sec&&CH.find(c=>c.n===+last.match(/\d+/)[0]);
- document.documentElement.lang=L;document.title=t.title;
+const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+let L=store.get('phys-lang')==='ko'?'ko':'en';
+const HOUSE='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M2 10l8-7 8 7M4.5 8.5V17h11V8.5"/></svg>';
+const SITE={en:'Study Room',ko:'공부방'},MODE={en:{light:'Dark mode',dark:'Day mode'},ko:{light:'다크 모드',dark:'데이 모드'}};
+const mode=()=>document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+// "physics/#c2-3": the section last opened, in any subject
+const last=()=>store.get('study-last')||(store.get('phys-last')?'physics/#'+store.get('phys-last'):'');
+function bar(){document.documentElement.lang=L;
  document.querySelectorAll('#lang span').forEach(s=>s.classList.toggle('on',s.dataset.l===L));
- const first=done[0];
- $('main').innerHTML=`<header class="band top"><div class="in hero"><div><h1>${t.title}</h1><p class="sub">${t.sub}</p>
- ${c?`<a class="go" href="physics/#${last}"><small>${t.cont}</small><b>${sec[L]}</b><small>${t.phys}, ${t.chap(c.n)}</small></a>`:`<a class="go" href="physics/#c${first.n}-1"><b>${t.start}</b><small>${t.chap(first.n)}. ${first[L]}</small></a>`}</div>
- <div><svg viewBox="0 0 520 240" role="img" aria-label="${t.cap}">${ball()}</svg><p class="cap">${t.cap}</p></div></div></header>
- <section class="band"><div class="in"><div class="head"><h2><a href="physics/">${t.phys}</a></h2><p class="count">${t.count(done.length,CH.length)}</p></div><p class="soft">${t.physSub}</p>
- <ul class="parts">${TOC.map(p=>{const k=p.ch.filter(c=>ready(c.n)).length;return `<li>${p[L]}<div class="ticks" role="img" aria-label="${t.tick(k,p.ch.length)}">${p.ch.map(c=>`<i${ready(c.n)?' class="on"':''}></i>`).join('')}</div></li>`}).join('')}</ul>
- <div class="chs">${done.map(c=>`<a class="ch" href="physics/#c${c.n}-1"><h3>${c.n}. ${c[L]}</h3>${c['d'+L]}</a>`).join('')}</div>
- <a class="all" href="physics/">${t.all}</a></div></section>
- <section class="band next"><div class="in"><h2>${t.next}</h2><div class="subs">${SUBS.map(s=>`<div>${fig(s.f)}<h3>${s[L][0]}</h3><p class="soft">${s[L][1]}</p></div>`).join('')}</div></div></section>`;
- theme()}
-const TL={en:{light:'Dark mode',dark:'Day mode'},ko:{light:'다크 모드',dark:'데이 모드'}};
-const cur=()=>document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
-function theme(){$('theme').textContent=(cur()==='dark'?'☀ ':'☾ ')+TL[L][cur()]}
-$('theme').onclick=()=>{const n=cur()==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('phys-theme',n)}catch{}theme()};
-$('lang').onclick=()=>{L=L==='en'?'ko':'en';try{localStorage.setItem('phys-lang',L)}catch{}draw()};
-// Back button can restore this page from memory: read the saved place and settings again
-addEventListener('pageshow',e=>{if(!e.persisted)return;try{last=localStorage.getItem('phys-last')||'';L=localStorage.getItem('phys-lang')||L;const s=localStorage.getItem('phys-theme');if(s)document.documentElement.dataset.theme=s}catch{}draw()});
-draw();
+ const m=MODE[L][mode()];$('theme').innerHTML=(mode()==='dark'?'☀':'☾')+`<i class="lg"> ${m}</i>`;$('theme').setAttribute('aria-label',m)}
+function start(draw){
+ $('theme').onclick=()=>{const n=mode()==='dark'?'light':'dark';document.documentElement.dataset.theme=n;store.set('phys-theme',n);bar()};
+ $('lang').onclick=()=>{L=L==='en'?'ko':'en';store.set('phys-lang',L);bar();draw()};
+ addEventListener('pageshow',e=>{if(!e.persisted)return;L=store.get('phys-lang')==='ko'?'ko':'en';const t=store.get('phys-theme');if(t)document.documentElement.dataset.theme=t;bar();draw()});
+ bar();draw()}
+
+const SUBJECTS=[{"id": "physics", "name": {"en": "Physics", "ko": "물리"}, "about": {"en": "From middle school to first-year university", "ko": "중학교에서 대학 1학년까지"}, "picture": {"viewBox": "0 0 200 106", "svg": "<path d=\"M8 99H192\" opacity=\".5\"/><circle cx=\"20\" cy=\"92\" r=\"6\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.35\"/><circle cx=\"40\" cy=\"57\" r=\"6\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.42\"/><circle cx=\"60\" cy=\"32\" r=\"6\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.49\"/><circle cx=\"80\" cy=\"17\" r=\"6\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.56\"/><circle cx=\"100\" cy=\"12\" r=\"6\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.63\"/><circle cx=\"120\" cy=\"17\" r=\"6\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.7\"/><circle cx=\"140\" cy=\"32\" r=\"6\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.77\"/><circle cx=\"160\" cy=\"57\" r=\"6\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.84\"/><circle cx=\"180\" cy=\"92\" r=\"6\" fill=\"#ff8a6b\" stroke=\"none\" opacity=\"1\"/>"}, "ready": 2, "total": 25, "secs": {"c1-1": {"en": "1. Position and displacement", "ko": "1. 위치와 변위"}, "c1-2": {"en": "2. Velocity", "ko": "2. 속도"}, "c1-3": {"en": "3. Acceleration", "ko": "3. 가속도"}, "c1-4": {"en": "4. Reading motion from graphs", "ko": "4. 그래프로 읽는 운동"}, "c1-5": {"en": "5. Motion with constant acceleration", "ko": "5. 등가속도 직선 운동"}, "c1-6": {"en": "6. Free fall and vertical motion", "ko": "6. 자유 낙하와 연직 운동"}, "c1-7": {"en": "7. Worked examples", "ko": "7. 예제"}, "c1-8": {"en": "8. Common misconceptions", "ko": "8. 자주 하는 오해"}, "c1-9": {"en": "9. The two big ideas: slope and area", "ko": "9. 두 가지 큰 생각: 기울기와 넓이"}, "c1-10": {"en": "10. When the acceleration changes", "ko": "10. 가속도가 변할 때"}, "c1-11": {"en": "11. Problems", "ko": "11. 연습 문제"}, "c2-1": {"en": "1. A shortcut across the playground", "ko": "1. 운동장을 가로지르는 지름길"}, "c2-2": {"en": "2. Adding and subtracting arrows", "ko": "2. 벡터의 덧셈과 뺄셈"}, "c2-3": {"en": "3. Finding the components of a vector", "ko": "3. 벡터를 성분으로 나누기"}, "c2-4": {"en": "4. How velocity changes in a turn", "ko": "4. 방향이 바뀔 때의 가속도"}, "c2-5": {"en": "5. A ball rolling off a table", "ko": "5. 탁자 끝에서 떨어지는 공"}, "c2-6": {"en": "6. A throw at an angle", "ko": "6. 비스듬히 던진 공의 운동"}, "c2-7": {"en": "7. Height, flight time and range", "ko": "7. 최고 높이와 비행 시간과 수평 도달 거리"}, "c2-8": {"en": "8. Going round a circle", "ko": "8. 원을 따라 도는 운동"}, "c2-9": {"en": "9. Why acceleration points inwards", "ko": "9. 가속도가 중심을 향하는 까닭"}, "c2-10": {"en": "10. Relative velocity", "ko": "10. 상대 속도"}, "c2-11": {"en": "11. Worked examples", "ko": "11. 예제"}, "c2-12": {"en": "12. Problems", "ko": "12. 연습 문제"}}}, {"id": "chemistry", "name": {"en": "Chemistry", "ko": "화학"}, "about": {"en": "Matter, atoms, bonds and reactions", "ko": "물질, 원자, 결합, 화학 반응"}, "picture": {"viewBox": "0 0 96 80", "svg": "<circle cx=\"48\" cy=\"30\" r=\"20\"/><circle cx=\"21\" cy=\"56\" r=\"12\"/><circle cx=\"75\" cy=\"56\" r=\"12\"/>"}, "ready": 0}, {"id": "life-science", "name": {"en": "Life science", "ko": "생명과학"}, "about": {"en": "Cells, the body, heredity and ecosystems", "ko": "세포, 우리 몸, 유전, 생태계"}, "picture": {"viewBox": "0 0 96 80", "svg": "<ellipse cx=\"48\" cy=\"40\" rx=\"42\" ry=\"32\"/><circle cx=\"38\" cy=\"38\" r=\"12\"/><circle cx=\"38\" cy=\"38\" r=\"3\" fill=\"currentColor\"/><ellipse cx=\"69\" cy=\"30\" rx=\"9\" ry=\"5\"/><ellipse cx=\"64\" cy=\"55\" rx=\"9\" ry=\"5\"/>"}, "ready": 0}, {"id": "earth-science", "name": {"en": "Earth science", "ko": "지구과학"}, "about": {"en": "The Earth, its air and oceans, and space", "ko": "지구, 대기와 바다, 우주"}, "picture": {"viewBox": "0 0 96 80", "svg": "<circle cx=\"48\" cy=\"40\" r=\"36\"/><circle cx=\"48\" cy=\"40\" r=\"19.7\"/><circle cx=\"48\" cy=\"40\" r=\"6.9\" fill=\"currentColor\"/>"}, "ready": 0}, {"id": "social-studies", "name": {"en": "Social studies", "ko": "사회"}, "about": {"en": "Comes after the sciences", "ko": "과학 다음에 시작한다"}, "picture": {"viewBox": "0 0 96 80", "svg": "<path d=\"M8 16l27-8 26 8 27-8v56l-27 8-26-8-27 8zM35 8v56M61 16v56\"/>"}, "ready": 0}];
+const UI={en:{sub:'Choose a subject.',cont:'Continue reading',chap:n=>'Chapter '+n,count:(a,b)=>`${a} of ${b} chapters ready`,soon:'In preparation'},
+ko:{sub:'과목을 고른다.',cont:'이어서 읽기',chap:n=>n+'장',count:(a,b)=>`전체 ${b}장 중 ${a}장 완성`,soon:'준비 중'}};
+start(()=>{const t=UI[L],[sid,id]=last().split('/#'),s=SUBJECTS.find(s=>s.id===sid),sec=s&&s.secs&&Object.hasOwn(s.secs,id)&&s.secs[id];
+ document.title=SITE[L];
+ $('main').innerHTML=`<header class="band top"><div class="in wide"><div><h1>${SITE[L]}</h1><p>${t.sub}</p></div>${sec?`<a class="go" href="${sid}/#${id}"><small>${t.cont}</small><b>${sec[L]}</b><small>${s.name[L]}, ${t.chap(id.match(/\d+/)[0])}</small></a>`:''}</div></header>
+ <section class="band"><ul class="subs in wide">${SUBJECTS.map(s=>{const on=s.ready>0,tag=on?'a':'div';return `<li><${tag} class="sub"${on?` href="${s.id}/"`:''}><div class="pic"><svg viewBox="${s.picture.viewBox}" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${s.picture.svg}</svg></div><div class="txt"><h2>${s.name[L]}</h2><p class="soft">${s.about[L]}</p><div class="state">${on?t.count(s.ready,s.total)+`<div class="meter"><i style="width:${100*s.ready/s.total}%"></i></div>`:t.soon}</div></div></${tag}></li>`}).join('')}</ul></section>`});
 }</script></body></html>

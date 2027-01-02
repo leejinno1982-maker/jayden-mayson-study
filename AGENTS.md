@@ -11,7 +11,7 @@ This repository holds study materials for two children, written as a web textboo
 ## Scope and order
 
 - Science first: physics, then chemistry, life science, earth science. Social studies comes after science.
-- Physics runs from the middle school units of the Korean national curriculum through high school physics and the CSAT (수능) to first-year university general physics. The table of contents (25 chapters in 6 parts) is in `physics/src/shell.html`.
+- Physics runs from the middle school units of the Korean national curriculum through high school physics and the CSAT (수능) to first-year university general physics. The table of contents (25 chapters in 6 parts) is in `physics/toc.json`.
 - It must be a real textbook with depth: explain why things work, derive results, work examples, and give problems with solutions. Not a light summary.
 
 ## How to write
@@ -28,17 +28,21 @@ This repository holds study materials for two children, written as a web textboo
 
 ## Layout
 
-- One page that works like a PDF reader: contents only in the left sidebar as a tree, and the chosen section in the centre. The sidebar stays visible down to narrow windows.
-- Buttons for English/Korean and for day/dark mode.
+- The site works like an online lecture site: you enter one level at a time. Home (subjects) → subject (its chapters) → chapter (its sections) → section (reading).
+- The path at the top left (Study Room › Physics › 1. Describing motion) leads back up. While reading, the left sidebar lists only the sections of the current chapter.
+- Buttons for English/Korean and for day/dark mode, shared by every page.
 - Formulas are rendered with KaTeX from a CDN, written as `\( … \)` and `\[ … \]`.
 
 ## Files and build
 
-- `physics/src/shell.html` is the frame: styles, table of contents, script.
-- `physics/src/c<N>.en.html` and `physics/src/c<N>.ko.html` are chapter N in each language. The two files must have the same sections with the same ids, `c<N>-<k>`.
-- `home/shell.html` is the home page (the site's first screen): subjects, progress, and a link back to the section last opened. Chapter titles and progress come from the physics sources at build time. The last-opened section is kept only in the reader's own browser. Add no names, photos or learning records to it.
-- Run `python3 physics/build.py` to produce `physics/index.html` and the home page `index.html`, and commit both. Do not edit either by hand.
-- To add a chapter, add its two source files. The table of contents links it automatically.
+- `site/subjects.json` lists the subjects on the home page, in order: id (also the folder name), names, one-line description, picture.
+- `<subject>/toc.json` holds that subject's introduction, parts and chapters. A subject without this file shows as "in preparation".
+- `<subject>/src/c<N>.en.html` and `c<N>.ko.html` are chapter N in each language. Each starts with a `<header>`, and the two files must have the same sections with the same ids, `c<N>-<k>`.
+- `<subject>/src/extra.js` is optional: code for interactive pictures in that subject (see physics).
+- `site/home.html` is the home page and `site/subject.html` is the frame used by every subject. `site/base.css` and `site/base.js` are shared by both.
+- Run `python3 build.py` at the repository root. It writes `index.html` and `<subject>/index.html`; commit them, and do not edit them by hand.
+- To add a chapter, add its two source files. To add a subject, add `<subject>/toc.json` and its first chapter (and an entry in `site/subjects.json` if it is not there). Lists, progress and links follow by themselves.
+- The section last opened is kept only in the reader's own browser. Add no names, photos or learning records to the site.
 - Classes used in chapters: `lead` and `lk` for the opening paragraph, `box` for boxes, `eq` for displayed formulas, `lv` for level tags, `scroll` around tables.
 
 ## Publishing

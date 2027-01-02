@@ -1,0 +1,73 @@
+{
+ "lead": {
+  "en": "One textbook that runs from the middle school physics units of the Korean curriculum, through high school physics and the CSAT, to first-year university general physics. Each chapter starts from the basics and climbs, with derivations, worked examples and problems at every level.",
+  "ko": "중학교 과학의 물리 단원에서 출발해 고등학교 물리와 수능을 거쳐 대학 1학년 일반물리학까지 이어지는 한 권의 교재다. 각 장은 기초에서 시작해 단계적으로 올라가며, 유도 과정, 풀이가 있는 예제, 수준별 문제를 담는다."
+ },
+ "note": {
+  "en": "The level marks show where each chapter has material: Korean middle school science, high school physics and the CSAT, and calculus-based university general physics. The school levels follow the 2022 revised national curriculum as described in summaries, not the official notice itself, so treat them as approximate.",
+  "ko": "수준 표시는 각 장에 어느 단계의 내용이 들어 있는지를 나타낸다. 중학교 과학, 고등학교 물리와 수능, 미적분을 쓰는 대학 일반물리학의 세 단계다. 학교급 구분은 2022 개정 교육과정을 정리한 자료에 따른 것이며 고시 원문과 대조하지 않았으므로 대략적인 것으로 본다."
+ },
+ "parts": [
+  {
+   "en": "Part 1 Mechanics",
+   "ko": "1부 역학",
+   "chapters": [
+    {"n":1,"en":"Describing motion","ko":"운동의 기술","topics":{"en":"Displacement, velocity, acceleration, graphs, constant acceleration, free fall, changing acceleration","ko":"변위, 속도, 가속도, 그래프, 등가속도 운동, 자유 낙하, 가속도가 변하는 운동"},"levels":"MHU"},
+    {"n":2,"en":"Vectors and motion in a plane","ko":"벡터와 평면 운동","topics":{"en":"Vectors, projectile motion, circular motion, relative velocity","ko":"벡터, 포물선 운동, 원운동, 상대 속도"},"levels":"HU"},
+    {"n":3,"en":"Force and the laws of motion","ko":"힘과 운동 법칙","topics":{"en":"Kinds of force, free-body diagrams, Newton’s three laws","ko":"여러 가지 힘, 자유 물체 그림, 뉴턴의 세 법칙"},"levels":"MHU"},
+    {"n":4,"en":"Applying Newton’s laws","ko":"운동 법칙의 적용","topics":{"en":"Friction, tension, inclines, connected bodies, circular dynamics","ko":"마찰력, 장력, 빗면, 연결된 물체, 원운동의 동역학"},"levels":"HU"},
+    {"n":5,"en":"Work and energy","ko":"일과 에너지","topics":{"en":"Work, kinetic and potential energy, conservation of energy, power","ko":"일, 운동 에너지, 위치 에너지, 에너지 보존, 일률"},"levels":"MHU"},
+    {"n":6,"en":"Momentum and collisions","ko":"운동량과 충돌","topics":{"en":"Impulse, conservation of momentum, collisions, centre of mass","ko":"충격량, 운동량 보존, 충돌, 질량 중심"},"levels":"HU"},
+    {"n":7,"en":"Rotation","ko":"회전 운동","topics":{"en":"Torque, moment of inertia, angular momentum, equilibrium of rigid bodies","ko":"돌림힘, 관성 모멘트, 각운동량, 강체의 평형"},"levels":"HU"},
+    {"n":8,"en":"Gravitation","ko":"중력","topics":{"en":"Universal gravitation, Kepler’s laws, orbits, gravitational potential energy","ko":"만유인력, 케플러 법칙, 궤도, 중력 위치 에너지"},"levels":"HU"},
+    {"n":9,"en":"Oscillations","ko":"진동","topics":{"en":"Simple harmonic motion, pendulum, damping and resonance","ko":"단진동, 진자, 감쇠와 공명"},"levels":"HU"},
+    {"n":10,"en":"Fluids","ko":"유체","topics":{"en":"Pressure, buoyancy, continuity, Bernoulli’s equation","ko":"압력, 부력, 연속 방정식, 베르누이 방정식"},"levels":"MU"}
+   ]
+  },
+  {
+   "en": "Part 2 Thermal physics",
+   "ko": "2부 열물리",
+   "chapters": [
+    {"n":11,"en":"Temperature and heat","ko":"온도와 열","topics":{"en":"Thermal equilibrium, specific heat, heat transfer, thermal expansion","ko":"열평형, 비열, 열의 이동, 열팽창"},"levels":"MHU"},
+    {"n":12,"en":"Kinetic theory of gases","ko":"기체 분자 운동론","topics":{"en":"Ideal gas law, molecular motion and temperature","ko":"이상 기체 법칙, 분자 운동과 온도"},"levels":"HU"},
+    {"n":13,"en":"Laws of thermodynamics","ko":"열역학 법칙","topics":{"en":"Internal energy, first and second laws, heat engines, entropy","ko":"내부 에너지, 제1·제2 법칙, 열기관, 엔트로피"},"levels":"HU"}
+   ]
+  },
+  {
+   "en": "Part 3 Waves",
+   "ko": "3부 파동",
+   "chapters": [
+    {"n":14,"en":"Waves and sound","ko":"파동과 소리","topics":{"en":"Describing waves, superposition, standing waves, sound, Doppler effect","ko":"파동의 표현, 중첩, 정상파, 소리, 도플러 효과"},"levels":"MHU"}
+   ]
+  },
+  {
+   "en": "Part 4 Electricity and magnetism",
+   "ko": "4부 전기와 자기",
+   "chapters": [
+    {"n":15,"en":"Electric charge and field","ko":"전하와 전기장","topics":{"en":"Coulomb’s law, electric field, Gauss’s law","ko":"쿨롱 법칙, 전기장, 가우스 법칙"},"levels":"MHU"},
+    {"n":16,"en":"Electric potential and capacitance","ko":"전위와 축전기","topics":{"en":"Potential energy, potential, capacitors, dielectrics","ko":"전기 위치 에너지, 전위, 축전기, 유전체"},"levels":"HU"},
+    {"n":17,"en":"Current and circuits","ko":"전류와 회로","topics":{"en":"Current, resistance, Ohm’s law, power, Kirchhoff’s rules, RC circuits","ko":"전류, 저항, 옴의 법칙, 전력, 키르히호프 법칙, RC 회로"},"levels":"MHU"},
+    {"n":18,"en":"Magnetic fields","ko":"자기장","topics":{"en":"Magnetic force, fields of currents, Biot-Savart and Ampère’s laws","ko":"자기력, 전류가 만드는 자기장, 비오-사바르 법칙과 앙페르 법칙"},"levels":"MHU"},
+    {"n":19,"en":"Electromagnetic induction","ko":"전자기 유도","topics":{"en":"Faraday’s law, Lenz’s law, inductance, alternating current","ko":"패러데이 법칙, 렌츠 법칙, 인덕턴스, 교류"},"levels":"MHU"},
+    {"n":20,"en":"Maxwell’s equations and electromagnetic waves","ko":"맥스웰 방정식과 전자기파","topics":{"en":"Displacement current, Maxwell’s equations, electromagnetic spectrum","ko":"변위 전류, 맥스웰 방정식, 전자기파 스펙트럼"},"levels":"HU"}
+   ]
+  },
+  {
+   "en": "Part 5 Optics",
+   "ko": "5부 광학",
+   "chapters": [
+    {"n":21,"en":"Geometric optics","ko":"기하 광학","topics":{"en":"Reflection, refraction, total internal reflection, mirrors and lenses","ko":"반사, 굴절, 전반사, 거울과 렌즈"},"levels":"MHU"},
+    {"n":22,"en":"Wave optics","ko":"파동 광학","topics":{"en":"Interference, diffraction, polarization","ko":"간섭, 회절, 편광"},"levels":"HU"}
+   ]
+  },
+  {
+   "en": "Part 6 Modern physics",
+   "ko": "6부 현대 물리",
+   "chapters": [
+    {"n":23,"en":"Special relativity","ko":"특수 상대성 이론","topics":{"en":"Postulates, time dilation, length contraction, mass and energy","ko":"두 가정, 시간 지연, 길이 수축, 질량과 에너지"},"levels":"HU"},
+    {"n":24,"en":"Quantum physics","ko":"양자 물리","topics":{"en":"Photons, photoelectric effect, matter waves, uncertainty principle","ko":"광자, 광전 효과, 물질파, 불확정성 원리"},"levels":"HU"},
+    {"n":25,"en":"Atoms, solids and nuclei","ko":"원자, 고체, 원자핵","topics":{"en":"Energy levels and spectra, energy bands and semiconductors, radioactivity, fission and fusion","ko":"에너지 준위와 스펙트럼, 에너지띠와 반도체, 방사능, 핵분열과 핵융합"},"levels":"HU"}
+   ]
+  }
+ ]
+}
