@@ -53,14 +53,19 @@
 <p>A ladder 5 m long reaches 3 m up a wall when its foot is 4 m out. A photograph at half size halves all three lengths. The shape and the angles stay the same. Triangles of the same shape are <b>similar</b>. In either triangle the height divided by the long sloping side is three fifths. A quotient like this comparing two lengths is called a ratio.</p>
 </div>
 <svg viewBox="0 0 620 250" role="img" aria-label="Two right triangles with sides 4, 3, 5 and 8, 6, 10 share the same angle at the left."><path d="M45 205H245V55ZM245 205H225V185H245" fill="none" stroke="var(--mark)" stroke-width="3" transform="translate(8 82) scale(.6)"/><path d="M260 205H500V25ZM478 205V183H500M307 205A47 47 0 0 0 297.6 176.8" fill="none" stroke="var(--mark)" stroke-width="3"/><g fill="currentColor" text-anchor="middle"><text x="95" y="230">4</text><text x="174" y="166">3</text><text x="76" y="140">5</text><text x="380" y="233">8</text><text x="520" y="121">6</text><text x="362" y="100">10</text><text x="326" y="190">θ</text></g></svg>
-<h3>Two ratios that belong to the angle</h3>
-<p>For a right triangle with the angle at the left, the height divided by the hypotenuse is called the <b>sine</b> of the angle, written \(\sin\theta\). The base divided by the hypotenuse is the <b>cosine</b>, written \(\cos\theta\). In the drawing the sine is \(3/5=6/10=0.6\) and the cosine is \(4/5=8/10=0.8\). These names save us from drawing a new triangle each time.</p>
-<p>A velocity arrow of length \(v\) points up and to the right. Complete its right triangle. Multiply the speed by the horizontal fraction for the horizontal velocity, and by the vertical fraction for the vertical velocity.</p>
-<div class="eq">\[v_x=v\cos\theta,\qquad v_y=v\sin\theta\]</div>
+<h3>Two fractions that belong to the slope</h3>
+<p>In the drawing the height is three fifths of the sloping side, and the base is four fifths of it. Both triangles give the same two fractions, \(3/5=6/10=0.6\) and \(4/5=8/10=0.8\), because they have the same shape. Any arrow drawn along that slope splits in the same way, whatever its length.</p>
+<p>A velocity arrow of length \(v\) points up and to the right. Complete its right triangle. Multiply the speed by the base fraction for the horizontal velocity, and by the height fraction for the vertical velocity.</p>
+<div class="eq">\[v_x=v\times\frac{\text{base}}{\text{sloping side}},\qquad v_y=v\times\frac{\text{height}}{\text{sloping side}}\]</div>
 <p>At 10 m/s along the slope in the drawing the components are \(10\times0.8=8\) and \(10\times0.6=6\) m/s. Check the speed by putting them back together. \(\sqrt{8^2+6^2}=10\) m/s. If the arrow points up to the left at the same angle above the horizontal, the pair becomes \((-8,6)\) m/s.</p>
 <div class="box">
+<h3>When you are given an angle instead</h3>
+<p>Draw it to scale. Suppose a ball leaves at 10 m/s, \(30^\circ\) above the horizontal. Let 1 cm stand for 1 m/s. Use a protractor to draw a line 10 cm long at \(30^\circ\), then drop a line straight down from its tip. The height measures 5 cm and the base about 8.7 cm, so the components are about 8.7 m/s across and 5 m/s up. Check: \(8.7^2+5^2\approx100\), the square of 10.</p>
+<p>Later in school the two fractions get names, sine and cosine, and a calculator gives them for any angle. This book does not need them. A careful drawing gives the same numbers.</p>
+</div>
+<div class="box">
 <h3>Reading the angle from the components</h3>
-<p>The height divided by the base is the <b>tangent</b> of the angle. Here \(\tan\theta=6/8=0.75\). In degree mode (DEG), enter 0.75 and use the inverse tangent key, often labelled atan. It finds the angle with that ratio, about \(36.87^\circ\). For a leftward throw use the two positive lengths and report the angle above the leftward horizontal. The signs tell you which way to face.</p>
+<p>Work the other way round. Draw the components to scale, 8 cm across and 6 cm up, and join the start to the end. A protractor at the start reads about \(37^\circ\) above the horizontal. For a leftward throw draw the base to the left and report the angle above the leftward horizontal. The signs tell you which way to face.</p>
 </div>
 </div></section>
 
@@ -144,13 +149,18 @@
 <p>Here \(8\times3=24\) m. Exchange the two components and the speed is still 17 m/s. The time becomes \(2\times8/10=1.6\) s and the rise only 3.2 m, yet the range is \(15\times1.6=24\) m. A high arc and a low arc can reach the same point.</p>
 <svg viewBox="0 0 610 301" role="img" aria-label="Two throws with their launch components exchanged land at the same point at different times."><path d="M65 260H545" stroke="currentColor"/><path d="M65 260Q305 -190 545 260" fill="none" stroke="var(--mark)" stroke-width="4"/><path d="M65 260Q305 132 545 260" fill="none" stroke="var(--red)" stroke-width="4" stroke-dasharray="9 5"/><g fill="currentColor" text-anchor="middle"><text x="305" y="24">11.25 m</text><text x="305" y="180">3.2 m</text><text x="305" y="289">24 m</text></g></svg>
 <h3>Why forty-five degrees gives the longest range</h3>
-<div class="box">
-<h3>Maths you need · Squaring a difference</h3>
-<p>In \((a-b)(a-b)\) multiply each part of the first bracket by each part of the second. The products are \(a^2,-ab,-ab,b^2\). For 15 and 8 their sum is \(225-120-120+64=49\), the square of 7. A square is always zero or positive.</p>
-</div>
-<p>Call the two launch components \(a\) and \(b\) just for this argument. Their squares add to the square of the fixed launch speed \(v_0\). Rearrange the four products above to see how large twice their product can be.</p>
-<div class="eq">\[2ab=a^2+b^2-(a-b)^2=v_0^2-(a-b)^2\]</div>
-<p>With 15 and 8 the numerator of the range is \(289-49=240\). It is largest when we subtract zero. Equal components make a triangle with two equal legs, splitting a right angle in half. At \(45^\circ\) the range reaches \(289/10=28.9\) m. Air resistance or a different landing height changes the argument.</p>
+<p>Keep the launch speed at 17 m/s and tilt the throw. The two components change, but their squares always add to \(17^2=289\). The range is twice the product of the components, divided by \(g\).</p>
+<div class="scroll"><table><thead><tr><th>Horizontal part (m/s)</th><th>Vertical part (m/s)</th><th>Range (m)</th></tr></thead><tbody>
+<tr><td>16.0</td><td>5.7</td><td>18.4</td></tr>
+<tr><td>15.0</td><td>8.0</td><td>24.0</td></tr>
+<tr><td>13.0</td><td>11.0</td><td>28.5</td></tr>
+<tr><td>12.0</td><td>12.0</td><td>28.9</td></tr>
+<tr><td>11.0</td><td>13.0</td><td>28.5</td></tr>
+<tr><td>8.0</td><td>15.0</td><td>24.0</td></tr>
+<tr><td>5.7</td><td>16.0</td><td>18.4</td></tr>
+</tbody></table></div>
+<p class="note">The parts are rounded to one decimal place. The ranges use the values before rounding.</p>
+<p>The range grows as the two parts come closer together, and it is longest when they are equal. A picture shows why. Draw a rectangle with the two parts as its sides. The velocity arrow is its diagonal, and the diagonal stays 17 long. The range depends on the product of the two sides, which is the area of the rectangle. With the same diagonal, a long thin rectangle holds little area, and the square holds the most. The diagonal of a square splits its right angle in half, so the launch angle is \(45^\circ\) and the range is about 28.9 m. Air resistance or a different landing height changes the argument.</p>
 </div></section>
 
 <section class="band pale" id="c2-8"><div class="in"><h2>8. Going round a circle</h2><p class="lv"><span>High school · CSAT</span></p>
@@ -163,14 +173,8 @@
 <p>Divide one circumference by the time for one turn to get the speed. Divide one turn by the same time in seconds to get the frequency.</p>
 <div class="eq">\[v=\frac{2\pi r}{T},\qquad f=\frac{1}{T}\]</div>
 <p>For a period of 8 s and radius of 2 m the speed is \(4\pi/8\approx1.57\) m/s and the frequency is \(1/8=0.125\) Hz. At 4 m the speed doubles to about 3.14 m/s. The frequency stays at 0.125 Hz.</p>
-<h3>How quickly the radius turns</h3>
-<div class="box">
-<h3>Maths you need · Radians</h3>
-<p>A piece of the circumference is an <b>arc</b>. Mark off an arc as long as the radius. The angle it spans at the centre is one <b>radian</b> (rad). To measure any turn in radians, divide the arc length by the radius. On a circle of radius 2 m an arc of 3 m spans \(3/2=1.5\) rad. A full turn is \(2\pi r/r=2\pi\) rad, so a quarter turn is \(\pi/2\) rad, the same as 90 degrees.</p>
-</div>
-<p>The angle swept out per second is the <b>angular speed</b>, written \(\omega\) (omega). A full turn takes one period. Multiply the angle in radians swept out each second by the radius to recover the length travelled each second.</p>
-<div class="eq">\[\omega=\frac{2\pi}{T},\qquad v=r\omega\]</div>
-<p>Both riders turn through \(2\pi/8\approx0.785\) rad each second. At 2 m we get \(2\times0.785=1.57\) m/s again. The speed tells how much ground the rider covers. The angular speed tells how quickly the line to the centre turns.</p>
+<h3>How quickly the line to the centre turns</h3>
+<p>Both riders go once round, 360 degrees, in 8 s. The line from the centre to either rider therefore turns through \(360/8=45\) degrees each second. This turning rate is the same for every point of the merry-go-round. The speed is not. It is 1.57 m/s at 2 m from the centre and 3.14 m/s at 4 m. At the same turning rate, twice the distance from the centre means twice the speed. The speed tells how much ground the rider covers. The turning rate tells how quickly the line to the centre turns.</p>
 </div></section>
 
 <section class="band" id="c2-9"><div class="in"><h2>9. Why acceleration points inwards</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
@@ -185,8 +189,8 @@
 <h3>Shorter pieces of the same circle</h3>
 <p>Divide the change in velocity by the elapsed time. The magnitude of the average acceleration equals the speed divided by the radius, multiplied by the chord length per second. For a quarter turn on this circle the chord is about 7.07 m and the time is about 0.785 s. The average acceleration has magnitude about 18.0 m/s². The time comes from the curved path.</p>
 <div class="box">
-<h3>Finding the chord in the table</h3>
-<p>Cut the triangle of radii in half down the middle. Each half has hypotenuse \(r\) and opposite side half the chord. Multiply the sine of half the angle by twice the radius. For a turn of \(60^\circ\), the chord is \(2\times5\times\sin30^\circ=5\) m. The arc is one sixth of the circumference, about 5.236 m. At 10 m/s that takes about 0.524 s.</p>
+<h3>Where the chord lengths come from</h3>
+<p>The chords in the table were measured on an accurate drawing of the circle. One of them you can check by reasoning. For a turn of \(60^\circ\), the two radii and the chord make a triangle with two equal sides and \(60^\circ\) between them. Its other two angles are then \(60^\circ\) as well, so all three sides are equal and the chord is as long as the radius, 5 m. The arc is one sixth of the circumference, about 5.236 m. At 10 m/s that takes about 0.524 s.</p>
 </div>
 <div class="scroll"><table><thead><tr><th>Turn</th><th>Arc (m)</th><th>Chord (m)</th><th>Chord ÷ time (m/s)</th><th>Average acceleration magnitude (m/s²)</th></tr></thead><tbody>
 <tr><td>120°</td><td>10.472</td><td>8.660</td><td>8.270</td><td>16.540</td></tr>
@@ -196,8 +200,8 @@
 </tbody></table></div>
 <p class="note">The last two columns use the lengths before rounding. The speed along the arc is 10 m/s in every row.</p>
 <p>As we shorten the arc, the ratio of chord length to arc length gets closer and closer to one. The chord per second approaches the speed itself. So the instantaneous inward acceleration is the speed divided by the radius, times the speed. This is the <b>centripetal acceleration</b>.</p>
-<div class="eq">\[a_{\rm c}=\frac{v^2}{r}=r\omega^2\]</div>
-<p>Here \(10^2/5=20\ \text{m/s}^2\). The angular speed is \(10/5=2\) rad/s, so \(5\times2^2=20\) gives the same result. The change arrow in the picture points left, towards the centre from the middle of the arc. Move A and B equally close to that middle point and the direction stays inward. Repeat the drawing anywhere on the circle and it turns with the point.</p>
+<div class="eq">\[a_{\rm c}=\frac{v^2}{r}\]</div>
+<p>Here \(10^2/5=20\ \text{m/s}^2\). The last column of the table closes in on this value as the turn gets smaller. The change arrow in the picture points left, towards the centre from the middle of the arc. Move A and B equally close to that middle point and the direction stays inward. Repeat the drawing anywhere on the circle and it turns with the point.</p>
 <div class="box">
 <h3>When the speed changes too</h3>
 <p>A car gains 3 m/s each second on a circular bend. At the instant it moves at 10 m/s on a bend of radius 25 m, its inward acceleration is \(100/25=4\) m/s². Its <b>tangential acceleration</b>, along the road, is 3 m/s². These perpendicular components give a total of \(\sqrt{4^2+3^2}=5\) m/s², pointing forwards and inwards. Braking reverses the tangential part. The inward part at the same speed is unchanged.</p>
@@ -276,7 +280,7 @@
 </details>
 <p><b>Problem 4.</b> Two dots P and Q are painted 10 cm and 30 cm from the centre of a disc. It turns uniformly once every 2 s. Compare their speeds and inward accelerations. Find the magnitude of Q’s average velocity for half a turn.</p>
 <details><summary>Solution</summary>
-<p>They share angular speed \(2\pi/2=\pi\) rad/s. Their speeds are \(0.10\pi\) and \(0.30\pi\) m/s. Their inward accelerations have magnitudes \(0.10\pi^2\) and \(0.30\pi^2\) m/s². Both are three times as large at Q. In 1 s Q moves to the opposite end of a diameter. Its displacement has length 0.60 m, giving 0.60 m/s for the magnitude of the average velocity, less than its speed of about 0.94 m/s.</p>
+<p>Both dots go once round in 2 s. Their circles have circumferences \(2\pi\times0.10\approx0.628\) m and \(2\pi\times0.30\approx1.885\) m, so their speeds are about 0.314 and 0.942 m/s. Their inward accelerations have magnitudes \(0.314^2/0.10\approx0.99\) and \(0.942^2/0.30\approx2.96\) m/s². Both are three times as large at Q. In 1 s Q moves to the opposite end of a diameter. Its displacement has length 0.60 m, giving 0.60 m/s for the magnitude of the average velocity, less than its speed of about 0.94 m/s.</p>
 </details>
 <h3>Combining motions</h3>
 <p><b>Problem 5.</b> A cart moves steadily to the right at 4 m/s. A passenger throws a ball at 3 m/s to the left and 10 m/s upwards relative to the cart. At release the point directly below the ball is marked on the cart. Where is the ball relative to this mark when it returns to its launch height? Is the ball ever moving left as seen from the ground?</p>
