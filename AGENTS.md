@@ -36,7 +36,8 @@ This repository holds study materials for two children, written as a web textboo
 
 - `physics/src/shell.html` is the frame: styles, table of contents, script.
 - `physics/src/c<N>.en.html` and `physics/src/c<N>.ko.html` are chapter N in each language. The two files must have the same sections with the same ids, `c<N>-<k>`.
-- Run `python3 physics/build.py` to produce `physics/index.html`, and commit the result. Do not edit `physics/index.html` by hand.
+- `home/shell.html` is the home page (the site's first screen): subjects, progress, and a link back to the section last opened. Chapter titles and progress come from the physics sources at build time. The last-opened section is kept only in the reader's own browser. Add no names, photos or learning records to it.
+- Run `python3 physics/build.py` to produce `physics/index.html` and the home page `index.html`, and commit both. Do not edit either by hand.
 - To add a chapter, add its two source files. The table of contents links it automatically.
 - Classes used in chapters: `lead` and `lk` for the opening paragraph, `box` for boxes, `eq` for displayed formulas, `lv` for level tags, `scroll` around tables.
 
