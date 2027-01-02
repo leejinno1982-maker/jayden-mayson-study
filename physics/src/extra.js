@@ -59,6 +59,11 @@ const ball=(x,y,r,s)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="var(--bg)" str
 const clock=t=>tx(585,24,'t = '+nn(t)+' s','end'),clockL=t=>tx(20,24,'t = '+nn(t)+' s','start');
 const bar=(x,v,k,name,unit='J',d=0)=>`<rect x="${x}" y="${270-v*k}" width="70" height="${v*k}" fill="${name==M().pe?'var(--mark)':'var(--red)'}"/>`+tx(x+35,262-v*k,nn(v,d)+' '+unit)+tx(x+35,292,name);
 const MO={
+ shadow:{d:8,h:310,f:t=>{const a=2*Math.PI*t/4,x=300+90*Math.cos(a),y=120-90*Math.sin(a);let p='M110 256';for(let i=0;i<20;i++)p+=`L${110+(x-22-110)*(i+.5)/20} ${256+(i%2?8:-8)}`;
+  return clock(t)+`<circle cx="300" cy="120" r="90" fill="none" stroke="var(--line)" stroke-width="2"/><path d="M300 120L${x} ${y}" stroke="var(--line)" stroke-width="2"/><path d="M${x} ${y}V234" stroke="var(--red)" stroke-width="2" stroke-dasharray="5 5"/><circle cx="${x}" cy="${y}" r="9" fill="currentColor"/>`
+   +`<path d="M110 226V280H500" fill="none" stroke="currentColor" stroke-width="3"/><path d="${p}L${x-22} 256" fill="none" stroke="currentColor" stroke-width="2"/><rect x="${x-22}" y="236" width="44" height="42" rx="4" fill="var(--bg)" stroke="var(--mark)" stroke-width="3"/><path d="M300 284v12" stroke="var(--line)" stroke-width="2"/>`}},
+ pend2:{d:8,h:320,f:t=>clock(t)+[[170,60,1,'0.25 m'],[420,240,2,'1 m']].map(([px,l,T,lab])=>{const a=Math.PI/9*Math.cos(2*Math.PI*t/T),x=px+l*Math.sin(a),y=30+l*Math.cos(a);
+   return `<path d="M${px-50} 30H${px+50}" stroke="currentColor" stroke-width="3"/><path d="M${px} 30L${x} ${y}" stroke="currentColor" stroke-width="2"/><circle cx="${x}" cy="${y}" r="13" fill="var(--mark)"/>`+tx(px,306,lab+',  '+T+' s')}).join('')},
  cannon:{d:10,h:340,f:t=>{const R=90,cx=300,cy=185,r0=1.25,vc=Math.sqrt(1/r0),T=t*.95;
   return `<circle cx="${cx}" cy="${cy}" r="${R}" fill="var(--pale)" stroke="currentColor" stroke-width="3"/><path d="M${cx-7} ${cy-R}L${cx} ${cy-R*r0}L${cx+7} ${cy-R}" fill="currentColor"/>`
    +[[.6,'var(--line)'],[.85,'var(--mark)'],[1,'var(--red)']].map(([k,c])=>{let x=0,y=r0,vx=k*vc,vy=0,p=`M${cx} ${cy-R*r0}`,n=0;const dt=.004;
