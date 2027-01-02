@@ -627,14 +627,19 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <p>A ladder 5 m long reaches 3 m up a wall when its foot is 4 m out. A photograph at half size halves all three lengths. The shape and the angles stay the same. Triangles of the same shape are <b>similar</b>. In either triangle the height divided by the long sloping side is three fifths. A quotient like this comparing two lengths is called a ratio.</p>
 </div>
 <svg viewBox="0 0 620 250" role="img" aria-label="Two right triangles with sides 4, 3, 5 and 8, 6, 10 share the same angle at the left."><path d="M45 205H245V55ZM245 205H225V185H245" fill="none" stroke="var(--mark)" stroke-width="3" transform="translate(8 82) scale(.6)"/><path d="M260 205H500V25ZM478 205V183H500M307 205A47 47 0 0 0 297.6 176.8" fill="none" stroke="var(--mark)" stroke-width="3"/><g fill="currentColor" text-anchor="middle"><text x="95" y="230">4</text><text x="174" y="166">3</text><text x="76" y="140">5</text><text x="380" y="233">8</text><text x="520" y="121">6</text><text x="362" y="100">10</text><text x="326" y="190">θ</text></g></svg>
-<h3>Two ratios that belong to the angle</h3>
-<p>For a right triangle with the angle at the left, the height divided by the hypotenuse is called the <b>sine</b> of the angle, written \(\sin\theta\). The base divided by the hypotenuse is the <b>cosine</b>, written \(\cos\theta\). In the drawing the sine is \(3/5=6/10=0.6\) and the cosine is \(4/5=8/10=0.8\). These names save us from drawing a new triangle each time.</p>
-<p>A velocity arrow of length \(v\) points up and to the right. Complete its right triangle. Multiply the speed by the horizontal fraction for the horizontal velocity, and by the vertical fraction for the vertical velocity.</p>
-<div class="eq">\[v_x=v\cos\theta,\qquad v_y=v\sin\theta\]</div>
+<h3>Two fractions that belong to the slope</h3>
+<p>In the drawing the height is three fifths of the sloping side, and the base is four fifths of it. Both triangles give the same two fractions, \(3/5=6/10=0.6\) and \(4/5=8/10=0.8\), because they have the same shape. Any arrow drawn along that slope splits in the same way, whatever its length.</p>
+<p>A velocity arrow of length \(v\) points up and to the right. Complete its right triangle. Multiply the speed by the base fraction for the horizontal velocity, and by the height fraction for the vertical velocity.</p>
+<div class="eq">\[v_x=v\times\frac{\text{base}}{\text{sloping side}},\qquad v_y=v\times\frac{\text{height}}{\text{sloping side}}\]</div>
 <p>At 10 m/s along the slope in the drawing the components are \(10\times0.8=8\) and \(10\times0.6=6\) m/s. Check the speed by putting them back together. \(\sqrt{8^2+6^2}=10\) m/s. If the arrow points up to the left at the same angle above the horizontal, the pair becomes \((-8,6)\) m/s.</p>
 <div class="box">
+<h3>When you are given an angle instead</h3>
+<p>Draw it to scale. Suppose a ball leaves at 10 m/s, \(30^\circ\) above the horizontal. Let 1 cm stand for 1 m/s. Use a protractor to draw a line 10 cm long at \(30^\circ\), then drop a line straight down from its tip. The height measures 5 cm and the base about 8.7 cm, so the components are about 8.7 m/s across and 5 m/s up. Check: \(8.7^2+5^2\approx100\), the square of 10.</p>
+<p>Later in school the two fractions get names, sine and cosine, and a calculator gives them for any angle. This book does not need them. A careful drawing gives the same numbers.</p>
+</div>
+<div class="box">
 <h3>Reading the angle from the components</h3>
-<p>The height divided by the base is the <b>tangent</b> of the angle. Here \(\tan\theta=6/8=0.75\). In degree mode (DEG), enter 0.75 and use the inverse tangent key, often labelled atan. It finds the angle with that ratio, about \(36.87^\circ\). For a leftward throw use the two positive lengths and report the angle above the leftward horizontal. The signs tell you which way to face.</p>
+<p>Work the other way round. Draw the components to scale, 8 cm across and 6 cm up, and join the start to the end. A protractor at the start reads about \(37^\circ\) above the horizontal. For a leftward throw draw the base to the left and report the angle above the leftward horizontal. The signs tell you which way to face.</p>
 </div>
 </div></section>
 
@@ -718,13 +723,18 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <p>Here \(8\times3=24\) m. Exchange the two components and the speed is still 17 m/s. The time becomes \(2\times8/10=1.6\) s and the rise only 3.2 m, yet the range is \(15\times1.6=24\) m. A high arc and a low arc can reach the same point.</p>
 <svg viewBox="0 0 610 301" role="img" aria-label="Two throws with their launch components exchanged land at the same point at different times."><path d="M65 260H545" stroke="currentColor"/><path d="M65 260Q305 -190 545 260" fill="none" stroke="var(--mark)" stroke-width="4"/><path d="M65 260Q305 132 545 260" fill="none" stroke="var(--red)" stroke-width="4" stroke-dasharray="9 5"/><g fill="currentColor" text-anchor="middle"><text x="305" y="24">11.25 m</text><text x="305" y="180">3.2 m</text><text x="305" y="289">24 m</text></g></svg>
 <h3>Why forty-five degrees gives the longest range</h3>
-<div class="box">
-<h3>Maths you need · Squaring a difference</h3>
-<p>In \((a-b)(a-b)\) multiply each part of the first bracket by each part of the second. The products are \(a^2,-ab,-ab,b^2\). For 15 and 8 their sum is \(225-120-120+64=49\), the square of 7. A square is always zero or positive.</p>
-</div>
-<p>Call the two launch components \(a\) and \(b\) just for this argument. Their squares add to the square of the fixed launch speed \(v_0\). Rearrange the four products above to see how large twice their product can be.</p>
-<div class="eq">\[2ab=a^2+b^2-(a-b)^2=v_0^2-(a-b)^2\]</div>
-<p>With 15 and 8 the numerator of the range is \(289-49=240\). It is largest when we subtract zero. Equal components make a triangle with two equal legs, splitting a right angle in half. At \(45^\circ\) the range reaches \(289/10=28.9\) m. Air resistance or a different landing height changes the argument.</p>
+<p>Keep the launch speed at 17 m/s and tilt the throw. The two components change, but their squares always add to \(17^2=289\). The range is twice the product of the components, divided by \(g\).</p>
+<div class="scroll"><table><thead><tr><th>Horizontal part (m/s)</th><th>Vertical part (m/s)</th><th>Range (m)</th></tr></thead><tbody>
+<tr><td>16.0</td><td>5.7</td><td>18.4</td></tr>
+<tr><td>15.0</td><td>8.0</td><td>24.0</td></tr>
+<tr><td>13.0</td><td>11.0</td><td>28.5</td></tr>
+<tr><td>12.0</td><td>12.0</td><td>28.9</td></tr>
+<tr><td>11.0</td><td>13.0</td><td>28.5</td></tr>
+<tr><td>8.0</td><td>15.0</td><td>24.0</td></tr>
+<tr><td>5.7</td><td>16.0</td><td>18.4</td></tr>
+</tbody></table></div>
+<p class="note">The parts are rounded to one decimal place. The ranges use the values before rounding.</p>
+<p>The range grows as the two parts come closer together, and it is longest when they are equal. A picture shows why. Draw a rectangle with the two parts as its sides. The velocity arrow is its diagonal, and the diagonal stays 17 long. The range depends on the product of the two sides, which is the area of the rectangle. With the same diagonal, a long thin rectangle holds little area, and the square holds the most. The diagonal of a square splits its right angle in half, so the launch angle is \(45^\circ\) and the range is about 28.9 m. Air resistance or a different landing height changes the argument.</p>
 </div></section>
 
 <section class="band pale" id="c2-8"><div class="in"><h2>8. Going round a circle</h2><p class="lv"><span>High school · CSAT</span></p>
@@ -737,14 +747,8 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <p>Divide one circumference by the time for one turn to get the speed. Divide one turn by the same time in seconds to get the frequency.</p>
 <div class="eq">\[v=\frac{2\pi r}{T},\qquad f=\frac{1}{T}\]</div>
 <p>For a period of 8 s and radius of 2 m the speed is \(4\pi/8\approx1.57\) m/s and the frequency is \(1/8=0.125\) Hz. At 4 m the speed doubles to about 3.14 m/s. The frequency stays at 0.125 Hz.</p>
-<h3>How quickly the radius turns</h3>
-<div class="box">
-<h3>Maths you need · Radians</h3>
-<p>A piece of the circumference is an <b>arc</b>. Mark off an arc as long as the radius. The angle it spans at the centre is one <b>radian</b> (rad). To measure any turn in radians, divide the arc length by the radius. On a circle of radius 2 m an arc of 3 m spans \(3/2=1.5\) rad. A full turn is \(2\pi r/r=2\pi\) rad, so a quarter turn is \(\pi/2\) rad, the same as 90 degrees.</p>
-</div>
-<p>The angle swept out per second is the <b>angular speed</b>, written \(\omega\) (omega). A full turn takes one period. Multiply the angle in radians swept out each second by the radius to recover the length travelled each second.</p>
-<div class="eq">\[\omega=\frac{2\pi}{T},\qquad v=r\omega\]</div>
-<p>Both riders turn through \(2\pi/8\approx0.785\) rad each second. At 2 m we get \(2\times0.785=1.57\) m/s again. The speed tells how much ground the rider covers. The angular speed tells how quickly the line to the centre turns.</p>
+<h3>How quickly the line to the centre turns</h3>
+<p>Both riders go once round, 360 degrees, in 8 s. The line from the centre to either rider therefore turns through \(360/8=45\) degrees each second. This turning rate is the same for every point of the merry-go-round. The speed is not. It is 1.57 m/s at 2 m from the centre and 3.14 m/s at 4 m. At the same turning rate, twice the distance from the centre means twice the speed. The speed tells how much ground the rider covers. The turning rate tells how quickly the line to the centre turns.</p>
 </div></section>
 
 <section class="band" id="c2-9"><div class="in"><h2>9. Why acceleration points inwards</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
@@ -759,8 +763,8 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <h3>Shorter pieces of the same circle</h3>
 <p>Divide the change in velocity by the elapsed time. The magnitude of the average acceleration equals the speed divided by the radius, multiplied by the chord length per second. For a quarter turn on this circle the chord is about 7.07 m and the time is about 0.785 s. The average acceleration has magnitude about 18.0 m/s². The time comes from the curved path.</p>
 <div class="box">
-<h3>Finding the chord in the table</h3>
-<p>Cut the triangle of radii in half down the middle. Each half has hypotenuse \(r\) and opposite side half the chord. Multiply the sine of half the angle by twice the radius. For a turn of \(60^\circ\), the chord is \(2\times5\times\sin30^\circ=5\) m. The arc is one sixth of the circumference, about 5.236 m. At 10 m/s that takes about 0.524 s.</p>
+<h3>Where the chord lengths come from</h3>
+<p>The chords in the table were measured on an accurate drawing of the circle. One of them you can check by reasoning. For a turn of \(60^\circ\), the two radii and the chord make a triangle with two equal sides and \(60^\circ\) between them. Its other two angles are then \(60^\circ\) as well, so all three sides are equal and the chord is as long as the radius, 5 m. The arc is one sixth of the circumference, about 5.236 m. At 10 m/s that takes about 0.524 s.</p>
 </div>
 <div class="scroll"><table><thead><tr><th>Turn</th><th>Arc (m)</th><th>Chord (m)</th><th>Chord ÷ time (m/s)</th><th>Average acceleration magnitude (m/s²)</th></tr></thead><tbody>
 <tr><td>120°</td><td>10.472</td><td>8.660</td><td>8.270</td><td>16.540</td></tr>
@@ -770,8 +774,8 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 </tbody></table></div>
 <p class="note">The last two columns use the lengths before rounding. The speed along the arc is 10 m/s in every row.</p>
 <p>As we shorten the arc, the ratio of chord length to arc length gets closer and closer to one. The chord per second approaches the speed itself. So the instantaneous inward acceleration is the speed divided by the radius, times the speed. This is the <b>centripetal acceleration</b>.</p>
-<div class="eq">\[a_{\rm c}=\frac{v^2}{r}=r\omega^2\]</div>
-<p>Here \(10^2/5=20\ \text{m/s}^2\). The angular speed is \(10/5=2\) rad/s, so \(5\times2^2=20\) gives the same result. The change arrow in the picture points left, towards the centre from the middle of the arc. Move A and B equally close to that middle point and the direction stays inward. Repeat the drawing anywhere on the circle and it turns with the point.</p>
+<div class="eq">\[a_{\rm c}=\frac{v^2}{r}\]</div>
+<p>Here \(10^2/5=20\ \text{m/s}^2\). The last column of the table closes in on this value as the turn gets smaller. The change arrow in the picture points left, towards the centre from the middle of the arc. Move A and B equally close to that middle point and the direction stays inward. Repeat the drawing anywhere on the circle and it turns with the point.</p>
 <div class="box">
 <h3>When the speed changes too</h3>
 <p>A car gains 3 m/s each second on a circular bend. At the instant it moves at 10 m/s on a bend of radius 25 m, its inward acceleration is \(100/25=4\) m/s². Its <b>tangential acceleration</b>, along the road, is 3 m/s². These perpendicular components give a total of \(\sqrt{4^2+3^2}=5\) m/s², pointing forwards and inwards. Braking reverses the tangential part. The inward part at the same speed is unchanged.</p>
@@ -850,7 +854,7 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 </details>
 <p><b>Problem 4.</b> Two dots P and Q are painted 10 cm and 30 cm from the centre of a disc. It turns uniformly once every 2 s. Compare their speeds and inward accelerations. Find the magnitude of Q’s average velocity for half a turn.</p>
 <details><summary>Solution</summary>
-<p>They share angular speed \(2\pi/2=\pi\) rad/s. Their speeds are \(0.10\pi\) and \(0.30\pi\) m/s. Their inward accelerations have magnitudes \(0.10\pi^2\) and \(0.30\pi^2\) m/s². Both are three times as large at Q. In 1 s Q moves to the opposite end of a diameter. Its displacement has length 0.60 m, giving 0.60 m/s for the magnitude of the average velocity, less than its speed of about 0.94 m/s.</p>
+<p>Both dots go once round in 2 s. Their circles have circumferences \(2\pi\times0.10\approx0.628\) m and \(2\pi\times0.30\approx1.885\) m, so their speeds are about 0.314 and 0.942 m/s. Their inward accelerations have magnitudes \(0.314^2/0.10\approx0.99\) and \(0.942^2/0.30\approx2.96\) m/s². Both are three times as large at Q. In 1 s Q moves to the opposite end of a diameter. Its displacement has length 0.60 m, giving 0.60 m/s for the magnitude of the average velocity, less than its speed of about 0.94 m/s.</p>
 </details>
 <h3>Combining motions</h3>
 <p><b>Problem 5.</b> A cart moves steadily to the right at 4 m/s. A passenger throws a ball at 3 m/s to the left and 10 m/s upwards relative to the cart. At release the point directly below the ball is marked on the cart. Where is the ball relative to this mark when it returns to its launch height? Is the ball ever moving left as seen from the ground?</p>
@@ -921,14 +925,19 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <p>길이 5 m인 사다리의 발을 벽에서 4 m 떨어진 곳에 놓으면 벽을 따라 3 m 높이까지 닿는다. 그림을 절반으로 줄이면 세 변의 길이가 모두 절반이 된다. 모양과 각은 그대로다. 이처럼 모양이 같은 삼각형을 서로 <b>닮았다</b>고 한다. 어느 삼각형이든 높이를 빗변의 길이로 나누면 오분의 삼이다. 두 길이를 이처럼 나누어 비교한 것이 비다.</p>
 </div>
 <svg viewBox="0 0 620 250" role="img" aria-label="밑변과 높이와 빗변이 각각 4, 3, 5와 8, 6, 10인 두 직각삼각형. 왼쪽 각이 같다."><path d="M45 205H245V55ZM245 205H225V185H245" fill="none" stroke="var(--mark)" stroke-width="3" transform="translate(8 82) scale(.6)"/><path d="M260 205H500V25ZM478 205V183H500M307 205A47 47 0 0 0 297.6 176.8" fill="none" stroke="var(--mark)" stroke-width="3"/><g fill="currentColor" text-anchor="middle"><text x="95" y="230">4</text><text x="174" y="166">3</text><text x="76" y="140">5</text><text x="380" y="233">8</text><text x="520" y="121">6</text><text x="362" y="100">10</text><text x="326" y="190">θ</text></g></svg>
-<h3>각이 정해지면 정해지는 두 비</h3>
-<p>그림처럼 왼쪽 각을 기준으로 높이를 빗변으로 나눈 비가 <b>사인</b> \(\sin\theta\)이고 밑변을 빗변으로 나눈 비가 <b>코사인</b> \(\cos\theta\)이다. 그림에서 사인은 \(3/5=6/10=0.6\), 코사인은 \(4/5=8/10=0.8\)이다. 이 비에 이름을 붙여 두면 매번 삼각형을 새로 그릴 필요가 없다.</p>
-<p>크기 \(v\)인 속도 화살표가 오른쪽 위를 향한다. 화살표를 빗변으로 하는 직각삼각형을 그린다. 속력에 가로가 차지하는 비를 곱하면 수평 속도가, 세로가 차지하는 비를 곱하면 연직 속도가 나온다.</p>
-<div class="eq">\[v_x=v\cos\theta,\qquad v_y=v\sin\theta\]</div>
+<h3>기울기가 정해지면 정해지는 두 비</h3>
+<p>그림에서 높이는 빗변의 오분의 삼이고 밑변은 빗변의 오분의 사다. 두 삼각형은 모양이 같으므로 두 비가 \(3/5=6/10=0.6\), \(4/5=8/10=0.8\)로 서로 같다. 이 기울기로 그린 화살표는 길이가 얼마이든 같은 비로 나뉜다.</p>
+<p>크기 \(v\)인 속도 화살표가 오른쪽 위를 향한다. 화살표를 빗변으로 하는 직각삼각형을 그린다. 속력에 밑변이 차지하는 비를 곱하면 수평 속도가, 높이가 차지하는 비를 곱하면 연직 속도가 나온다.</p>
+<div class="eq">\[v_x=v\times\frac{\text{밑변}}{\text{빗변}},\qquad v_y=v\times\frac{\text{높이}}{\text{빗변}}\]</div>
 <p>그림의 빗변 방향으로 속력이 10 m/s라면 두 성분은 \(10\times0.8=8\), \(10\times0.6=6\) m/s다. 다시 합쳐 속력을 확인하면 \(\sqrt{8^2+6^2}=10\) m/s다. 수평선과 이루는 각은 그대로 두고 왼쪽 위를 향하면 \((-8,6)\) m/s가 된다.</p>
 <div class="box">
+<h3>각도가 주어졌을 때</h3>
+<p>축척에 맞추어 그려 본다. 공이 수평선에서 \(30^\circ\) 위로 10 m/s로 떠난다고 하자. 1 cm가 1 m/s를 나타내게 한다. 각도기로 \(30^\circ\) 방향에 길이 10 cm인 선을 긋고 그 끝에서 똑바로 아래로 선을 내린다. 높이는 5 cm, 밑변은 약 8.7 cm로 재어진다. 따라서 성분은 가로로 약 8.7 m/s, 위로 5 m/s다. 확인해 보면 \(8.7^2+5^2\approx100\)으로 10의 제곱이다.</p>
+<p>나중에 학교에서 이 두 비에 사인과 코사인이라는 이름을 붙이고, 계산기로 어떤 각에 대해서든 구하게 된다. 이 책에서는 그 이름이 필요하지 않다. 정확하게 그린 그림이 같은 값을 알려 준다.</p>
+</div>
+<div class="box">
 <h3>성분으로 각도 찾기</h3>
-<p>높이를 밑변으로 나눈 비가 그 각의 <b>탄젠트</b>다. 여기서는 \(\tan\theta=6/8=0.75\)다. 계산기에서 도 단위(DEG)를 고르고 역탄젠트 기능(atan)에 0.75를 넣으면 이 비를 가지는 각이 약 \(36.87^\circ\)로 나온다. 왼쪽 위로 던졌다면 두 길이를 양수로 넣고 왼쪽 수평선에서 위로 잰 각이라고 말한다. 어느 쪽을 향하는지는 성분의 부호로 판단한다.</p>
+<p>거꾸로도 할 수 있다. 두 성분을 축척에 맞추어 가로 8 cm, 위로 6 cm로 그리고 시작점과 끝점을 잇는다. 시작점에 각도기를 대면 수평선에서 위로 약 \(37^\circ\)가 읽힌다. 왼쪽 위로 던졌다면 밑변을 왼쪽으로 그리고 왼쪽 수평선에서 위로 잰 각이라고 말한다. 어느 쪽을 향하는지는 성분의 부호로 판단한다.</p>
 </div>
 </div></section>
 
@@ -1012,13 +1021,18 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <p>이 공은 \(8\times3=24\) m 간다. 두 성분을 맞바꾸어도 속력은 17 m/s다. 비행 시간은 \(2\times8/10=1.6\)초, 최고 높이는 3.2 m에 불과하지만 수평 도달 거리는 \(15\times1.6=24\) m다. 높은 길과 낮은 길로 같은 곳에 닿을 수 있다.</p>
 <svg viewBox="0 0 610 301" role="img" aria-label="처음 속력은 같고 두 성분을 맞바꾼 공이 서로 다른 시각에 같은 곳에 닿는다."><path d="M65 260H545" stroke="currentColor"/><path d="M65 260Q305 -190 545 260" fill="none" stroke="var(--mark)" stroke-width="4"/><path d="M65 260Q305 132 545 260" fill="none" stroke="var(--red)" stroke-width="4" stroke-dasharray="9 5"/><g fill="currentColor" text-anchor="middle"><text x="305" y="24">11.25 m</text><text x="305" y="180">3.2 m</text><text x="305" y="289">24 m</text></g></svg>
 <h3>왜 45도에서 가장 멀리 갈까</h3>
-<div class="box">
-<h3>필요한 수학 · 차의 제곱</h3>
-<p>\((a-b)(a-b)\)에서 앞 괄호의 두 항을 뒤 괄호의 각 항에 곱한다. 네 곱은 \(a^2,-ab,-ab,b^2\)이다. 15와 8을 쓰면 합은 \(225-120-120+64=49\)로 7의 제곱이다. 어떤 수를 제곱해도 0이거나 양수다.</p>
-</div>
-<p>여기서만 처음 속도의 두 성분을 \(a\), \(b\)라 하자. 두 제곱의 합은 정해진 처음 속력 \(v_0\)의 제곱이다. 위 네 곱을 정리해 두 성분의 곱의 두 배가 얼마나 커질 수 있는지 보자.</p>
-<div class="eq">\[2ab=a^2+b^2-(a-b)^2=v_0^2-(a-b)^2\]</div>
-<p>15와 8이면 도달 거리 식의 분자는 \(289-49=240\)이다. 빼는 값이 0일 때 가장 크다. 두 성분이 같을 때 직각삼각형의 두 직각변은 길이가 같다. 이때 빗변은 정사각형의 대각선이 되어 한 꼭짓점의 직각을 반으로 가른다. 이때 각은 \(45^\circ\), 도달 거리는 \(289/10=28.9\) m다. 공기 저항이 있거나 착지 높이가 다르면 이 논리를 그대로 쓸 수 없다.</p>
+<p>처음 속력을 17 m/s로 두고 던지는 방향만 바꾸어 보자. 두 성분은 달라지지만 두 제곱의 합은 언제나 \(17^2=289\)다. 도달 거리는 두 성분의 곱의 두 배를 \(g\)로 나눈 값이다.</p>
+<div class="scroll"><table><thead><tr><th>수평 성분 (m/s)</th><th>연직 성분 (m/s)</th><th>도달 거리 (m)</th></tr></thead><tbody>
+<tr><td>16.0</td><td>5.7</td><td>18.4</td></tr>
+<tr><td>15.0</td><td>8.0</td><td>24.0</td></tr>
+<tr><td>13.0</td><td>11.0</td><td>28.5</td></tr>
+<tr><td>12.0</td><td>12.0</td><td>28.9</td></tr>
+<tr><td>11.0</td><td>13.0</td><td>28.5</td></tr>
+<tr><td>8.0</td><td>15.0</td><td>24.0</td></tr>
+<tr><td>5.7</td><td>16.0</td><td>18.4</td></tr>
+</tbody></table></div>
+<p class="note">성분은 소수 첫째 자리까지 반올림해 적었다. 도달 거리는 반올림하기 전의 값으로 계산했다.</p>
+<p>두 성분이 서로 가까워질수록 도달 거리가 늘고, 둘이 같을 때 가장 길다. 그림으로 보면 까닭을 알 수 있다. 두 성분을 가로와 세로로 하는 직사각형을 그린다. 속도 화살표는 그 대각선이고, 대각선의 길이는 17로 정해져 있다. 도달 거리는 두 변의 곱, 곧 직사각형의 넓이에 달려 있다. 대각선이 같을 때 길고 납작한 직사각형은 넓이가 작고 정사각형의 넓이가 가장 크다. 정사각형의 대각선은 직각을 반으로 가르므로 던지는 각은 \(45^\circ\)이고 도달 거리는 약 28.9 m다. 공기 저항이 있거나 착지 높이가 다르면 이 논리를 그대로 쓸 수 없다.</p>
 </div></section>
 
 <section class="band pale" id="c2-8"><div class="in"><h2>8. 원을 따라 도는 운동</h2><p class="lv"><span>고등학교 · 수능</span></p>
@@ -1031,14 +1045,8 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <p>원둘레를 한 바퀴 도는 시간으로 나누면 속력이다. 한 바퀴를 같은 시간(초)으로 나누면 초당 회전수다.</p>
 <div class="eq">\[v=\frac{2\pi r}{T},\qquad f=\frac{1}{T}\]</div>
 <p>주기가 8초이고 반지름이 2 m이면 속력은 \(4\pi/8\approx1.57\) m/s, 회전수는 \(1/8=0.125\) Hz다. 반지름 4 m인 곳에서는 속력이 약 3.14 m/s로 두 배가 된다. 회전수는 여전히 0.125 Hz다.</p>
-<h3>반지름이 돌아가는 빠르기</h3>
-<div class="box">
-<h3>필요한 수학 · 라디안</h3>
-<p>원둘레의 일부를 <b>호</b>라 한다. 원둘레에서 반지름과 길이가 같은 호를 잘라 보자. 그 호의 양 끝을 중심과 이었을 때 생기는 각이 1<b>라디안</b>(rad)이다. 호의 길이를 반지름으로 나누면 돌아간 각을 라디안으로 잴 수 있다. 반지름 2 m인 원에서 길이 3 m인 호에 해당하는 각은 \(3/2=1.5\) rad이다. 한 바퀴는 \(2\pi r/r=2\pi\) rad이므로 한 바퀴의 4분의 1은 \(\pi/2\) rad으로 90도와 같다.</p>
-</div>
-<p>반지름이 단위 시간에 돌아간 각이 <b>각속력</b> \(\omega\)(오메가)다. 한 주기 동안 한 바퀴 돈다. 매초 돌아간 각을 라디안으로 나타내고 반지름을 곱하면 매초 지나간 호의 길이가 된다.</p>
-<div class="eq">\[\omega=\frac{2\pi}{T},\qquad v=r\omega\]</div>
-<p>두 사람 모두 매초 \(2\pi/8\approx0.785\) rad만큼 돈다. 반지름 2 m에서는 다시 \(2\times0.785=1.57\) m/s가 나온다. 속력은 길을 얼마나 빨리 지나가는지, 각속력은 중심과 이은 선이 얼마나 빨리 도는지 알려 준다.</p>
+<h3>중심과 이은 선이 돌아가는 빠르기</h3>
+<p>두 사람 모두 8초에 한 바퀴, 곧 360도를 돈다. 따라서 중심과 사람을 이은 선은 매초 \(360/8=45\)도씩 돌아간다. 이 돌아가는 빠르기는 회전목마의 어느 자리에서나 같다. 속력은 그렇지 않다. 중심에서 2 m인 곳에서는 1.57 m/s, 4 m인 곳에서는 3.14 m/s다. 돌아가는 빠르기가 같을 때 중심에서 두 배 먼 곳의 속력은 두 배다. 속력은 길을 얼마나 빨리 지나가는지, 돌아가는 빠르기는 중심과 이은 선이 얼마나 빨리 도는지 알려 준다.</p>
 </div></section>
 
 <section class="band" id="c2-9"><div class="in"><h2>9. 가속도가 중심을 향하는 까닭</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
@@ -1053,8 +1061,8 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 <h3>같은 원에서 더 짧은 구간을 잡으면</h3>
 <p>속도 변화량을 걸린 시간으로 나눈다. 평균 가속도의 크기는 속력을 반지름으로 나눈 값에 초당 현의 길이를 곱한 값이다. 이 원을 4분의 1바퀴 돌 때 현의 길이는 약 7.07 m이고 걸린 시간은 약 0.785초다. 평균 가속도의 크기는 약 18.0 m/s²이다. 시간은 곡선을 따라간 거리로 구한다.</p>
 <div class="box">
-<h3>표에서 현의 길이를 구하는 법</h3>
-<p>두 반지름이 만드는 삼각형을 가운데에서 반으로 가른다. 각 직각삼각형의 빗변은 \(r\)이고 중심각의 절반과 마주 보는 변은 현의 절반이다. 반으로 나눈 각의 사인에 반지름의 두 배를 곱한다. \(60^\circ\) 돌 때 현은 \(2\times5\times\sin30^\circ=5\) m다. 호는 원둘레의 6분의 1로 약 5.236 m다. 속력이 10 m/s이므로 약 0.524초 걸린다.</p>
+<h3>표의 현 길이는 어디서 왔나</h3>
+<p>표에 적은 현의 길이는 원을 정확하게 그려서 잰 값이다. 그 가운데 하나는 따져서 확인할 수 있다. \(60^\circ\) 돌 때 두 반지름과 현은 두 변의 길이가 같고 그 사이의 각이 \(60^\circ\)인 삼각형을 이룬다. 그러면 나머지 두 각도 \(60^\circ\)이므로 세 변의 길이가 모두 같고, 현의 길이는 반지름과 같은 5 m다. 호는 원둘레의 6분의 1로 약 5.236 m다. 속력이 10 m/s이므로 약 0.524초 걸린다.</p>
 </div>
 <div class="scroll"><table><thead><tr><th>회전각</th><th>호 (m)</th><th>현 (m)</th><th>현 ÷ 시간 (m/s)</th><th>평균 가속도의 크기 (m/s²)</th></tr></thead><tbody>
 <tr><td>120°</td><td>10.472</td><td>8.660</td><td>8.270</td><td>16.540</td></tr>
@@ -1064,8 +1072,8 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 </tbody></table></div>
 <p class="note">뒤 두 열은 길이를 반올림하기 전의 값으로 계산했다. 호를 따라가는 속력은 모든 줄에서 10 m/s다.</p>
 <p>구간을 짧게 잡을수록 현의 길이와 호의 길이의 비는 1에 가까워진다. 따라서 현의 길이를 시간으로 나눈 값은 속력에 가까워진다. 한순간의 안쪽 가속도는 결국 속력을 반지름으로 나눈 값에 다시 속력을 곱한 것이다. 이것을 <b>구심 가속도</b>라 한다.</p>
-<div class="eq">\[a_{\rm c}=\frac{v^2}{r}=r\omega^2\]</div>
-<p>이 예에서는 \(10^2/5=20\ \text{m/s}^2\)이다. 각속력은 \(10/5=2\) rad/s이므로 \(5\times2^2=20\)으로도 같은 답이 나온다. 그림의 변화량은 왼쪽, 곧 호의 한가운데에서 중심으로 향하는 쪽이다. A와 B를 양쪽에서 똑같이 가운데로 좁혀 와도 방향은 그대로 안쪽이다. 원 위의 다른 자리에서 그려 보면 그 자리에 맞추어 방향도 돌아간다.</p>
+<div class="eq">\[a_{\rm c}=\frac{v^2}{r}\]</div>
+<p>이 예에서는 \(10^2/5=20\ \text{m/s}^2\)이다. 표의 마지막 열은 회전각이 작아질수록 이 값에 가까워진다. 그림의 변화량은 왼쪽, 곧 호의 한가운데에서 중심으로 향하는 쪽이다. A와 B를 양쪽에서 똑같이 가운데로 좁혀 와도 방향은 그대로 안쪽이다. 원 위의 다른 자리에서 그려 보면 그 자리에 맞추어 방향도 돌아간다.</p>
 <div class="box">
 <h3>속력까지 바뀌면</h3>
 <p>원을 따라 도는 자동차의 속력이 매초 3 m/s씩 늘어난다. 반지름 25 m인 길을 10 m/s로 지나는 순간 안쪽 가속도는 \(100/25=4\) m/s²이다. 길을 따라 앞쪽으로 향하는 <b>접선 가속도</b>는 3 m/s²이다. 두 성분은 직각이므로 전체 가속도의 크기는 \(\sqrt{4^2+3^2}=5\) m/s²이고 앞쪽과 안쪽 사이를 향한다. 제동하면 접선 성분은 뒤를 향한다. 같은 속력에서 안쪽 성분은 그대로다.</p>
@@ -1144,7 +1152,7 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 </details>
 <p><b>문제 4.</b> 원판의 중심에서 10 cm, 30 cm 떨어진 곳에 각각 점 P와 Q를 찍었다. 원판은 2초에 한 바퀴씩 일정하게 돈다. 두 점의 속력과 구심 가속도의 크기를 비교하고 반 바퀴 동안 Q의 평균 속도의 크기를 구하여라.</p>
 <details><summary>풀이</summary>
-<p>각속력은 둘 다 \(2\pi/2=\pi\) rad/s다. 속력은 각각 \(0.10\pi\), \(0.30\pi\) m/s이고 구심 가속도의 크기는 \(0.10\pi^2\), \(0.30\pi^2\) m/s²이다. 둘 다 Q가 P의 세 배다. 1초 동안 Q는 지름의 맞은편 끝으로 가므로 변위의 크기는 0.60 m다. 평균 속도의 크기는 0.60 m/s로 속력인 약 0.94 m/s보다 작다.</p>
+<p>두 점 모두 2초에 한 바퀴 돈다. 두 원의 둘레는 \(2\pi\times0.10\approx0.628\) m, \(2\pi\times0.30\approx1.885\) m이므로 속력은 약 0.314, 0.942 m/s다. 구심 가속도의 크기는 \(0.314^2/0.10\approx0.99\), \(0.942^2/0.30\approx2.96\) m/s²이다. 둘 다 Q가 P의 세 배다. 1초 동안 Q는 지름의 맞은편 끝으로 가므로 변위의 크기는 0.60 m다. 평균 속도의 크기는 0.60 m/s로 속력인 약 0.94 m/s보다 작다.</p>
 </details>
 <h3>여러 운동을 함께 보는 문제</h3>
 <p><b>문제 5.</b> 수레가 오른쪽으로 4 m/s로 일정하게 간다. 수레에 탄 사람이 수레를 기준으로 왼쪽으로 3 m/s, 위로 10 m/s의 속도 성분을 갖게 공을 던졌다. 던지는 순간 공 바로 아래 수레에 표시를 했다. 던진 높이로 돌아왔을 때 공은 표시를 기준으로 어디에 있는가? 지면에서 볼 때 공이 왼쪽으로 가는 순간이 있는가?</p>
