@@ -1,0 +1,192 @@
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>Physics · Part 4 Electricity and magnetism · Chapter 16</p>
+<h1>Electric potential and capacitance</h1>
+<p style="margin-top:16px">Chapter 15 described electricity with forces. This chapter describes it with energy. That leads to voltage, the quantity printed on every battery, and to the capacitor, a device that stores charge and energy.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="Two charged plates with dashed lines of equal potential between them, like steps on a staircase."><rect x="70" y="40" width="14" height="160" fill="#ffc766"/><rect x="416" y="40" width="14" height="160" fill="#fff"/><path d="M167 50V190" stroke="#a8bfd9" stroke-width="2" stroke-dasharray="6 6"/><path d="M250 50V190" stroke="#a8bfd9" stroke-width="2" stroke-dasharray="6 6"/><path d="M333 50V190" stroke="#a8bfd9" stroke-width="2" stroke-dasharray="6 6"/><g transform="translate(100 120) rotate(0.00)" fill="#9bc5ef"><path d="M0 -2.5H288.0v5H0Z"/><path transform="translate(300.0)" d="M0 0L-15 -7V7Z"/></g><circle cx="130" cy="120" r="14" fill="#ffc766"/><text x="130" y="126" text-anchor="middle" fill="#1b2a3a" font-weight="700">+</text></svg>
+</div></div></div></header>
+
+<section class="band" id="c16-1"><div class="in"><h2>1. Electric potential energy</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Carry a ball up a hill and you have to work against gravity. The work is not lost. Let the ball go and it rolls back down, faster and faster. Charges behave in the same way. Push a positive charge towards another positive charge and you work against the electric force. Let go and it flies away again.</p></div>
+<p>Chapter 5 called the energy stored by position <b>potential energy</b>. A ball of weight \(mg\) lifted through a height \(h\) stores \(mgh\). A charge in an electric field stores <b>electric potential energy</b> for the same reason. The field pushes on it, so moving it against the push takes work, and that work is stored.</p>
+<p>Take the uniform field between two charged plates from Chapter 15. A charge \(q\) feels the force \(qE\) everywhere between them. Moving it a distance \(d\) straight against the force takes the work force × distance.</p>
+<div class="eq">\[\text{energy stored}=qEd\]</div>
+<p><b>In words:</b> the potential energy gained is the charge times the field times the distance moved against the field. Compare \(mgh\): charge takes the place of mass, and the field \(E\) takes the place of \(g\).</p>
+<p><b>With numbers:</b> a charge of \(2\times10^{-6}\) C is pushed 0.02 m against a field of 5000 N/C. The energy stored is \(2\times10^{-6}\times5000\times0.02=2\times10^{-4}\) J.</p>
+<p>There is one difference from gravity. Mass is always positive, so everything falls the same way. Charge has two signs. A positive charge released between the plates moves towards the negative plate. A negative charge moves the other way. Each one moves in the direction that lowers its own potential energy.</p>
+<div class="box vid"><h3>Watch · a video from outside this book</h3><p><a href="https://www.youtube.com/watch?v=ZrMltpK6iAw" target="_blank" rel="noopener">Voltage, Electric Energy, and Capacitors: Crash Course Physics #27</a> (CrashCourse, on YouTube, in English). It covers the same topics as this chapter in about ten minutes. It moves quickly and in places uses mathematics that this book avoids, so watch it for the ideas and the examples, and skip over those parts.</p></div>
+</div></section>
+
+<section class="band pale" id="c16-2"><div class="in"><h2>2. Potential and voltage</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A map shows the height of the land. The height belongs to the place, whether or not anyone is standing there. From it you can work out the energy of any climber: a heavy one stores more than a light one at the same spot. Electric potential is the "height" of a place for charges. Voltage is a difference in that height between two places.</p></div>
+<div class="mo" data-mo="vfall"></div>
+<p class="note">A proton is released at the 100 V plate and moves to the 0 V plate. Its potential energy falls and its kinetic energy rises by the same amount. The total stays at 100 eV (the unit eV is explained in section 4).</p>
+<p>The potential energy of a charge at some place is proportional to the charge. Double the charge and the energy doubles. So we divide the energy by the charge and get something that describes the place alone. This is the <b>electric potential</b>, written \(V\).</p>
+<div class="eq">\[V=\frac{U}{q}\qquad\text{so}\qquad U=qV\]</div>
+<p><b>In words:</b> potential is potential energy per unit of charge. Its unit is the joule per coulomb, which is called the <b>volt</b> (V). A place at 100 V is one where each coulomb of charge has 100 J of potential energy.</p>
+<p>Only differences in potential matter, just as only differences in height matter for a rolling ball. The difference in potential between two places is the <b>potential difference</b>, or <b>voltage</b>. We are free to choose where zero is. In circuits it is usually the negative terminal of the battery or the ground.</p>
+<div class="eq">\[\text{energy change}=q\times\text{voltage}\]</div>
+<p><b>With numbers:</b> a 1.5 V battery gives 1.5 J to each coulomb that passes through it. A 12 V car battery gives 12 J to each coulomb. When 3 C pass through the car battery, the energy delivered is \(3\times12=36\) J.</p>
+<div class="box"><h3>Field and potential: two descriptions of one thing</h3><p>The field \(E\) tells us the force on each coulomb. It has a direction. The potential \(V\) tells us the energy of each coulomb. It is a plain number with no direction. Adding the potentials from several charges is ordinary addition, with no arrows to combine. This is why potential is often the easier tool.</p></div>
+<p>A positive charge left to itself moves from high potential to low potential, like a ball rolling downhill. A negative charge moves from low potential to high potential. Electrons in a wire therefore drift from the negative terminal of a battery towards the positive one.</p>
+</div></section>
+
+<section class="band" id="c16-3"><div class="in"><h2>3. Potential in a uniform field</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>On a steady slope, every step forward takes you down by the same amount. Between two charged plates the field is the same everywhere, so the potential also drops by the same amount for every millimetre you move from the positive plate towards the negative one.</p></div>
+<p>Section 1 gave the energy \(qEd\) for moving a charge \(q\) a distance \(d\) against a uniform field. Divide by \(q\) and we get the potential difference between the two places.</p>
+<div class="eq">\[V=Ed\qquad\text{so}\qquad E=\frac{V}{d}\]</div>
+<p><b>In words:</b> the voltage between two plates is the field times their separation. Turned round, the field is the voltage divided by the separation. This gives a second unit for field, the volt per metre, which is the same as the newton per coulomb.</p>
+<p><b>With numbers:</b> two plates 0.02 m apart are connected to 100 V. The field between them is \(100\div0.02=5000\) V/m. Half-way across, the potential is 50 V. A quarter of the way from the positive plate it is 75 V.</p>
+<svg viewBox="0 0 600 294" role="img" aria-label="Two parallel plates 0.02 metres apart, at 100 volts and 0 volts. Field lines run straight across from the 100 volt plate to the 0 volt plate. Dashed lines of equal potential at 75, 50 and 25 volts are evenly spaced and cross the field lines at right angles."><rect x="90" y="40" width="14" height="180" fill="var(--red)"/><rect x="496" y="40" width="14" height="180" fill="var(--mark)"/><g transform="translate(110 70) rotate(0.00)" fill="currentColor"><path d="M0 -1.25H368.0v2.5H0Z"/><path transform="translate(380.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(110 130) rotate(0.00)" fill="currentColor"><path d="M0 -1.25H368.0v2.5H0Z"/><path transform="translate(380.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(110 190) rotate(0.00)" fill="currentColor"><path d="M0 -1.25H368.0v2.5H0Z"/><path transform="translate(380.0)" d="M0 0L-15 -7V7Z"/></g><path d="M198 44V216" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><text x="198" y="240" text-anchor="middle" fill="var(--red)">75 V</text><path d="M300 44V216" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><text x="300" y="240" text-anchor="middle" fill="var(--red)">50 V</text><path d="M402 44V216" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><text x="402" y="240" text-anchor="middle" fill="var(--red)">25 V</text><text x="97" y="240" text-anchor="middle" fill="currentColor">100 V</text><text x="503" y="240" text-anchor="middle" fill="currentColor">0 V</text><path d="M97 262H503" stroke="currentColor" stroke-width="1.5"/><path d="M97 255V269M503 255V269" stroke="currentColor" stroke-width="1.5"/><text x="300" y="284" text-anchor="middle" fill="currentColor">0.02 m</text></svg>
+<p class="note">Solid arrows are field lines. Dashed lines join places with the same potential.</p>
+<p>A line or surface that joins places of equal potential is an <b>equipotential</b>. It is the electrical version of a contour line on a map. Three facts follow.</p>
+<ul>
+<li>Moving a charge along an equipotential takes no work, just as walking along a contour line involves no climbing.</li>
+<li>Field lines always cross equipotentials at right angles, and they point from high potential to low potential. This is the "straight downhill" direction.</li>
+<li>Where equipotentials are close together the field is strong, just as close contour lines mean a steep slope.</li>
+</ul>
+<p>Chapter 15 showed that the field inside a conductor at rest is zero. With no field, no work is needed to move a charge about inside it. So the whole of a conductor is at a single potential, and its surface is an equipotential.</p>
+</div></section>
+
+<section class="band pale" id="c16-4"><div class="in"><h2>4. Energy and speed of a charged particle</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A ball that falls through a greater height lands faster. A charged particle that "falls" through a greater voltage also ends up faster. Machines that study atoms, and the X-ray tubes in hospitals, speed up particles in exactly this way.</p></div>
+<p>A particle of charge \(q\) starts from rest and moves through a potential difference \(V\) with nothing else acting on it. It loses potential energy \(qV\) and, by conservation of energy (Chapter 5), gains the same amount of kinetic energy.</p>
+<div class="eq">\[qV=\tfrac12mv^2\]</div>
+<p><b>In words:</b> charge times voltage equals the kinetic energy gained. The path does not matter, and neither does the shape of the field. Only the voltage between start and finish counts.</p>
+<div class="box"><h3>A unit of energy for single particles · the electron volt</h3><p>The joule is far too large for one electron. The <b>electron volt</b> (eV) is the energy gained by one elementary charge moving through 1 V: \(1\ \text{eV}=1.6\times10^{-19}\ \text{C}\times1\ \text{V}=1.6\times10^{-19}\) J. With this unit the sum is easy. An electron or a proton that moves through 100 V gains 100 eV. A particle with twice the elementary charge gains 200 eV.</p></div>
+<p><b>With numbers:</b> a proton (mass \(1.67\times10^{-27}\) kg) starts from rest and moves through 100 V.</p>
+<div class="scroll"><table><thead><tr><th>Step</th><th>Calculation</th><th>Result</th></tr></thead><tbody>
+<tr><td>Energy gained</td><td>\(1.6\times10^{-19}\times100\)</td><td>\(1.6\times10^{-17}\) J (100 eV)</td></tr>
+<tr><td>\(v^2=2\times\text{energy}\div m\)</td><td>\(2\times1.6\times10^{-17}\div(1.67\times10^{-27})\)</td><td>\(1.9\times10^{10}\) m²/s²</td></tr>
+<tr><td>Speed, the number whose square is this</td><td></td><td>\(1.4\times10^{5}\) m/s</td></tr>
+</tbody></table></div>
+<p>An electron is about 1800 times lighter. Through 1000 V it gains 1000 eV, which is \(1.6\times10^{-16}\) J, and \(v^2=2\times1.6\times10^{-16}\div(9.11\times10^{-31})=3.5\times10^{14}\) m²/s². Its speed is \(1.9\times10^{7}\) m/s, about 6% of the speed of light. At much higher voltages this formula gives speeds above that of light, which cannot happen. Chapter 23 explains what replaces it.</p>
+</div></section>
+
+<section class="band" id="c16-5"><div class="in"><h2>5. Potential round a point charge</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A single positive charge is like the top of a hill. The closer you come to it, the higher the potential. Far away the ground levels out to zero. A negative charge is a pit instead of a hill.</p></div>
+<p>The field of a point charge gets weaker with distance, so \(V=Ed\) cannot be used directly. Adding up the work over many short steps, in the way Chapter 8 did for gravity, gives a simple result. We take the potential to be zero very far away.</p>
+<div class="eq">\[V=k\,\frac{Q}{r}\]</div>
+<p><b>In words:</b> the potential at distance \(r\) from a point charge \(Q\) is \(k\) times the charge divided by the distance. Notice that it is divided by \(r\) and not by \(r^2\). At twice the distance the field is a quarter as strong, but the potential is half as high. A negative \(Q\) gives a negative potential.</p>
+<p><b>With numbers:</b> for a charge of \(2\times10^{-9}\) C, the potential 0.045 m away is \(9.0\times10^{9}\times2\times10^{-9}\div0.045=400\) V. At 0.09 m, twice as far, it is 200 V.</p>
+<svg viewBox="0 0 600 300" role="img" aria-label="A positive point charge with field lines pointing outwards. Dashed circles round the charge are lines of equal potential. The circle for 200 volts has twice the radius of the circle for 400 volts."><g transform="translate(321.99999989 150.00219999999632) rotate(0.01)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(315.5547934734063 165.5579047432383) rotate(45.01)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(299.9978000000037 171.99999989) rotate(90.01)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(284.44209525676166 165.55479347340628) rotate(135.01)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(278.00000011 149.99780000000368) rotate(-179.99)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(284.4452065265937 134.4420952567617) rotate(-134.99)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(300.0021999999963 128.00000011) rotate(-89.99)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(315.5579047432383 134.44520652659372) rotate(-44.99)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><circle cx="300" cy="150" r="60" fill="none" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><circle cx="300" cy="150" r="120" fill="none" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><circle cx="300" cy="150" r="16" fill="var(--red)"/><text x="300" y="156" text-anchor="middle" fill="#fff" font-weight="700">+</text><text x="329" y="86" text-anchor="middle" fill="var(--red)">400 V</text><text x="352" y="30" text-anchor="middle" fill="var(--red)">200 V</text></svg>
+<p class="note">The equipotentials of a point charge are spheres centred on it. In this flat drawing they appear as circles.</p>
+<h3>Several charges</h3>
+<p>The potential from several charges is the sum of the separate potentials, with their signs. Because potential has no direction, this is ordinary addition.</p>
+<p>Take charges of \(+4\times10^{-9}\) C and \(-4\times10^{-9}\) C placed 0.2 m apart. At the point half-way between them, each is 0.1 m away. The potentials are \(+360\) V and \(-360\) V, and they add to zero. The field there is not zero. Both fields point from the positive charge towards the negative one, so they add: \(2\times9.0\times10^{9}\times4\times10^{-9}\div0.01=7200\) N/C. Zero potential does not mean zero field. A level spot half-way up a hillside is at no special height.</p>
+<h3>Energy of a pair of charges</h3>
+<p>Bringing a charge \(q\) from far away to a distance \(r\) from \(Q\) stores the energy \(qV\), that is \(kQq\div r\). For the electron in a hydrogen atom, \(5.3\times10^{-11}\) m from the proton, the potential is \(9.0\times10^{9}\times1.6\times10^{-19}\div(5.3\times10^{-11})\approx27\) V. The electron is negative, so its potential energy is \(-27\) eV. The minus sign says that energy must be supplied to pull the atom apart.</p>
+</div></section>
+
+<section class="band pale" id="c16-6"><div class="in"><h2>6. Capacitors</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A camera flash needs a large burst of energy in a thousandth of a second, more than its small battery can deliver so quickly. So the battery first fills a store over a few seconds, and the store empties into the lamp all at once. That store is a capacitor. Phones, computers and heart defibrillators all contain them.</p></div>
+<div class="mo" data-mo="capch"></div>
+<p class="note">A 100 μF capacitor is charged to 300 V. Charge and voltage rise in step, so the graph is a straight line. The shaded area is the energy stored, which reaches 4.5 J.</p>
+<p>A <b>capacitor</b> is two conductors placed close together and separated by an insulator. The simplest kind is two parallel metal plates. Connect them to a battery and electrons are moved from one plate to the other. One plate is left with charge \(+Q\) and the other with \(-Q\). Disconnect the battery and the charges stay, held by their attraction across the gap.</p>
+<p>Experiment shows that the charge stored is proportional to the voltage between the plates. The ratio is the <b>capacitance</b> \(C\).</p>
+<div class="eq">\[Q=CV\qquad C=\frac{Q}{V}\]</div>
+<p><b>In words:</b> charge stored equals capacitance times voltage. The unit of capacitance is the coulomb per volt, called the <b>farad</b> (F). One farad is very large. Ordinary capacitors are measured in microfarads (1 μF = \(10^{-6}\) F), nanofarads (\(10^{-9}\) F) or picofarads (\(10^{-12}\) F).</p>
+<p><b>With numbers:</b> a 100 μF capacitor charged to 300 V holds \(100\times10^{-6}\times300=0.03\) C on each plate, positive on one and negative on the other.</p>
+<p>A useful picture is a water tank. The charge is the amount of water, the voltage is the depth, and the capacitance is the area of the tank's base. A wide tank holds a great deal of water at a small depth.</p>
+</div></section>
+
+<section class="band" id="c16-7"><div class="in"><h2>7. What sets the capacitance</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>To store more charge at the same voltage, make the plates larger, bring them closer together, or fill the gap with a suitable insulator. Makers of capacitors do all three. Inside a small capacitor there are often two long strips of foil, separated by a very thin film and rolled up tightly.</p></div>
+<p>For two parallel plates of area \(A\) a small distance \(d\) apart, with empty space or air between them, the capacitance is</p>
+<div class="eq">\[C=\varepsilon_0\,\frac{A}{d}\qquad\varepsilon_0=8.85\times10^{-12}\ \text{F/m}\]</div>
+<p><b>In words:</b> capacitance is a constant times the plate area divided by the gap. The constant \(\varepsilon_0\) (say "epsilon nought") is Coulomb's constant in another form: \(\varepsilon_0=1\div(4\pi k)\).</p>
+<p>The reason can be followed in three steps. Gauss's law (Chapter 15, section 8) gives the field between the plates as \(E=Q\div(\varepsilon_0A)\): more charge per unit area means a stronger field. The voltage is \(V=Ed\). So \(V=Qd\div(\varepsilon_0A)\), and \(C=Q\div V=\varepsilon_0A\div d\). A larger area spreads the charge out and lowers the field. A smaller gap lowers the voltage for the same field. Either way, less voltage is needed for each coulomb stored.</p>
+<p><b>With numbers:</b> two plates 0.1 m square (area 0.01 m²) are 0.001 m apart. \(C=8.85\times10^{-12}\times0.01\div0.001=8.85\times10^{-11}\) F, about 89 pF. Even with large plates and a small gap, the capacitance is tiny. This shows how large the farad is.</p>
+<h3>Insulators in the gap</h3>
+<p>Fill the gap with an insulator such as plastic or ceramic and the capacitance rises. The charges on the plates shift the charges inside each molecule of the insulator a little, as in Chapter 15, section 2. The shifted charges make a field of their own that partly cancels the field of the plates. The voltage falls for the same charge, so \(C\) rises. The factor by which it rises is the <b>dielectric constant</b> of the material, written \(\kappa\) (kappa).</p>
+<div class="scroll"><table><thead><tr><th>Material</th><th>Dielectric constant \(\kappa\)</th></tr></thead><tbody>
+<tr><td>Empty space</td><td>1 (exactly)</td></tr><tr><td>Air</td><td>1.0006</td></tr><tr><td>Paper</td><td>about 3.5</td></tr><tr><td>Glass</td><td>about 5 to 10</td></tr><tr><td>Water</td><td>about 80</td></tr>
+</tbody></table></div>
+<p>With paper of \(\kappa=3.5\) in the gap, the capacitor above would have \(3.5\times89\approx310\) pF. The insulator also keeps the plates from touching and lets them stand a higher voltage before a spark jumps across.</p>
+</div></section>
+
+<section class="band pale" id="c16-8"><div class="in"><h2>8. Energy stored in a capacitor</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Filling a capacitor is like carrying buckets of water up to a tank on a tower while the tower keeps growing. The first bucket is easy because the tower is low. Each later bucket has to be carried higher. The work of all the carrying is stored, and it comes back when the tank is emptied.</p></div>
+<p>While a capacitor charges, the voltage rises in step with the charge, from 0 to its final value \(V\). The first small amounts of charge are moved across almost no voltage, the last across nearly the full \(V\). On average each coulomb is moved across half the final voltage. So the work done, and the energy stored, is the charge times half the voltage.</p>
+<svg viewBox="0 0 600 275" role="img" aria-label="Graph of the voltage across a capacitor against the charge on it. It is a straight line through the origin. The triangle under the line has area one half Q times V, which is the energy stored."><path d="M90 240L490 60V240Z" fill="var(--mark)" opacity=".22"/><path d="M90 30V240H560" fill="none" stroke="currentColor" stroke-width="2"/><path d="M90 240L490 60" stroke="var(--mark)" stroke-width="4"/><path d="M490 60V240" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 6"/><path d="M90 60H490" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 6"/><text x="82" y="66" text-anchor="end" fill="currentColor">V</text><text x="490" y="262" text-anchor="middle" fill="currentColor">Q</text><text x="370" y="200" text-anchor="middle" fill="currentColor">area = ½QV</text><text x="560" y="228" text-anchor="end" fill="currentColor">charge</text><text x="98" y="26" text-anchor="start" fill="currentColor">voltage</text></svg>
+<p class="note">Chapter 1 used the area under a graph to add up a changing quantity. Here the area under the voltage–charge line is the energy.</p>
+<div class="eq">\[U=\tfrac12QV=\tfrac12CV^2\]</div>
+<p><b>In words:</b> the energy stored is half the charge times the voltage. Putting \(Q=CV\) gives the second form: half the capacitance times the voltage squared. Doubling the voltage stores four times the energy.</p>
+<p><b>With numbers:</b> the 100 μF capacitor at 300 V stores \(\tfrac12\times0.03\times300=4.5\) J. The second form gives the same: \(\tfrac12\times100\times10^{-6}\times300^2=4.5\) J.</p>
+<p>A heart defibrillator uses a capacitor of about 32 μF charged to 5000 V. It stores \(\tfrac12\times32\times10^{-6}\times5000^2=400\) J and delivers most of it through the chest in a few thousandths of a second. The power during the pulse is tens of kilowatts, far more than its battery could supply directly.</p>
+<div class="box"><h3>Where is the energy?</h3><p>The energy can be thought of as stored in the electric field in the gap between the plates. A stronger field holds more energy in each cubic metre, in proportion to \(E^2\). This idea becomes essential in Chapter 20, where electric and magnetic fields carry energy across empty space as light.</p></div>
+</div></section>
+
+<section class="band" id="c16-9"><div class="in"><h2>9. Capacitors joined together</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Two water tanks side by side, joined at the bottom, act as one tank with a larger base. Capacitors side by side do the same: they act as one larger capacitor. Joined end to end they act as a smaller one, which is less obvious.</p></div>
+<svg viewBox="0 0 600 250" role="img" aria-label="Two ways to join two capacitors. In parallel they sit side by side between the same two wires. In series they follow one after the other along one wire."><path d="M40 70H115M125 70H200M40 150H115M125 150H200M40 70V150M200 70V150M40 110H14M200 110H226" fill="none" stroke="currentColor" stroke-width="2"/><path d="M115 48V92M125 48V92" stroke="var(--mark)" stroke-width="4"/><path d="M115 128V172M125 128V172" stroke="var(--mark)" stroke-width="4"/><text x="120" y="36" text-anchor="middle" fill="currentColor">C₁</text><text x="120" y="196" text-anchor="middle" fill="currentColor">C₂</text><text x="120" y="236" text-anchor="middle" fill="currentColor">parallel: C = C₁ + C₂</text><path d="M340 110H415M425 110H495M505 110H580" fill="none" stroke="currentColor" stroke-width="2"/><path d="M415 88V132M425 88V132" stroke="var(--mark)" stroke-width="4"/><path d="M495 88V132M505 88V132" stroke="var(--mark)" stroke-width="4"/><text x="420" y="76" text-anchor="middle" fill="currentColor">C₁</text><text x="500" y="76" text-anchor="middle" fill="currentColor">C₂</text><text x="460" y="236" text-anchor="middle" fill="currentColor">series: 1/C = 1/C₁ + 1/C₂</text></svg>
+<h3>Parallel</h3>
+<p>Capacitors in parallel are connected across the same two wires, so they all have the same voltage \(V\). Each holds its own charge, \(C_1V\) and \(C_2V\). The total charge is \((C_1+C_2)V\). They act as one capacitor with</p>
+<div class="eq">\[C=C_1+C_2\]</div>
+<p>This matches the plate formula. Two capacitors side by side are like one with a larger plate area.</p>
+<h3>Series</h3>
+<p>Capacitors in series follow one after another. The middle section, made of one plate of each and the wire between, is cut off from everything else. It starts neutral and must stay neutral. So if one of its plates gains \(-Q\), the other is left with \(+Q\). Every capacitor in the chain therefore carries the same charge \(Q\). The voltages add: \(V=Q\div C_1+Q\div C_2\). The chain acts as one capacitor with</p>
+<div class="eq">\[\frac1C=\frac1{C_1}+\frac1{C_2}\]</div>
+<p>The result is always smaller than the smallest capacitor in the chain. This also matches the plate formula: capacitors end to end are like one with a wider gap.</p>
+<p><b>With numbers:</b> take 2 μF and 3 μF.</p>
+<div class="scroll"><table><thead><tr><th></th><th>Parallel, across 12 V</th><th>Series, across 12 V</th></tr></thead><tbody>
+<tr><td>Combined capacitance</td><td>\(2+3=5\) μF</td><td>\(\tfrac12+\tfrac13=\tfrac56\), so \(C=\tfrac65=1.2\) μF</td></tr>
+<tr><td>Charge</td><td>24 μC and 36 μC, total 60 μC</td><td>\(1.2\times12=14.4\) μC on each</td></tr>
+<tr><td>Voltage</td><td>12 V across each</td><td>\(14.4\div2=7.2\) V and \(14.4\div3=4.8\) V, total 12 V</td></tr>
+</tbody></table></div>
+<p>In series the smaller capacitor takes the larger share of the voltage.</p>
+</div></section>
+
+<section class="band pale" id="c16-10"><div class="in"><h2>10. Common misconceptions</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>"High voltage" sounds like "a lot of electricity". It is not quite that. Voltage says how much energy each coulomb carries. It does not say how many coulombs there are. A spark from a door handle can be several thousand volts, yet it carries so little charge that it only stings.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Misconception</th><th>Correct understanding</th></tr></thead><tbody>
+<tr><td><b>Voltage is a kind of force.</b></td><td>Voltage is energy per unit of charge, in joules per coulomb. The force on a charge comes from the field.</td></tr>
+<tr><td><b>Voltage and potential energy are the same thing.</b></td><td>Potential belongs to a place. Potential energy belongs to a charge at that place, and equals \(qV\).</td></tr>
+<tr><td><b>Where the potential is zero, the field is zero.</b></td><td>Half-way between equal and opposite charges the potential is zero and the field is strong. The field depends on how fast the potential changes from place to place.</td></tr>
+<tr><td><b>Where the field is zero, the potential is zero.</b></td><td>Inside a charged metal ball the field is zero, and the potential is the same as at the surface, which is not zero.</td></tr>
+<tr><td><b>All charges move towards lower potential.</b></td><td>Positive charges do. Negative charges, such as electrons, move towards higher potential. Both move towards lower potential energy.</td></tr>
+<tr><td><b>A charged capacitor holds a net charge.</b></td><td>One plate holds \(+Q\) and the other \(-Q\). The capacitor as a whole is neutral. Charge has been separated and not created.</td></tr>
+<tr><td><b>Capacitance grows when you charge the capacitor more.</b></td><td>Capacitance is fixed by the size, spacing and filling of the plates. More charge means more voltage, in the same ratio.</td></tr>
+<tr><td><b>A capacitor is a kind of battery.</b></td><td>A battery makes energy available through chemical reactions at a steady voltage. A capacitor only stores what was put in, and its voltage falls as it empties.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band" id="c16-11"><div class="in"><h2>11. Problems</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span><span>University</span></p>
+<p>Use \(k=9.0\times10^{9}\) N m²/C², \(e=1.6\times10^{-19}\) C, \(\varepsilon_0=8.85\times10^{-12}\) F/m and the electron mass \(9.11\times10^{-31}\) kg.</p>
+<h3>Foundation</h3>
+<p><b>Problem 1.</b> (a) How much energy does a 9 V battery give to 2 C of charge? (b) A charge of 0.5 C gains 6 J in passing through a battery. What is the battery's voltage?</p>
+<details><summary>Solution</summary>
+<p>(a) Energy = charge × voltage = \(2\times9=18\) J.</p>
+<p>(b) Voltage = energy ÷ charge = \(6\div0.5=12\) V.</p>
+</details>
+<p><b>Problem 2.</b> Two parallel plates are 0.05 m apart with 200 V between them. (a) Find the field. (b) Find the force on a charge of \(3\times10^{-6}\) C between the plates. (c) Find the work done by the field when this charge moves from the positive plate to the negative plate, in two ways.</p>
+<details><summary>Solution</summary>
+<p>(a) \(E=V\div d=200\div0.05=4000\) V/m.</p>
+<p>(b) \(F=qE=3\times10^{-6}\times4000=0.012\) N.</p>
+<p>(c) Force × distance: \(0.012\times0.05=6\times10^{-4}\) J. Charge × voltage: \(3\times10^{-6}\times200=6\times10^{-4}\) J. The two agree, as they must.</p>
+</details>
+<h3>High school and CSAT level</h3>
+<p><b>Problem 3.</b> An electron starts from rest and is accelerated through 500 V. Find (a) its kinetic energy in eV and in joules, and (b) its speed.</p>
+<details><summary>Solution</summary>
+<p>(a) 500 eV, which is \(500\times1.6\times10^{-19}=8.0\times10^{-17}\) J.</p>
+<p>(b) \(v^2=2\times8.0\times10^{-17}\div(9.11\times10^{-31})=1.76\times10^{14}\) m²/s². The number whose square is this is \(1.3\times10^{7}\) m/s.</p>
+</details>
+<p><b>Problem 4.</b> A 470 μF capacitor is charged to 9 V. (a) Find the charge and the energy stored. (b) It is then charged to 18 V instead. By what factor does each change?</p>
+<details><summary>Solution</summary>
+<p>(a) \(Q=CV=470\times10^{-6}\times9=4.2\times10^{-3}\) C. \(U=\tfrac12CV^2=\tfrac12\times470\times10^{-6}\times81=0.019\) J.</p>
+<p>(b) The charge is proportional to \(V\), so it doubles. The energy is proportional to \(V^2\), so it becomes four times as large, 0.076 J.</p>
+</details>
+<h3>University level</h3>
+<p><b>Problem 5.</b> Charges of \(+6\times10^{-9}\) C and \(-2\times10^{-9}\) C are 0.4 m apart. (a) Find the potential at the point half-way between them. (b) At what point on the line between them is the potential zero? (c) Is the field zero at that point?</p>
+<details><summary>Solution</summary>
+<p>(a) Each charge is 0.2 m away. \(V=9.0\times10^{9}\times6\times10^{-9}\div0.2-9.0\times10^{9}\times2\times10^{-9}\div0.2=270-90=180\) V.</p>
+<p>(b) The potentials cancel where charge ÷ distance is the same size for both. The positive charge is three times as large, so the point must be three times as far from it. Dividing 0.4 m in the ratio 3 to 1 gives 0.3 m from the positive charge and 0.1 m from the negative one. Check: \(9.0\times10^{9}\times6\times10^{-9}\div0.3=180\) V and \(9.0\times10^{9}\times2\times10^{-9}\div0.1=180\) V, with opposite signs.</p>
+<p>(c) No. Between the charges, the field of the positive charge points away from it and the field of the negative charge points towards it, so both point the same way and add. \(E=9.0\times10^{9}\times6\times10^{-9}\div0.09+9.0\times10^{9}\times2\times10^{-9}\div0.01=600+1800=2400\) N/C.</p>
+</details>
+<p><b>Problem 6.</b> Capacitors of 4 μF and 12 μF are joined in series across 24 V. (a) Find the combined capacitance, the charge on each, and the voltage across each. (b) Find the total energy stored. (c) The same two capacitors are joined in parallel across 24 V. Find the total energy stored and compare.</p>
+<details><summary>Solution</summary>
+<p>(a) \(\tfrac14+\tfrac1{12}=\tfrac4{12}=\tfrac13\), so \(C=3\) μF. Each carries \(Q=3\times24=72\) μC. The voltages are \(72\div4=18\) V and \(72\div12=6\) V, which add to 24 V.</p>
+<p>(b) \(U=\tfrac12CV^2=\tfrac12\times3\times10^{-6}\times24^2=8.6\times10^{-4}\) J.</p>
+<p>(c) In parallel \(C=16\) μF, and \(U=\tfrac12\times16\times10^{-6}\times24^2=4.6\times10^{-3}\) J. This is \(16\div3\approx5.3\) times as much, because the combined capacitance is that many times larger at the same voltage.</p>
+</details>
+</div></section>

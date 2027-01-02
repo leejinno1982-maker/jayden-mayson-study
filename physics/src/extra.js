@@ -123,6 +123,15 @@ const MO={
    for(let x=100;x<=500;x+=50)s+=tx(x,32,'+','middle','var(--red)')+tx(x,282,'−','middle','var(--mark)');
    return s+`<circle cx="220" cy="${(72+d).toFixed(1)}" r="14" fill="var(--red)"/>`+tx(220,78+d,'+','middle','#fff')+(v?ar(244,72+d,244,72+d+v*.45):'')
     +`<circle cx="380" cy="${(228-d).toFixed(1)}" r="14" fill="var(--mark)"/>`+tx(380,234-d,'−','middle','#fff')+(v?ar(404,228-d,404,228-d-v*.45):'')+tx(548,156,'E','middle')}},
+ vfall:{d:6,h:320,f:t=>{const ko=L=='ko',k=Math.max(0,Math.min(1,t/4)),sd=k*k,x=82+sd*262,B=(bx,v,c,n)=>`<rect x="${bx}" y="${260-v*1.6}" width="56" height="${v*1.6}" fill="${c}"/>`+tx(bx+28,252-v*1.6,nn(v,0)+' eV')+tx(bx+28,284,n);
+   let s=`<rect x="50" y="50" width="14" height="200" fill="var(--red)"/><rect x="362" y="50" width="14" height="200" fill="var(--mark)"/>`;
+   [[135,'75 V'],[213,'50 V'],[291,'25 V']].forEach(([lx,l])=>{s+=`<path d="M${lx} 56V244" stroke="var(--line)" stroke-width="2" stroke-dasharray="7 6"/>`+tx(lx,272,l)});
+   return s+tx(57,272,'100 V')+tx(369,272,'0 V')+`<circle cx="${x.toFixed(1)}" cy="150" r="13" fill="var(--red)"/>`+tx(x,156,'+','middle','#fff')+(k>0&&k<1?ar(x+16,150,x+16+60*k,150):'')
+    +B(430,100*(1-sd),'var(--mark)',ko?'위치 E':'potential')+B(520,100*sd,'var(--red)',ko?'운동 E':'kinetic')+tx(213,34,ko?'양성자가 100 V에서 0 V로':'a proton falls from 100 V to 0 V')}},
+ capch:{d:8,h:320,f:t=>{const ko=L=='ko',k=Math.max(0,Math.min(1,t/6)),n=Math.round(10*k),X=q=>290+q/.03*250,Y=v=>270-v/300*200;let s=`<rect x="70" y="70" width="12" height="170" fill="var(--red)"/><rect x="150" y="70" width="12" height="170" fill="var(--mark)"/>`;
+   for(let i=0;i<n;i++)s+=tx(56,86+i*17,'+','middle','var(--red)')+tx(176,86+i*17,'−','middle','var(--mark)');
+   return s+`<path d="M290 50V270H560" fill="none" stroke="currentColor" stroke-width="2"/><path d="M290 270L${X(.03*k).toFixed(1)} ${Y(300*k).toFixed(1)}V270Z" fill="var(--mark)" opacity=".25"/><path d="M290 270L${X(.03*k).toFixed(1)} ${Y(300*k).toFixed(1)}" stroke="var(--mark)" stroke-width="4"/><circle cx="${X(.03*k).toFixed(1)}" cy="${Y(300*k).toFixed(1)}" r="7" fill="var(--red)"/>`
+    +tx(282,56,'300 V','end')+tx(540,292,'0.03 C')+tx(116,276,nn(300*k,0)+' V')+tx(116,300,(.03*k).toFixed(3)+' C')+tx(425,34,(ko?'저장된 에너지 ':'energy stored ')+nn(4.5*k*k)+' J')}},
  pend2:{d:8,h:320,f:t=>clock(t)+[[170,60,1,'0.25 m'],[420,240,2,'1 m']].map(([px,l,T,lab])=>{const a=Math.PI/9*Math.cos(2*Math.PI*t/T),x=px+l*Math.sin(a),y=30+l*Math.cos(a);
    return `<path d="M${px-50} 30H${px+50}" stroke="currentColor" stroke-width="3"/><path d="M${px} 30L${x} ${y}" stroke="currentColor" stroke-width="2"/><circle cx="${x}" cy="${y}" r="13" fill="var(--mark)"/>`+tx(px,306,lab+',  '+T+' s')}).join('')},
  cannon:{d:10,h:340,f:t=>{const R=90,cx=300,cy=185,r0=1.25,vc=Math.sqrt(1/r0),T=t*.95;
