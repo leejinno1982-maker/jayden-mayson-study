@@ -1,0 +1,187 @@
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>물리 · 1부 역학 · 8장</p>
+<h1>중력</h1>
+<p style="margin-top:16px">사과를 땅으로 당기는 힘은 달을 궤도에 붙잡아 두고 행성들을 태양 둘레에 붙잡아 두는 힘과 같은 힘이다. 짧은 법칙 하나가 이 모두를 설명한다. 이 법칙으로 지구의 질량을 재고, 인공위성을 띄우고, 로켓이 영영 떠나려면 얼마나 빨라야 하는지 계산할 수 있다.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="별 둘레의 길쭉한 궤도를 도는 행성."><ellipse cx="250" cy="120" rx="190" ry="90" fill="none" stroke="#9bc5ef" stroke-width="2"/><circle cx="340" cy="120" r="22" fill="#ffc766"/><circle cx="96" cy="68" r="10" fill="#fff"/><g transform="translate(96 68) rotate(-37.41)" fill="#fff"><path d="M0 -1.5H30.8v3H0Z"/><path transform="translate(42.8)" d="M0 0L-15 -7V7Z"/></g></svg>
+</div></div></div></header>
+
+<section class="band" id="c8-1"><div class="in"><h2>1. 사과와 달</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>돌을 놓으면 떨어진다. 달도 지구 쪽으로 당겨지고 있지만 결코 지구에 닿지 않는다. 달은 옆으로 아주 빠르게 움직이고 있어서, 떨어지는 동안 땅이 그 아래에서 둥글게 휘어 멀어진다. 달은 언제나 떨어지고 있다. 지구로 떨어지는 것이 아니라 지구 둘레로 떨어진다.</p></div>
+<p>뉴턴 이전의 사람들은 하늘이 땅 위의 물체와 다른 규칙을 따른다고 생각했다. 뉴턴은 사과를 떨어뜨리는 힘이 달까지 닿는 것은 아닐까 물었다. 이 생각은 숫자로 시험해 볼 수 있었다.</p>
+<p>달은 반지름 약 384 000 km인 원을 그리며 27.3일, 곧 약 2 360 000초에 한 번 지구를 돈다. 달의 속력은 원둘레를 그 시간으로 나눈 값이다.</p>
+<div class="eq">\[v=\frac{2\times3.14\times384\,000\ \text{km}}{2\,360\,000\ \text{s}}\approx1.02\ \text{km/s}\]</div>
+<p>2장에서 보았듯이 원운동하는 물체는 중심 쪽으로 \(v^2\div r\)만큼 가속된다. 달에서 이 값을 미터로 계산하면 \(1020^2\div384\,000\,000\approx0.0027\) m/s²이다. 지표의 사과는 9.8 m/s²로 떨어진다. 달의 가속도는 \(9.8\div0.0027\approx3600\)분의 1이다.</p>
+<p>이제 거리를 비교한다. 사과는 지구 중심에서 지구 반지름 하나, 곧 6370 km 떨어져 있다. 달은 지구 반지름의 약 60배 떨어져 있다. 그리고 \(60\times60=3600\)이다. 지구가 당기는 힘은 정확히 거리의 제곱만큼 약해졌다. 사과와 달은 같은 힘을 따른다.</p>
+<p class="note">이 장에서는 필요한 곳에서 더 정확한 값 \(g=9.8\) m/s²을 쓴다.</p>
+</div></section>
+
+<section class="band pale" id="c8-2"><div class="in"><h2>2. 만유인력 법칙</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>모든 것은 다른 모든 것을 당긴다. 우리는 이 책을 당기고 책도 우리를 당긴다. 두 물체 가운데 적어도 하나가 행성처럼 엄청나게 크지 않으면 이 힘은 너무 약해서 느낄 수 없다. 힘은 두 물체의 질량이 클수록 커지고, 멀어지면 빠르게 약해진다.</p></div>
+<div class="box">
+<h3>뉴턴의 만유인력 법칙</h3>
+<p>모든 두 물체는 서로 당기며, 그 힘은 두 질량의 곱에 비례하고 두 중심 사이 거리의 제곱에 반비례한다.</p>
+</div>
+<div class="eq">\[F=\frac{Gm_1m_2}{r^2}\]</div>
+<p>말로 하면, 두 질량을 곱하고 상수 \(G\)를 곱한 다음 거리로 두 번 나눈다. 힘은 두 물체를 잇는 직선을 따라 작용하고, 제3법칙에 따라 둘은 서로를 똑같은 크기로 당긴다. 행성처럼 둥근 물체에서는 \(r\)를 중심 사이의 거리로 잰다.</p>
+<div class="box">
+<h3>필요한 수학 · 10의 거듭제곱</h3>
+<p>아주 큰 수와 아주 작은 수는 10의 거듭제곱으로 쓴다. \(10^3\)은 \(10\times10\times10=1000\)으로, 1 뒤에 0이 세 개다. 따라서 \(5.97\times10^{24}\)은 597 뒤에 0이 22개 더 붙은 수다. 음의 지수는 소수점 아래 자리를 센다. \(10^{-3}=0.001\)이다. 10의 거듭제곱끼리 곱할 때에는 위에 작게 쓴 수를 더한다. \(10^{5}\times10^{3}=10^{8}\). 나눌 때에는 뺀다. \(10^{5}\div10^{3}=10^{2}\).</p>
+</div>
+<p>상수는 \(G=6.67\times10^{-11}\) N m²/kg²이다. 아주 작은 값이다. 1 m 떨어진 1 kg짜리 물체 둘은 겨우 \(6.67\times10^{-11}\) N으로 서로 당긴다. 1 m 떨어져 선 60 kg인 두 사람은 \(6.67\times10^{-11}\times60\times60\div1^2\approx2.4\times10^{-7}\) N으로 당기는데, 고운 모래 한 알의 무게쯤이다.</p>
+<h3>거리 제곱에 반비례하는 규칙</h3>
+<svg viewBox="0 0 600 260" role="img" aria-label="한 점에서 퍼져 나가는 선들이 거리 r에서는 정사각형 하나를, 거리 2r에서는 넷을, 거리 3r에서는 아홉을 지난다."><circle cx="40" cy="130" r="8" fill="var(--red)"/><path d="M40 130L540 25" stroke="var(--line)" stroke-width="1.5"/><path d="M40 130L540 235" stroke="var(--line)" stroke-width="1.5"/><rect x="204" y="95" width="4" height="70" fill="var(--mark)"/><path d="M198 95.0h16" stroke="var(--mark)" stroke-width="2"/><path d="M198 165.0h16" stroke="var(--mark)" stroke-width="2"/><text x="206" y="250" text-anchor="middle" fill="currentColor">r</text><text x="206" y="24" text-anchor="middle" fill="currentColor">1</text><rect x="371" y="60" width="4" height="140" fill="var(--mark)"/><path d="M365 60.0h16" stroke="var(--mark)" stroke-width="2"/><path d="M365 130.0h16" stroke="var(--mark)" stroke-width="2"/><path d="M365 200.0h16" stroke="var(--mark)" stroke-width="2"/><text x="373" y="250" text-anchor="middle" fill="currentColor">2r</text><text x="373" y="24" text-anchor="middle" fill="currentColor">1/4</text><rect x="538" y="25" width="4" height="210" fill="var(--mark)"/><path d="M532 25.0h16" stroke="var(--mark)" stroke-width="2"/><path d="M532 95.0h16" stroke="var(--mark)" stroke-width="2"/><path d="M532 165.0h16" stroke="var(--mark)" stroke-width="2"/><path d="M532 235.0h16" stroke="var(--mark)" stroke-width="2"/><text x="540" y="250" text-anchor="middle" fill="currentColor">3r</text><text x="540" y="24" text-anchor="middle" fill="currentColor">1/9</text></svg>
+<p>한 점에서 고르게 퍼져 나가는 것은 멀리 갈수록 더 넓은 면에 나뉜다. 거리가 두 배면 넓이가 네 배이므로 효과는 사분의 일이 된다. 전등 빛도 같은 방식으로 약해진다.</p>
+<div class="scroll"><table><thead><tr><th>거리</th><th>\(r\)</th><th>\(2r\)</th><th>\(3r\)</th><th>\(10r\)</th><th>\(60r\)</th></tr></thead><tbody>
+<tr><td>\(r\)에서의 힘과 비교한 힘</td><td>1</td><td>1/4</td><td>1/9</td><td>1/100</td><td>1/3600</td></tr>
+</tbody></table></div>
+<h3>\(G\)를 재다</h3>
+<p>1798년 헨리 캐번디시는 양 끝에 작은 납 공을 단 가벼운 막대를 가는 줄에 매달고 큰 납 공 둘을 가까이 가져갔다. 아주 작은 인력이 줄을 잴 수 있을 만큼 비틀었다. \(G\)를 알면 다음 절에서 보듯이 지구의 질량을 계산할 수 있다. 이 실험은 지구의 무게를 잰 실험으로 알려졌다.</p>
+</div></section>
+
+<section class="band" id="c8-3"><div class="in"><h2>3. 무게와 g의 값</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>달에서는 무거운 우주복을 입은 우주 비행사가 아이처럼 뛰어오른다. 우주복의 질량은 지구에서와 같지만 달은 그것을 육분의 일의 힘으로만 당긴다. 목성에서는 같은 우주복의 무게가 지구에서의 두 배가 넘는다. 무게는 어디에 서 있는가에 달려 있다.</p></div>
+<p>무게는 행성이 당기는 중력이다. 질량 \(M\), 반지름 \(R\)인 행성의 표면에 있는 질량 \(m\)인 물체에서 만유인력 법칙과 익숙한 \(mg\)는 같아야 한다.</p>
+<div class="eq">\[mg=\frac{GMm}{R^2}\qquad\text{따라서}\qquad g=\frac{GM}{R^2}\]</div>
+<p>질량 \(m\)이 약분된다. 1장에서 보았듯이 모든 물체가 같은 가속도로 떨어지는 까닭이다. 지구는 \(M=5.97\times10^{24}\) kg, \(R=6.37\times10^{6}\) m이므로</p>
+<div class="eq">\[g=\frac{6.67\times10^{-11}\times5.97\times10^{24}}{(6.37\times10^{6})^2}=\frac{3.98\times10^{14}}{4.06\times10^{13}}\approx9.8\ \text{m/s}^2\]</div>
+<p>캐번디시는 이 계산을 거꾸로 했다. \(g\)와 \(R\), 그리고 새로 잰 \(G\)를 알고 있었으므로, 아무도 저울에 올릴 수 없는 한 가지, 곧 지구의 질량을 구했다.</p>
+<div class="scroll"><table><thead><tr><th>천체</th><th>질량 (kg)</th><th>반지름 (m)</th><th>표면의 \(g\) (m/s²)</th></tr></thead><tbody>
+<tr><td>지구</td><td>\(5.97\times10^{24}\)</td><td>\(6.37\times10^{6}\)</td><td>9.8</td></tr>
+<tr><td>달</td><td>\(7.35\times10^{22}\)</td><td>\(1.74\times10^{6}\)</td><td>1.6</td></tr>
+<tr><td>화성</td><td>\(6.42\times10^{23}\)</td><td>\(3.39\times10^{6}\)</td><td>3.7</td></tr>
+<tr><td>목성 (구름 꼭대기)</td><td>\(1.90\times10^{27}\)</td><td>\(6.99\times10^{7}\)</td><td>약 25</td></tr>
+</tbody></table></div>
+<h3>더 높은 곳</h3>
+<p>지표 위에서는 \(r\)가 \(R\)보다 커서 중력이 더 약하다. 국제 우주 정거장은 약 400 km 높이를 날므로 중심에서 6370 km가 아니라 6770 km 떨어져 있다. 그곳의 중력은 \((6370\div6770)^2\approx0.89\)배로 약해져 약 8.7 m/s²이다. 여전히 지표 값의 십분의 구다. 우주 비행사가 떠 있는 것은 중력이 없어져서가 아니다. 떠 있는 까닭은 4절에서 설명한다.</p>
+<p>높이 8.8 km인 에베레스트산 꼭대기에서 \(g\)는 천분의 삼도 줄지 않는다. 땅 가까이에서는 앞 장들에서처럼 \(g\)를 일정하다고 보아도 된다.</p>
+</div></section>
+
+<section class="band pale" id="c8-4"><div class="in"><h2>4. 궤도와 인공위성</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>공을 수평으로 던지면 조금 떨어진 곳에 떨어진다. 더 세게 던지면 더 멀리 떨어진다. 뉴턴은 아주 높은 산 위의 대포가 점점 더 빠르게 포탄을 쏘는 것을 상상했다. 어떤 특정한 속력에서는 포탄이 떨어지는 만큼 땅도 꼭 그만큼 휘어 멀어진다. 포탄은 영영 땅에 닿지 않는다. 인공위성이 된 것이다.</p></div>
+<div class="mo" data-mo="cannon"></div>
+<p class="note">같은 산꼭대기에서 쏜 세 발. 느린 두 발은 땅에 떨어진다. 가장 빠른 것은 지구 둘레를 원을 그리며 계속 떨어지기에 꼭 맞는 속력이다.</p>
+<p>반지름 \(r\)인 원 궤도를 도는 질량 \(m\)인 위성에서는 원운동에 필요한 중심 방향의 힘(4장)을 중력이 댄다.</p>
+<div class="eq">\[\frac{GMm}{r^2}=\frac{mv^2}{r}\qquad\text{따라서}\qquad v^2=\frac{GM}{r}\]</div>
+<p>말로 하면, 궤도 속력의 제곱은 \(GM\)을 궤도 반지름으로 나눈 값이다. 위성 자신의 질량은 약분된다. 우주 비행사가 놓은 스패너는 우주 정거장 옆에서 함께 궤도를 돈다. 높은 궤도일수록 느리다.</p>
+<p>지표 바로 위에서는 \(r\)가 거의 \(R\)이고, \(GM\div R\)는 \(g\times R\)와 같다. 따라서 \(v^2=9.8\times6.37\times10^{6}\approx6.24\times10^{7}\)이다. 제곱해서 이 값이 되는 수는 약 7900이다. 낮은 궤도의 위성은 7.9 km/s로 움직이고, 40 000 km인 지구 한 바퀴를 약 84분에 돈다.</p>
+<h3>우주 비행사가 떠 있는 까닭</h3>
+<p>3장에서 자유 낙하하는 승강기 안의 사람이 체중계에 올라서면 눈금이 0을 가리킨다는 것을 보았다. 체중계도 똑같이 빠르게 떨어지기 때문이다. 궤도를 도는 우주선은 언제나 자유 낙하하고 있고, 그 안의 모든 것이 함께 떨어진다. 아무것도 다른 것을 누르지 않는다. 이것을 무중력 상태라 부른다. 중력은 여전히 작용하고 있다. 작용하는 힘은 중력 하나뿐이고, 그 힘이 우주선을 궤도에 붙잡아 둔다.</p>
+<h3>머리 위에 머무는 위성</h3>
+<p>적도 위에서 지구가 도는 방향으로 정확히 하루에 한 바퀴 도는 위성은 땅 위의 같은 지점 위에 머문다. 5절의 주기 규칙으로 그 궤도를 구하면 반지름이 약 42 200 km, 곧 지표에서 35 800 km 높이여야 한다. 텔레비전 수신 안테나는 그곳에 머무는 위성을 향한다. 위치를 알려 주는 항법 위성은 더 낮은 약 20 000 km 높이를 날며 하루에 두 바퀴 돈다.</p>
+</div></section>
+
+<section class="band" id="c8-5"><div class="in"><h2>5. 케플러 법칙</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>혜성은 태양계의 차가운 바깥쪽을 여러 해 동안 천천히 떠다닌다. 그러다 몇 주 만에 태양 가까이를 휙 돌아 다시 멀어진다. 행성들도 덜 극적일 뿐 같은 일을 한다. 지구는 1월 초에 태양에 가장 가깝고 그때 가장 빠르게 움직인다.</p></div>
+<p>1600년대 초 요하네스 케플러는 튀코 브라헤가 잰 행성의 위치를 여러 해 동안 연구해 세 가지 규칙을 찾았다. 나중에 뉴턴은 이 셋이 모두 만유인력 법칙에서 나온다는 것을 보였다.</p>
+<div class="box">
+<h3>케플러 법칙</h3>
+<p>1. 행성은 태양을 한 초점으로 하는 타원 위를 움직인다.<br>2. 태양과 행성을 잇는 선은 같은 시간 동안 같은 넓이를 쓸고 지나간다.<br>3. 행성의 주기의 제곱은 궤도 크기의 세제곱에 비례한다.</p>
+</div>
+<h3>제1법칙: 타원</h3>
+<p>타원은 길게 늘인 원이다. 타원을 그리려면 판에 핀 두 개를 꽂고 실을 고리로 걸친 다음, 실을 팽팽하게 당긴 채 연필을 돌린다. 핀이 있는 자리가 각각 <b>초점</b>이다. 태양은 한 초점에 있고 다른 초점에는 아무것도 없다. 행성의 타원은 대부분 원에 아주 가까워서 축척에 맞게 그리면 둥글게 보인다. 궤도의 크기는 가장 긴 폭의 절반인 <b>긴반지름</b>으로 잰다. 원에서는 반지름이다.</p>
+<h3>제2법칙: 같은 넓이</h3>
+<div class="mo" data-mo="kepler"></div>
+<p class="note">길쭉한 궤도를 도는 행성. 조각마다 지나는 데 걸리는 시간이 같고 넓이도 모두 같다. 태양 가까이에서는 조각이 짧고 넓으므로 행성이 긴 길을 가야 한다.</p>
+<svg viewBox="0 0 600 290" role="img" aria-label="태양이 한 초점에 있는 타원 궤도. 태양에 가까운 곳과 먼 곳에서 같은 시간 동안 쓸고 지나간 두 조각이 칠해져 있고 넓이가 같다."><ellipse cx="290" cy="146" rx="170" ry="136.0" fill="none" stroke="currentColor" stroke-width="2"/><path d="M392.0 146L430.2 222.9L435.1 216.9L439.7 210.5L444.0 203.6L447.9 196.3L451.4 188.7L454.4 180.6L456.8 172.3L458.6 163.7L459.6 154.9L460.0 146.0L459.6 137.1L458.6 128.3L456.8 119.7L454.4 111.4L451.4 103.3L447.9 95.7L444.0 88.4L439.7 81.5L435.1 75.1L430.2 69.1Z" fill="var(--red)" fill-opacity=".3"/><path d="M392.0 146L122.3 123.8L121.8 126.0L121.5 128.2L121.1 130.4L120.8 132.7L120.6 134.9L120.4 137.1L120.2 139.3L120.1 141.5L120.0 143.8L120.0 146.0L120.0 148.2L120.1 150.5L120.2 152.7L120.4 154.9L120.6 157.1L120.8 159.3L121.1 161.6L121.5 163.8L121.8 166.0L122.3 168.2Z" fill="var(--mark)" fill-opacity=".3"/><circle cx="392" cy="146" r="12" fill="#e8a317"/><circle cx="188" cy="146" r="3" fill="currentColor"/><text x="392.0" y="180" text-anchor="middle" fill="currentColor">태양</text><text x="468" y="76" text-anchor="start" fill="currentColor">빠름</text><text x="112" y="116" text-anchor="end" fill="currentColor">느림</text></svg>
+<p>제2법칙은 각운동량 보존(7장)이다. 태양이 당기는 힘은 태양을 똑바로 향하므로 태양에 대한 돌림힘이 없다. 행성의 각운동량 \(mvr\)는 변하지 않는다. 가장 가까운 점과 가장 먼 점에서는 속도가 태양에서 그은 선에 수직이므로 거기서 \(v\times r\)의 값이 같다. 가장 가까운 점이 가장 먼 점보다 30배 가까운 혜성은 거기서 30배 빠르게 움직인다.</p>
+<h3>제3법칙: 주기</h3>
+<p>원 궤도에서는 제3법칙이 4절에서 나온다. 속력은 원둘레를 주기로 나눈 \(v=2\pi r\div T\)다. 제곱하면 \(v^2=4\pi^2r^2\div T^2\)이다. 이것을 \(GM\div r\)와 같게 놓고 정리한다.</p>
+<div class="eq">\[T^2=\frac{4\pi^2}{GM}\times r^3\]</div>
+<p>\(r^3\) 앞의 값은 한 별을 도는 모든 행성에서 같다. 거리를 천문단위(1 AU는 지구와 태양 사이의 거리)로, 주기를 년으로 재면 태양계에서 이 규칙은 간단히 \(T^2=r^3\)이다.</p>
+<div class="scroll"><table><thead><tr><th>행성</th><th>\(r\) (AU)</th><th>\(T\) (년)</th><th>\(r^3\)</th><th>\(T^2\)</th></tr></thead><tbody>
+<tr><td>금성</td><td>0.723</td><td>0.615</td><td>0.378</td><td>0.378</td></tr>
+<tr><td>지구</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>화성</td><td>1.52</td><td>1.88</td><td>3.51</td><td>3.53</td></tr>
+<tr><td>목성</td><td>5.20</td><td>11.86</td><td>140.6</td><td>140.7</td></tr>
+</tbody></table></div>
+<h3>태양의 질량 재기, 위성 자리 잡기</h3>
+<p>제3법칙에는 가운데 천체의 질량이 들어 있으므로 궤도를 저울로 쓸 수 있다. 지구의 궤도는 \(r=1.50\times10^{11}\) m, \(T=3.16\times10^{7}\) s다. \(M\)을 구하면 태양의 질량은 \(M=4\pi^2r^3\div(GT^2)\approx2.0\times10^{30}\) kg으로, 지구 질량의 약 33만 배다. 위성이 있는 행성, 서로 도는 먼 별들, 은하 전체의 질량도 같은 방법으로 구한다.</p>
+<p>위성이 지구를 하루, 곧 \(T=86\,400\) s에 한 바퀴 돌려면 이 법칙에서 \(r^3=GMT^2\div(4\pi^2)\approx7.5\times10^{22}\) m³이다. 세제곱해서 이 값이 되는 수는 \(4.22\times10^{7}\) m로, 4절의 42 200 km다.</p>
+</div></section>
+
+<section class="band pale" id="c8-6"><div class="in"><h2>6. 중력 위치 에너지</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>계단 한 층을 오르는 데 드는 힘은 그다음 층을 오를 때와 같다. 행성의 크기에서는 그렇지 않다. 지구에서 1 km 더 멀어질 때마다 앞의 1 km보다 조금씩 쉬워진다. 당기는 힘이 계속 약해지기 때문이다. 그래서 끝없이 멀리 가는 데 드는 노력의 합은 끝없이 크지 않다.</p></div>
+<p>5장에서는 높이 \(h\)만큼 올라갈 때 얻는 위치 에너지로 \(mgh\)를 썼다. 이것은 무게 \(mg\)가 올라가는 내내 같다고 가정한 것이고 지표 가까이에서만 맞는다. 먼 거리에서는 힘이 변하므로 일은 힘-거리 그래프 아래의 넓이다. 거리 제곱에 반비례하는 힘에서 이 넓이는 정확히 다음과 같다.</p>
+<div class="eq">\[r_1 \text{에서 } r_2 \text{까지 옮기는 데 드는 일}=\frac{GMm}{r_1}-\frac{GMm}{r_2}\]</div>
+<p>이 결과가 그럴듯하다는 것은 이렇게 알 수 있다. 이 값은 움직인 거리 \(r_2-r_1\)에 \(GMm\div(r_1r_2)\)를 곱한 것과 같은데, 이 힘은 출발점의 힘 \(GMm\div r_1^2\)과 도착점의 힘 \(GMm\div r_2^2\) 사이에 있다.</p>
+<p>1 kg인 물체를 지표에서 지구 반지름만큼 높은 곳으로, 곧 \(r_1=R\)에서 \(r_2=2R\)로 올릴 때를 \(mgh\)와 비교한다. 정확한 일은 \(GMm\div R-GMm\div(2R)=\tfrac12GMm\div R=\tfrac12mgR\approx3.1\times10^{7}\) J이다. \(h=R\)로 놓은 \(mgh\)는 그 두 배를 준다. 중력이 끝까지 처음 세기 그대로라고 보기 때문이다.</p>
+<h3>아주 먼 곳을 0으로 잡기</h3>
+<p>\(r_2\)를 한없이 키운다. 둘째 항이 0으로 줄어들고, 물체를 \(r\)에서 아주 먼 곳까지 옮기는 데 드는 일은 \(GMm\div r\)가 된다. 두 물체가 아주 멀리 떨어져 있을 때의 위치 에너지를 0으로 잡는 것이 자연스럽다. 그러면 거리 \(r\)에서는 위치 에너지가 0보다 그만큼 낮아야 한다.</p>
+<div class="eq">\[E_p=-\frac{GMm}{r}\]</div>
+<svg viewBox="0 0 600 290" role="img" aria-label="지구 중심에서의 거리에 따른 중력 위치 에너지 그래프. 지표에서 가장 큰 음수이고 멀어질수록 0에 가까워진다."><path d="M80 20V260M80 40H570" fill="none" stroke="currentColor" stroke-width="2"/><path d="M80.0 240.0 L91.0 221.8 L102.0 206.7 L113.0 193.8 L124.0 182.9 L135.0 173.3 L146.0 165.0 L157.0 157.6 L168.0 151.1 L179.0 145.3 L190.0 140.0 L201.0 135.2 L212.0 130.9 L223.0 127.0 L234.0 123.3 L245.0 120.0 L256.0 116.9 L267.0 114.1 L278.0 111.4 L289.0 109.0 L300.0 106.7 L311.0 104.5 L322.0 102.5 L333.0 100.6 L344.0 98.8 L355.0 97.1 L366.0 95.6 L377.0 94.1 L388.0 92.6 L399.0 91.3 L410.0 90.0 L421.0 88.8 L432.0 87.6 L443.0 86.5 L454.0 85.5 L465.0 84.4 L476.0 83.5 L487.0 82.6 L498.0 81.7 L509.0 80.8 L520.0 80.0 L531.0 79.2 L542.0 78.5 L553.0 77.7 L564.0 77.0" fill="none" stroke="var(--mark)" stroke-width="4"/><text x="70" y="45" text-anchor="end" fill="currentColor">0</text><text x="80" y="282" text-anchor="middle" fill="currentColor">R</text><text x="190" y="282" text-anchor="middle" fill="currentColor">2R</text><text x="300" y="282" text-anchor="middle" fill="currentColor">3R</text><text x="410" y="282" text-anchor="middle" fill="currentColor">4R</text><text x="520" y="282" text-anchor="middle" fill="currentColor">5R</text><path d="M190 36v8" stroke="currentColor" stroke-width="2"/><path d="M300 36v8" stroke="currentColor" stroke-width="2"/><path d="M410 36v8" stroke="currentColor" stroke-width="2"/><path d="M520 36v8" stroke="currentColor" stroke-width="2"/><circle cx="80" cy="240" r="6" fill="var(--red)"/><text x="92" y="246" text-anchor="start" fill="currentColor">지표</text><text x="560" y="30" text-anchor="end" fill="currentColor">아주 먼 곳</text></svg>
+<p>음의 부호는 물체가 붙잡혀 있다는 뜻이다. 끌어내려면 에너지를 더해 주어야 한다. 그래프는 바닥에 지구가 있는 우물과 같다. 지표 가까이의 작은 높이에서는 곡선이 거의 직선이고 그 기울기에서 다시 \(mgh\)가 나온다.</p>
+<h3>탈출 속력</h3>
+<p>공기를 무시할 때, 물체가 지표를 떠나 다시 떨어지지 않고 멀어지려면 얼마나 빨라야 할까? 우물을 올라갈 만큼의 운동 에너지가 있어야 한다.</p>
+<div class="eq">\[\tfrac12mv^2=\frac{GMm}{R}\qquad\text{따라서}\qquad v^2=\frac{2GM}{R}=2gR\]</div>
+<p>지구에서는 \(v^2=2\times6.24\times10^{7}\)이고 \(v\approx11.2\) km/s다. 물체의 질량은 이번에도 약분된다. \(v^2\)이 낮은 원 궤도에서의 값의 정확히 두 배라는 점도 눈여겨보자. 로켓은 올라가면서 계속 밀기 때문에 땅에서 이 속력에 이를 필요는 없지만 치러야 할 에너지는 같다.</p>
+<p>달의 탈출 속력은 2.4 km/s뿐이어서 대기를 붙잡아 두기에는 너무 낮다. 어떤 천체가 아주 작게 뭉쳐 탈출 속력이 빛의 속력 \(3\times10^{8}\) m/s에 이르면 빛조차 떠날 수 없다. 블랙홀이다. 태양의 질량이라면 그 크기는 반지름 약 3 km다.</p>
+<h3>궤도의 에너지</h3>
+<p>원 궤도의 위성은 \(v^2=GM\div r\)이므로 운동 에너지가 \(\tfrac12mv^2=\tfrac12GMm\div r\)다. 위치 에너지는 \(-GMm\div r\)다. 합은</p>
+<div class="eq">\[E=\tfrac12\frac{GMm}{r}-\frac{GMm}{r}=-\tfrac12\frac{GMm}{r}\]</div>
+<p>탈출하지 못하는 물체이므로 합이 음수인 것이 당연하다. 더 높은 궤도로 가려면 위성의 전체 에너지가 늘어야 하는데 속력은 오히려 느려진다. 운동 에너지가 줄어드는 동안 위치 에너지가 그 두 배만큼 늘어난다.</p>
+</div></section>
+
+<section class="band" id="c8-7"><div class="in"><h2>7. 중력장과 밀물·썰물</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>바닷가에서는 물이 하루에 두 번 해변을 올라왔다가 내려간다. 그 시각은 날마다 약 오십 분씩 늦어지며 달과 발을 맞춘다. 달이 바닷물을 당기고 있는 것이다. 놀라운 점은 밀물이 하루에 한 번이 아니라 두 번이라는 것이다.</p></div>
+<h3>장</h3>
+<p>지구는 빈 공간 너머의 달을 어떻게 당길까? 도움이 되는 그림은, 모든 질량이 둘레의 공간을 <b>중력장</b>으로 채운다는 것이다. 그곳에 놓인 다른 질량은 그 자리의 장에서 힘을 받는다. 장의 세기는 그곳에 놓인 1 kg마다 받는 힘이다.</p>
+<div class="eq">\[g=\frac{F}{m}=\frac{GM}{r^2}\]</div>
+<p>앞의 \(g\)와 같은 값이고 이번에는 1 kg마다 몇 뉴턴인지로 읽는다. 지표에서 장의 세기는 9.8 N/kg이고 중심을 향한다. 장이라는 그림은 4부에서 꼭 필요해진다. 거기서는 전기장과 자기장이 에너지와 파동을 실어 나른다.</p>
+<h3>밀물과 썰물</h3>
+<svg viewBox="0 0 600 240" role="img" aria-label="지구의 바닷물이 달을 향한 쪽과 그 반대쪽으로 두 군데 부풀어 있다. 달이 당기는 힘은 가까운 쪽에서 중심보다 세고 먼 쪽에서 약하다."><ellipse cx="200" cy="120" rx="118" ry="82" fill="var(--mark)" fill-opacity=".25" stroke="var(--mark)" stroke-width="2"/><circle cx="200" cy="120" r="78" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="530" cy="120" r="22" fill="none" stroke="currentColor" stroke-width="3"/><g transform="translate(122 120) rotate(0.00)" fill="var(--red)"><path d="M0 -2.0H18.0v4H0Z"/><path transform="translate(30.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(200 120) rotate(0.00)" fill="var(--red)"><path d="M0 -2.0H33.0v4H0Z"/><path transform="translate(45.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(278 120) rotate(0.00)" fill="var(--red)"><path d="M0 -2.0H48.0v4H0Z"/><path transform="translate(60.0)" d="M0 0L-15 -7V7Z"/></g><text x="200" y="228" text-anchor="middle" fill="currentColor">지구</text><text x="530" y="168" text-anchor="middle" fill="currentColor">달</text></svg>
+<p>달의 중력장은 지구 전체에서 같지 않다. 달을 향한 쪽은 달에 더 가까워서 지구 중심보다 조금 더 세게 당겨진다. 반대쪽은 중심보다 조금 덜 당겨진다. 지구 전체와 비교하면 가까운 쪽의 물은 앞으로 끌려가고 먼 쪽의 물은 뒤에 남는다. 바다는 양쪽으로 부푼다. 지구가 하루에 한 번 도는 동안 모든 곳이 두 부푼 곳을 지나간다. 그래서 밀물이 두 번이다.</p>
+<p>태양도 달의 절반에 조금 못 미치는 높이의 밀물을 일으킨다. 초승과 보름에 태양, 지구, 달이 한 줄로 서면 둘이 더해져 밀물과 썰물의 차가 특히 커진다. 밀물과 썰물은 지구의 이쪽과 저쪽에서 당기는 힘의 <i>차</i>에 달려 있고, 이 차는 당기는 힘 자체보다 거리에 따라 더 빨리 줄어든다. 태양이 지구를 당기는 힘 전체는 훨씬 세지만 가까운 달이 이기는 까닭이다.</p>
+</div></section>
+
+<section class="band pale" id="c8-8"><div class="in"><h2>8. 이 법칙이 설명한 것</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>1846년 천문학자들은 두 사람이 보이지 않는 행성이 있을 것이라고 계산한 하늘의 한 지점에 망원경을 돌렸다. 거기에 행성이 있었다. 그때까지 아무도 해왕성을 본 적이 없었지만, 해왕성이 천왕성을 당기는 힘이 그 존재를 드러냈다.</p></div>
+<p>법칙 하나와 운동 법칙으로 뉴턴과 그 뒤의 과학자들은 물체의 낙하, 달과 행성과 혜성의 궤도, 밀물과 썰물, 자전하는 지구가 조금 납작한 까닭을 설명했다. 에드먼드 핼리는 이 법칙으로 1682년에 보인 혜성이 1758년에 돌아온다고 예측했다. 혜성은 그가 죽은 지 16년 뒤에 돌아왔다.</p>
+<p>1781년에 발견된 천왕성은 예측한 길에서 조금씩 벗어났다. 위르뱅 르베리에와 존 쿠치 애덤스는 천왕성을 그렇게 흔들려면 미지의 행성이 어디에 있어야 하는지 각자 계산했다. 해왕성은 찾기 시작한 첫날 밤에 르베리에가 계산한 위치에서 1도 안쪽에서 발견되었다.</p>
+<p>이 법칙에도 한계가 있다. 태양에 가장 가까운 수성의 궤도는 조금씩 돌아가는데, 그 양의 일부는 뉴턴의 법칙으로 설명되지 않는다. 1915년 알베르트 아인슈타인의 일반 상대성 이론은 중력을 질량이 시간과 공간을 휘게 하는 것으로 설명했고 모자라는 양을 정확히 내놓았다. 상대성 이론은 23장에서 소개한다. 우주선과 인공위성, 태양계의 거의 모든 것에 대해서는 지금도 공학자들이 뉴턴의 법칙을 쓴다.</p>
+</div></section>
+
+<section class="band" id="c8-9"><div class="in"><h2>9. 자주 하는 오해</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>떠다니는 우주 비행사의 사진을 보면 중력이 대기가 끝나는 곳에서 멈춘다고 믿기 쉽다. 그렇지 않다. 중력은 달에도, 태양에도, 가장 먼 은하에도 닿는다.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>오해</th><th>바른 이해</th></tr></thead><tbody>
+<tr><td><b>우주에는 중력이 없다.</b></td><td>우주 정거장 높이에서도 중력은 땅에서의 약 십분의 구다.</td></tr>
+<tr><td><b>우주 비행사는 지구에서 멀어서 떠 있다.</b></td><td>우주 비행사와 우주선이 궤도에서 함께 떨어지고 있어서 떠 있다.</td></tr>
+<tr><td><b>위성은 엔진을 켜고 있어야 떨어지지 않는다.</b></td><td>공기가 없는 높이에서는 궤도를 도는 데 엔진이 필요 없다. 중력만으로 길이 원이나 타원으로 휜다.</td></tr>
+<tr><td><b>무거운 위성은 더 빨리, 또는 더 느리게 돈다.</b></td><td>위성의 질량은 약분된다. 궤도 속력은 가운데 천체와 반지름에만 달려 있다.</td></tr>
+<tr><td><b>달은 아무것도 당기지 않아서 떨어지지 않는다.</b></td><td>지구가 달을 당긴다. 그 힘이 달의 길을 계속 휘게 한다. 그 힘이 없으면 달은 직선으로 떠나 버린다.</td></tr>
+<tr><td><b>지구가 달을 당기는 힘이 달이 지구를 당기는 힘보다 세다.</b></td><td>두 힘은 크기가 같고 방향이 반대다. 지구가 덜 움직이는 것은 질량이 81배 크기 때문이다.</td></tr>
+<tr><td><b>밀물은 달 아래에서 하루에 한 번 일어난다.</b></td><td>부푼 곳은 달을 향한 쪽과 반대쪽 두 군데다. 그래서 대부분의 바닷가에서 밀물이 하루에 두 번이다.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band pale" id="c8-10"><div class="in"><h2>10. 연습 문제</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>중력 문제 가운데에는 상수가 전혀 필요 없는 것이 많다. 거리가 두 배면 힘은 사분의 일이다. 이미 아는 경우와 비교하는 편이 큰 수를 넣어 계산하는 것보다 빠르고 안전할 때가 많다.</p></div>
+<p>\(G=6.67\times10^{-11}\) N m²/kg²을 쓰고, 지구는 \(g=9.8\) m/s², \(R=6.37\times10^{6}\) m이므로 \(gR=6.24\times10^{7}\) m²/s²이다.</p>
+<h3>기본</h3>
+<p><b>문제 1.</b> 지표에서 무게가 600 N인 물체가 있다. 지구 중심에서 지구 반지름의 2배인 곳과 3배인 곳에서 지구가 이 물체를 당기는 힘은 각각 얼마인가?</p>
+<details><summary>풀이</summary>
+<p>힘은 중심에서의 거리의 제곱에 반비례한다. \(2R\)에서 \(600\div4=150\) N, \(3R\)에서 \(600\div9\approx67\) N이다.</p>
+</details>
+<p><b>문제 2.</b> 어떤 소행성이 반지름 4 AU인 거의 원에 가까운 궤도로 태양을 돈다. 이 소행성의 1년은 얼마인가?</p>
+<details><summary>풀이</summary>
+<p>\(T^2=r^3=4^3=64\)이므로 \(T=8\)년이다.</p>
+</details>
+<h3>고등학교와 수능 수준</h3>
+<p><b>문제 3.</b> 화성의 질량은 \(6.42\times10^{23}\) kg, 반지름은 \(3.39\times10^{6}\) m다. 화성 표면의 \(g\)와 그곳에서 질량 60 kg인 사람의 무게를 구하여라.</p>
+<details><summary>풀이</summary>
+<p>\(g=GM\div R^2=(6.67\times10^{-11}\times6.42\times10^{23})\div(3.39\times10^{6})^2=4.28\times10^{13}\div1.15\times10^{13}\approx3.7\) m/s²이다. 사람의 무게는 \(60\times3.7\approx220\) N이고 지구에서는 약 590 N이다.</p>
+</details>
+<p><b>문제 4.</b> 위성이 지표에서 지구 반지름만큼 높은 원 궤도를 돈다. 속력과 주기를 구하여라.</p>
+<details><summary>풀이</summary>
+<p>궤도 반지름은 \(2R\)다. \(v^2=GM\div(2R)=gR\div2=3.12\times10^{7}\)이므로 \(v\approx5.6\) km/s다. 원둘레는 \(2\times3.14\times2\times6.37\times10^{6}\approx8.0\times10^{7}\) m이므로 \(T\approx8.0\times10^{7}\div5590\approx14\,300\) s, 약 4시간이다.</p>
+</details>
+<h3>대학 수준</h3>
+<p><b>문제 5.</b> 달 표면에서의 탈출 속력을 구하여라. 달의 질량은 \(7.35\times10^{22}\) kg, 반지름은 \(1.74\times10^{6}\) m다.</p>
+<details><summary>풀이</summary>
+<p>\(v^2=2GM\div R=2\times6.67\times10^{-11}\times7.35\times10^{22}\div1.74\times10^{6}\approx5.63\times10^{6}\)이다. 제곱해서 이 값이 되는 수는 약 2370이므로 \(v\approx2.4\) km/s다.</p>
+</details>
+<p><b>문제 6.</b> 지표에 정지해 있는 1000 kg 위성을 문제 4의 원 궤도에 올리는 데 필요한 에너지는 얼마인가? 지구의 자전과 공기는 무시한다.</p>
+<details><summary>풀이</summary>
+<p>늘어나는 위치 에너지: \(GMm\div R-GMm\div(2R)=\tfrac12mgR=\tfrac12\times1000\times6.24\times10^{7}=3.12\times10^{10}\) J. 궤도에서의 운동 에너지: \(\tfrac12mv^2=\tfrac12\times1000\times3.12\times10^{7}=1.56\times10^{10}\) J. 합은 \(4.68\times10^{10}\) J이다. 삼분의 이는 높이에, 삼분의 일은 속력에 들어간다.</p>
+</details>
+</div></section>

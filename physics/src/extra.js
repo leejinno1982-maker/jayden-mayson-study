@@ -59,6 +59,16 @@ const ball=(x,y,r,s)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="var(--bg)" str
 const clock=t=>tx(585,24,'t = '+nn(t)+' s','end'),clockL=t=>tx(20,24,'t = '+nn(t)+' s','start');
 const bar=(x,v,k,name,unit='J',d=0)=>`<rect x="${x}" y="${270-v*k}" width="70" height="${v*k}" fill="${name==M().pe?'var(--mark)':'var(--red)'}"/>`+tx(x+35,262-v*k,nn(v,d)+' '+unit)+tx(x+35,292,name);
 const MO={
+ cannon:{d:10,h:340,f:t=>{const R=90,cx=300,cy=185,r0=1.25,vc=Math.sqrt(1/r0),T=t*.95;
+  return `<circle cx="${cx}" cy="${cy}" r="${R}" fill="var(--pale)" stroke="currentColor" stroke-width="3"/><path d="M${cx-7} ${cy-R}L${cx} ${cy-R*r0}L${cx+7} ${cy-R}" fill="currentColor"/>`
+   +[[.6,'var(--line)'],[.85,'var(--mark)'],[1,'var(--red)']].map(([k,c])=>{let x=0,y=r0,vx=k*vc,vy=0,p=`M${cx} ${cy-R*r0}`,n=0;const dt=.004;
+    while(n*dt<T){const r=Math.hypot(x,y);if(r<1)break;const g=-1/(r*r*r);vx+=g*x*dt;vy+=g*y*dt;x+=vx*dt;y+=vy*dt;n++;if(n%8==0)p+=`L${(cx+R*x).toFixed(1)} ${(cy-R*y).toFixed(1)}`}
+    return `<path d="${p}" fill="none" stroke="${c}" stroke-width="3"/><circle cx="${cx+R*x}" cy="${cy-R*y}" r="6" fill="${c}"/>`}).join('')}},
+ kepler:{d:8,h:330,f:t=>{const a=180,e=.6,b=144,cx=280,cy=172,fx=cx+a*e,P=m=>{let E=m;for(let i=0;i<30;i++)E-=(E-e*Math.sin(E)-m)/(1-e*Math.cos(E));return [cx+a*Math.cos(E),cy-b*Math.sin(E)]},k=Math.PI/6;
+  let s='';for(let j=0;j<12;j+=2){let p=`M${fx} ${cy}`;for(let i=0;i<=16;i++){const q=P(k*(j-.5+i/16));p+=`L${q[0].toFixed(1)} ${q[1].toFixed(1)}`}s+=`<path d="${p}Z" fill="var(--mark)" opacity=".18"/>`}
+  const q=P(2*Math.PI*t/8),r=Math.hypot(q[0]-fx,q[1]-cy)/a,v=Math.sqrt(2/r-1)/Math.sqrt(2/1.6-1);
+  return s+`<ellipse cx="${cx}" cy="${cy}" rx="${a}" ry="${b}" fill="none" stroke="currentColor" stroke-width="2"/><path d="M${fx} ${cy}L${q[0]} ${q[1]}" stroke="var(--red)" stroke-width="2"/><circle cx="${fx}" cy="${cy}" r="12" fill="#e8a317"/><circle cx="${q[0]}" cy="${q[1]}" r="9" fill="var(--mark)"/>`
+   +tx(20,24,(L=='en'?'speed: ':'속력: ')+nn(v)+(L=='en'?' × slowest':' × 가장 느릴 때'),'start')}},
  rollrace:{d:2.05,h:290,f:t=>clock(t)+[[3,'hoop','고리'],[4,'disc','원판'],[30/7,'ball','공']].map(([a,en,ko],i)=>{const x0=40+185*i,s=Math.min(10+20*a*t*t/2,190),x=x0+.8*s+7.2,y=70+.6*s-9.6,r=12,g=s/r*180/Math.PI;
    return `<path d="M${x0} 70V190H${x0+160}Z" fill="none" stroke="currentColor" stroke-width="3"/><g transform="translate(${x} ${y}) rotate(${g})"><circle r="${r}" fill="${i==0?'var(--bg)':i==1?'var(--pale)':'var(--mark)'}" stroke="var(--mark)" stroke-width="${i==0?5:3}"/><path d="M0 0H${r}" stroke="${i==2?'#fff':'var(--red)'}" stroke-width="3"/></g>`
     +tx(x0+80,225,L=='en'?en:ko)+tx(x0+80,255,nn(Math.min(a*t,Math.sqrt(18*a)))+' m/s')}).join('')},
