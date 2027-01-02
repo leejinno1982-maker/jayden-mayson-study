@@ -105,6 +105,14 @@ const MO={
    +tx(X(2),Y(200)+6,ko?'알짜 일 400 J':'net work 400 J')+tx(52,Y(100)+5,'100','end')+tx(52,Y(300)+5,'300','end')+tx(52,34,'kPa','end')+tx(X(1),290,'1 L')+tx(X(3),290,'3 L')
    +`<path d="M560 110H360V190H560" fill="none" stroke="currentColor" stroke-width="3"/><rect x="363" y="113" width="${(px-363).toFixed(1)}" height="74" fill="var(--red)" opacity="${(.08+p/1200).toFixed(2)}"/><rect x="${px.toFixed(1)}" y="113" width="12" height="74" fill="var(--mark)"/><path d="M${(px+12).toFixed(1)} 150H585" stroke="var(--mark)" stroke-width="5"/>`
    +tx(460,90,nn(v)+' L, '+nn(p,0)+' kPa')+tx(330,312,S[i])}},
+ wavetr:{d:8,h:300,f:t=>{const ko=L=='ko';let s='';for(let i=0;i<40;i++){const x=40+i*13.4,p=2*Math.PI*(x/160-t/2),c=i==18?'var(--red)':'var(--mark)',r=i==18?8:5;
+   s+=`<circle cx="${x.toFixed(1)}" cy="${(95-32*Math.sin(p)).toFixed(1)}" r="${r}" fill="${c}"/><circle cx="${(x+15*Math.sin(p)).toFixed(1)}" cy="225" r="${r}" fill="${c}"/>`}
+  return s+tx(300,34,ko?'횡파: 점은 위아래로만 움직인다':'transverse: each dot only moves up and down')+tx(300,176,ko?'종파: 점은 앞뒤로만 움직인다':'longitudinal: each dot only moves to and fro')+ar(240,275,360,275)+tx(300,266,ko?'파동의 진행 방향':'the wave travels this way')}},
+ standing:{d:9,h:320,f:t=>{const ko=L=='ko';return [[1,70,'330 Hz'],[2,160,'660 Hz'],[3,250,'990 Hz']].map(([n,y,l])=>{let p='';for(let i=0;i<=80;i++)p+=(i?'L':'M')+(60+i*5.5).toFixed(1)+' '+(y-30*Math.sin(n*Math.PI*i/80)*Math.cos(2*Math.PI*n*.4*t)).toFixed(1);
+   let d='';for(let k=0;k<=n;k++)d+=`<circle cx="${60+k*440/n}" cy="${y}" r="5" fill="var(--red)"/>`;
+   return `<path d="${p}" fill="none" stroke="var(--mark)" stroke-width="4"/>`+d+tx(30,y+6,''+n)+tx(514,y+6,l,'start')}).join('')+tx(300,308,ko?'빨간 점: 마디':'red dots: nodes','middle','var(--red)')}},
+ doppler:{d:8,h:300,f:t=>{const ko=L=='ko',sx=150+40*t;let s='';for(let k=0;k*0.5<=t;k++){const r=120*(t-k*.5);if(r<520)s+=`<circle cx="${150+20*k}" cy="150" r="${r.toFixed(1)}" fill="none" stroke="var(--mark)" stroke-width="2.5"/>`}
+  return s+`<circle cx="${sx.toFixed(1)}" cy="150" r="9" fill="var(--red)"/>`+ar(sx+14,150,sx+54,150)+`<rect x="0" y="262" width="600" height="38" fill="var(--bg)"/>`+tx(10,288,ko?'뒤: 낮은 소리':'behind: lower pitch','start')+tx(590,288,ko?'앞: 높은 소리':'ahead: higher pitch','end')}},
  pend2:{d:8,h:320,f:t=>clock(t)+[[170,60,1,'0.25 m'],[420,240,2,'1 m']].map(([px,l,T,lab])=>{const a=Math.PI/9*Math.cos(2*Math.PI*t/T),x=px+l*Math.sin(a),y=30+l*Math.cos(a);
    return `<path d="M${px-50} 30H${px+50}" stroke="currentColor" stroke-width="3"/><path d="M${px} 30L${x} ${y}" stroke="currentColor" stroke-width="2"/><circle cx="${x}" cy="${y}" r="13" fill="var(--mark)"/>`+tx(px,306,lab+',  '+T+' s')}).join('')},
  cannon:{d:10,h:340,f:t=>{const R=90,cx=300,cy=185,r0=1.25,vc=Math.sqrt(1/r0),T=t*.95;
