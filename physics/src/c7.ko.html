@@ -1,0 +1,206 @@
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>물리 · 1부 역학 · 7장</p>
+<h1>회전 운동</h1>
+<p style="margin-top:16px">지금까지는 모든 물체를 점 하나로 다루었다. 실제 물체는 돌기도 한다. 문이 열리고 바퀴가 구르고 스케이트 선수가 회전한다. 회전 운동에는 힘, 질량, 에너지, 운동량에 해당하는 양이 따로 있고, 그 모두가 새로운 요소 하나, 곧 축에서의 거리에 달려 있다.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="도는 바퀴와 평형을 이룬 시소."><circle cx="130" cy="110" r="70" fill="none" stroke="#9bc5ef" stroke-width="3"/><path d="M130 40V180M60 110H200M80 60L180 160M180 60L80 160" stroke="#9bc5ef" stroke-width="2"/><circle cx="130" cy="110" r="8" fill="#fff"/><path d="M270 150H470" stroke="#fff" stroke-width="5"/><path d="M370 153L345 200H395Z" fill="#ffc766"/><circle cx="290" cy="128" r="20" fill="#ffc766"/><circle cx="420" cy="136" r="12" fill="#fff"/></svg>
+</div></div></div></header>
+
+<section class="band" id="c7-1"><div class="in"><h2>1. 도는 물체</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>문이 열리는 모습을 보자. 손잡이가 있는 쪽 끝은 큰 호를 그리고, 문의 가운데는 더 작은 호를 그리며, 경첩이 있는 쪽 끝은 거의 움직이지 않는다. 문의 모든 부분이 같은 시간에 같은 각도를 돌지만 부분마다 가는 거리는 다르다.</p></div>
+<p>움직여도 모양이 변하지 않는 물체를 <b>강체</b>라 한다. 강체가 돌 때 모든 점은 한 직선을 중심으로 원을 그리며 움직인다. 이 직선이 <b>회전축</b>이다. 문에서는 경첩을 지나는 선이 축이다.</p>
+<p>2장에서는 원운동을 1초에 도는 횟수로 나타냈다. 축에서 \(r\)만큼 떨어진 점이 1초에 \(n\)바퀴 돌면 1초에 원둘레를 \(n\)번 가므로 속력은 다음과 같다.</p>
+<div class="eq">\[v=2\pi r\times n\]</div>
+<p>반지름 0.3 m인 바퀴가 1초에 2바퀴 돈다. 테두리의 점은 \(2\times3.14\times0.3\times2\approx3.8\) m/s로 움직인다. 중심에서 절반 거리인 0.15 m의 점은 그 절반인 1.9 m/s로 움직인다.</p>
+<p>강체의 모든 점은 1초에 도는 횟수가 같다. 그래서 각 점의 속력은 축에서의 거리에 비례한다. 속력을 거리로 나누면 모든 점에서 같은 값이 나온다.</p>
+<div class="box">
+<h3>강체가 도는 빠르기</h3>
+<p>도는 강체의 모든 점에서, 속력을 축에서의 거리로 나눈 값 \(v\div r\)는 같다. 이 장에서는 이 값을 회전 빠르기라 부른다. 1초에 도는 횟수에 \(2\pi\)를 곱한 값과 같다.</p>
+</div>
+<p>위의 바퀴에서 \(v\div r\)는 테두리에서 \(3.8\div0.3\approx12.6\), 절반 거리에서 \(1.9\div0.15\approx12.6\)이다. 단위는 ‘매 초’다. 바퀴가 빨라질 때 테두리는 안쪽 점보다 더 빨리 빨라지지만, 길을 따르는 가속도를 거리로 나눈 값 \(a\div r\)는 역시 모든 점에서 같다.</p>
+</div></section>
+
+<section class="band pale" id="c7-2"><div class="in"><h2>2. 돌림힘</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>문을 경첩 가까이에서 밀면 아무리 세게 밀어도 거의 움직이지 않는다. 손잡이를 손가락 하나로 밀면 쉽게 열린다. 손잡이를 경첩에서 먼 곳에 다는 데에는 까닭이 있다. 짧은 스패너로 꿈쩍도 않던 너트가 긴 스패너로는 돌아간다.</p></div>
+<p>힘이 물체를 돌리는 효과는 두 가지에 달려 있다. 힘의 크기, 그리고 힘이 축에서 얼마나 먼 곳에 작용하는가다. 둘을 곱한 값이 <b>돌림힘</b>(토크)이며 힘의 모멘트라고도 한다.</p>
+<div class="eq">\[\tau=F\times d\]</div>
+<p>말로 하면, 돌림힘은 힘에, 축에서 힘이 작용하는 직선까지의 거리를 곱한 값이다. 기호 \(\tau\)는 그리스 문자 타우다. 거리 \(d\)를 <b>팔 길이</b>라 한다. 돌림힘의 단위는 뉴턴 미터, N m다.</p>
+<svg viewBox="0 0 600 250" role="img" aria-label="위에서 본 문. 같은 10 N의 힘을 경첩에서 0.8 m 떨어진 손잡이와 0.2 m 떨어진 곳에 각각 준다."><circle cx="80" cy="160" r="9" fill="currentColor"/><path d="M80 160H500" stroke="var(--mark)" stroke-width="8"/><g transform="translate(420 70) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H68.0v4H0Z"/><path transform="translate(80.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(165 70) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H68.0v4H0Z"/><path transform="translate(80.0)" d="M0 0L-15 -7V7Z"/></g><text x="420" y="58" text-anchor="middle" fill="currentColor">10 N</text><text x="165" y="58" text-anchor="middle" fill="currentColor">10 N</text><text x="80" y="140" text-anchor="middle" fill="currentColor">경첩</text><path d="M80 186H165M80 179V193M165 179V193M80 222H420M80 215V229M420 215V229" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="180" y="192" text-anchor="start" fill="currentColor">0.2 m</text><text x="435" y="228" text-anchor="start" fill="currentColor">0.8 m</text></svg>
+<p>경첩에서 0.8 m 떨어진 손잡이를 10 N으로 밀면 돌림힘은 \(10\times0.8=8\) N m다. 경첩에서 0.2 m인 곳을 같은 힘으로 밀면 \(10\times0.2=2\) N m뿐이다. 거기서 8 N m를 내려면 40 N으로 밀어야 한다.</p>
+<p class="note">줄도 뉴턴에 미터를 곱한 단위지만 돌림힘의 뉴턴 미터는 줄이 아니다. 일에서는 힘과 거리가 같은 직선 위에 있다. 돌림힘에서는 둘이 서로 수직이다.</p>
+<h3>어느 쪽으로 도는가</h3>
+<p>돌림힘은 물체를 시계 방향이나 반시계 방향 가운데 한쪽으로 돌리려 한다. 직선 위의 힘에서처럼 둘을 반대 부호로 다룬다. 크기가 같고 방향이 반대인 두 돌림힘은 상쇄된다.</p>
+<h3>미는 방향이 중요하다</h3>
+<p>손잡이를 경첩 쪽으로 똑바로 밀면 문은 전혀 돌지 않는다. 힘의 작용선이 축을 지나므로 팔 길이가 0이다. 힘 가운데 축에서 그은 선에 수직인 성분만 돌리는 효과를 낸다.</p>
+<p>경첩에서 0.8 m 떨어진 손잡이를 비스듬한 줄로 50 N으로 당긴다. 힘은 문과 변의 비가 3, 4, 5인 삼각형을 이루어, 문을 따라 4만큼일 때 문에 수직으로 3만큼이다. 수직 성분은 \(50\times3/5=30\) N이다. 돌림힘은 \(30\times0.8=24\) N m다. 문을 따르는 40 N은 경첩을 당길 뿐이다.</p>
+<h3>힘과 거리를 맞바꾸는 도구</h3>
+<p>스패너, 병따개, 가위, 외바퀴 손수레는 모두 한쪽에는 긴 팔을, 다른 쪽에는 짧은 팔을 쓴다. 축에서 먼 곳의 작은 힘이 가까운 곳의 큰 힘과 맞서거나 이긴다. 공짜는 없다. 손은 긴 거리를 움직이고 짐은 짧은 거리를 움직이며, 5장에서 본 대로 양쪽에서 한 일은 같다.</p>
+</div></section>
+
+<section class="band" id="c7-3"><div class="in"><h2>3. 평형</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>어른이 시소의 가운데 가까이 앉고 어린아이가 끝에 멀리 앉으면 아이가 어른과 수평을 이룰 수 있다. 무거운 사람이 더 가까이 앉아야 한다. 둘 가운데 누구라도 자리를 옮기면 수평이 깨진다.</p></div>
+<svg viewBox="0 0 600 250" role="img" aria-label="시소. 무게 300 N인 아이가 받침점에서 2 m 떨어진 곳에, 무게 600 N인 어른이 반대쪽으로 1 m 떨어진 곳에 앉아 있다. 시소는 수평이다."><path d="M60 130H540" stroke="currentColor" stroke-width="6"/><path d="M340 134L310 200H370Z" fill="var(--red)"/><circle cx="100" cy="100" r="22" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="460" cy="92" r="30" fill="none" stroke="var(--mark)" stroke-width="3"/><g transform="translate(100 140) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H38.0v4H0Z"/><path transform="translate(50.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(460 140) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H63.0v4H0Z"/><path transform="translate(75.0)" d="M0 0L-15 -7V7Z"/></g><text x="100" y="210" text-anchor="middle" fill="currentColor">300 N</text><text x="520" y="200" text-anchor="middle" fill="currentColor">600 N</text><path d="M100 236H460M100 228V244M340 228V244M460 228V244" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="220" y="226" text-anchor="middle" fill="currentColor">2 m</text><text x="400" y="226" text-anchor="middle" fill="currentColor">1 m</text></svg>
+<p>질량 30 kg인 아이는 무게가 300 N이고 받침점에서 2 m 떨어진 곳에 앉아 있다. 아이 쪽으로 시소를 내리는 돌림힘은 \(300\times2=600\) N m다. 질량 60 kg인 어른은 무게가 600 N이다. 수평을 이루려면 어른이 반대 방향으로 600 N m를 내야 하므로 받침점에서 \(600\div600=1\) m인 곳에 앉는다.</p>
+<div class="box">
+<h3>지레의 법칙</h3>
+<p>받침점에 대한 시계 방향 돌림힘의 합과 반시계 방향 돌림힘의 합이 같을 때 지레는 평형을 이룬다.</p>
+</div>
+<p>아르키메데스는 이천 년도 더 전에 이것을 증명했고, 설 자리와 충분히 긴 지레만 있으면 지구도 움직이겠다고 장담했다고 전해진다.</p>
+<h3>가만히 있기 위한 두 조건</h3>
+<p>물체가 어디로 움직이지도 않고 돌기 시작하지도 않으며 정지해 있으려면 두 가지가 모두 성립해야 한다.</p>
+<div class="box">
+<h3>강체의 평형</h3>
+<p>1. 알짜힘이 0이다. 2. 어떤 축을 골라도 알짜 돌림힘이 0이다.</p>
+</div>
+<p>시소에서 첫째 조건은 받침점이 주는 힘을 알려 준다. 받침점은 위로 \(300+600=900\) N으로 밀어야 한다. 받침점의 힘은 팔 길이가 0이어서 받침점에 대한 돌림힘이 없다. 그래서 받침점을 축으로 잡으면 편리하다. 거기에 작용하는 모르는 힘이 돌림힘의 합에서 빠진다.</p>
+<h3>두 받침 위의 널빤지</h3>
+<svg viewBox="0 0 600 260" role="img" aria-label="길이 4 m인 널빤지가 양 끝의 받침 위에 놓여 있다. 널빤지의 무게 200 N은 한가운데에 작용한다. 무게 600 N인 사람이 왼쪽 끝에서 1 m 떨어진 곳에 서 있다. 두 받침은 위로 550 N과 250 N으로 민다."><path d="M100 120H500" stroke="currentColor" stroke-width="8"/><path d="M100 126L80 170H120ZM500 126L480 170H520Z" fill="var(--line)"/><g transform="translate(200 124) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H74.0v4H0Z"/><path transform="translate(86.0)" d="M0 0L-15 -7V7Z"/></g><text x="188" y="200" text-anchor="end" fill="currentColor">600 N</text><g transform="translate(300 124) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H34.0v4H0Z"/><path transform="translate(46.0)" d="M0 0L-15 -7V7Z"/></g><text x="300" y="192" text-anchor="middle" fill="currentColor">200 N</text><g transform="translate(100 110) rotate(-90.00)" fill="var(--mark)"><path d="M0 -2.0H68.0v4H0Z"/><path transform="translate(80.0)" d="M0 0L-15 -7V7Z"/></g><text x="112" y="40" text-anchor="start" fill="currentColor">550 N</text><g transform="translate(500 110) rotate(-90.00)" fill="var(--mark)"><path d="M0 -2.0H32.0v4H0Z"/><path transform="translate(44.0)" d="M0 0L-15 -7V7Z"/></g><text x="488" y="60" text-anchor="end" fill="currentColor">250 N</text><path d="M100 250H500M100 243V257M200 243V257M300 243V257M500 243V257" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="150" y="244" text-anchor="middle" fill="currentColor">1 m</text><text x="250" y="244" text-anchor="middle" fill="currentColor">1 m</text><text x="400" y="244" text-anchor="middle" fill="currentColor">2 m</text></svg>
+<p>길이 4 m이고 무게 200 N인 고른 널빤지가 양 끝의 받침 위에 놓여 있다. 무게 600 N인 사람이 왼쪽 끝에서 1 m 떨어진 곳에 서 있다. 두 받침은 각각 얼마의 힘으로 위로 미는가?</p>
+<p>고른 널빤지의 무게는 한가운데, 곧 양 끝에서 2 m인 곳에 작용한다. 그 까닭은 4절에서 설명한다. 왼쪽 받침을 축으로 잡아 그곳의 모르는 힘이 빠지게 한다. 사람은 \(600\times1=600\) N m, 널빤지의 무게는 \(200\times2=400\) N m를 내고 둘 다 시계 방향이다. 4 m 떨어진 오른쪽 받침이 반시계 방향으로 1000 N m를 내야 한다.</p>
+<div class="eq">\[R_{\text{오른쪽}}\times4=600+400\qquad\text{따라서}\qquad R_{\text{오른쪽}}=250\ \text{N}\]</div>
+<p>힘도 평형을 이루어야 한다. 두 받침이 함께 \(600+200=800\) N을 떠받치므로 왼쪽 받침은 \(800-250=550\) N으로 민다. 사람에게 가까운 받침이 더 많이 떠받친다. 오른쪽 받침을 축으로 잡아 확인하면 \(600\times3+200\times2=2200\) N m이고 \(550\times4=2200\) N m다.</p>
+</div></section>
+
+<section class="band pale" id="c7-4"><div class="in"><h2>4. 무게 중심과 넘어짐</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>자는 한가운데 아래에 손가락을 받치면 균형이 잡힌다. 빗자루는 솔에 가까운 곳에서 균형이 잡힌다. 길고 좁은 꽃병은 살짝 건드려도 넘어지지만 넓고 낮은 그릇은 흔들리다 제자리에 앉는다. 무게가 어디에 있는가, 바닥면이 얼마나 넓은가가 물체가 서 있을지를 정한다.</p></div>
+<p>중력은 물체의 모든 부분을 당긴다. 돌림힘을 계산할 때에는 그 작은 힘들을 모두, 한 점에 작용하는 하나의 힘, 곧 전체 무게로 바꿀 수 있다. 그 점이 <b>무게 중심</b>이다. 지표 근처에서는 6장의 질량 중심과 같은 점이다.</p>
+<p>모양이 규칙적인 고른 물체의 무게 중심은 기하학적 중심에 있다. 자의 한가운데, 공의 중심, 직사각형 판의 중심이다. 무게 중심이 물질 안에 있어야 하는 것은 아니다. 고리의 무게 중심은 비어 있는 가운데에 있다.</p>
+<p>불규칙한 납작한 물체의 무게 중심을 찾으려면 핀에 자유롭게 매단다. 물체는 무게 중심이 핀 바로 아래에 오도록 멈춘다. 그렇지 않으면 무게가 핀에 대해 돌림힘을 내기 때문이다. 연직선을 긋는다. 다른 점에 매달아 둘째 선을 긋는다. 두 선이 만나는 곳이 무게 중심이다.</p>
+<h3>넘어짐</h3>
+<svg viewBox="0 0 600 260" role="img" aria-label="기울어진 두 상자. 첫째 상자는 무게 중심에서 내린 연직선이 바닥면 안쪽에 떨어져 다시 제자리로 돌아간다. 둘째 상자는 연직선이 바닥면 밖에 떨어져 넘어진다."><path d="M20 230H580" stroke="currentColor" stroke-width="2"/><g transform="rotate(12 180 230)"><rect x="100" y="70" width="80" height="160" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="140" cy="150" r="6" fill="var(--red)"/></g><path d="M157.5 143V230" stroke="var(--red)" stroke-width="2" stroke-dasharray="6 5"/><text x="140" y="254" text-anchor="middle" fill="currentColor">되돌아간다</text><g transform="rotate(35 460 230)"><rect x="380" y="70" width="80" height="160" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="420" cy="150" r="6" fill="var(--red)"/></g><path d="M473 141V230" stroke="var(--red)" stroke-width="2" stroke-dasharray="6 5"/><text x="440" y="254" text-anchor="middle" fill="currentColor">넘어진다</text></svg>
+<p>상자를 한 모서리로 기울인다. 무게 중심을 지나는 연직선이 아직 바닥면 안쪽에 떨어지면, 그 모서리에 대한 무게의 돌림힘이 상자를 되돌린다. 선이 모서리 밖으로 나가면 돌림힘이 반대로 돌려 상자가 넘어진다.</p>
+<p>폭 0.4 m인 상자의 무게 중심이 바닥 한가운데에서 0.5 m 위에 있다. 무게 중심이 모서리 바로 위에 올 때 상자는 넘어지기 직전이다. 이것은 바닥이 5만큼 갈 때 2만큼 올라가도록, 약 22도 기울였을 때다. 같은 상자에 짐을 실어 무게 중심이 0.2 m 높이에 있으면 필요한 기울기는 2만큼 갈 때 2만큼, 곧 45도다.</p>
+<p>그러므로 바닥면이 넓고 무게 중심이 낮을수록 물체는 안정하다. 경주용 자동차는 낮고 넓다. 버스는 무거운 엔진과 연료통을 바닥 아래에 싣는다. 줄타기 곡예사는 길고 아래로 처진 장대를 들어 무게 중심을 줄 쪽으로 낮춘다.</p>
+</div></section>
+
+<section class="band" id="c7-5"><div class="in"><h2>5. 관성 모멘트</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>빗자루의 가운데를 잡고 이리저리 비틀어 보자. 쉽다. 이번에는 자루 끝을 잡고 휘둘러 보자. 빗자루의 질량은 같은데 훨씬 힘들다. 물체를 돌리기가 얼마나 어려운지는 질량이 얼마인가와 그 질량이 축에서 얼마나 먼가에 달려 있다.</p></div>
+<p>길이 \(r\)인 가벼운 막대의 한쪽 끝에 작은 질량 \(m\)이 있고, 막대는 다른 쪽 끝을 축으로 자유롭게 돈다고 하자. 막대에 수직으로 힘 \(F\)를 준다. 제2법칙에 따라 질량은 원을 따라 \(F=ma\)로 가속된다. 돌림힘 \(\tau=Fr\)가 나오도록 양쪽에 \(r\)를 곱한다.</p>
+<div class="eq">\[\tau=m\times a\times r=mr^2\times\frac{a}{r}\]</div>
+<p>마지막 단계는 순서만 바꾼 것이다. \(mr^2\times a\div r\)는 \(m\times a\times r\)다. 이렇게 쓰는 까닭은 \(a\div r\)가 강체의 모든 점에서 같기 때문이다. 작은 질량 여럿으로 이루어진 물체에서는 모든 질량의 \(mr^2\)을 더한다. 이 합을 <b>관성 모멘트</b> \(I\)라 한다.</p>
+<div class="eq">\[I=\text{모든 조각의 } mr^2 \text{의 합}\qquad\qquad \tau=I\times\frac{a}{r}\]</div>
+<p>말로 하면, 알짜 돌림힘은 관성 모멘트에 회전이 빨라지는 정도를 곱한 값이다. 이것이 회전의 제2법칙이다. 돌림힘이 힘의 역할을, 관성 모멘트가 질량의 역할을 한다. 단위는 kg m²이다.</p>
+<svg viewBox="0 0 600 220" role="img" aria-label="가운데를 축으로 도는 두 막대. 첫째 막대에는 1 kg인 물체 둘이 중심에서 0.5 m 떨어진 곳에, 둘째 막대에는 1 m 떨어진 곳에 있다."><path d="M40 100H260" stroke="currentColor" stroke-width="4"/><circle cx="150" cy="100" r="6" fill="var(--red)"/><circle cx="100" cy="100" r="18" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="200" cy="100" r="18" fill="none" stroke="var(--mark)" stroke-width="3"/><text x="100" y="106" text-anchor="middle" fill="currentColor">1</text><text x="200" y="106" text-anchor="middle" fill="currentColor">1</text><text x="150" y="160" text-anchor="middle" fill="currentColor">0.5 m</text><text x="150" y="190" text-anchor="middle" fill="currentColor">0.5 kg m²</text><path d="M340 100H560" stroke="currentColor" stroke-width="4"/><circle cx="450" cy="100" r="6" fill="var(--red)"/><circle cx="350" cy="100" r="18" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="550" cy="100" r="18" fill="none" stroke="var(--mark)" stroke-width="3"/><text x="350" y="106" text-anchor="middle" fill="currentColor">1</text><text x="550" y="106" text-anchor="middle" fill="currentColor">1</text><text x="450" y="160" text-anchor="middle" fill="currentColor">1 m</text><text x="450" y="190" text-anchor="middle" fill="currentColor">2 kg m²</text></svg>
+<p>가벼운 막대 위에서 1 kg인 물체 둘이 중심에서 각각 0.5 m 떨어져 있으면 \(I=1\times0.5^2+1\times0.5^2=0.5\) kg m²이다. 1 m로 옮기면 \(I=1+1=2\) kg m²이다. 거리를 제곱하므로, 거리가 두 배면 막대를 돌리기가 네 배 어렵다.</p>
+<h3>흔한 모양들</h3>
+<p>속이 찬 물체에서는 서로 다른 거리에 있는 아주 많은 조각을 더해야 한다. 질량 \(m\)인 고른 물체 몇 가지의 결과는 다음과 같다.</p>
+<div class="scroll"><table><thead><tr><th>모양과 축</th><th>관성 모멘트</th></tr></thead><tbody>
+<tr><td>고리 또는 얇은 테, 중심 축 (반지름 \(r\))</td><td>\(mr^2\)</td></tr>
+<tr><td>속이 찬 원판 또는 원통, 중심 축 (반지름 \(r\))</td><td>\(\tfrac12mr^2\)</td></tr>
+<tr><td>속이 찬 공, 지름 축 (반지름 \(r\))</td><td>\(\tfrac25mr^2\)</td></tr>
+<tr><td>가는 막대, 가운데 축 (길이 \(l\))</td><td>\(\tfrac1{12}ml^2\)</td></tr>
+<tr><td>가는 막대, 한쪽 끝 축 (길이 \(l\))</td><td>\(\tfrac13ml^2\)</td></tr>
+</tbody></table></div>
+<p>고리는 쉬운 경우다. 질량이 모두 거리 \(r\)에 있으므로 합은 그대로 \(mr^2\)이다. 질량과 반지름이 같은 원판은 질량의 많은 부분이 축에 더 가까워 관성 모멘트가 더 작다. 막대는 가운데보다 끝을 축으로 돌리기가 네 배 어렵다. 빗자루가 그랬다.</p>
+<h3>질량이 있는 도르래</h3>
+<p>질량 2 kg이고 반지름 0.1 m인 속이 찬 원판이 축에서 자유롭게 돈다. 테두리에 감은 줄을 3 N으로 당긴다. 관성 모멘트는 \(\tfrac12\times2\times0.1^2=0.01\) kg m²이다. 돌림힘은 \(3\times0.1=0.3\) N m다. 따라서 \(a\div r=0.3\div0.01=30\)(매 초 제곱)이고, 테두리와 줄은 \(30\times0.1=3\) m/s²로 가속된다. 원판은 줄에 대해 실제 질량의 절반인 질량 1 kg의 물체처럼 반응한다. 4장에서는 도르래에 질량이 없다고 가정해 이것을 무시했다.</p>
+</div></section>
+
+<section class="band pale" id="c7-6"><div class="in"><h2>6. 회전의 에너지와 구르기</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>빈 깡통과 콩이 가득 든 깡통을, 또는 고리와 속이 찬 공을 같은 경사로에서 굴려 보자. 함께 도착하지 않는다. 5장에서는 매끄러운 빗면을 미끄러져 내려온 물체가 모두 같은 속력으로 바닥에 이른다고 했는데도 그렇다. 구르는 물체는 에너지를 나아가는 데와 도는 데에 나누어 써야 한다.</p></div>
+<p>도는 물체는 중심이 가만히 있어도 운동 에너지를 가진다. 모든 조각이 움직이고 있기 때문이다. 거리 \(r\)에 있는 질량 \(m\)인 조각은 \(v=r\times(\text{회전 빠르기})\)로 움직이므로 운동 에너지가 \(\tfrac12mr^2\times(\text{회전 빠르기})^2\)이다. 모든 조각을 더하면 다시 관성 모멘트가 나온다.</p>
+<div class="eq">\[E_{\text{회전}}=\tfrac12I\times(\text{회전 빠르기})^2=\tfrac12I\left(\frac{v}{r}\right)^2\]</div>
+<p>여기서 \(v\)는 거리 \(r\)에 있는 점, 예를 들어 테두리의 속력이다. 원판 모양의 플라이휠이 질량 20 kg, 반지름 0.5 m이고 테두리가 10 m/s로 움직인다. \(I=\tfrac12\times20\times0.25=2.5\) kg m², 회전 빠르기는 \(10\div0.5=20\)(매 초)이고 \(E_{\text{회전}}=\tfrac12\times2.5\times400=500\) J이다.</p>
+<h3>구르기</h3>
+<p>바퀴가 미끄러지지 않고 구를 때, 테두리가 축 둘레를 도는 속력은 축이 땅 위를 나아가는 속력 \(v\)와 같다. 바퀴는 나아가는 운동 에너지 \(\tfrac12mv^2\)과 도는 운동 에너지를 가진다. 고리는 \(I=mr^2\)이므로 도는 부분이 \(\tfrac12mr^2\times(v\div r)^2=\tfrac12mv^2\)으로, 나아가는 부분만큼 더 있다.</p>
+<div class="scroll"><table><thead><tr><th>구르는 물체</th><th>나아가는 운동</th><th>도는 운동</th><th>합</th></tr></thead><tbody>
+<tr><td>고리</td><td>\(\tfrac12mv^2\)</td><td>\(\tfrac12mv^2\)</td><td>\(mv^2\)</td></tr>
+<tr><td>속이 찬 원판</td><td>\(\tfrac12mv^2\)</td><td>\(\tfrac14mv^2\)</td><td>\(\tfrac34mv^2\)</td></tr>
+<tr><td>속이 찬 공</td><td>\(\tfrac12mv^2\)</td><td>\(\tfrac15mv^2\)</td><td>\(\tfrac7{10}mv^2\)</td></tr>
+<tr><td>마찰 없이 미끄러지는 물체</td><td>\(\tfrac12mv^2\)</td><td>0</td><td>\(\tfrac12mv^2\)</td></tr>
+</tbody></table></div>
+<h3>빗면 내려가기 경주</h3>
+<div class="mo" data-mo="rollrace"></div>
+<p class="note">고리, 속이 찬 원판, 속이 찬 공이 높이 6 m, 길이 10 m인 빗면에서 함께 출발한다. 질량과 크기가 어떻든 공이 이기고 고리가 꼴찌다.</p>
+<p>물체는 모두 정지 상태에서 출발해 높이 \(h\)만큼 내려온다. 위치 에너지 \(mgh\)가 표의 운동 에너지 합이 된다. 고리는 \(mgh=mv^2\)이므로 \(v^2=gh\)다. 공은 \(mgh=\tfrac7{10}mv^2\)이므로 \(v^2=\tfrac{10}{7}gh\)다. 높이 0.7 m에서 내려오면 다음과 같다.</p>
+<div class="scroll"><table><thead><tr><th>물체</th><th>바닥에서 속력의 제곱</th><th>속력 (m/s)</th></tr></thead><tbody>
+<tr><td>미끄러지는 물체</td><td>\(2gh=14\)</td><td>3.7</td></tr>
+<tr><td>속이 찬 공</td><td>\(\tfrac{10}{7}gh=10\)</td><td>3.2</td></tr>
+<tr><td>속이 찬 원판</td><td>\(\tfrac43gh\approx9.3\)</td><td>3.1</td></tr>
+<tr><td>고리</td><td>\(gh=7\)</td><td>2.6</td></tr>
+</tbody></table></div>
+<p>질량과 반지름은 매번 약분된다. 어떤 속이 찬 공이든 어떤 속이 찬 원판보다 빠르고, 어떤 원판이든 어떤 고리보다 빠르다. 중요한 것은 모양, 곧 질량이 축에서 얼마나 멀리 퍼져 있는가다. 먼 곳에 있는 질량이 많을수록 에너지에서 도는 데 들어가는 몫이 커지고 나아가는 데 남는 몫이 작아진다. 가득 찬 깡통은 속이 찬 원통에 가까워서, 고리에 가까운 빈 깡통을 이긴다.</p>
+<p>구르려면 물체를 돌려 줄 마찰이 필요하다. 빗면에 닿은 점은 미끄러지지 않으므로 그 마찰력은 일을 하지 않고 역학적 에너지는 줄지 않는다.</p>
+</div></section>
+
+<section class="band" id="c7-7"><div class="in"><h2>7. 각운동량</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>피겨 스케이팅 선수가 팔을 벌린 채 돌기 시작했다가 팔을 몸에 붙이면 몇 배나 빠르게 돈다. 아무도 밀지 않았다. 회전의자에 앉아 다리를 뻗은 채 누군가에게 돌려 달라고 한 다음 다리를 오므리면 같은 것을 느낄 수 있다.</p></div>
+<div class="mo" data-mo="spinner"></div>
+<p class="note">가벼운 막대 위의 두 물체를 중심에서 1 m인 곳에서 0.5 m인 곳으로 끌어당긴다. 관성 모멘트가 사분의 일이 되므로 막대는 네 배 빠르게 돈다.</p>
+<p>6장에서 외력이 없으면 운동량 \(mv\)가 보존된다는 것을 알았다. 회전 운동에도 짝이 되는 양이 있다. 원을 도는 작은 질량에서는 운동량에 축에서의 거리를 곱한 \(mvr\)다. 강체 전체에서 이것을 더한다. \(v=r\times(\text{회전 빠르기})\)이므로 조각마다 \(mr^2\times(\text{회전 빠르기})\)이고 합은 다음과 같다.</p>
+<div class="eq">\[L=I\times(\text{회전 빠르기})\]</div>
+<p>이것이 <b>각운동량</b>이다. 힘이 운동량을 바꾸듯이 돌림힘이 각운동량을 바꾼다. 바깥에서 작용하는 돌림힘이 없으면 각운동량은 변할 수 없다.</p>
+<div class="box">
+<h3>각운동량 보존 법칙</h3>
+<p>계에 바깥에서 작용하는 알짜 돌림힘이 없으면 계의 각운동량 총합은 일정하다.</p>
+</div>
+<p>회전 빠르기는 1초에 도는 횟수 \(n\)에 비례하므로 이 법칙을 간단한 꼴로 쓸 수 있다. \(I\times n\)이 일정하다.</p>
+<h3>스케이트 선수</h3>
+<p>팔을 벌린 선수의 관성 모멘트가 4 kg m²이고 1초에 1바퀴 돈다. 팔을 오므리면 관성 모멘트가 1.6 kg m²으로 줄어든다. 얼음은 돌림힘을 거의 주지 않으므로</p>
+<div class="eq">\[4\times1=1.6\times n\qquad\text{따라서}\qquad n=2.5\ \text{(1초에 도는 횟수)}\]</div>
+<p>운동 에너지는 \(I\times n^2\)에 비례한다. 같은 단위로 \(4\times1^2=4\)에서 \(1.6\times2.5^2=10\)이 되어 두 배 반이 된다. 각운동량은 보존되지만 운동 에너지는 보존되지 않는다. 늘어난 에너지는 팔을 안쪽으로 당기며 일을 한 선수의 근육에서 나온다.</p>
+<h3>같은 법칙이 보이는 곳</h3>
+<p>다이빙 선수는 천천히 돌며 발판을 떠난 뒤 몸을 공처럼 웅크려 빠르게 돌고, 물에 들어가기 전에 몸을 펴서 회전을 늦춘다. 행성은 궤도에서 태양에 가까워질 때 더 빨리 움직이는데, 8장에서 다룬다. 우주에서 천천히 돌던 거대한 기체 구름이 중력으로 뭉치면 점점 빠르게 돈다. 지름이 수십 킬로미터에 불과한 붕괴한 별은 1초에 수백 번 돌기도 한다.</p>
+<p>각운동량에는 축을 따르는 방향도 있다. 도는 물체는 축이 기울어지는 것에 저항한다. 축이 기울면 각운동량의 방향이 바뀌는데 그러려면 돌림힘이 필요하기 때문이다. 그래서 도는 팽이가 서 있고, 던진 원반이 수평을 유지하며, 구르는 동전이 곧바로 쓰러지지 않는다.</p>
+</div></section>
+
+<section class="band pale" id="c7-8"><div class="in"><h2>8. 직선 운동과 회전 운동 나란히 보기</h2><p class="lv"><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>이 장에는 새로운 자연법칙이 필요하지 않았다. 모든 결과는 도는 물체의 조각들에 뉴턴 법칙을 적용해서 나왔다. 새로운 것은 장부를 적는 방식이다. 앞 장들의 양마다 회전 운동에서 짝이 되는 양이 있다.</p></div>
+<div class="scroll"><table><thead><tr><th>직선 운동</th><th>회전 운동</th></tr></thead><tbody>
+<tr><td>속력 \(v\)</td><td>회전 빠르기 \(v\div r\)</td></tr>
+<tr><td>가속도 \(a\)</td><td>회전이 빨라지는 정도 \(a\div r\)</td></tr>
+<tr><td>힘 \(F\)</td><td>돌림힘 \(\tau=Fd\)</td></tr>
+<tr><td>질량 \(m\)</td><td>관성 모멘트 \(I\), \(mr^2\)의 합</td></tr>
+<tr><td>\(F=ma\)</td><td>\(\tau=I\times(a\div r)\)</td></tr>
+<tr><td>운동 에너지 \(\tfrac12mv^2\)</td><td>\(\tfrac12I\times(\text{회전 빠르기})^2\)</td></tr>
+<tr><td>운동량 \(mv\)</td><td>각운동량 \(I\times(\text{회전 빠르기})\)</td></tr>
+<tr><td>외력이 없으면 운동량이 보존된다</td><td>바깥 돌림힘이 없으면 각운동량이 보존된다</td></tr>
+</tbody></table></div>
+<p>중요한 차이가 하나 있다. 물체의 질량은 정해져 있지만 관성 모멘트는 축에 따라 다르고 물체의 모양이 바뀌면 변한다. 그래서 스케이트 선수는 바깥의 도움 없이 회전의 빠르기를 바꿀 수 있다.</p>
+<p>대학 과정에서는 각을 라디안이라는 단위로 잰다. 회전 빠르기 \(v\div r\)가 바로 1초에 도는 각이 되도록 고른 단위다. 법칙은 이 표에 있는 그대로다.</p>
+</div></section>
+
+<section class="band" id="c7-9"><div class="in"><h2>9. 자주 하는 오해</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>회전에 관한 실수는 대부분 축에서의 거리를 잊어서 생긴다. 같은 힘, 같은 질량이라도 어디에 있는가에 따라 효과가 아주 다르다.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>오해</th><th>바른 이해</th></tr></thead><tbody>
+<tr><td><b>힘이 클수록 돌리는 효과도 언제나 크다.</b></td><td>돌림힘은 힘에 팔 길이를 곱한 값이다. 축에서 먼 작은 힘이 가까운 큰 힘을 이길 수 있다.</td></tr>
+<tr><td><b>시소는 양쪽의 무게가 같을 때 평형을 이룬다.</b></td><td>돌림힘이 같을 때 평형을 이룬다. 무게가 다르면 거리가 달라야 한다.</td></tr>
+<tr><td><b>물체가 받는 힘이 상쇄되면 가만히 있다.</b></td><td>크기가 같고 방향이 반대인 두 힘이 다른 직선 위에 있으면 물체가 돈다. 평형에는 알짜 돌림힘도 0이어야 한다.</td></tr>
+<tr><td><b>무게 중심은 언제나 물체 안에 있다.</b></td><td>고리, 컵, 구부린 몸에서는 빈 공간에 있을 수 있다.</td></tr>
+<tr><td><b>무거운 물체가 빗면을 더 빨리 굴러 내려간다.</b></td><td>질량과 크기는 약분된다. 모양이 정한다. 속이 찬 공이 원판을, 원판이 고리를 이긴다.</td></tr>
+<tr><td><b>더 빨리 도는 선수는 누가 밀어 준 것이다.</b></td><td>바깥 돌림힘이 없으면 각운동량이 일정하다. 질량을 안쪽으로 당기면 관성 모멘트가 줄어 회전이 빨라진다.</td></tr>
+<tr><td><b>관성 모멘트는 질량처럼 정해진 값이다.</b></td><td>어느 축을 고르는가와 질량이 그 둘레에 어떻게 놓여 있는가에 달려 있다.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band pale" id="c7-10"><div class="in"><h2>10. 연습 문제</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>평형 문제에서는 물체를 그리고 모든 힘을 그 힘이 작용하는 곳에 그린다. 축을 고른다. 모르는 힘이 작용하는 점이 가장 좋다. 돌림힘마다 시계 방향인지 반시계 방향인지 적고 두 합을 같게 놓는다. 그다음 힘도 평형을 이루게 한다.</p></div>
+<p>\(g\)는 1 kg마다 10 N으로 한다.</p>
+<h3>기본</h3>
+<p><b>문제 1.</b> 스패너의 자루를, 너트에서 0.3 m 떨어진 곳에서 자루에 수직으로 40 N으로 민다. 돌림힘을 구하여라. 너트에서 0.2 m 떨어진 곳에서 같은 돌림힘을 내려면 힘이 얼마여야 하는가?</p>
+<details><summary>풀이</summary>
+<p>\(\tau=40\times0.3=12\) N m다. 0.2 m에서는 힘이 \(12\div0.2=60\) N이어야 한다.</p>
+</details>
+<p><b>문제 2.</b> 질량 25 kg인 아이가 시소의 받침점에서 1.8 m 떨어진 곳에 앉아 있다. 질량 45 kg인 사람이 어디에 앉아야 평형을 이루는가?</p>
+<details><summary>풀이</summary>
+<p>아이의 무게는 250 N이고 돌림힘은 \(250\times1.8=450\) N m다. 다른 사람의 무게는 450 N이므로 반대쪽으로 받침점에서 \(450\div450=1\) m인 곳에 앉아야 한다.</p>
+</details>
+<h3>고등학교와 수능 수준</h3>
+<p><b>문제 3.</b> 길이 6 m이고 무게 300 N인 고른 들보가 양 끝의 받침 위에 놓여 있다. 왼쪽 끝에서 2 m인 곳에 900 N의 짐을 올렸다. 각 받침이 주는 힘을 구하여라.</p>
+<details><summary>풀이</summary>
+<p>왼쪽 받침을 축으로 한다. 들보의 무게는 3 m인 곳에 작용한다. \(300\times3=900\) N m. 짐: \(900\times2=1800\) N m. 따라서 \(R_{\text{오른쪽}}\times6=2700\)이고 \(R_{\text{오른쪽}}=450\) N이다. 힘의 평형에서 \(R_{\text{왼쪽}}=300+900-450=750\) N이다.</p>
+</details>
+<p><b>문제 4.</b> 질량 0.1 kg인 고른 1 m 자를 30 cm 눈금의 받침점 위에 놓고, 10 cm 눈금에 추를 매달아 평형을 이루게 했다. 추의 무게를 구하여라.</p>
+<details><summary>풀이</summary>
+<p>자의 무게는 1 N이고 50 cm 눈금, 곧 받침점에서 0.2 m인 곳에 작용한다. 돌림힘은 \(1\times0.2=0.2\) N m다. 추도 반대쪽으로 받침점에서 0.2 m에 있으므로 무게가 \(0.2\div0.2=1\) N이어야 한다. 질량은 0.1 kg이다.</p>
+</details>
+<h3>대학 수준</h3>
+<p><b>문제 5.</b> 속이 찬 공이 정지 상태에서 출발해 미끄러지지 않고 빗면을 굴러 높이 1.4 m를 내려온다. 바닥에서의 속력을 구하여라. 같은 빗면을 마찰 없이 미끄러지는 물체, 굴러 내려오는 고리와 비교하여라.</p>
+<details><summary>풀이</summary>
+<p>공: \(mgh=\tfrac7{10}mv^2\)이므로 \(v^2=\tfrac{10}{7}\times10\times1.4=20\), \(v\approx4.5\) m/s다. 미끄러지는 물체: \(v^2=2gh=28\), \(v\approx5.3\) m/s. 고리: \(v^2=gh=14\), \(v\approx3.7\) m/s.</p>
+</details>
+<p><b>문제 6.</b> 놀이터의 회전 놀이 기구는 관성 모멘트가 200 kg m²이고 반지름이 2 m다. 4초에 한 바퀴씩 자유롭게 돌고 있다. 질량 25 kg인 아이가 땅에서 테두리 위로 살짝 올라탔다. 이제 한 바퀴 도는 데 얼마나 걸리는가? 운동 에너지는 몇 분의 몇이 남는가?</p>
+<details><summary>풀이</summary>
+<p>축에서 2 m인 곳의 아이가 \(25\times2^2=100\) kg m²을 더하므로 관성 모멘트는 300 kg m²이 된다. 처음에는 \(n=\tfrac14\)(1초에 도는 횟수)이다. 각운동량이 보존된다. \(200\times\tfrac14=300\times n\)이므로 \(n=\tfrac16\), 곧 6초에 한 바퀴다. 운동 에너지는 \(I\times n^2\)에 비례한다. 처음 \(200\times\tfrac1{16}=12.5\), 나중 \(300\times\tfrac1{36}\approx8.3\)이다. 삼분의 이가 남는다. 나머지는 아이의 신발과 놀이 기구 사이의 마찰이 아이를 같은 빠르기로 끌어올리는 동안 열에너지가 되었다. 회전에서 일어나는 붙어 버리는 충돌이다.</p>
+</details>
+</div></section>
