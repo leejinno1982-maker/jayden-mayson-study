@@ -29,7 +29,7 @@ This repository holds study materials for two children, written as a web textboo
 
 ## Layout
 
-- The site works like an online lecture site: you enter one level at a time. Home (science, social studies) → area (its subjects) → subject (its chapters) → chapter (its sections) → section (reading).
+- The site works like an online lecture site: you enter one level at a time. Home (its subjects; science and social studies are two slides side by side, moved by swiping, by the tabs or by the arrows; `#science` and `#social-studies` open each) → subject (its chapters) → chapter (its sections) → section (reading).
 - The path at the top left (Jayden & Mayson Study › Science › Physics › 1. Describing motion) leads back up. The subject page has two views: picture cards, and "Full contents" (`#toc`), which shows every part, chapter and section on one screen. While reading, the left sidebar shows the whole subject, with the current chapter open and the other chapters folded. Chapters not yet written are grey.
 - Buttons for English/Korean and for day/dark mode, shared by every page.
 - Formulas are rendered with KaTeX from a CDN, written as `\( … \)` and `\[ … \]`.
