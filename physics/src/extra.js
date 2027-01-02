@@ -73,6 +73,18 @@ const MO={
   for(let k=0;k<24;k++){const a=(t+k*.4)%9.6,x=a<4?20+50*a:a<5.6?220+100*(a-4):380+50*(a-5.6);
    for(const j of[-.6,0,.6])s+=`<circle cx="${x.toFixed(1)}" cy="${(110+j*hh(x)).toFixed(1)}" r="4.5" fill="${k==0&&j==0?'var(--red)':'var(--mark)'}"/>`}
   return s+tx(110,40,'2 m/s')+tx(300,66,'4 m/s')+tx(490,40,'2 m/s')}},
+ heatcurve:{d:12,h:330,f:t=>{const ko=L=='ko',E=3056*Math.min(1,t/11),P=[[0,-20],[42,0],[376,0],[796,100],[3056,100]],X=e=>70+e/3056*490,Y=T=>250-(T+20)*1.7;
+  let T=100,st=ko?'물이 끓어 수증기가 된다':'water boils to steam';
+  if(E<42){T=-20+E/42*20;st=ko?'얼음이 데워진다':'ice warms'}else if(E<376){T=0;st=ko?'얼음이 녹는다':'ice melts'}else if(E<796){T=(E-376)/420*100;st=ko?'물이 데워진다':'water warms'}
+  return `<path d="M70 20V270H570" fill="none" stroke="currentColor" stroke-width="2"/><path d="M70 ${Y(0)}H570M70 ${Y(100)}H570" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="5 5"/>`
+   +`<path d="M${P.map(p=>X(p[0])+' '+Y(p[1])).join('L')}" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="${X(E).toFixed(1)}" cy="${Y(T).toFixed(1)}" r="8" fill="var(--red)"/>`
+   +tx(60,Y(0)+5,'0 °C','end')+tx(60,Y(100)+5,'100 °C','end')+tx(60,Y(-20)+5,'−20 °C','end')+tx(570,295,ko?'가한 에너지':'energy added','end')
+   +tx(320,150,st,'middle','var(--red)')+tx(320,176,Math.round(E)+' kJ · '+Math.round(T)+' °C')}},
+ rod:{d:10,h:240,f:t=>{const ko=L=='ko',erfc=z=>{const u=1/(1+.47047*z);return (.3480242*u-.0958798*u*u+.7478556*u*u*u)*Math.exp(-z*z)};
+  let s=`<rect x="20" y="80" width="34" height="80" rx="4" fill="var(--red)"/>`+tx(37,184,ko?'뜨겁다':'hot')+tx(560,184,ko?'차갑다':'cold','end');
+  for(let i=0;i<22;i++){const x=i/21,fr=t<.05?(i==0?1:0):erfc(x/(2*Math.sqrt(.02*t))),a=1.5+9*fr,px=78+i*22.5+a*Math.sin(17*t+i*2.1),py=120+a*Math.cos(13*t+i*3.7);
+   s+=`<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="8" fill="var(--mark)"/><circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="8" fill="var(--red)" opacity="${fr.toFixed(2)}"/>`}
+  return s+clock(t)}},
  pend2:{d:8,h:320,f:t=>clock(t)+[[170,60,1,'0.25 m'],[420,240,2,'1 m']].map(([px,l,T,lab])=>{const a=Math.PI/9*Math.cos(2*Math.PI*t/T),x=px+l*Math.sin(a),y=30+l*Math.cos(a);
    return `<path d="M${px-50} 30H${px+50}" stroke="currentColor" stroke-width="3"/><path d="M${px} 30L${x} ${y}" stroke="currentColor" stroke-width="2"/><circle cx="${x}" cy="${y}" r="13" fill="var(--mark)"/>`+tx(px,306,lab+',  '+T+' s')}).join('')},
  cannon:{d:10,h:340,f:t=>{const R=90,cx=300,cy=185,r0=1.25,vc=Math.sqrt(1/r0),T=t*.95;

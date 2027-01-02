@@ -4659,6 +4659,428 @@ a.card{transition:transform .2s}a.card:hover{transform:translateY(-4px)}a.card:h
 </details>
 </div></section>
 </template>
+<template id="c11-en">
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>Physics · Part 2 Thermal physics · Chapter 11</p>
+<h1>Temperature and heat</h1>
+<p style="margin-top:16px">Part 1 followed objects that we can see. Part 2 looks inside them, where countless atoms are always jiggling. Temperature measures that hidden motion, and heat is energy passing from one object to another because of it.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="A thermometer beside wavy lines of heat rising."><path d="M180 150V50a20 20 0 0 1 40 0V150a38 38 0 1 1 -40 0Z" fill="none" stroke="#9bc5ef" stroke-width="3"/><circle cx="200" cy="182" r="22" fill="#ffc766"/><path d="M200 170V80" stroke="#ffc766" stroke-width="10"/><path d="M290 200q-14 -22 0 -44t0 -44t0 -44" fill="none" stroke="#fff" stroke-width="3"/><path d="M330 200q-14 -22 0 -44t0 -44t0 -44" fill="none" stroke="#fff" stroke-width="3"/><path d="M370 200q-14 -22 0 -44t0 -44t0 -44" fill="none" stroke="#fff" stroke-width="3"/></svg>
+</div></div></div></header>
+
+<section class="band" id="c11-1"><div class="in"><h2>1. Hot and cold</h2><p class="lv"><span>Middle school</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Put one hand in warm water and the other in cold water for a minute. Then put both in the same bowl of lukewarm water. One hand says it is cold and the other says it is warm. Our sense of hot and cold is useful but cannot be trusted. To measure hotness we need an instrument and a scale.</p></div>
+<p><b>Temperature</b> is the measure of how hot something is. All matter is made of atoms and molecules that never stop moving. In a solid they shake about fixed places, in a liquid they slide past one another, and in a gas they fly freely. The hotter the object, the more energetic this random motion. Chapter 12 will make the link exact: temperature measures the average kinetic energy of the particles.</p>
+<h3>Thermometers and scales</h3>
+<p>A thermometer uses some property that changes with temperature: the length of a column of liquid, the electrical behaviour of a wire, the colour of a glowing object. A scale then needs fixed points. The <b>Celsius</b> scale puts 0 °C at the melting point of ice and 100 °C at the boiling point of water, at normal atmospheric pressure.</p>
+<svg viewBox="0 0 600 285" role="img" aria-label="Three temperature scales side by side: Celsius, kelvin and Fahrenheit. Absolute zero is minus 273 degrees Celsius, 0 kelvin and minus 460 degrees Fahrenheit. Ice melts at 0, 273 and 32. The human body is at 37, 310 and 98.6. Water boils at 100, 373 and 212."><path d="M250 30V270" stroke="currentColor" stroke-width="3"/><text x="250" y="20" text-anchor="middle" fill="currentColor">°C</text><path d="M242 260H258" stroke="currentColor" stroke-width="2"/><text x="266" y="265" text-anchor="start" fill="currentColor">−273</text><path d="M242 101.7H258" stroke="currentColor" stroke-width="2"/><text x="266" y="106.7" text-anchor="start" fill="currentColor">0</text><path d="M242 80.2H258" stroke="currentColor" stroke-width="2"/><text x="266" y="85.2" text-anchor="start" fill="currentColor">37</text><path d="M242 43.7H258" stroke="currentColor" stroke-width="2"/><text x="266" y="48.7" text-anchor="start" fill="currentColor">100</text><path d="M380 30V270" stroke="currentColor" stroke-width="3"/><text x="380" y="20" text-anchor="middle" fill="currentColor">K</text><path d="M372 260H388" stroke="currentColor" stroke-width="2"/><text x="396" y="265" text-anchor="start" fill="currentColor">0</text><path d="M372 101.7H388" stroke="currentColor" stroke-width="2"/><text x="396" y="106.7" text-anchor="start" fill="currentColor">273</text><path d="M372 80.2H388" stroke="currentColor" stroke-width="2"/><text x="396" y="85.2" text-anchor="start" fill="currentColor">310</text><path d="M372 43.7H388" stroke="currentColor" stroke-width="2"/><text x="396" y="48.7" text-anchor="start" fill="currentColor">373</text><path d="M510 30V270" stroke="currentColor" stroke-width="3"/><text x="510" y="20" text-anchor="middle" fill="currentColor">°F</text><path d="M502 260H518" stroke="currentColor" stroke-width="2"/><text x="526" y="265" text-anchor="start" fill="currentColor">−460</text><path d="M502 101.7H518" stroke="currentColor" stroke-width="2"/><text x="526" y="106.7" text-anchor="start" fill="currentColor">32</text><path d="M502 80.2H518" stroke="currentColor" stroke-width="2"/><text x="526" y="85.2" text-anchor="start" fill="currentColor">98.6</text><path d="M502 43.7H518" stroke="currentColor" stroke-width="2"/><text x="526" y="48.7" text-anchor="start" fill="currentColor">212</text><path d="M170 260H240" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 6"/><text x="20" y="265" text-anchor="start" fill="var(--red)">absolute zero</text><path d="M170 101.7H240" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 6"/><text x="20" y="106.7" text-anchor="start" fill="var(--red)">ice melts</text><path d="M170 80.2H240" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 6"/><text x="20" y="85.2" text-anchor="start" fill="var(--red)">human body</text><path d="M170 43.7H240" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 6"/><text x="20" y="48.7" text-anchor="start" fill="var(--red)">water boils</text></svg>
+<p>As a substance is cooled its particles move less and less. There is a lowest possible temperature, at which no more energy can be taken out. It is −273.15 °C, called <b>absolute zero</b>. The <b>kelvin</b> scale starts there. Its steps are the same size as Celsius degrees, so</p>
+<div class="eq">\[T_{\text{K}}=T_{\text{°C}}+273\]</div>
+<p>Room temperature, 20 °C, is \(20+273=293\) K. Liquid nitrogen boils at 77 K, which is \(77-273=-196\) °C. A change of 1 K is the same as a change of 1 °C, so temperature <i>differences</i> are the same on both scales. The Fahrenheit scale, used in the United States, has ice melting at 32 °F and water boiling at 212 °F.</p>
+<div class="scroll"><table><thead><tr><th>Where</th><th>Temperature</th></tr></thead><tbody>
+<tr><td>Centre of the Sun</td><td>about 15 000 000 K</td></tr>
+<tr><td>Surface of the Sun</td><td>about 5800 K</td></tr>
+<tr><td>Iron melts</td><td>1811 K (1538 °C)</td></tr>
+<tr><td>Water boils</td><td>373 K (100 °C)</td></tr>
+<tr><td>Human body</td><td>310 K (37 °C)</td></tr>
+<tr><td>Ice melts</td><td>273 K (0 °C)</td></tr>
+<tr><td>Air turns liquid</td><td>about 80 K (−193 °C)</td></tr>
+<tr><td>Space far from any star</td><td>2.7 K</td></tr>
+</tbody></table></div>
+<div class="box vid"><h3>Watch · a video from outside this book</h3><p><a href="https://www.youtube.com/watch?v=6BHbJ_gBOk0" target="_blank" rel="noopener">Temperature: Crash Course Physics #20</a> · <a href="https://www.youtube.com/watch?v=tuSC0ObB-qY" target="_blank" rel="noopener">The Physics of Heat: Crash Course Physics #22</a> (CrashCourse, on YouTube, in English). They cover the same topics as this chapter in about ten minutes each. They move quickly and in places use mathematics that this book avoids, so watch them for the ideas and the examples, and skip over those parts.</p></div>
+</div></section>
+
+<section class="band pale" id="c11-2"><div class="in"><h2>2. Thermal equilibrium</h2><p class="lv"><span>Middle school</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Leave a cup of hot tea on the table and it cools. Leave a glass of iced water beside it and it warms. Wait long enough and both are at the temperature of the room. Then nothing more happens.</p></div>
+<svg viewBox="0 0 600 230" role="img" aria-label="Left: a block at 80 degrees touches a block at 20 degrees and heat flows from the hot block to the cold one. Right: later both blocks are at 50 degrees and no heat flows."><rect x="30" y="70" width="110" height="80" rx="4" fill="none" stroke="var(--red)" stroke-width="3"/><text x="85" y="116" text-anchor="middle" fill="currentColor">80 °C</text><rect x="140" y="70" width="110" height="80" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><text x="195" y="116" text-anchor="middle" fill="currentColor">20 °C</text><g transform="translate(95 40) rotate(0.00)" fill="var(--red)"><path d="M0 -2.5H78.0v5H0Z"/><path transform="translate(90.0)" d="M0 0L-15 -7V7Z"/></g><text x="140" y="28" text-anchor="middle" fill="var(--red)">heat</text><g transform="translate(270 110) rotate(0.00)" fill="currentColor"><path d="M0 -1.5H38.0v3H0Z"/><path transform="translate(50.0)" d="M0 0L-15 -7V7Z"/></g><rect x="350" y="70" width="110" height="80" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><text x="405" y="116" text-anchor="middle" fill="currentColor">50 °C</text><rect x="460" y="70" width="110" height="80" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><text x="515" y="116" text-anchor="middle" fill="currentColor">50 °C</text><text x="460" y="40" text-anchor="middle" fill="currentColor">no heat flows</text><text x="140" y="190" text-anchor="middle" fill="currentColor">at first</text><text x="460" y="190" text-anchor="middle" fill="currentColor">later: thermal equilibrium</text></svg>
+<p>When a hot object touches a cold one, energy passes from the hot object to the cold one. The hot object cools and the cold one warms until they reach the same temperature. They are then in <b>thermal equilibrium</b>, and no more energy passes between them.</p>
+<p>Energy always goes from the higher temperature to the lower, never the other way by itself. "Cold" is not a thing that flows. When you hold an ice cube, cold does not enter your hand. Energy leaves your hand.</p>
+<p>This is also why a thermometer works. Left in contact with an object, the thermometer comes to thermal equilibrium with it, and then shows its own temperature, which is now the object’s. Physicists state the underlying fact as the <b>zeroth law of thermodynamics</b>: if two objects are each in thermal equilibrium with a third, they are in thermal equilibrium with each other.</p>
+</div></section>
+
+<section class="band" id="c11-3"><div class="in"><h2>3. Heat is energy on the move</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Rub your hands together and they get warm. Pump up a bicycle tyre and the pump gets hot. Nothing hot was added. Your work turned into warmth.</p></div>
+<p>Two hundred years ago heat was thought to be an invisible fluid that flowed out of hot objects. In the 1840s James Joule showed otherwise. He let a falling weight turn a paddle in a tank of water and measured the tiny rise in the water’s temperature. The same amount of work always produced the same warming. Warming something is a way of giving it energy.</p>
+<div class="scroll"><table><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Thermal energy (internal energy)</td><td>The total energy of the random motion of all the particles in an object, and of the forces between them. An object <i>has</i> it.</td></tr>
+<tr><td>Temperature</td><td>How hot the object is: a measure of the average energy of one particle.</td></tr>
+<tr><td>Heat</td><td>Energy that <i>passes</i> from one object to another because of a difference in temperature. Measured in joules.</td></tr>
+</tbody></table></div>
+<p>Temperature and thermal energy are different things. A bath of warm water at 40 °C has far more thermal energy than a cup of tea at 80 °C, because it has so many more particles. A spark from a firework is at over 1000 °C but carries so little energy that it does not burn your skin.</p>
+<p>An older unit of heat, the calorie, is the energy that warms 1 g of water by 1 °C. Joule’s experiments give 1 calorie = 4.2 J. The Calorie on food labels is 1000 of these.</p>
+</div></section>
+
+<section class="band pale" id="c11-4"><div class="in"><h2>4. Specific heat</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>On a sunny day at the beach the sand burns your feet while the sea is still cool. Both have been in the same sunshine all morning. Some materials need much more energy than others to warm up.</p></div>
+<p>The energy needed to warm an object depends on three things: its mass, the rise in temperature, and what it is made of. The <b>specific heat</b> \(c\) of a material is the energy that warms 1 kg of it by 1 °C.</p>
+<div class="eq">\[Q=mc\,\Delta T\]</div>
+<p>In words: heat equals mass times specific heat times the change in temperature. \(Q\) is the usual letter for heat.</p>
+<div class="scroll"><table><thead><tr><th>Material</th><th>Specific heat, J for each kg and °C</th></tr></thead><tbody>
+<tr><td>Water</td><td>4200</td></tr>
+<tr><td>Ice</td><td>2100</td></tr>
+<tr><td>Air</td><td>1000</td></tr>
+<tr><td>Aluminium</td><td>900</td></tr>
+<tr><td>Sand, glass, rock</td><td>about 800</td></tr>
+<tr><td>Iron</td><td>450</td></tr>
+<tr><td>Copper</td><td>390</td></tr>
+<tr><td>Gold</td><td>130</td></tr>
+</tbody></table></div>
+<p>To warm 2 kg of water from 20 °C to 50 °C takes \(2\times4200\times30=252\,000\) J. The same energy given to 2 kg of iron would raise its temperature by \(252\,000\div(2\times450)=280\) °C.</p>
+<h3>Why water matters</h3>
+<p>Water has one of the largest specific heats of any common substance. It takes in a great deal of energy for a small rise in temperature and gives it back slowly. That is why the sea stays cooler than the land by day and warmer by night, why places near the coast have milder seasons than places far inland, and why water is used to carry heat in radiators and to cool engines.</p>
+</div></section>
+
+<section class="band" id="c11-5"><div class="in"><h2>5. Mixing hot and cold</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Run a bath too hot, add cold water and stir. The hot water cools, the cold water warms, and they meet somewhere in between. Where they meet depends on how much there is of each.</p></div>
+<p>If no energy escapes to the surroundings, conservation of energy says:</p>
+<div class="eq">\[\text{heat lost by the hot object}=\text{heat gained by the cold object}\]</div>
+<h3>Water with water</h3>
+<p>Mix 0.2 kg of water at 80 °C with 0.3 kg at 20 °C. Both have the same specific heat, so only the masses matter. Try a final temperature of 44 °C. The hot water falls by 36 °C and loses \(0.2\times4200\times36=30\,240\) J. The cold water rises by 24 °C and gains \(0.3\times4200\times24=30\,240\) J. They match, so 44 °C is right.</p>
+<p>The quick way is a weighted average, in which each temperature counts in proportion to its mass:</p>
+<div class="eq">\[T=\frac{0.2\times80+0.3\times20}{0.2+0.3}=\frac{22}{0.5}=44\ \text{°C}\]</div>
+<p>The result is nearer 20 °C than 80 °C because there is more cold water.</p>
+<h3>Different materials</h3>
+<p>Drop a 0.5 kg piece of iron at 100 °C into 1 kg of water at 20 °C. For every degree it cools, the iron gives up \(0.5\times450=225\) J. For every degree it warms, the water takes in \(1\times4200=4200\) J. These numbers, mass times specific heat, are the <b>heat capacities</b> of the two objects. Each temperature now counts in proportion to its heat capacity:</p>
+<div class="eq">\[T=\frac{225\times100+4200\times20}{225+4200}=\frac{106\,500}{4425}\approx24\ \text{°C}\]</div>
+<p>Check: the iron cools by 76 °C and gives \(225\times76=17\,100\) J. The water warms by 4.07 °C and takes \(4200\times4.07\approx17\,100\) J. The water barely notices the hot iron, because its heat capacity is nearly twenty times larger.</p>
+<p>Turned round, the method measures specific heat. Heat a sample to a known temperature, drop it into water and read the final temperature. Problem 4 does this.</p>
+</div></section>
+
+<section class="band pale" id="c11-6"><div class="in"><h2>6. Melting and boiling</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A drink with ice in it stays at 0 °C until the last piece of ice has gone, however warm the room. A pan of boiling water stays at 100 °C however high you turn the flame. The energy is going in, but the temperature is not rising. It is being used for something else.</p></div>
+<div class="mo" data-mo="heatcurve"></div>
+<p class="note">One kilogram of ice at −20 °C is heated steadily. The temperature rises, stops at 0 °C while the ice melts, rises again, and stops at 100 °C while the water boils. Boiling takes by far the most energy.</p>
+<p>In a solid the particles are held in place by the forces between them. To melt the solid, those bonds must be loosened, and that takes energy. While a substance melts or boils, the energy supplied goes into pulling the particles apart and not into making them move faster, so the temperature stays the same.</p>
+<p>The energy needed to change the state of 1 kg, with no change of temperature, is the <b>latent heat</b> \(L\). "Latent" means hidden.</p>
+<div class="eq">\[Q=mL\]</div>
+<div class="scroll"><table><thead><tr><th>Change for water</th><th>Latent heat (J for each kg)</th></tr></thead><tbody>
+<tr><td>Melting, at 0 °C</td><td>334 000</td></tr>
+<tr><td>Boiling, at 100 °C</td><td>2 260 000</td></tr>
+</tbody></table></div>
+<h3>From ice to steam</h3>
+<p>Follow 1 kg of ice from −20 °C until it has all become steam at 100 °C.</p>
+<div class="scroll"><table><thead><tr><th>Stage</th><th>Calculation</th><th>Energy (J)</th></tr></thead><tbody>
+<tr><td>Ice warms from −20 °C to 0 °C</td><td>\(1\times2100\times20\)</td><td>42 000</td></tr>
+<tr><td>Ice melts at 0 °C</td><td>\(1\times334\,000\)</td><td>334 000</td></tr>
+<tr><td>Water warms from 0 °C to 100 °C</td><td>\(1\times4200\times100\)</td><td>420 000</td></tr>
+<tr><td>Water boils at 100 °C</td><td>\(1\times2\,260\,000\)</td><td>2 260 000</td></tr>
+<tr><td>Total</td><td></td><td>3 056 000</td></tr>
+</tbody></table></div>
+<p>Melting the ice takes almost as much energy as heating the water all the way from 0 °C to 100 °C. Boiling it away takes more than five times as much again.</p>
+<h3>The same energy comes back</h3>
+<p>When steam condenses or water freezes, the latent heat is given out again. That is why a burn from steam at 100 °C is far worse than one from water at 100 °C: the steam first gives up 2 260 000 J for each kilogram as it turns to water on the skin.</p>
+<p>Evaporation takes latent heat too. Sweat cools you because the fastest molecules escape from the liquid, carrying energy away from your skin. A wet towel hung in a breeze becomes colder than the air around it.</p>
+</div></section>
+
+<section class="band" id="c11-7"><div class="in"><h2>7. How heat travels</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A metal spoon left in hot soup soon has a hot handle. The air above a radiator rises and warms the whole room. The Sun warms your face across 150 million kilometres of empty space. These are the three ways heat gets from one place to another.</p></div>
+<h3>Conduction</h3>
+<div class="mo" data-mo="rod"></div>
+<p class="note">One end of a solid bar is kept hot. The atoms there shake hard and jostle their neighbours, which jostle theirs. The shaking spreads along the bar, quickly at first and then more and more slowly. No atom leaves its place.</p>
+<p>In <b>conduction</b> energy is passed from particle to particle with no movement of the material itself. Metals conduct well because they contain electrons that are free to move and carry energy quickly. Materials that conduct badly are <b>insulators</b>. Air is one of the best, which is why wool, feathers, foam and double windows all work by trapping still air.</p>
+<svg viewBox="0 0 600 250" role="img" aria-label="A wall of thickness d and area A. One side is hot at temperature T1 and the other is cold at T2. Heat flows through the wall from the hot side to the cold side."><rect x="240" y="30" width="120" height="180" fill="var(--mark)" opacity=".15"/><path d="M240 30V210M360 30V210" stroke="currentColor" stroke-width="3"/><g transform="translate(150 90) rotate(0.00)" fill="var(--red)"><path d="M0 -2.5H288.0v5H0Z"/><path transform="translate(300.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(150 150) rotate(0.00)" fill="var(--red)"><path d="M0 -2.5H288.0v5H0Z"/><path transform="translate(300.0)" d="M0 0L-15 -7V7Z"/></g><text x="120" y="126" text-anchor="middle" fill="var(--red)">hot  T₁</text><text x="500" y="126" text-anchor="middle" fill="var(--mark)">cold  T₂</text><path d="M240 226H360M240 219V233M360 219V233" stroke="var(--line)" stroke-width="2" fill="none"/><text x="300" y="246" text-anchor="middle" fill="currentColor">d</text><text x="300" y="60" text-anchor="middle" fill="currentColor">area A</text></svg>
+<p>The rate at which heat flows through a wall, in joules per second or watts, is larger for a larger area \(A\) and a larger temperature difference, and smaller for a thicker wall:</p>
+<div class="eq">\[\frac{Q}{t}=\frac{kA\,(T_1-T_2)}{d}\]</div>
+<p>The number \(k\) is the <b>thermal conductivity</b> of the material.</p>
+<div class="scroll"><table><thead><tr><th>Material</th><th>\(k\), watts for each metre and °C</th></tr></thead><tbody>
+<tr><td>Copper</td><td>400</td></tr>
+<tr><td>Iron</td><td>80</td></tr>
+<tr><td>Glass</td><td>0.8</td></tr>
+<tr><td>Brick</td><td>0.6</td></tr>
+<tr><td>Wood</td><td>0.15</td></tr>
+<tr><td>Foam insulation</td><td>0.03</td></tr>
+<tr><td>Still air</td><td>0.025</td></tr>
+</tbody></table></div>
+<p>A brick wall 10 m² in area and 0.2 m thick separates a room at 20 °C from air at 0 °C outside. Heat leaks out at \(0.6\times10\times20\div0.2=600\) W. A heater of that power must run all the time just to keep the room warm.</p>
+<p>A metal bench feels colder than a wooden one at the same temperature. Both are colder than your skin, but the metal carries energy away from it much faster. Your skin senses how fast it is losing energy, not the temperature of what it touches.</p>
+<h3>Convection</h3>
+<svg viewBox="0 0 600 270" role="img" aria-label="A pot of water heated from below. Warm water rises in the middle, cools at the top and sinks at the sides, making two loops."><rect x="162" y="60" width="276" height="148" fill="var(--mark)" opacity=".12"/><path d="M160 40V210H440V40" fill="none" stroke="currentColor" stroke-width="3"/><path d="M162 60H438" stroke="var(--mark)" stroke-width="2"/><g transform="translate(290 190) rotate(-90.00)" fill="var(--red)"><path d="M0 -2.0H93.0v4H0Z"/><path transform="translate(105.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(310 190) rotate(-90.00)" fill="var(--red)"><path d="M0 -2.0H93.0v4H0Z"/><path transform="translate(105.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(280 78) rotate(180.00)" fill="currentColor"><path d="M0 -1.5H68.0v3H0Z"/><path transform="translate(80.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(320 78) rotate(0.00)" fill="currentColor"><path d="M0 -1.5H68.0v3H0Z"/><path transform="translate(80.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(190 90) rotate(90.00)" fill="var(--mark)"><path d="M0 -2.0H88.0v4H0Z"/><path transform="translate(100.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(410 90) rotate(90.00)" fill="var(--mark)"><path d="M0 -2.0H88.0v4H0Z"/><path transform="translate(100.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(200 198) rotate(0.00)" fill="currentColor"><path d="M0 -1.5H63.0v3H0Z"/><path transform="translate(75.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(400 198) rotate(180.00)" fill="currentColor"><path d="M0 -1.5H63.0v3H0Z"/><path transform="translate(75.0)" d="M0 0L-15 -7V7Z"/></g><path d="M250 250q-8 -10 0 -18t0 -16" fill="none" stroke="var(--red)" stroke-width="3"/><path d="M300 250q-8 -10 0 -18t0 -16" fill="none" stroke="var(--red)" stroke-width="3"/><path d="M350 250q-8 -10 0 -18t0 -16" fill="none" stroke="var(--red)" stroke-width="3"/><text x="300" y="28" text-anchor="middle" fill="var(--red)">warm water rises</text><text x="150" y="140" text-anchor="end" fill="var(--mark)">cool water</text><text x="450" y="140" text-anchor="start" fill="var(--mark)">cool water</text></svg>
+<p>In <b>convection</b> the warm material itself moves and carries its energy with it. Water heated at the bottom of a pot expands, becomes less dense and is pushed upward by buoyancy (Chapter 10). Cooler, denser water sinks to take its place and is heated in turn. Convection happens only in fluids. It drives sea breezes, the winds, ocean currents, and the slow creep of rock inside the Earth that moves the continents.</p>
+<h3>Radiation</h3>
+<p>Every object gives out energy as <b>radiation</b>: light, and the invisible infrared beyond red. Radiation needs no material to travel through, so it crosses empty space. This is how the Sun’s energy reaches the Earth. You feel it on your face beside a fire even when the air between is cold.</p>
+<p>The hotter an object, the more it radiates, and the increase is steep. The power radiated goes as the fourth power of the kelvin temperature, \(T\times T\times T\times T\). An object at 600 K radiates \(2\times2\times2\times2=16\) times as much as the same object at 300 K. Dark, dull surfaces radiate and absorb well. Shiny surfaces do both badly, which is why emergency blankets are made of silvery foil.</p>
+<p>A vacuum flask blocks all three routes. The gap between its double walls has no air, so there is no conduction or convection across it. The walls are silvered to cut radiation.</p>
+</div></section>
+
+<section class="band pale" id="c11-8"><div class="in"><h2>8. Thermal expansion</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A jar lid that will not turn often loosens after a moment under hot water. Bridges have gaps with metal teeth at their ends, and overhead power lines hang lower in summer than in winter. Almost everything grows a little when it is heated.</p></div>
+<p>Hotter particles shake more and push their neighbours slightly farther apart. For a solid, the change in length is proportional to the original length and to the change in temperature:</p>
+<div class="eq">\[\Delta L=\alpha L\,\Delta T\]</div>
+<p>The number \(\alpha\) (the Greek letter alpha) is the <b>coefficient of linear expansion</b>, the fraction by which the material lengthens for each degree.</p>
+<div class="scroll"><table><thead><tr><th>Material</th><th>\(\alpha\), for each °C</th></tr></thead><tbody>
+<tr><td>Aluminium</td><td>0.000 023</td></tr>
+<tr><td>Brass</td><td>0.000 019</td></tr>
+<tr><td>Steel</td><td>0.000 012</td></tr>
+<tr><td>Ordinary glass</td><td>0.000 009</td></tr>
+<tr><td>Heat-resistant glass</td><td>0.000 003</td></tr>
+</tbody></table></div>
+<p>A steel bridge section 30 m long warms from −10 °C in winter to 30 °C in summer. It lengthens by \(0.000\,012\times30\times40=0.0144\) m, about 14 mm. That sounds small, but steel that is stopped from expanding pushes with enormous force, enough to buckle rails and crack concrete. The gap at the end of the bridge gives it room.</p>
+<p>Pour boiling water into a thick glass and it may crack: the inside expands before the outside has warmed. Heat-resistant glass expands so little that it survives.</p>
+<svg viewBox="0 0 600 230" role="img" aria-label="A strip made of two metals joined together. Cold, it is straight. Heated, the metal that expands more becomes longer, so the strip bends towards the other metal."><path d="M60 40V100" stroke="currentColor" stroke-width="6"/><rect x="60" y="58" width="300" height="10" fill="var(--red)"/><rect x="60" y="68" width="300" height="10" fill="var(--mark)"/><text x="380" y="62" text-anchor="start" fill="var(--red)">brass (expands more)</text><text x="380" y="84" text-anchor="start" fill="var(--mark)">steel</text><text x="8" y="74" text-anchor="start" fill="currentColor">cold</text><path d="M60 140V200" stroke="currentColor" stroke-width="6"/><path d="M60 163Q230 163 352 208" fill="none" stroke="var(--red)" stroke-width="10"/><path d="M60 173Q226 173 348 217" fill="none" stroke="var(--mark)" stroke-width="10"/><text x="8" y="174" text-anchor="start" fill="currentColor">hot</text></svg>
+<p>A <b>bimetallic strip</b> is two metals fixed together. Brass expands more than steel, so when the strip is heated it bends with the brass on the outside of the curve. Such strips switch kettles off and work the thermostats of ovens and irons.</p>
+<h3>Liquids, gases and the odd behaviour of water</h3>
+<p>Liquids expand more than solids, which is how a liquid thermometer works. Gases expand most of all. Chapter 12 deals with them.</p>
+<p>Water is an exception. Cooled from 4 °C to 0 °C it expands instead of shrinking, and it expands by another 9 per cent when it freezes. So water is densest at 4 °C, and ice floats. In winter the coldest water stays at the top of a lake and freezes there. The ice then insulates the water below, which stays liquid at about 4 °C, and the fish survive. The same expansion bursts water pipes and splits rocks.</p>
+</div></section>
+
+<section class="band" id="c11-9"><div class="in"><h2>9. Common misconceptions</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>In everyday speech "heat" and "temperature" mean nearly the same thing. In physics they are different quantities with different units, and most mistakes come from mixing them up.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Misconception</th><th>Correct understanding</th></tr></thead><tbody>
+<tr><td><b>Heat and temperature are the same thing.</b></td><td>Temperature says how hot an object is. Heat is energy passing between objects because of a temperature difference.</td></tr>
+<tr><td><b>A hotter object always has more thermal energy.</b></td><td>It depends on the amount of material too. A warm bath has more thermal energy than a hot cup of tea.</td></tr>
+<tr><td><b>Cold flows into things.</b></td><td>Only energy flows, from hot to cold. An object feels cold because energy is leaving your skin.</td></tr>
+<tr><td><b>Metal is colder than wood in the same room.</b></td><td>They are at the same temperature. Metal feels colder because it conducts energy away from your hand faster.</td></tr>
+<tr><td><b>A blanket or a coat gives out warmth.</b></td><td>It is an insulator. It slows the loss of your own body’s heat. Wrapped round ice, a blanket keeps the ice cold.</td></tr>
+<tr><td><b>Turning the flame up makes boiling water hotter.</b></td><td>The water stays at 100 °C. More heating only makes it boil away faster.</td></tr>
+<tr><td><b>Adding heat always raises the temperature.</b></td><td>Not during melting or boiling, when the energy goes into changing the state.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band pale" id="c11-10"><div class="in"><h2>10. Problems</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>For warming and cooling use mass times specific heat times temperature change. For melting and boiling use mass times latent heat. When things are mixed, the heat lost by one equals the heat gained by the other.</p></div>
+<p>Use the tables in this chapter: water 4200, ice 2100, latent heat of melting 334 000 J for each kilogram.</p>
+<h3>Foundation</h3>
+<p><b>Problem 1.</b> Change 25 °C to kelvin, and 77 K to degrees Celsius.</p>
+<details><summary>Solution</summary>
+<p>\(25+273=298\) K. \(77-273=-196\) °C.</p>
+</details>
+<p><b>Problem 2.</b> How much energy warms 0.5 kg of water from 20 °C to 100 °C? How long does a 2000 W kettle take, if all of its energy goes into the water?</p>
+<details><summary>Solution</summary>
+<p>\(Q=0.5\times4200\times80=168\,000\) J. A 2000 W kettle supplies 2000 J each second, so it takes \(168\,000\div2000=84\) s.</p>
+</details>
+<h3>High school and CSAT level</h3>
+<p><b>Problem 3.</b> 0.1 kg of water at 90 °C is mixed with 0.4 kg of water at 15 °C. Find the final temperature.</p>
+<details><summary>Solution</summary>
+<p>\(T=(0.1\times90+0.4\times15)\div0.5=15\div0.5=30\) °C. Check: the hot water loses \(0.1\times4200\times60=25\,200\) J and the cold water gains \(0.4\times4200\times15=25\,200\) J.</p>
+</details>
+<p><b>Problem 4.</b> A 0.2 kg piece of metal at 100 °C is dropped into 0.5 kg of water at 20 °C. The final temperature is 23 °C. Find the specific heat of the metal. Which metal in the table of Section 4 is it likely to be?</p>
+<details><summary>Solution</summary>
+<p>The water gains \(0.5\times4200\times3=6300\) J. The metal cools by 77 °C and loses the same energy: \(0.2\times c\times77=6300\), so \(c=6300\div15.4\approx410\) J for each kg and °C. It is probably copper.</p>
+</details>
+<h3>University level</h3>
+<p><b>Problem 5.</b> (a) What mass of ice at 0 °C must melt to cool 0.3 kg of water from 25 °C to 0 °C? (b) If only 0.05 kg of ice at 0 °C is added to the 0.3 kg of water at 25 °C, what is the final temperature?</p>
+<details><summary>Solution</summary>
+<p>(a) The water must lose \(0.3\times4200\times25=31\,500\) J. \(m\times334\,000=31\,500\), so \(m\approx0.094\) kg.</p>
+<p>(b) Melting the ice takes \(0.05\times334\,000=16\,700\) J. Counting from 0 °C, the water had 31 500 J to give, so \(31\,500-16\,700=14\,800\) J remains, now shared by \(0.35\) kg of water: \(T=14\,800\div(0.35\times4200)\approx10\) °C.</p>
+</details>
+<p><b>Problem 6.</b> (a) A steel rail is 25 m long at −10 °C. How much longer is it at 40 °C? (b) A brick wall of area 12 m² and thickness 0.25 m has 20 °C on one side and 0 °C on the other. Find the rate of heat loss and the energy lost in one day.</p>
+<details><summary>Solution</summary>
+<p>(a) \(\Delta L=0.000\,012\times25\times50=0.015\) m, or 15 mm.</p>
+<p>(b) \(0.6\times12\times20\div0.25=576\) W. One day is 86 400 s, so the energy is \(576\times86\,400\approx50\,000\,000\) J.</p>
+</details>
+</div></section>
+</template>
+<template id="c11-ko">
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>물리 · 2부 열물리 · 11장</p>
+<h1>온도와 열</h1>
+<p style="margin-top:16px">1부에서는 눈에 보이는 물체를 따라갔다. 2부에서는 물체의 속을 들여다본다. 그곳에서는 셀 수 없이 많은 원자가 쉬지 않고 떨고 있다. 온도는 이 숨은 운동을 재는 양이고, 열은 그 때문에 한 물체에서 다른 물체로 옮겨 가는 에너지다.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="온도계와 그 옆에서 올라가는 열의 물결선."><path d="M180 150V50a20 20 0 0 1 40 0V150a38 38 0 1 1 -40 0Z" fill="none" stroke="#9bc5ef" stroke-width="3"/><circle cx="200" cy="182" r="22" fill="#ffc766"/><path d="M200 170V80" stroke="#ffc766" stroke-width="10"/><path d="M290 200q-14 -22 0 -44t0 -44t0 -44" fill="none" stroke="#fff" stroke-width="3"/><path d="M330 200q-14 -22 0 -44t0 -44t0 -44" fill="none" stroke="#fff" stroke-width="3"/><path d="M370 200q-14 -22 0 -44t0 -44t0 -44" fill="none" stroke="#fff" stroke-width="3"/></svg>
+</div></div></div></header>
+
+<section class="band" id="c11-1"><div class="in"><h2>1. 뜨거움과 차가움</h2><p class="lv"><span>중학교</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>한 손은 따뜻한 물에, 다른 손은 찬물에 1분 동안 담근다. 그런 다음 두 손을 같은 미지근한 물에 넣는다. 한 손은 차다고 느끼고 다른 손은 따뜻하다고 느낀다. 뜨겁고 차가운 것을 느끼는 감각은 쓸모 있지만 믿을 수는 없다. 뜨거운 정도를 재려면 도구와 눈금이 필요하다.</p></div>
+<p><b>온도</b>는 물체가 얼마나 뜨거운지를 나타내는 양이다. 모든 물질은 쉬지 않고 움직이는 원자와 분자로 이루어져 있다. 고체에서는 정해진 자리 둘레에서 떨고, 액체에서는 서로 미끄러져 지나가며, 기체에서는 자유롭게 날아다닌다. 물체가 뜨거울수록 이 무질서한 운동이 활발하다. 12장에서 이 관계를 정확히 다룬다. 온도는 입자 하나의 평균 운동 에너지를 나타낸다.</p>
+<h3>온도계와 눈금</h3>
+<p>온도계는 온도에 따라 변하는 성질을 이용한다. 액체 기둥의 길이, 전선의 전기적 성질, 빛나는 물체의 색깔 같은 것이다. 눈금을 만들려면 기준점이 필요하다. <b>섭씨</b> 눈금은 보통의 대기압에서 얼음이 녹는 온도를 0 °C, 물이 끓는 온도를 100 °C로 정한다.</p>
+<svg viewBox="0 0 600 285" role="img" aria-label="섭씨, 켈빈, 화씨 세 온도 눈금을 나란히 놓았다. 절대 영도는 섭씨 영하 273도, 0켈빈, 화씨 영하 460도다. 얼음은 0, 273, 32에서 녹는다. 사람의 몸은 37, 310, 98.6이다. 물은 100, 373, 212에서 끓는다."><path d="M250 30V270" stroke="currentColor" stroke-width="3"/><text x="250" y="20" text-anchor="middle" fill="currentColor">°C</text><path d="M242 260H258" stroke="currentColor" stroke-width="2"/><text x="266" y="265" text-anchor="start" fill="currentColor">−273</text><path d="M242 101.7H258" stroke="currentColor" stroke-width="2"/><text x="266" y="106.7" text-anchor="start" fill="currentColor">0</text><path d="M242 80.2H258" stroke="currentColor" stroke-width="2"/><text x="266" y="85.2" text-anchor="start" fill="currentColor">37</text><path d="M242 43.7H258" stroke="currentColor" stroke-width="2"/><text x="266" y="48.7" text-anchor="start" fill="currentColor">100</text><path d="M380 30V270" stroke="currentColor" stroke-width="3"/><text x="380" y="20" text-anchor="middle" fill="currentColor">K</text><path d="M372 260H388" stroke="currentColor" stroke-width="2"/><text x="396" y="265" text-anchor="start" fill="currentColor">0</text><path d="M372 101.7H388" stroke="currentColor" stroke-width="2"/><text x="396" y="106.7" text-anchor="start" fill="currentColor">273</text><path d="M372 80.2H388" stroke="currentColor" stroke-width="2"/><text x="396" y="85.2" text-anchor="start" fill="currentColor">310</text><path d="M372 43.7H388" stroke="currentColor" stroke-width="2"/><text x="396" y="48.7" text-anchor="start" fill="currentColor">373</text><path d="M510 30V270" stroke="currentColor" stroke-width="3"/><text x="510" y="20" text-anchor="middle" fill="currentColor">°F</text><path d="M502 260H518" stroke="currentColor" stroke-width="2"/><text x="526" y="265" text-anchor="start" fill="currentColor">−460</text><path d="M502 101.7H518" stroke="currentColor" stroke-width="2"/><text x="526" y="106.7" text-anchor="start" fill="currentColor">32</text><path d="M502 80.2H518" stroke="currentColor" stroke-width="2"/><text x="526" y="85.2" text-anchor="start" fill="currentColor">98.6</text><path d="M502 43.7H518" stroke="currentColor" stroke-width="2"/><text x="526" y="48.7" text-anchor="start" fill="currentColor">212</text><path d="M170 260H240" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 6"/><text x="20" y="265" text-anchor="start" fill="var(--red)">절대 영도</text><path d="M170 101.7H240" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 6"/><text x="20" y="106.7" text-anchor="start" fill="var(--red)">얼음이 녹는다</text><path d="M170 80.2H240" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 6"/><text x="20" y="85.2" text-anchor="start" fill="var(--red)">사람의 몸</text><path d="M170 43.7H240" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 6"/><text x="20" y="48.7" text-anchor="start" fill="var(--red)">물이 끓는다</text></svg>
+<p>물질을 식히면 입자의 운동이 점점 줄어든다. 더는 에너지를 빼낼 수 없는 가장 낮은 온도가 있다. −273.15 °C이며 <b>절대 영도</b>라 한다. <b>켈빈</b> 눈금은 거기서 시작한다. 눈금 한 칸의 크기는 섭씨와 같으므로 다음과 같다.</p>
+<div class="eq">\[T_{\text{K}}=T_{\text{°C}}+273\]</div>
+<p>실온 20 °C는 \(20+273=293\) K이다. 액체 질소는 77 K, 곧 \(77-273=-196\) °C에서 끓는다. 1 K의 변화는 1 °C의 변화와 같으므로 온도 <i>차이</i>는 두 눈금에서 같다. 미국에서 쓰는 화씨 눈금에서는 얼음이 32 °F에서 녹고 물이 212 °F에서 끓는다.</p>
+<div class="scroll"><table><thead><tr><th>곳</th><th>온도</th></tr></thead><tbody>
+<tr><td>태양의 중심</td><td>약 15 000 000 K</td></tr>
+<tr><td>태양의 표면</td><td>약 5800 K</td></tr>
+<tr><td>철이 녹는다</td><td>1811 K (1538 °C)</td></tr>
+<tr><td>물이 끓는다</td><td>373 K (100 °C)</td></tr>
+<tr><td>사람의 몸</td><td>310 K (37 °C)</td></tr>
+<tr><td>얼음이 녹는다</td><td>273 K (0 °C)</td></tr>
+<tr><td>공기가 액체가 된다</td><td>약 80 K (−193 °C)</td></tr>
+<tr><td>별에서 먼 우주 공간</td><td>2.7 K</td></tr>
+</tbody></table></div>
+<div class="box vid"><h3>영상으로 보기 · 책 밖의 영상</h3><p><a href="https://www.youtube.com/watch?v=6BHbJ_gBOk0" target="_blank" rel="noopener">Temperature: Crash Course Physics #20</a> · <a href="https://www.youtube.com/watch?v=tuSC0ObB-qY" target="_blank" rel="noopener">The Physics of Heat: Crash Course Physics #22</a> (CrashCourse, 유튜브, 영어). 이 장과 같은 주제를 각각 10분쯤에 다룬다. 진행이 빠르고 이 책에서 쓰지 않는 수학이 군데군데 나오므로, 그런 부분은 넘기고 생각과 예시를 중심으로 본다.</p></div>
+</div></section>
+
+<section class="band pale" id="c11-2"><div class="in"><h2>2. 열평형</h2><p class="lv"><span>중학교</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>뜨거운 차 한 잔을 탁자에 두면 식는다. 그 옆에 얼음물 한 잔을 두면 미지근해진다. 충분히 기다리면 둘 다 방의 온도가 된다. 그 뒤로는 아무 일도 일어나지 않는다.</p></div>
+<svg viewBox="0 0 600 230" role="img" aria-label="왼쪽: 80도인 물체가 20도인 물체와 닿아 있고 열이 뜨거운 물체에서 차가운 물체로 흐른다. 오른쪽: 나중에는 두 물체가 모두 50도가 되어 열이 흐르지 않는다."><rect x="30" y="70" width="110" height="80" rx="4" fill="none" stroke="var(--red)" stroke-width="3"/><text x="85" y="116" text-anchor="middle" fill="currentColor">80 °C</text><rect x="140" y="70" width="110" height="80" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><text x="195" y="116" text-anchor="middle" fill="currentColor">20 °C</text><g transform="translate(95 40) rotate(0.00)" fill="var(--red)"><path d="M0 -2.5H78.0v5H0Z"/><path transform="translate(90.0)" d="M0 0L-15 -7V7Z"/></g><text x="140" y="28" text-anchor="middle" fill="var(--red)">열</text><g transform="translate(270 110) rotate(0.00)" fill="currentColor"><path d="M0 -1.5H38.0v3H0Z"/><path transform="translate(50.0)" d="M0 0L-15 -7V7Z"/></g><rect x="350" y="70" width="110" height="80" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><text x="405" y="116" text-anchor="middle" fill="currentColor">50 °C</text><rect x="460" y="70" width="110" height="80" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><text x="515" y="116" text-anchor="middle" fill="currentColor">50 °C</text><text x="460" y="40" text-anchor="middle" fill="currentColor">열이 흐르지 않는다</text><text x="140" y="190" text-anchor="middle" fill="currentColor">처음</text><text x="460" y="190" text-anchor="middle" fill="currentColor">나중: 열평형</text></svg>
+<p>뜨거운 물체가 차가운 물체와 닿으면 에너지가 뜨거운 물체에서 차가운 물체로 옮겨 간다. 뜨거운 물체는 식고 차가운 물체는 데워져 둘의 온도가 같아진다. 이때 두 물체는 <b>열평형</b>에 있으며, 더는 에너지가 오가지 않는다.</p>
+<p>에너지는 언제나 온도가 높은 쪽에서 낮은 쪽으로 가고, 저절로 반대로 가는 일은 없다. "차가움"은 흐르는 것이 아니다. 얼음 조각을 쥐면 차가움이 손으로 들어오는 것이 아니라 에너지가 손에서 빠져나간다.</p>
+<p>온도계가 작동하는 것도 이 때문이다. 온도계를 물체에 대고 두면 물체와 열평형에 이르고, 그때 온도계는 자기 온도를 가리키는데 그것이 곧 물체의 온도다. 물리학에서는 그 바탕이 되는 사실을 <b>열역학 제0법칙</b>이라 부른다. 두 물체가 각각 셋째 물체와 열평형에 있으면 두 물체도 서로 열평형에 있다.</p>
+</div></section>
+
+<section class="band" id="c11-3"><div class="in"><h2>3. 열은 이동하는 에너지다</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>두 손을 비비면 따뜻해진다. 자전거 바퀴에 바람을 넣으면 펌프가 뜨거워진다. 뜨거운 것을 더한 적이 없다. 우리가 한 일이 따뜻함으로 바뀐 것이다.</p></div>
+<p>200년 전에는 열을 뜨거운 물체에서 흘러나오는 보이지 않는 유체라고 생각했다. 1840년대에 제임스 줄이 그렇지 않음을 보였다. 그는 떨어지는 추가 물통 속의 날개를 돌리게 하고 물의 온도가 아주 조금 오르는 것을 쟀다. 같은 양의 일은 언제나 같은 만큼 물을 데웠다. 무언가를 데우는 것은 에너지를 주는 한 가지 방법이다.</p>
+<div class="scroll"><table><thead><tr><th>용어</th><th>뜻</th></tr></thead><tbody>
+<tr><td>열에너지 (내부 에너지)</td><td>물체 속 모든 입자의 무질서한 운동과 입자 사이의 힘에 따른 에너지를 모두 합한 것. 물체가 <i>가지고 있는</i> 양이다.</td></tr>
+<tr><td>온도</td><td>물체가 얼마나 뜨거운가. 입자 하나의 평균 에너지를 나타낸다.</td></tr>
+<tr><td>열</td><td>온도 차이 때문에 한 물체에서 다른 물체로 <i>옮겨 가는</i> 에너지. 단위는 줄이다.</td></tr>
+</tbody></table></div>
+<p>온도와 열에너지는 서로 다르다. 40 °C인 욕조의 물은 80 °C인 차 한 잔보다 열에너지가 훨씬 많다. 입자가 훨씬 많기 때문이다. 불꽃놀이의 불똥은 1000 °C가 넘지만 에너지가 아주 적어서 피부를 데게 하지 않는다.</p>
+<p>열의 옛 단위인 칼로리는 물 1 g을 1 °C 데우는 에너지다. 줄의 실험에 따르면 1칼로리는 4.2 J이다. 식품 표시의 킬로칼로리는 그 1000배다.</p>
+</div></section>
+
+<section class="band pale" id="c11-4"><div class="in"><h2>4. 비열</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>맑은 날 바닷가에서 모래는 발이 델 만큼 뜨거운데 바닷물은 아직 시원하다. 둘 다 아침 내내 같은 햇볕을 받았다. 어떤 물질은 다른 물질보다 데우는 데 훨씬 많은 에너지가 든다.</p></div>
+<p>물체를 데우는 데 필요한 에너지는 세 가지에 달려 있다. 질량, 온도가 오른 정도, 그리고 무엇으로 만들어졌는가다. 물질의 <b>비열</b> \(c\)는 그 물질 1 kg을 1 °C 데우는 데 필요한 에너지다.</p>
+<div class="eq">\[Q=mc\,\Delta T\]</div>
+<p>말로 하면, 열은 질량에 비열과 온도 변화를 곱한 것이다. 열은 보통 \(Q\)로 쓴다.</p>
+<div class="scroll"><table><thead><tr><th>물질</th><th>비열 (1 kg, 1 °C당 J)</th></tr></thead><tbody>
+<tr><td>물</td><td>4200</td></tr>
+<tr><td>얼음</td><td>2100</td></tr>
+<tr><td>공기</td><td>1000</td></tr>
+<tr><td>알루미늄</td><td>900</td></tr>
+<tr><td>모래, 유리, 암석</td><td>약 800</td></tr>
+<tr><td>철</td><td>450</td></tr>
+<tr><td>구리</td><td>390</td></tr>
+<tr><td>금</td><td>130</td></tr>
+</tbody></table></div>
+<p>물 2 kg을 20 °C에서 50 °C로 데우려면 \(2\times4200\times30=252\,000\) J이 든다. 같은 에너지를 철 2 kg에 주면 온도가 \(252\,000\div(2\times450)=280\) °C 오른다.</p>
+<h3>물이 중요한 까닭</h3>
+<p>물은 흔한 물질 가운데 비열이 가장 큰 편이다. 온도가 조금 오르는 동안 많은 에너지를 받아들이고, 천천히 내놓는다. 그래서 바다는 낮에는 육지보다 시원하고 밤에는 따뜻하다. 바닷가 지역은 내륙보다 계절의 변화가 순하다. 난방기에서 열을 나르고 엔진을 식히는 데 물을 쓰는 것도 같은 까닭이다.</p>
+</div></section>
+
+<section class="band" id="c11-5"><div class="in"><h2>5. 뜨거운 것과 차가운 것을 섞으면</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>목욕물이 너무 뜨거우면 찬물을 넣고 젓는다. 뜨거운 물은 식고 찬물은 데워져 그 사이 어딘가에서 만난다. 어디서 만나는지는 각각의 양에 달려 있다.</p></div>
+<p>둘레로 빠져나가는 에너지가 없다면 에너지 보존에 따라 다음이 성립한다.</p>
+<div class="eq">\[\text{뜨거운 물체가 잃은 열}=\text{차가운 물체가 얻은 열}\]</div>
+<h3>물과 물</h3>
+<p>80 °C의 물 0.2 kg과 20 °C의 물 0.3 kg을 섞는다. 비열이 같으므로 질량만 따지면 된다. 나중 온도를 44 °C라고 해 보자. 뜨거운 물은 36 °C 내려가 \(0.2\times4200\times36=30\,240\) J을 잃는다. 찬물은 24 °C 올라가 \(0.3\times4200\times24=30\,240\) J을 얻는다. 둘이 같으므로 44 °C가 맞다.</p>
+<p>빠른 방법은 각 온도를 질량에 비례해서 셈하는 가중 평균이다.</p>
+<div class="eq">\[T=\frac{0.2\times80+0.3\times20}{0.2+0.3}=\frac{22}{0.5}=44\ \text{°C}\]</div>
+<p>찬물이 더 많으므로 결과는 80 °C보다 20 °C에 가깝다.</p>
+<h3>서로 다른 물질</h3>
+<p>100 °C인 철 0.5 kg을 20 °C인 물 1 kg에 넣는다. 철은 1 °C 식을 때마다 \(0.5\times450=225\) J을 내놓는다. 물은 1 °C 데워질 때마다 \(1\times4200=4200\) J을 받는다. 질량에 비열을 곱한 이 값이 두 물체의 <b>열용량</b>이다. 이번에는 각 온도를 열용량에 비례해서 셈한다.</p>
+<div class="eq">\[T=\frac{225\times100+4200\times20}{225+4200}=\frac{106\,500}{4425}\approx24\ \text{°C}\]</div>
+<p>확인해 보자. 철은 76 °C 식으며 \(225\times76=17\,100\) J을 내놓는다. 물은 4.07 °C 데워지며 \(4200\times4.07\approx17\,100\) J을 받는다. 물의 열용량이 거의 20배 크기 때문에 물은 뜨거운 철이 들어와도 거의 변하지 않는다.</p>
+<p>이 방법을 거꾸로 쓰면 비열을 잴 수 있다. 시료를 정해진 온도로 데워 물에 넣고 나중 온도를 읽는다. 문제 4가 그렇게 한다.</p>
+</div></section>
+
+<section class="band pale" id="c11-6"><div class="in"><h2>6. 녹음과 끓음</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>얼음이 든 음료는 방이 아무리 따뜻해도 마지막 얼음 조각이 없어질 때까지 0 °C에 머문다. 끓는 물은 불을 아무리 세게 해도 100 °C에 머문다. 에너지는 들어가는데 온도는 오르지 않는다. 에너지가 다른 데 쓰이고 있다.</p></div>
+<div class="mo" data-mo="heatcurve"></div>
+<p class="note">−20 °C인 얼음 1 kg을 일정하게 가열한다. 온도가 오르다가 얼음이 녹는 동안 0 °C에서 멈추고, 다시 오르다가 물이 끓는 동안 100 °C에서 멈춘다. 끓는 데 가장 많은 에너지가 든다.</p>
+<p>고체에서 입자는 서로 당기는 힘으로 제자리에 묶여 있다. 고체를 녹이려면 그 결합을 느슨하게 해야 하고, 거기에 에너지가 든다. 물질이 녹거나 끓는 동안에는 공급한 에너지가 입자를 더 빠르게 하는 데가 아니라 입자 사이를 떼어 놓는 데 쓰이므로 온도가 변하지 않는다.</p>
+<p>온도 변화 없이 1 kg의 상태를 바꾸는 데 필요한 에너지를 <b>잠열</b> \(L\)이라 한다. "잠"은 숨어 있다는 뜻이다.</p>
+<div class="eq">\[Q=mL\]</div>
+<div class="scroll"><table><thead><tr><th>물의 상태 변화</th><th>잠열 (1 kg당 J)</th></tr></thead><tbody>
+<tr><td>0 °C에서 녹을 때 (융해열)</td><td>334 000</td></tr>
+<tr><td>100 °C에서 끓을 때 (기화열)</td><td>2 260 000</td></tr>
+</tbody></table></div>
+<h3>얼음에서 수증기까지</h3>
+<p>−20 °C인 얼음 1 kg이 모두 100 °C의 수증기가 될 때까지 따라가 보자.</p>
+<div class="scroll"><table><thead><tr><th>단계</th><th>계산</th><th>에너지 (J)</th></tr></thead><tbody>
+<tr><td>얼음이 −20 °C에서 0 °C로 데워진다</td><td>\(1\times2100\times20\)</td><td>42 000</td></tr>
+<tr><td>얼음이 0 °C에서 녹는다</td><td>\(1\times334\,000\)</td><td>334 000</td></tr>
+<tr><td>물이 0 °C에서 100 °C로 데워진다</td><td>\(1\times4200\times100\)</td><td>420 000</td></tr>
+<tr><td>물이 100 °C에서 끓는다</td><td>\(1\times2\,260\,000\)</td><td>2 260 000</td></tr>
+<tr><td>합계</td><td></td><td>3 056 000</td></tr>
+</tbody></table></div>
+<p>얼음을 녹이는 데는 물을 0 °C에서 100 °C까지 데우는 것과 거의 같은 에너지가 든다. 물을 끓여 없애는 데는 그보다 다섯 배가 넘는 에너지가 더 든다.</p>
+<h3>같은 에너지가 되돌아온다</h3>
+<p>수증기가 물이 되거나 물이 얼 때는 잠열이 다시 나온다. 100 °C의 수증기에 덴 상처가 100 °C의 물에 덴 상처보다 훨씬 심한 까닭이다. 수증기는 피부에서 물이 되면서 먼저 1 kg당 2 260 000 J을 내놓는다.</p>
+<p>증발할 때도 잠열이 든다. 땀이 몸을 식히는 것은 가장 빠른 분자들이 액체에서 빠져나가며 피부의 에너지를 가져가기 때문이다. 바람 부는 곳에 널어 둔 젖은 수건은 둘레의 공기보다 차가워진다.</p>
+</div></section>
+
+<section class="band" id="c11-7"><div class="in"><h2>7. 열이 이동하는 방법</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>뜨거운 국에 넣어 둔 쇠숟가락은 곧 손잡이까지 뜨거워진다. 난방기 위의 공기는 위로 올라가 방 전체를 데운다. 태양은 1억 5천만 킬로미터의 빈 공간을 건너 얼굴을 따뜻하게 한다. 열이 한 곳에서 다른 곳으로 가는 방법은 이 세 가지다.</p></div>
+<h3>전도</h3>
+<div class="mo" data-mo="rod"></div>
+<p class="note">고체 막대의 한쪽 끝을 뜨겁게 유지한다. 그곳의 원자가 세게 떨며 이웃을 흔들고, 이웃은 또 그 이웃을 흔든다. 떨림은 처음에는 빠르게, 갈수록 느리게 막대를 따라 퍼진다. 자리를 떠나는 원자는 없다.</p>
+<p><b>전도</b>에서는 물질 자체는 움직이지 않고 에너지가 입자에서 입자로 전해진다. 금속이 열을 잘 전하는 것은 자유롭게 움직이는 전자가 에너지를 빠르게 나르기 때문이다. 열을 잘 전하지 않는 물질을 <b>단열재</b>라 한다. 공기는 가장 좋은 단열재 가운데 하나다. 털옷, 깃털, 스티로폼, 이중창은 모두 움직이지 않는 공기를 가두어 열을 막는다.</p>
+<svg viewBox="0 0 600 250" role="img" aria-label="두께 d, 넓이 A인 벽. 한쪽은 온도 T1로 뜨겁고 다른 쪽은 T2로 차갑다. 열이 벽을 지나 뜨거운 쪽에서 차가운 쪽으로 흐른다."><rect x="240" y="30" width="120" height="180" fill="var(--mark)" opacity=".15"/><path d="M240 30V210M360 30V210" stroke="currentColor" stroke-width="3"/><g transform="translate(150 90) rotate(0.00)" fill="var(--red)"><path d="M0 -2.5H288.0v5H0Z"/><path transform="translate(300.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(150 150) rotate(0.00)" fill="var(--red)"><path d="M0 -2.5H288.0v5H0Z"/><path transform="translate(300.0)" d="M0 0L-15 -7V7Z"/></g><text x="120" y="126" text-anchor="middle" fill="var(--red)">뜨겁다  T₁</text><text x="500" y="126" text-anchor="middle" fill="var(--mark)">차갑다  T₂</text><path d="M240 226H360M240 219V233M360 219V233" stroke="var(--line)" stroke-width="2" fill="none"/><text x="300" y="246" text-anchor="middle" fill="currentColor">d</text><text x="300" y="60" text-anchor="middle" fill="currentColor">넓이 A</text></svg>
+<p>벽을 지나는 열의 흐름은 1초당 줄, 곧 와트로 나타낸다. 넓이 \(A\)가 넓을수록, 온도 차이가 클수록 크고, 벽이 두꺼울수록 작다.</p>
+<div class="eq">\[\frac{Q}{t}=\frac{kA\,(T_1-T_2)}{d}\]</div>
+<p>\(k\)는 물질의 <b>열전도율</b>이다.</p>
+<div class="scroll"><table><thead><tr><th>물질</th><th>\(k\) (1 m, 1 °C당 W)</th></tr></thead><tbody>
+<tr><td>구리</td><td>400</td></tr>
+<tr><td>철</td><td>80</td></tr>
+<tr><td>유리</td><td>0.8</td></tr>
+<tr><td>벽돌</td><td>0.6</td></tr>
+<tr><td>나무</td><td>0.15</td></tr>
+<tr><td>발포 단열재</td><td>0.03</td></tr>
+<tr><td>움직이지 않는 공기</td><td>0.025</td></tr>
+</tbody></table></div>
+<p>넓이 10 m², 두께 0.2 m인 벽돌 벽이 20 °C인 방과 0 °C인 바깥 공기를 가르고 있다. 열은 \(0.6\times10\times20\div0.2=600\) W로 새어 나간다. 방을 따뜻하게 유지하려면 그만한 출력의 난방기를 계속 켜 두어야 한다.</p>
+<p>같은 온도에서도 쇠 의자는 나무 의자보다 차갑게 느껴진다. 둘 다 피부보다 차갑지만 쇠가 피부의 에너지를 훨씬 빠르게 가져간다. 피부는 닿은 물체의 온도가 아니라 에너지를 얼마나 빨리 잃는지를 느낀다.</p>
+<h3>대류</h3>
+<svg viewBox="0 0 600 270" role="img" aria-label="아래에서 가열하는 물이 든 냄비. 따뜻한 물이 가운데에서 올라가 위에서 식고 양옆으로 내려가며 두 개의 고리를 만든다."><rect x="162" y="60" width="276" height="148" fill="var(--mark)" opacity=".12"/><path d="M160 40V210H440V40" fill="none" stroke="currentColor" stroke-width="3"/><path d="M162 60H438" stroke="var(--mark)" stroke-width="2"/><g transform="translate(290 190) rotate(-90.00)" fill="var(--red)"><path d="M0 -2.0H93.0v4H0Z"/><path transform="translate(105.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(310 190) rotate(-90.00)" fill="var(--red)"><path d="M0 -2.0H93.0v4H0Z"/><path transform="translate(105.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(280 78) rotate(180.00)" fill="currentColor"><path d="M0 -1.5H68.0v3H0Z"/><path transform="translate(80.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(320 78) rotate(0.00)" fill="currentColor"><path d="M0 -1.5H68.0v3H0Z"/><path transform="translate(80.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(190 90) rotate(90.00)" fill="var(--mark)"><path d="M0 -2.0H88.0v4H0Z"/><path transform="translate(100.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(410 90) rotate(90.00)" fill="var(--mark)"><path d="M0 -2.0H88.0v4H0Z"/><path transform="translate(100.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(200 198) rotate(0.00)" fill="currentColor"><path d="M0 -1.5H63.0v3H0Z"/><path transform="translate(75.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(400 198) rotate(180.00)" fill="currentColor"><path d="M0 -1.5H63.0v3H0Z"/><path transform="translate(75.0)" d="M0 0L-15 -7V7Z"/></g><path d="M250 250q-8 -10 0 -18t0 -16" fill="none" stroke="var(--red)" stroke-width="3"/><path d="M300 250q-8 -10 0 -18t0 -16" fill="none" stroke="var(--red)" stroke-width="3"/><path d="M350 250q-8 -10 0 -18t0 -16" fill="none" stroke="var(--red)" stroke-width="3"/><text x="300" y="28" text-anchor="middle" fill="var(--red)">따뜻한 물이 올라간다</text><text x="150" y="140" text-anchor="end" fill="var(--mark)">식은 물</text><text x="450" y="140" text-anchor="start" fill="var(--mark)">식은 물</text></svg>
+<p><b>대류</b>에서는 따뜻해진 물질 자체가 움직이며 에너지를 나른다. 냄비 바닥에서 데워진 물은 팽창해 밀도가 작아지고 부력으로 밀려 올라간다(10장). 더 차갑고 밀도가 큰 물이 내려와 그 자리를 채우고 다시 데워진다. 대류는 유체에서만 일어난다. 바닷바람, 바람, 해류, 그리고 대륙을 움직이는 지구 내부 암석의 느린 흐름이 모두 대류다.</p>
+<h3>복사</h3>
+<p>모든 물체는 <b>복사</b>로 에너지를 내보낸다. 빛, 그리고 빨간색 바깥의 보이지 않는 적외선이다. 복사는 지나갈 물질이 필요 없어서 빈 공간을 건넌다. 태양의 에너지는 이렇게 지구에 온다. 모닥불 옆에서는 사이의 공기가 차가워도 얼굴이 따뜻하다.</p>
+<p>물체가 뜨거울수록 더 많이 복사하며, 그 증가는 가파르다. 복사로 내보내는 일률은 켈빈 온도의 네제곱, 곧 \(T\times T\times T\times T\)에 비례한다. 600 K인 물체는 300 K일 때보다 \(2\times2\times2\times2=16\)배를 복사한다. 어둡고 거친 표면은 복사를 잘 내보내고 잘 흡수한다. 반짝이는 표면은 둘 다 잘하지 못한다. 비상용 담요를 은빛 박으로 만드는 까닭이다.</p>
+<p>보온병은 세 길을 모두 막는다. 이중벽 사이에 공기가 없어서 전도와 대류가 일어나지 않는다. 벽은 은빛으로 입혀 복사를 줄인다.</p>
+</div></section>
+
+<section class="band pale" id="c11-8"><div class="in"><h2>8. 열팽창</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>열리지 않는 병뚜껑은 뜨거운 물에 잠깐 대면 풀리곤 한다. 다리의 끝에는 쇠 이빨이 맞물린 틈이 있고, 전깃줄은 겨울보다 여름에 더 처진다. 거의 모든 것은 데우면 조금 커진다.</p></div>
+<p>뜨거운 입자는 더 세게 떨며 이웃을 조금 더 멀리 밀어낸다. 고체의 길이 변화는 원래 길이와 온도 변화에 비례한다.</p>
+<div class="eq">\[\Delta L=\alpha L\,\Delta T\]</div>
+<p>\(\alpha\)(그리스 문자 알파)는 <b>선팽창 계수</b>이며, 온도가 1도 오를 때 길이가 늘어나는 비율이다.</p>
+<div class="scroll"><table><thead><tr><th>물질</th><th>\(\alpha\) (1 °C당)</th></tr></thead><tbody>
+<tr><td>알루미늄</td><td>0.000 023</td></tr>
+<tr><td>황동</td><td>0.000 019</td></tr>
+<tr><td>강철</td><td>0.000 012</td></tr>
+<tr><td>보통 유리</td><td>0.000 009</td></tr>
+<tr><td>내열 유리</td><td>0.000 003</td></tr>
+</tbody></table></div>
+<p>길이 30 m인 강철 다리 상판이 겨울의 −10 °C에서 여름의 30 °C로 데워진다. 길이는 \(0.000\,012\times30\times40=0.0144\) m, 약 14 mm 늘어난다. 작아 보이지만, 늘어나지 못하게 막힌 강철은 엄청난 힘으로 밀어서 철로를 휘게 하고 콘크리트를 깨뜨린다. 다리 끝의 틈은 늘어날 자리를 준다.</p>
+<p>두꺼운 유리컵에 끓는 물을 부으면 깨질 수 있다. 바깥쪽이 데워지기 전에 안쪽이 먼저 팽창하기 때문이다. 내열 유리는 팽창이 아주 작아서 견딘다.</p>
+<svg viewBox="0 0 600 230" role="img" aria-label="두 금속을 붙여 만든 띠. 차가울 때는 곧다. 가열하면 더 많이 늘어나는 금속이 길어져 띠가 다른 금속 쪽으로 휜다."><path d="M60 40V100" stroke="currentColor" stroke-width="6"/><rect x="60" y="58" width="300" height="10" fill="var(--red)"/><rect x="60" y="68" width="300" height="10" fill="var(--mark)"/><text x="380" y="62" text-anchor="start" fill="var(--red)">황동 (더 많이 늘어난다)</text><text x="380" y="84" text-anchor="start" fill="var(--mark)">강철</text><text x="8" y="74" text-anchor="start" fill="currentColor">차갑다</text><path d="M60 140V200" stroke="currentColor" stroke-width="6"/><path d="M60 163Q230 163 352 208" fill="none" stroke="var(--red)" stroke-width="10"/><path d="M60 173Q226 173 348 217" fill="none" stroke="var(--mark)" stroke-width="10"/><text x="8" y="174" text-anchor="start" fill="currentColor">뜨겁다</text></svg>
+<p><b>바이메탈</b>은 두 금속을 붙인 띠다. 황동이 강철보다 더 많이 늘어나므로, 가열하면 황동이 바깥쪽이 되도록 휜다. 이런 띠가 전기 주전자를 끄고 오븐과 다리미의 온도 조절 장치를 움직인다.</p>
+<h3>액체와 기체, 그리고 물의 특이한 성질</h3>
+<p>액체는 고체보다 많이 팽창하며, 액체 온도계가 이것을 이용한다. 기체는 가장 많이 팽창한다. 기체는 12장에서 다룬다.</p>
+<p>물은 예외다. 4 °C에서 0 °C로 식을 때 수축하지 않고 팽창하며, 얼 때 9퍼센트 더 팽창한다. 그래서 물은 4 °C에서 밀도가 가장 크고, 얼음은 물에 뜬다. 겨울에 가장 차가운 물은 호수의 맨 위에 머물다가 그곳에서 언다. 그러면 얼음이 아래의 물을 덮어 열을 막아 주고, 아래의 물은 약 4 °C의 액체로 남아 물고기가 살아남는다. 같은 팽창이 수도관을 터뜨리고 바위를 쪼갠다.</p>
+</div></section>
+
+<section class="band" id="c11-9"><div class="in"><h2>9. 자주 하는 오해</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>일상에서는 "열"과 "온도"를 거의 같은 뜻으로 쓴다. 물리에서 둘은 단위도 다른 서로 다른 양이고, 대부분의 실수는 둘을 섞어 쓰는 데서 나온다.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>오해</th><th>올바른 이해</th></tr></thead><tbody>
+<tr><td><b>열과 온도는 같은 것이다.</b></td><td>온도는 물체가 얼마나 뜨거운지를 말한다. 열은 온도 차이 때문에 물체 사이를 옮겨 가는 에너지다.</td></tr>
+<tr><td><b>더 뜨거운 물체가 언제나 열에너지가 더 많다.</b></td><td>물질의 양에도 달려 있다. 따뜻한 욕조의 물은 뜨거운 차 한 잔보다 열에너지가 많다.</td></tr>
+<tr><td><b>차가움이 물체 속으로 흘러 들어간다.</b></td><td>흐르는 것은 에너지뿐이고, 뜨거운 쪽에서 차가운 쪽으로 간다. 물체가 차갑게 느껴지는 것은 피부에서 에너지가 빠져나가기 때문이다.</td></tr>
+<tr><td><b>같은 방에 있는 쇠는 나무보다 차갑다.</b></td><td>둘의 온도는 같다. 쇠가 손의 에너지를 더 빨리 가져가서 더 차갑게 느껴진다.</td></tr>
+<tr><td><b>이불이나 외투가 열을 낸다.</b></td><td>단열재일 뿐이다. 몸에서 나가는 열을 늦춘다. 얼음을 이불로 싸면 얼음이 차갑게 유지된다.</td></tr>
+<tr><td><b>불을 세게 하면 끓는 물이 더 뜨거워진다.</b></td><td>물은 100 °C에 머문다. 더 세게 가열하면 더 빨리 끓어 없어질 뿐이다.</td></tr>
+<tr><td><b>열을 가하면 언제나 온도가 오른다.</b></td><td>녹거나 끓는 동안에는 그렇지 않다. 에너지가 상태를 바꾸는 데 쓰인다.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band pale" id="c11-10"><div class="in"><h2>10. 연습 문제</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>데우거나 식힐 때는 질량에 비열과 온도 변화를 곱한다. 녹거나 끓을 때는 질량에 잠열을 곱한다. 섞을 때는 한쪽이 잃은 열이 다른 쪽이 얻은 열과 같다.</p></div>
+<p>이 장의 표를 쓴다. 물 4200, 얼음 2100, 융해열 1 kg당 334 000 J이다.</p>
+<h3>기본</h3>
+<p><b>문제 1.</b> 25 °C를 켈빈으로, 77 K를 섭씨로 바꾸어라.</p>
+<details><summary>풀이</summary>
+<p>\(25+273=298\) K. \(77-273=-196\) °C.</p>
+</details>
+<p><b>문제 2.</b> 물 0.5 kg을 20 °C에서 100 °C로 데우는 데 필요한 에너지는 얼마인가? 2000 W 전기 주전자의 에너지가 모두 물로 간다면 시간이 얼마나 걸리는가?</p>
+<details><summary>풀이</summary>
+<p>\(Q=0.5\times4200\times80=168\,000\) J. 2000 W 주전자는 1초에 2000 J을 공급하므로 \(168\,000\div2000=84\)초가 걸린다.</p>
+</details>
+<h3>고등학교와 수능 수준</h3>
+<p><b>문제 3.</b> 90 °C의 물 0.1 kg과 15 °C의 물 0.4 kg을 섞는다. 나중 온도를 구하라.</p>
+<details><summary>풀이</summary>
+<p>\(T=(0.1\times90+0.4\times15)\div0.5=15\div0.5=30\) °C. 확인: 뜨거운 물은 \(0.1\times4200\times60=25\,200\) J을 잃고 찬물은 \(0.4\times4200\times15=25\,200\) J을 얻는다.</p>
+</details>
+<p><b>문제 4.</b> 100 °C인 금속 0.2 kg을 20 °C인 물 0.5 kg에 넣었더니 나중 온도가 23 °C가 되었다. 금속의 비열을 구하라. 4절의 표에서 어느 금속일 가능성이 큰가?</p>
+<details><summary>풀이</summary>
+<p>물은 \(0.5\times4200\times3=6300\) J을 얻는다. 금속은 77 °C 식으며 같은 에너지를 잃는다. \(0.2\times c\times77=6300\)이므로 \(c=6300\div15.4\approx410\) J(1 kg, 1 °C당). 구리일 가능성이 크다.</p>
+</details>
+<h3>대학 수준</h3>
+<p><b>문제 5.</b> (가) 물 0.3 kg을 25 °C에서 0 °C로 식히려면 0 °C의 얼음이 얼마나 녹아야 하는가? (나) 25 °C의 물 0.3 kg에 0 °C의 얼음을 0.05 kg만 넣으면 나중 온도는 얼마인가?</p>
+<details><summary>풀이</summary>
+<p>(가) 물은 \(0.3\times4200\times25=31\,500\) J을 잃어야 한다. \(m\times334\,000=31\,500\)이므로 \(m\approx0.094\) kg.</p>
+<p>(나) 얼음을 녹이는 데 \(0.05\times334\,000=16\,700\) J이 든다. 0 °C를 기준으로 물이 내놓을 수 있는 에너지는 31 500 J이었으므로 \(31\,500-16\,700=14\,800\) J이 남고, 이것을 물 0.35 kg이 나누어 가진다. \(T=14\,800\div(0.35\times4200)\approx10\) °C.</p>
+</details>
+<p><b>문제 6.</b> (가) 강철 레일의 길이가 −10 °C에서 25 m다. 40 °C에서는 얼마나 더 긴가? (나) 넓이 12 m², 두께 0.25 m인 벽돌 벽의 한쪽은 20 °C, 다른 쪽은 0 °C다. 열이 빠져나가는 일률과 하루 동안 잃는 에너지를 구하라.</p>
+<details><summary>풀이</summary>
+<p>(가) \(\Delta L=0.000\,012\times25\times50=0.015\) m, 곧 15 mm.</p>
+<p>(나) \(0.6\times12\times20\div0.25=576\) W. 하루는 86 400초이므로 에너지는 \(576\times86\,400\approx50\,000\,000\) J.</p>
+</details>
+</div></section>
+</template>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
 <script>{
@@ -4757,6 +5179,18 @@ const MO={
   for(let k=0;k<24;k++){const a=(t+k*.4)%9.6,x=a<4?20+50*a:a<5.6?220+100*(a-4):380+50*(a-5.6);
    for(const j of[-.6,0,.6])s+=`<circle cx="${x.toFixed(1)}" cy="${(110+j*hh(x)).toFixed(1)}" r="4.5" fill="${k==0&&j==0?'var(--red)':'var(--mark)'}"/>`}
   return s+tx(110,40,'2 m/s')+tx(300,66,'4 m/s')+tx(490,40,'2 m/s')}},
+ heatcurve:{d:12,h:330,f:t=>{const ko=L=='ko',E=3056*Math.min(1,t/11),P=[[0,-20],[42,0],[376,0],[796,100],[3056,100]],X=e=>70+e/3056*490,Y=T=>250-(T+20)*1.7;
+  let T=100,st=ko?'물이 끓어 수증기가 된다':'water boils to steam';
+  if(E<42){T=-20+E/42*20;st=ko?'얼음이 데워진다':'ice warms'}else if(E<376){T=0;st=ko?'얼음이 녹는다':'ice melts'}else if(E<796){T=(E-376)/420*100;st=ko?'물이 데워진다':'water warms'}
+  return `<path d="M70 20V270H570" fill="none" stroke="currentColor" stroke-width="2"/><path d="M70 ${Y(0)}H570M70 ${Y(100)}H570" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="5 5"/>`
+   +`<path d="M${P.map(p=>X(p[0])+' '+Y(p[1])).join('L')}" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="${X(E).toFixed(1)}" cy="${Y(T).toFixed(1)}" r="8" fill="var(--red)"/>`
+   +tx(60,Y(0)+5,'0 °C','end')+tx(60,Y(100)+5,'100 °C','end')+tx(60,Y(-20)+5,'−20 °C','end')+tx(570,295,ko?'가한 에너지':'energy added','end')
+   +tx(320,150,st,'middle','var(--red)')+tx(320,176,Math.round(E)+' kJ · '+Math.round(T)+' °C')}},
+ rod:{d:10,h:240,f:t=>{const ko=L=='ko',erfc=z=>{const u=1/(1+.47047*z);return (.3480242*u-.0958798*u*u+.7478556*u*u*u)*Math.exp(-z*z)};
+  let s=`<rect x="20" y="80" width="34" height="80" rx="4" fill="var(--red)"/>`+tx(37,184,ko?'뜨겁다':'hot')+tx(560,184,ko?'차갑다':'cold','end');
+  for(let i=0;i<22;i++){const x=i/21,fr=t<.05?(i==0?1:0):erfc(x/(2*Math.sqrt(.02*t))),a=1.5+9*fr,px=78+i*22.5+a*Math.sin(17*t+i*2.1),py=120+a*Math.cos(13*t+i*3.7);
+   s+=`<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="8" fill="var(--mark)"/><circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="8" fill="var(--red)" opacity="${fr.toFixed(2)}"/>`}
+  return s+clock(t)}},
  pend2:{d:8,h:320,f:t=>clock(t)+[[170,60,1,'0.25 m'],[420,240,2,'1 m']].map(([px,l,T,lab])=>{const a=Math.PI/9*Math.cos(2*Math.PI*t/T),x=px+l*Math.sin(a),y=30+l*Math.cos(a);
    return `<path d="M${px-50} 30H${px+50}" stroke="currentColor" stroke-width="3"/><path d="M${px} 30L${x} ${y}" stroke="currentColor" stroke-width="2"/><circle cx="${x}" cy="${y}" r="13" fill="var(--mark)"/>`+tx(px,306,lab+',  '+T+' s')}).join('')},
  cannon:{d:10,h:340,f:t=>{const R=90,cx=300,cy=185,r0=1.25,vc=Math.sqrt(1/r0),T=t*.95;
