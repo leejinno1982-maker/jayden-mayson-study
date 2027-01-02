@@ -6655,6 +6655,394 @@ a.card{transition:transform .2s}a.card:hover{transform:translateY(-4px)}a.card:h
 </details>
 </div></section>
 </template>
+<template id="c16-en">
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>Physics · Part 4 Electricity and magnetism · Chapter 16</p>
+<h1>Electric potential and capacitance</h1>
+<p style="margin-top:16px">Chapter 15 described electricity with forces. This chapter describes it with energy. That leads to voltage, the quantity printed on every battery, and to the capacitor, a device that stores charge and energy.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="Two charged plates with dashed lines of equal potential between them, like steps on a staircase."><rect x="70" y="40" width="14" height="160" fill="#ffc766"/><rect x="416" y="40" width="14" height="160" fill="#fff"/><path d="M167 50V190" stroke="#a8bfd9" stroke-width="2" stroke-dasharray="6 6"/><path d="M250 50V190" stroke="#a8bfd9" stroke-width="2" stroke-dasharray="6 6"/><path d="M333 50V190" stroke="#a8bfd9" stroke-width="2" stroke-dasharray="6 6"/><g transform="translate(100 120) rotate(0.00)" fill="#9bc5ef"><path d="M0 -2.5H288.0v5H0Z"/><path transform="translate(300.0)" d="M0 0L-15 -7V7Z"/></g><circle cx="130" cy="120" r="14" fill="#ffc766"/><text x="130" y="126" text-anchor="middle" fill="#1b2a3a" font-weight="700">+</text></svg>
+</div></div></div></header>
+
+<section class="band" id="c16-1"><div class="in"><h2>1. Electric potential energy</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Carry a ball up a hill and you have to work against gravity. The work is not lost. Let the ball go and it rolls back down, faster and faster. Charges behave in the same way. Push a positive charge towards another positive charge and you work against the electric force. Let go and it flies away again.</p></div>
+<p>Chapter 5 called the energy stored by position <b>potential energy</b>. A ball of weight \(mg\) lifted through a height \(h\) stores \(mgh\). A charge in an electric field stores <b>electric potential energy</b> for the same reason. The field pushes on it, so moving it against the push takes work, and that work is stored.</p>
+<p>Take the uniform field between two charged plates from Chapter 15. A charge \(q\) feels the force \(qE\) everywhere between them. Moving it a distance \(d\) straight against the force takes the work force × distance.</p>
+<div class="eq">\[\text{energy stored}=qEd\]</div>
+<p><b>In words:</b> the potential energy gained is the charge times the field times the distance moved against the field. Compare \(mgh\): charge takes the place of mass, and the field \(E\) takes the place of \(g\).</p>
+<p><b>With numbers:</b> a charge of \(2\times10^{-6}\) C is pushed 0.02 m against a field of 5000 N/C. The energy stored is \(2\times10^{-6}\times5000\times0.02=2\times10^{-4}\) J.</p>
+<p>There is one difference from gravity. Mass is always positive, so everything falls the same way. Charge has two signs. A positive charge released between the plates moves towards the negative plate. A negative charge moves the other way. Each one moves in the direction that lowers its own potential energy.</p>
+<div class="box vid"><h3>Watch · a video from outside this book</h3><p><a href="https://www.youtube.com/watch?v=ZrMltpK6iAw" target="_blank" rel="noopener">Voltage, Electric Energy, and Capacitors: Crash Course Physics #27</a> (CrashCourse, on YouTube, in English). It covers the same topics as this chapter in about ten minutes. It moves quickly and in places uses mathematics that this book avoids, so watch it for the ideas and the examples, and skip over those parts.</p></div>
+</div></section>
+
+<section class="band pale" id="c16-2"><div class="in"><h2>2. Potential and voltage</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A map shows the height of the land. The height belongs to the place, whether or not anyone is standing there. From it you can work out the energy of any climber: a heavy one stores more than a light one at the same spot. Electric potential is the "height" of a place for charges. Voltage is a difference in that height between two places.</p></div>
+<div class="mo" data-mo="vfall"></div>
+<p class="note">A proton is released at the 100 V plate and moves to the 0 V plate. Its potential energy falls and its kinetic energy rises by the same amount. The total stays at 100 eV (the unit eV is explained in section 4).</p>
+<p>The potential energy of a charge at some place is proportional to the charge. Double the charge and the energy doubles. So we divide the energy by the charge and get something that describes the place alone. This is the <b>electric potential</b>, written \(V\).</p>
+<div class="eq">\[V=\frac{U}{q}\qquad\text{so}\qquad U=qV\]</div>
+<p><b>In words:</b> potential is potential energy per unit of charge. Its unit is the joule per coulomb, which is called the <b>volt</b> (V). A place at 100 V is one where each coulomb of charge has 100 J of potential energy.</p>
+<p>Only differences in potential matter, just as only differences in height matter for a rolling ball. The difference in potential between two places is the <b>potential difference</b>, or <b>voltage</b>. We are free to choose where zero is. In circuits it is usually the negative terminal of the battery or the ground.</p>
+<div class="eq">\[\text{energy change}=q\times\text{voltage}\]</div>
+<p><b>With numbers:</b> a 1.5 V battery gives 1.5 J to each coulomb that passes through it. A 12 V car battery gives 12 J to each coulomb. When 3 C pass through the car battery, the energy delivered is \(3\times12=36\) J.</p>
+<div class="box"><h3>Field and potential: two descriptions of one thing</h3><p>The field \(E\) tells us the force on each coulomb. It has a direction. The potential \(V\) tells us the energy of each coulomb. It is a plain number with no direction. Adding the potentials from several charges is ordinary addition, with no arrows to combine. This is why potential is often the easier tool.</p></div>
+<p>A positive charge left to itself moves from high potential to low potential, like a ball rolling downhill. A negative charge moves from low potential to high potential. Electrons in a wire therefore drift from the negative terminal of a battery towards the positive one.</p>
+</div></section>
+
+<section class="band" id="c16-3"><div class="in"><h2>3. Potential in a uniform field</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>On a steady slope, every step forward takes you down by the same amount. Between two charged plates the field is the same everywhere, so the potential also drops by the same amount for every millimetre you move from the positive plate towards the negative one.</p></div>
+<p>Section 1 gave the energy \(qEd\) for moving a charge \(q\) a distance \(d\) against a uniform field. Divide by \(q\) and we get the potential difference between the two places.</p>
+<div class="eq">\[V=Ed\qquad\text{so}\qquad E=\frac{V}{d}\]</div>
+<p><b>In words:</b> the voltage between two plates is the field times their separation. Turned round, the field is the voltage divided by the separation. This gives a second unit for field, the volt per metre, which is the same as the newton per coulomb.</p>
+<p><b>With numbers:</b> two plates 0.02 m apart are connected to 100 V. The field between them is \(100\div0.02=5000\) V/m. Half-way across, the potential is 50 V. A quarter of the way from the positive plate it is 75 V.</p>
+<svg viewBox="0 0 600 294" role="img" aria-label="Two parallel plates 0.02 metres apart, at 100 volts and 0 volts. Field lines run straight across from the 100 volt plate to the 0 volt plate. Dashed lines of equal potential at 75, 50 and 25 volts are evenly spaced and cross the field lines at right angles."><rect x="90" y="40" width="14" height="180" fill="var(--red)"/><rect x="496" y="40" width="14" height="180" fill="var(--mark)"/><g transform="translate(110 70) rotate(0.00)" fill="currentColor"><path d="M0 -1.25H368.0v2.5H0Z"/><path transform="translate(380.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(110 130) rotate(0.00)" fill="currentColor"><path d="M0 -1.25H368.0v2.5H0Z"/><path transform="translate(380.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(110 190) rotate(0.00)" fill="currentColor"><path d="M0 -1.25H368.0v2.5H0Z"/><path transform="translate(380.0)" d="M0 0L-15 -7V7Z"/></g><path d="M198 44V216" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><text x="198" y="240" text-anchor="middle" fill="var(--red)">75 V</text><path d="M300 44V216" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><text x="300" y="240" text-anchor="middle" fill="var(--red)">50 V</text><path d="M402 44V216" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><text x="402" y="240" text-anchor="middle" fill="var(--red)">25 V</text><text x="97" y="240" text-anchor="middle" fill="currentColor">100 V</text><text x="503" y="240" text-anchor="middle" fill="currentColor">0 V</text><path d="M97 262H503" stroke="currentColor" stroke-width="1.5"/><path d="M97 255V269M503 255V269" stroke="currentColor" stroke-width="1.5"/><text x="300" y="284" text-anchor="middle" fill="currentColor">0.02 m</text></svg>
+<p class="note">Solid arrows are field lines. Dashed lines join places with the same potential.</p>
+<p>A line or surface that joins places of equal potential is an <b>equipotential</b>. It is the electrical version of a contour line on a map. Three facts follow.</p>
+<ul>
+<li>Moving a charge along an equipotential takes no work, just as walking along a contour line involves no climbing.</li>
+<li>Field lines always cross equipotentials at right angles, and they point from high potential to low potential. This is the "straight downhill" direction.</li>
+<li>Where equipotentials are close together the field is strong, just as close contour lines mean a steep slope.</li>
+</ul>
+<p>Chapter 15 showed that the field inside a conductor at rest is zero. With no field, no work is needed to move a charge about inside it. So the whole of a conductor is at a single potential, and its surface is an equipotential.</p>
+</div></section>
+
+<section class="band pale" id="c16-4"><div class="in"><h2>4. Energy and speed of a charged particle</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A ball that falls through a greater height lands faster. A charged particle that "falls" through a greater voltage also ends up faster. Machines that study atoms, and the X-ray tubes in hospitals, speed up particles in exactly this way.</p></div>
+<p>A particle of charge \(q\) starts from rest and moves through a potential difference \(V\) with nothing else acting on it. It loses potential energy \(qV\) and, by conservation of energy (Chapter 5), gains the same amount of kinetic energy.</p>
+<div class="eq">\[qV=\tfrac12mv^2\]</div>
+<p><b>In words:</b> charge times voltage equals the kinetic energy gained. The path does not matter, and neither does the shape of the field. Only the voltage between start and finish counts.</p>
+<div class="box"><h3>A unit of energy for single particles · the electron volt</h3><p>The joule is far too large for one electron. The <b>electron volt</b> (eV) is the energy gained by one elementary charge moving through 1 V: \(1\ \text{eV}=1.6\times10^{-19}\ \text{C}\times1\ \text{V}=1.6\times10^{-19}\) J. With this unit the sum is easy. An electron or a proton that moves through 100 V gains 100 eV. A particle with twice the elementary charge gains 200 eV.</p></div>
+<p><b>With numbers:</b> a proton (mass \(1.67\times10^{-27}\) kg) starts from rest and moves through 100 V.</p>
+<div class="scroll"><table><thead><tr><th>Step</th><th>Calculation</th><th>Result</th></tr></thead><tbody>
+<tr><td>Energy gained</td><td>\(1.6\times10^{-19}\times100\)</td><td>\(1.6\times10^{-17}\) J (100 eV)</td></tr>
+<tr><td>\(v^2=2\times\text{energy}\div m\)</td><td>\(2\times1.6\times10^{-17}\div(1.67\times10^{-27})\)</td><td>\(1.9\times10^{10}\) m²/s²</td></tr>
+<tr><td>Speed, the number whose square is this</td><td></td><td>\(1.4\times10^{5}\) m/s</td></tr>
+</tbody></table></div>
+<p>An electron is about 1800 times lighter. Through 1000 V it gains 1000 eV, which is \(1.6\times10^{-16}\) J, and \(v^2=2\times1.6\times10^{-16}\div(9.11\times10^{-31})=3.5\times10^{14}\) m²/s². Its speed is \(1.9\times10^{7}\) m/s, about 6% of the speed of light. At much higher voltages this formula gives speeds above that of light, which cannot happen. Chapter 23 explains what replaces it.</p>
+</div></section>
+
+<section class="band" id="c16-5"><div class="in"><h2>5. Potential round a point charge</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A single positive charge is like the top of a hill. The closer you come to it, the higher the potential. Far away the ground levels out to zero. A negative charge is a pit instead of a hill.</p></div>
+<p>The field of a point charge gets weaker with distance, so \(V=Ed\) cannot be used directly. Adding up the work over many short steps, in the way Chapter 8 did for gravity, gives a simple result. We take the potential to be zero very far away.</p>
+<div class="eq">\[V=k\,\frac{Q}{r}\]</div>
+<p><b>In words:</b> the potential at distance \(r\) from a point charge \(Q\) is \(k\) times the charge divided by the distance. Notice that it is divided by \(r\) and not by \(r^2\). At twice the distance the field is a quarter as strong, but the potential is half as high. A negative \(Q\) gives a negative potential.</p>
+<p><b>With numbers:</b> for a charge of \(2\times10^{-9}\) C, the potential 0.045 m away is \(9.0\times10^{9}\times2\times10^{-9}\div0.045=400\) V. At 0.09 m, twice as far, it is 200 V.</p>
+<svg viewBox="0 0 600 300" role="img" aria-label="A positive point charge with field lines pointing outwards. Dashed circles round the charge are lines of equal potential. The circle for 200 volts has twice the radius of the circle for 400 volts."><g transform="translate(321.99999989 150.00219999999632) rotate(0.01)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(315.5547934734063 165.5579047432383) rotate(45.01)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(299.9978000000037 171.99999989) rotate(90.01)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(284.44209525676166 165.55479347340628) rotate(135.01)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(278.00000011 149.99780000000368) rotate(-179.99)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(284.4452065265937 134.4420952567617) rotate(-134.99)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(300.0021999999963 128.00000011) rotate(-89.99)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(315.5579047432383 134.44520652659372) rotate(-44.99)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><circle cx="300" cy="150" r="60" fill="none" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><circle cx="300" cy="150" r="120" fill="none" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><circle cx="300" cy="150" r="16" fill="var(--red)"/><text x="300" y="156" text-anchor="middle" fill="#fff" font-weight="700">+</text><text x="329" y="86" text-anchor="middle" fill="var(--red)">400 V</text><text x="352" y="30" text-anchor="middle" fill="var(--red)">200 V</text></svg>
+<p class="note">The equipotentials of a point charge are spheres centred on it. In this flat drawing they appear as circles.</p>
+<h3>Several charges</h3>
+<p>The potential from several charges is the sum of the separate potentials, with their signs. Because potential has no direction, this is ordinary addition.</p>
+<p>Take charges of \(+4\times10^{-9}\) C and \(-4\times10^{-9}\) C placed 0.2 m apart. At the point half-way between them, each is 0.1 m away. The potentials are \(+360\) V and \(-360\) V, and they add to zero. The field there is not zero. Both fields point from the positive charge towards the negative one, so they add: \(2\times9.0\times10^{9}\times4\times10^{-9}\div0.01=7200\) N/C. Zero potential does not mean zero field. A level spot half-way up a hillside is at no special height.</p>
+<h3>Energy of a pair of charges</h3>
+<p>Bringing a charge \(q\) from far away to a distance \(r\) from \(Q\) stores the energy \(qV\), that is \(kQq\div r\). For the electron in a hydrogen atom, \(5.3\times10^{-11}\) m from the proton, the potential is \(9.0\times10^{9}\times1.6\times10^{-19}\div(5.3\times10^{-11})\approx27\) V. The electron is negative, so its potential energy is \(-27\) eV. The minus sign says that energy must be supplied to pull the atom apart.</p>
+</div></section>
+
+<section class="band pale" id="c16-6"><div class="in"><h2>6. Capacitors</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A camera flash needs a large burst of energy in a thousandth of a second, more than its small battery can deliver so quickly. So the battery first fills a store over a few seconds, and the store empties into the lamp all at once. That store is a capacitor. Phones, computers and heart defibrillators all contain them.</p></div>
+<div class="mo" data-mo="capch"></div>
+<p class="note">A 100 μF capacitor is charged to 300 V. Charge and voltage rise in step, so the graph is a straight line. The shaded area is the energy stored, which reaches 4.5 J.</p>
+<p>A <b>capacitor</b> is two conductors placed close together and separated by an insulator. The simplest kind is two parallel metal plates. Connect them to a battery and electrons are moved from one plate to the other. One plate is left with charge \(+Q\) and the other with \(-Q\). Disconnect the battery and the charges stay, held by their attraction across the gap.</p>
+<p>Experiment shows that the charge stored is proportional to the voltage between the plates. The ratio is the <b>capacitance</b> \(C\).</p>
+<div class="eq">\[Q=CV\qquad C=\frac{Q}{V}\]</div>
+<p><b>In words:</b> charge stored equals capacitance times voltage. The unit of capacitance is the coulomb per volt, called the <b>farad</b> (F). One farad is very large. Ordinary capacitors are measured in microfarads (1 μF = \(10^{-6}\) F), nanofarads (\(10^{-9}\) F) or picofarads (\(10^{-12}\) F).</p>
+<p><b>With numbers:</b> a 100 μF capacitor charged to 300 V holds \(100\times10^{-6}\times300=0.03\) C on each plate, positive on one and negative on the other.</p>
+<p>A useful picture is a water tank. The charge is the amount of water, the voltage is the depth, and the capacitance is the area of the tank's base. A wide tank holds a great deal of water at a small depth.</p>
+</div></section>
+
+<section class="band" id="c16-7"><div class="in"><h2>7. What sets the capacitance</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>To store more charge at the same voltage, make the plates larger, bring them closer together, or fill the gap with a suitable insulator. Makers of capacitors do all three. Inside a small capacitor there are often two long strips of foil, separated by a very thin film and rolled up tightly.</p></div>
+<p>For two parallel plates of area \(A\) a small distance \(d\) apart, with empty space or air between them, the capacitance is</p>
+<div class="eq">\[C=\varepsilon_0\,\frac{A}{d}\qquad\varepsilon_0=8.85\times10^{-12}\ \text{F/m}\]</div>
+<p><b>In words:</b> capacitance is a constant times the plate area divided by the gap. The constant \(\varepsilon_0\) (say "epsilon nought") is Coulomb's constant in another form: \(\varepsilon_0=1\div(4\pi k)\).</p>
+<p>The reason can be followed in three steps. Gauss's law (Chapter 15, section 8) gives the field between the plates as \(E=Q\div(\varepsilon_0A)\): more charge per unit area means a stronger field. The voltage is \(V=Ed\). So \(V=Qd\div(\varepsilon_0A)\), and \(C=Q\div V=\varepsilon_0A\div d\). A larger area spreads the charge out and lowers the field. A smaller gap lowers the voltage for the same field. Either way, less voltage is needed for each coulomb stored.</p>
+<p><b>With numbers:</b> two plates 0.1 m square (area 0.01 m²) are 0.001 m apart. \(C=8.85\times10^{-12}\times0.01\div0.001=8.85\times10^{-11}\) F, about 89 pF. Even with large plates and a small gap, the capacitance is tiny. This shows how large the farad is.</p>
+<h3>Insulators in the gap</h3>
+<p>Fill the gap with an insulator such as plastic or ceramic and the capacitance rises. The charges on the plates shift the charges inside each molecule of the insulator a little, as in Chapter 15, section 2. The shifted charges make a field of their own that partly cancels the field of the plates. The voltage falls for the same charge, so \(C\) rises. The factor by which it rises is the <b>dielectric constant</b> of the material, written \(\kappa\) (kappa).</p>
+<div class="scroll"><table><thead><tr><th>Material</th><th>Dielectric constant \(\kappa\)</th></tr></thead><tbody>
+<tr><td>Empty space</td><td>1 (exactly)</td></tr><tr><td>Air</td><td>1.0006</td></tr><tr><td>Paper</td><td>about 3.5</td></tr><tr><td>Glass</td><td>about 5 to 10</td></tr><tr><td>Water</td><td>about 80</td></tr>
+</tbody></table></div>
+<p>With paper of \(\kappa=3.5\) in the gap, the capacitor above would have \(3.5\times89\approx310\) pF. The insulator also keeps the plates from touching and lets them stand a higher voltage before a spark jumps across.</p>
+</div></section>
+
+<section class="band pale" id="c16-8"><div class="in"><h2>8. Energy stored in a capacitor</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Filling a capacitor is like carrying buckets of water up to a tank on a tower while the tower keeps growing. The first bucket is easy because the tower is low. Each later bucket has to be carried higher. The work of all the carrying is stored, and it comes back when the tank is emptied.</p></div>
+<p>While a capacitor charges, the voltage rises in step with the charge, from 0 to its final value \(V\). The first small amounts of charge are moved across almost no voltage, the last across nearly the full \(V\). On average each coulomb is moved across half the final voltage. So the work done, and the energy stored, is the charge times half the voltage.</p>
+<svg viewBox="0 0 600 275" role="img" aria-label="Graph of the voltage across a capacitor against the charge on it. It is a straight line through the origin. The triangle under the line has area one half Q times V, which is the energy stored."><path d="M90 240L490 60V240Z" fill="var(--mark)" opacity=".22"/><path d="M90 30V240H560" fill="none" stroke="currentColor" stroke-width="2"/><path d="M90 240L490 60" stroke="var(--mark)" stroke-width="4"/><path d="M490 60V240" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 6"/><path d="M90 60H490" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 6"/><text x="82" y="66" text-anchor="end" fill="currentColor">V</text><text x="490" y="262" text-anchor="middle" fill="currentColor">Q</text><text x="370" y="200" text-anchor="middle" fill="currentColor">area = ½QV</text><text x="560" y="228" text-anchor="end" fill="currentColor">charge</text><text x="98" y="26" text-anchor="start" fill="currentColor">voltage</text></svg>
+<p class="note">Chapter 1 used the area under a graph to add up a changing quantity. Here the area under the voltage–charge line is the energy.</p>
+<div class="eq">\[U=\tfrac12QV=\tfrac12CV^2\]</div>
+<p><b>In words:</b> the energy stored is half the charge times the voltage. Putting \(Q=CV\) gives the second form: half the capacitance times the voltage squared. Doubling the voltage stores four times the energy.</p>
+<p><b>With numbers:</b> the 100 μF capacitor at 300 V stores \(\tfrac12\times0.03\times300=4.5\) J. The second form gives the same: \(\tfrac12\times100\times10^{-6}\times300^2=4.5\) J.</p>
+<p>A heart defibrillator uses a capacitor of about 32 μF charged to 5000 V. It stores \(\tfrac12\times32\times10^{-6}\times5000^2=400\) J and delivers most of it through the chest in a few thousandths of a second. The power during the pulse is tens of kilowatts, far more than its battery could supply directly.</p>
+<div class="box"><h3>Where is the energy?</h3><p>The energy can be thought of as stored in the electric field in the gap between the plates. A stronger field holds more energy in each cubic metre, in proportion to \(E^2\). This idea becomes essential in Chapter 20, where electric and magnetic fields carry energy across empty space as light.</p></div>
+</div></section>
+
+<section class="band" id="c16-9"><div class="in"><h2>9. Capacitors joined together</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Two water tanks side by side, joined at the bottom, act as one tank with a larger base. Capacitors side by side do the same: they act as one larger capacitor. Joined end to end they act as a smaller one, which is less obvious.</p></div>
+<svg viewBox="0 0 600 250" role="img" aria-label="Two ways to join two capacitors. In parallel they sit side by side between the same two wires. In series they follow one after the other along one wire."><path d="M40 70H115M125 70H200M40 150H115M125 150H200M40 70V150M200 70V150M40 110H14M200 110H226" fill="none" stroke="currentColor" stroke-width="2"/><path d="M115 48V92M125 48V92" stroke="var(--mark)" stroke-width="4"/><path d="M115 128V172M125 128V172" stroke="var(--mark)" stroke-width="4"/><text x="120" y="36" text-anchor="middle" fill="currentColor">C₁</text><text x="120" y="196" text-anchor="middle" fill="currentColor">C₂</text><text x="120" y="236" text-anchor="middle" fill="currentColor">parallel: C = C₁ + C₂</text><path d="M340 110H415M425 110H495M505 110H580" fill="none" stroke="currentColor" stroke-width="2"/><path d="M415 88V132M425 88V132" stroke="var(--mark)" stroke-width="4"/><path d="M495 88V132M505 88V132" stroke="var(--mark)" stroke-width="4"/><text x="420" y="76" text-anchor="middle" fill="currentColor">C₁</text><text x="500" y="76" text-anchor="middle" fill="currentColor">C₂</text><text x="460" y="236" text-anchor="middle" fill="currentColor">series: 1/C = 1/C₁ + 1/C₂</text></svg>
+<h3>Parallel</h3>
+<p>Capacitors in parallel are connected across the same two wires, so they all have the same voltage \(V\). Each holds its own charge, \(C_1V\) and \(C_2V\). The total charge is \((C_1+C_2)V\). They act as one capacitor with</p>
+<div class="eq">\[C=C_1+C_2\]</div>
+<p>This matches the plate formula. Two capacitors side by side are like one with a larger plate area.</p>
+<h3>Series</h3>
+<p>Capacitors in series follow one after another. The middle section, made of one plate of each and the wire between, is cut off from everything else. It starts neutral and must stay neutral. So if one of its plates gains \(-Q\), the other is left with \(+Q\). Every capacitor in the chain therefore carries the same charge \(Q\). The voltages add: \(V=Q\div C_1+Q\div C_2\). The chain acts as one capacitor with</p>
+<div class="eq">\[\frac1C=\frac1{C_1}+\frac1{C_2}\]</div>
+<p>The result is always smaller than the smallest capacitor in the chain. This also matches the plate formula: capacitors end to end are like one with a wider gap.</p>
+<p><b>With numbers:</b> take 2 μF and 3 μF.</p>
+<div class="scroll"><table><thead><tr><th></th><th>Parallel, across 12 V</th><th>Series, across 12 V</th></tr></thead><tbody>
+<tr><td>Combined capacitance</td><td>\(2+3=5\) μF</td><td>\(\tfrac12+\tfrac13=\tfrac56\), so \(C=\tfrac65=1.2\) μF</td></tr>
+<tr><td>Charge</td><td>24 μC and 36 μC, total 60 μC</td><td>\(1.2\times12=14.4\) μC on each</td></tr>
+<tr><td>Voltage</td><td>12 V across each</td><td>\(14.4\div2=7.2\) V and \(14.4\div3=4.8\) V, total 12 V</td></tr>
+</tbody></table></div>
+<p>In series the smaller capacitor takes the larger share of the voltage.</p>
+</div></section>
+
+<section class="band pale" id="c16-10"><div class="in"><h2>10. Common misconceptions</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>"High voltage" sounds like "a lot of electricity". It is not quite that. Voltage says how much energy each coulomb carries. It does not say how many coulombs there are. A spark from a door handle can be several thousand volts, yet it carries so little charge that it only stings.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Misconception</th><th>Correct understanding</th></tr></thead><tbody>
+<tr><td><b>Voltage is a kind of force.</b></td><td>Voltage is energy per unit of charge, in joules per coulomb. The force on a charge comes from the field.</td></tr>
+<tr><td><b>Voltage and potential energy are the same thing.</b></td><td>Potential belongs to a place. Potential energy belongs to a charge at that place, and equals \(qV\).</td></tr>
+<tr><td><b>Where the potential is zero, the field is zero.</b></td><td>Half-way between equal and opposite charges the potential is zero and the field is strong. The field depends on how fast the potential changes from place to place.</td></tr>
+<tr><td><b>Where the field is zero, the potential is zero.</b></td><td>Inside a charged metal ball the field is zero, and the potential is the same as at the surface, which is not zero.</td></tr>
+<tr><td><b>All charges move towards lower potential.</b></td><td>Positive charges do. Negative charges, such as electrons, move towards higher potential. Both move towards lower potential energy.</td></tr>
+<tr><td><b>A charged capacitor holds a net charge.</b></td><td>One plate holds \(+Q\) and the other \(-Q\). The capacitor as a whole is neutral. Charge has been separated and not created.</td></tr>
+<tr><td><b>Capacitance grows when you charge the capacitor more.</b></td><td>Capacitance is fixed by the size, spacing and filling of the plates. More charge means more voltage, in the same ratio.</td></tr>
+<tr><td><b>A capacitor is a kind of battery.</b></td><td>A battery makes energy available through chemical reactions at a steady voltage. A capacitor only stores what was put in, and its voltage falls as it empties.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band" id="c16-11"><div class="in"><h2>11. Problems</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span><span>University</span></p>
+<p>Use \(k=9.0\times10^{9}\) N m²/C², \(e=1.6\times10^{-19}\) C, \(\varepsilon_0=8.85\times10^{-12}\) F/m and the electron mass \(9.11\times10^{-31}\) kg.</p>
+<h3>Foundation</h3>
+<p><b>Problem 1.</b> (a) How much energy does a 9 V battery give to 2 C of charge? (b) A charge of 0.5 C gains 6 J in passing through a battery. What is the battery's voltage?</p>
+<details><summary>Solution</summary>
+<p>(a) Energy = charge × voltage = \(2\times9=18\) J.</p>
+<p>(b) Voltage = energy ÷ charge = \(6\div0.5=12\) V.</p>
+</details>
+<p><b>Problem 2.</b> Two parallel plates are 0.05 m apart with 200 V between them. (a) Find the field. (b) Find the force on a charge of \(3\times10^{-6}\) C between the plates. (c) Find the work done by the field when this charge moves from the positive plate to the negative plate, in two ways.</p>
+<details><summary>Solution</summary>
+<p>(a) \(E=V\div d=200\div0.05=4000\) V/m.</p>
+<p>(b) \(F=qE=3\times10^{-6}\times4000=0.012\) N.</p>
+<p>(c) Force × distance: \(0.012\times0.05=6\times10^{-4}\) J. Charge × voltage: \(3\times10^{-6}\times200=6\times10^{-4}\) J. The two agree, as they must.</p>
+</details>
+<h3>High school and CSAT level</h3>
+<p><b>Problem 3.</b> An electron starts from rest and is accelerated through 500 V. Find (a) its kinetic energy in eV and in joules, and (b) its speed.</p>
+<details><summary>Solution</summary>
+<p>(a) 500 eV, which is \(500\times1.6\times10^{-19}=8.0\times10^{-17}\) J.</p>
+<p>(b) \(v^2=2\times8.0\times10^{-17}\div(9.11\times10^{-31})=1.76\times10^{14}\) m²/s². The number whose square is this is \(1.3\times10^{7}\) m/s.</p>
+</details>
+<p><b>Problem 4.</b> A 470 μF capacitor is charged to 9 V. (a) Find the charge and the energy stored. (b) It is then charged to 18 V instead. By what factor does each change?</p>
+<details><summary>Solution</summary>
+<p>(a) \(Q=CV=470\times10^{-6}\times9=4.2\times10^{-3}\) C. \(U=\tfrac12CV^2=\tfrac12\times470\times10^{-6}\times81=0.019\) J.</p>
+<p>(b) The charge is proportional to \(V\), so it doubles. The energy is proportional to \(V^2\), so it becomes four times as large, 0.076 J.</p>
+</details>
+<h3>University level</h3>
+<p><b>Problem 5.</b> Charges of \(+6\times10^{-9}\) C and \(-2\times10^{-9}\) C are 0.4 m apart. (a) Find the potential at the point half-way between them. (b) At what point on the line between them is the potential zero? (c) Is the field zero at that point?</p>
+<details><summary>Solution</summary>
+<p>(a) Each charge is 0.2 m away. \(V=9.0\times10^{9}\times6\times10^{-9}\div0.2-9.0\times10^{9}\times2\times10^{-9}\div0.2=270-90=180\) V.</p>
+<p>(b) The potentials cancel where charge ÷ distance is the same size for both. The positive charge is three times as large, so the point must be three times as far from it. Dividing 0.4 m in the ratio 3 to 1 gives 0.3 m from the positive charge and 0.1 m from the negative one. Check: \(9.0\times10^{9}\times6\times10^{-9}\div0.3=180\) V and \(9.0\times10^{9}\times2\times10^{-9}\div0.1=180\) V, with opposite signs.</p>
+<p>(c) No. Between the charges, the field of the positive charge points away from it and the field of the negative charge points towards it, so both point the same way and add. \(E=9.0\times10^{9}\times6\times10^{-9}\div0.09+9.0\times10^{9}\times2\times10^{-9}\div0.01=600+1800=2400\) N/C.</p>
+</details>
+<p><b>Problem 6.</b> Capacitors of 4 μF and 12 μF are joined in series across 24 V. (a) Find the combined capacitance, the charge on each, and the voltage across each. (b) Find the total energy stored. (c) The same two capacitors are joined in parallel across 24 V. Find the total energy stored and compare.</p>
+<details><summary>Solution</summary>
+<p>(a) \(\tfrac14+\tfrac1{12}=\tfrac4{12}=\tfrac13\), so \(C=3\) μF. Each carries \(Q=3\times24=72\) μC. The voltages are \(72\div4=18\) V and \(72\div12=6\) V, which add to 24 V.</p>
+<p>(b) \(U=\tfrac12CV^2=\tfrac12\times3\times10^{-6}\times24^2=8.6\times10^{-4}\) J.</p>
+<p>(c) In parallel \(C=16\) μF, and \(U=\tfrac12\times16\times10^{-6}\times24^2=4.6\times10^{-3}\) J. This is \(16\div3\approx5.3\) times as much, because the combined capacitance is that many times larger at the same voltage.</p>
+</details>
+</div></section>
+</template>
+<template id="c16-ko">
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>물리 · 4부 전기와 자기 · 16장</p>
+<h1>전위와 축전기</h1>
+<p style="margin-top:16px">15장은 전기를 힘으로 설명했다. 이 장은 전기를 에너지로 설명한다. 그러면 모든 전지에 적혀 있는 양인 전압이 나오고, 전하와 에너지를 저장하는 장치인 축전기에 이른다.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="대전된 두 판과 그 사이에 계단처럼 놓인 등전위선."><rect x="70" y="40" width="14" height="160" fill="#ffc766"/><rect x="416" y="40" width="14" height="160" fill="#fff"/><path d="M167 50V190" stroke="#a8bfd9" stroke-width="2" stroke-dasharray="6 6"/><path d="M250 50V190" stroke="#a8bfd9" stroke-width="2" stroke-dasharray="6 6"/><path d="M333 50V190" stroke="#a8bfd9" stroke-width="2" stroke-dasharray="6 6"/><g transform="translate(100 120) rotate(0.00)" fill="#9bc5ef"><path d="M0 -2.5H288.0v5H0Z"/><path transform="translate(300.0)" d="M0 0L-15 -7V7Z"/></g><circle cx="130" cy="120" r="14" fill="#ffc766"/><text x="130" y="126" text-anchor="middle" fill="#1b2a3a" font-weight="700">+</text></svg>
+</div></div></div></header>
+
+<section class="band" id="c16-1"><div class="in"><h2>1. 전기 퍼텐셜 에너지</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>공을 들고 언덕을 오르려면 중력을 거슬러 일을 해야 한다. 그 일은 사라지지 않는다. 공을 놓으면 점점 빠르게 굴러 내려온다. 전하도 똑같이 행동한다. 양전하를 다른 양전하 쪽으로 밀려면 전기력을 거슬러 일을 해야 한다. 손을 놓으면 전하는 다시 튀어 나간다.</p></div>
+<p>5장에서는 위치 때문에 저장되는 에너지를 <b>퍼텐셜 에너지</b>라고 불렀다. 무게가 \(mg\)인 공을 높이 \(h\)만큼 들어 올리면 \(mgh\)가 저장된다. 전기장 속의 전하도 같은 이유로 <b>전기 퍼텐셜 에너지</b>를 가진다. 전기장이 전하를 밀기 때문에, 그 힘을 거슬러 전하를 옮기려면 일이 필요하고 그 일이 저장된다.</p>
+<p>15장에 나온, 대전된 두 판 사이의 균일한 전기장을 보자. 전하 \(q\)는 판 사이 어디에서나 힘 \(qE\)를 받는다. 이 힘을 똑바로 거슬러 거리 \(d\)만큼 옮기는 데 드는 일은 힘 × 거리다.</p>
+<div class="eq">\[\text{저장된 에너지}=qEd\]</div>
+<p><b>말로 하면:</b> 얻는 퍼텐셜 에너지는 전하량에 전기장과, 전기장을 거슬러 옮긴 거리를 곱한 값이다. \(mgh\)와 견주어 보면 전하량이 질량의 자리에, 전기장 \(E\)가 \(g\)의 자리에 있다.</p>
+<p><b>숫자로 하면:</b> 전하량이 \(2\times10^{-6}\) C인 전하를 5000 N/C의 전기장을 거슬러 0.02 m 밀었다. 저장된 에너지는 \(2\times10^{-6}\times5000\times0.02=2\times10^{-4}\) J이다.</p>
+<p>중력과 다른 점이 하나 있다. 질량은 언제나 양수여서 모든 물체가 같은 쪽으로 떨어진다. 전하에는 부호가 둘 있다. 판 사이에 놓은 양전하는 음극판 쪽으로 움직인다. 음전하는 반대쪽으로 움직인다. 어느 쪽이든 자기의 퍼텐셜 에너지가 낮아지는 방향으로 움직인다.</p>
+<div class="box vid"><h3>영상으로 보기 · 책 밖의 영상</h3><p><a href="https://www.youtube.com/watch?v=ZrMltpK6iAw" target="_blank" rel="noopener">Voltage, Electric Energy, and Capacitors: Crash Course Physics #27</a> (CrashCourse, 유튜브, 영어). 이 장과 같은 주제를 10분쯤에 다룬다. 진행이 빠르고 이 책에서 쓰지 않는 수학이 군데군데 나오므로, 그런 부분은 넘기고 생각과 예시를 중심으로 본다.</p></div>
+</div></section>
+
+<section class="band pale" id="c16-2"><div class="in"><h2>2. 전위와 전압</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>지도에는 땅의 높이가 나와 있다. 높이는 그 자리에 누가 서 있든 없든 그 자리의 성질이다. 높이를 알면 어떤 등산객의 에너지든 계산할 수 있다. 같은 자리에서도 무거운 사람이 가벼운 사람보다 많은 에너지를 저장한다. 전위는 전하에게 그 자리가 얼마나 "높은가"를 나타낸다. 전압은 두 자리 사이의 그 높이 차이다.</p></div>
+<div class="mo" data-mo="vfall"></div>
+<p class="note">양성자를 100 V인 판에서 놓으면 0 V인 판으로 움직인다. 퍼텐셜 에너지가 줄어든 만큼 운동 에너지가 늘어난다. 합은 100 eV로 일정하다(단위 eV는 4절에서 설명한다).</p>
+<p>어떤 자리에 있는 전하의 퍼텐셜 에너지는 전하량에 비례한다. 전하량이 두 배면 에너지도 두 배다. 그래서 에너지를 전하량으로 나누면 그 자리만의 성질을 나타내는 양이 된다. 이것이 <b>전위</b>이고 \(V\)로 쓴다.</p>
+<div class="eq">\[V=\frac{U}{q}\qquad\text{따라서}\qquad U=qV\]</div>
+<p><b>말로 하면:</b> 전위는 단위 전하량당 퍼텐셜 에너지다. 단위는 줄 매 쿨롬이고, 이것을 <b>볼트</b>(V)라고 부른다. 전위가 100 V인 자리는 전하 1 C마다 100 J의 퍼텐셜 에너지를 가지는 자리다.</p>
+<p>굴러가는 공에게 높이의 차이만 중요하듯이, 전위도 차이만 의미가 있다. 두 자리의 전위 차이를 <b>전위차</b> 또는 <b>전압</b>이라고 한다. 어디를 0으로 둘지는 자유롭게 정할 수 있다. 회로에서는 보통 전지의 음극이나 땅을 0으로 둔다.</p>
+<div class="eq">\[\text{에너지 변화}=q\times\text{전압}\]</div>
+<p><b>숫자로 하면:</b> 1.5 V 전지는 지나가는 전하 1 C마다 1.5 J을 준다. 12 V 자동차 배터리는 1 C마다 12 J을 준다. 자동차 배터리로 3 C이 지나가면 전달되는 에너지는 \(3\times12=36\) J이다.</p>
+<div class="box"><h3>전기장과 전위: 한 가지를 설명하는 두 방법</h3><p>전기장 \(E\)는 전하 1 C이 받는 힘을 알려 준다. 방향이 있다. 전위 \(V\)는 전하 1 C이 가지는 에너지를 알려 준다. 방향이 없는 그냥 수다. 여러 전하가 만드는 전위는 화살표를 합칠 필요 없이 보통의 덧셈으로 더한다. 그래서 전위가 더 쓰기 쉬운 도구일 때가 많다.</p></div>
+<p>가만히 놓아 둔 양전하는 공이 내리막을 구르듯 전위가 높은 곳에서 낮은 곳으로 움직인다. 음전하는 전위가 낮은 곳에서 높은 곳으로 움직인다. 그래서 도선 속 전자는 전지의 음극에서 양극 쪽으로 이동한다.</p>
+</div></section>
+
+<section class="band" id="c16-3"><div class="in"><h2>3. 균일한 전기장 속의 전위</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>기울기가 일정한 비탈에서는 한 걸음 나아갈 때마다 같은 높이만큼 내려간다. 대전된 두 판 사이에서는 전기장이 어디서나 같으므로, 양극판에서 음극판 쪽으로 1 mm 움직일 때마다 전위도 같은 만큼씩 내려간다.</p></div>
+<p>1절에서 전하 \(q\)를 균일한 전기장을 거슬러 거리 \(d\)만큼 옮길 때의 에너지가 \(qEd\)였다. 이것을 \(q\)로 나누면 두 자리 사이의 전위차가 된다.</p>
+<div class="eq">\[V=Ed\qquad\text{따라서}\qquad E=\frac{V}{d}\]</div>
+<p><b>말로 하면:</b> 두 판 사이의 전압은 전기장에 판 사이 거리를 곱한 값이다. 뒤집어 말하면 전기장은 전압을 거리로 나눈 값이다. 여기서 전기장의 둘째 단위인 볼트 매 미터가 나온다. 이것은 뉴턴 매 쿨롬과 같은 단위다.</p>
+<p><b>숫자로 하면:</b> 0.02 m 떨어진 두 판을 100 V에 연결했다. 판 사이의 전기장은 \(100\div0.02=5000\) V/m이다. 한가운데의 전위는 50 V이다. 양극판에서 4분의 1만큼 간 곳은 75 V이다.</p>
+<svg viewBox="0 0 600 294" role="img" aria-label="0.02미터 떨어진 평행한 두 판. 전위는 100볼트와 0볼트다. 전기력선은 100볼트 판에서 0볼트 판으로 곧게 건너간다. 75, 50, 25볼트의 등전위선이 같은 간격으로 놓여 전기력선과 수직으로 만난다."><rect x="90" y="40" width="14" height="180" fill="var(--red)"/><rect x="496" y="40" width="14" height="180" fill="var(--mark)"/><g transform="translate(110 70) rotate(0.00)" fill="currentColor"><path d="M0 -1.25H368.0v2.5H0Z"/><path transform="translate(380.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(110 130) rotate(0.00)" fill="currentColor"><path d="M0 -1.25H368.0v2.5H0Z"/><path transform="translate(380.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(110 190) rotate(0.00)" fill="currentColor"><path d="M0 -1.25H368.0v2.5H0Z"/><path transform="translate(380.0)" d="M0 0L-15 -7V7Z"/></g><path d="M198 44V216" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><text x="198" y="240" text-anchor="middle" fill="var(--red)">75 V</text><path d="M300 44V216" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><text x="300" y="240" text-anchor="middle" fill="var(--red)">50 V</text><path d="M402 44V216" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><text x="402" y="240" text-anchor="middle" fill="var(--red)">25 V</text><text x="97" y="240" text-anchor="middle" fill="currentColor">100 V</text><text x="503" y="240" text-anchor="middle" fill="currentColor">0 V</text><path d="M97 262H503" stroke="currentColor" stroke-width="1.5"/><path d="M97 255V269M503 255V269" stroke="currentColor" stroke-width="1.5"/><text x="300" y="284" text-anchor="middle" fill="currentColor">0.02 m</text></svg>
+<p class="note">실선 화살표는 전기력선이다. 점선은 전위가 같은 곳을 이은 선이다.</p>
+<p>전위가 같은 곳을 이은 선이나 면을 <b>등전위선</b>, <b>등전위면</b>이라고 한다. 지도의 등고선에 해당하는 것이다. 여기서 세 가지 사실이 나온다.</p>
+<ul>
+<li>등고선을 따라 걸으면 오르내림이 없듯이, 전하를 등전위선을 따라 옮기는 데는 일이 들지 않는다.</li>
+<li>전기력선은 언제나 등전위선과 수직으로 만나고, 전위가 높은 쪽에서 낮은 쪽을 향한다. 이것이 "곧장 내리막"인 방향이다.</li>
+<li>등고선이 촘촘한 곳이 가파르듯이, 등전위선이 촘촘한 곳은 전기장이 세다.</li>
+</ul>
+<p>15장에서 정지 상태인 도체 내부의 전기장은 0이라고 했다. 전기장이 없으면 도체 안에서 전하를 옮기는 데 일이 들지 않는다. 그래서 도체 전체는 전위가 하나로 같고, 도체의 표면은 등전위면이다.</p>
+</div></section>
+
+<section class="band pale" id="c16-4"><div class="in"><h2>4. 대전 입자의 에너지와 속력</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>더 높은 곳에서 떨어진 공이 더 빠르게 땅에 닿는다. 대전 입자도 더 큰 전압을 "떨어져" 내려오면 더 빨라진다. 원자를 연구하는 장치와 병원의 X선관은 바로 이 방법으로 입자의 속력을 높인다.</p></div>
+<p>전하량이 \(q\)인 입자가 정지 상태에서 출발해, 다른 힘을 받지 않고 전위차 \(V\)를 지나간다. 입자는 퍼텐셜 에너지 \(qV\)를 잃고, 에너지 보존(5장)에 따라 같은 양의 운동 에너지를 얻는다.</p>
+<div class="eq">\[qV=\tfrac12mv^2\]</div>
+<p><b>말로 하면:</b> 전하량 곱하기 전압이 얻은 운동 에너지와 같다. 지나온 길이나 전기장의 모양은 상관없다. 출발점과 도착점 사이의 전압만 중요하다.</p>
+<div class="box"><h3>입자 하나를 위한 에너지 단위 · 전자볼트</h3><p>줄은 전자 하나에게 너무 큰 단위다. <b>전자볼트</b>(eV)는 기본 전하 하나가 1 V를 지나며 얻는 에너지다. \(1\ \text{eV}=1.6\times10^{-19}\ \text{C}\times1\ \text{V}=1.6\times10^{-19}\) J이다. 이 단위를 쓰면 계산이 쉽다. 전자나 양성자가 100 V를 지나면 100 eV를 얻는다. 전하량이 기본 전하의 두 배인 입자는 200 eV를 얻는다.</p></div>
+<p><b>숫자로 하면:</b> 양성자(질량 \(1.67\times10^{-27}\) kg)가 정지 상태에서 출발해 100 V를 지나간다.</p>
+<div class="scroll"><table><thead><tr><th>단계</th><th>계산</th><th>결과</th></tr></thead><tbody>
+<tr><td>얻은 에너지</td><td>\(1.6\times10^{-19}\times100\)</td><td>\(1.6\times10^{-17}\) J (100 eV)</td></tr>
+<tr><td>\(v^2=2\times\text{에너지}\div m\)</td><td>\(2\times1.6\times10^{-17}\div(1.67\times10^{-27})\)</td><td>\(1.9\times10^{10}\) m²/s²</td></tr>
+<tr><td>속력, 곧 제곱해서 이 값이 되는 수</td><td></td><td>\(1.4\times10^{5}\) m/s</td></tr>
+</tbody></table></div>
+<p>전자는 약 1800배 가볍다. 1000 V를 지나면 1000 eV, 곧 \(1.6\times10^{-16}\) J을 얻고, \(v^2=2\times1.6\times10^{-16}\div(9.11\times10^{-31})=3.5\times10^{14}\) m²/s²이다. 속력은 \(1.9\times10^{7}\) m/s로 빛의 속력의 약 6%다. 전압이 훨씬 높으면 이 식은 빛보다 빠른 속력을 내놓는데, 그런 일은 일어날 수 없다. 이 식을 대신하는 것은 23장에서 설명한다.</p>
+</div></section>
+
+<section class="band" id="c16-5"><div class="in"><h2>5. 점전하 둘레의 전위</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>양전하 하나는 언덕의 꼭대기와 같다. 가까이 갈수록 전위가 높다. 멀리 가면 땅이 평평해져 0이 된다. 음전하는 언덕이 아니라 구덩이다.</p></div>
+<p>점전하의 전기장은 멀어질수록 약해지므로 \(V=Ed\)를 그대로 쓸 수 없다. 8장에서 중력에 대해 했듯이 짧은 구간 여러 개의 일을 더하면 간단한 결과가 나온다. 아주 먼 곳의 전위를 0으로 둔다.</p>
+<div class="eq">\[V=k\,\frac{Q}{r}\]</div>
+<p><b>말로 하면:</b> 점전하 \(Q\)에서 거리 \(r\)만큼 떨어진 곳의 전위는 \(k\)에 전하량을 곱하고 거리로 나눈 값이다. \(r^2\)이 아니라 \(r\)로 나눈다는 점에 주의한다. 거리가 두 배가 되면 전기장은 4분의 1이 되지만 전위는 절반이 된다. \(Q\)가 음수이면 전위도 음수다.</p>
+<p><b>숫자로 하면:</b> 전하량이 \(2\times10^{-9}\) C인 전하에서 0.045 m 떨어진 곳의 전위는 \(9.0\times10^{9}\times2\times10^{-9}\div0.045=400\) V이다. 두 배 먼 0.09 m에서는 200 V이다.</p>
+<svg viewBox="0 0 600 300" role="img" aria-label="양의 점전하와 바깥으로 향하는 전기력선. 전하를 둘러싼 점선 원이 등전위선이다. 200볼트인 원의 반지름은 400볼트인 원의 두 배다."><g transform="translate(321.99999989 150.00219999999632) rotate(0.01)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(315.5547934734063 165.5579047432383) rotate(45.01)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(299.9978000000037 171.99999989) rotate(90.01)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(284.44209525676166 165.55479347340628) rotate(135.01)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(278.00000011 149.99780000000368) rotate(-179.99)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(284.4452065265937 134.4420952567617) rotate(-134.99)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(300.0021999999963 128.00000011) rotate(-89.99)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(315.5579047432383 134.44520652659372) rotate(-44.99)" fill="var(--mark)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><circle cx="300" cy="150" r="60" fill="none" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><circle cx="300" cy="150" r="120" fill="none" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/><circle cx="300" cy="150" r="16" fill="var(--red)"/><text x="300" y="156" text-anchor="middle" fill="#fff" font-weight="700">+</text><text x="329" y="86" text-anchor="middle" fill="var(--red)">400 V</text><text x="352" y="30" text-anchor="middle" fill="var(--red)">200 V</text></svg>
+<p class="note">점전하의 등전위면은 전하를 중심으로 하는 구면이다. 평면 그림에서는 원으로 보인다.</p>
+<h3>전하가 여럿일 때</h3>
+<p>여러 전하가 만드는 전위는 각각의 전위를 부호와 함께 더한 값이다. 전위에는 방향이 없으므로 보통의 덧셈이다.</p>
+<p>\(+4\times10^{-9}\) C과 \(-4\times10^{-9}\) C의 전하가 0.2 m 떨어져 있다. 둘의 한가운데는 각 전하에서 0.1 m 떨어져 있다. 전위는 \(+360\) V와 \(-360\) V이고 더하면 0이다. 그러나 그곳의 전기장은 0이 아니다. 두 전기장 모두 양전하에서 음전하 쪽을 향하므로 더해진다. \(2\times9.0\times10^{9}\times4\times10^{-9}\div0.01=7200\) N/C이다. 전위가 0이라고 전기장이 0인 것은 아니다. 비탈 중턱의 어느 높이가 특별하지 않은 것과 같다.</p>
+<h3>두 전하의 에너지</h3>
+<p>전하 \(q\)를 먼 곳에서 \(Q\)로부터 거리 \(r\)인 곳까지 가져오면 에너지 \(qV\), 곧 \(kQq\div r\)가 저장된다. 수소 원자의 전자는 양성자에서 \(5.3\times10^{-11}\) m 떨어져 있고, 그곳의 전위는 \(9.0\times10^{9}\times1.6\times10^{-19}\div(5.3\times10^{-11})\approx27\) V이다. 전자는 음전하이므로 퍼텐셜 에너지는 \(-27\) eV이다. 음의 부호는 원자를 떼어 놓으려면 에너지를 넣어 주어야 한다는 뜻이다.</p>
+</div></section>
+
+<section class="band pale" id="c16-6"><div class="in"><h2>6. 축전기</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>카메라 플래시는 천분의 1초 동안 큰 에너지를 한꺼번에 써야 한다. 작은 전지가 그렇게 빨리 내놓을 수 있는 양보다 많다. 그래서 전지가 몇 초에 걸쳐 저장 장치를 먼저 채우고, 그 저장 장치가 전구로 한 번에 쏟아 낸다. 이 저장 장치가 축전기다. 휴대전화, 컴퓨터, 심장 제세동기에 모두 들어 있다.</p></div>
+<div class="mo" data-mo="capch"></div>
+<p class="note">100 μF 축전기를 300 V까지 충전한다. 전하량과 전압이 함께 늘어나므로 그래프는 직선이다. 색칠한 넓이가 저장된 에너지이고 4.5 J까지 늘어난다.</p>
+<p><b>축전기</b>는 두 도체를 가까이 놓고 그 사이를 절연체로 떼어 놓은 것이다. 가장 간단한 것은 평행한 금속판 두 장이다. 전지에 연결하면 전자가 한 판에서 다른 판으로 옮겨진다. 한 판에는 \(+Q\), 다른 판에는 \(-Q\)의 전하가 남는다. 전지를 떼어도 전하는 틈을 사이에 두고 서로 끌어당기며 그대로 남아 있다.</p>
+<p>실험해 보면 저장된 전하량은 두 판 사이의 전압에 비례한다. 그 비가 <b>전기 용량</b> \(C\)이다.</p>
+<div class="eq">\[Q=CV\qquad C=\frac{Q}{V}\]</div>
+<p><b>말로 하면:</b> 저장된 전하량은 전기 용량에 전압을 곱한 값이다. 전기 용량의 단위는 쿨롬 매 볼트이고 <b>패럿</b>(F)이라고 부른다. 1패럿은 아주 크다. 보통의 축전기는 마이크로패럿(1 μF = \(10^{-6}\) F), 나노패럿(\(10^{-9}\) F), 피코패럿(\(10^{-12}\) F)으로 잰다.</p>
+<p><b>숫자로 하면:</b> 100 μF 축전기를 300 V로 충전하면 각 판에 \(100\times10^{-6}\times300=0.03\) C이 저장된다. 한 판은 양, 다른 판은 음이다.</p>
+<p>물탱크를 떠올리면 이해하기 쉽다. 전하량은 물의 양, 전압은 물의 깊이, 전기 용량은 탱크 바닥의 넓이다. 바닥이 넓은 탱크는 얕은 깊이로도 많은 물을 담는다.</p>
+</div></section>
+
+<section class="band" id="c16-7"><div class="in"><h2>7. 전기 용량을 정하는 것</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>같은 전압에서 더 많은 전하를 저장하려면 판을 넓히거나, 판 사이를 좁히거나, 틈을 알맞은 절연체로 채운다. 축전기를 만드는 회사는 세 가지를 다 한다. 작은 축전기 속에는 흔히 긴 금속박 두 장이 아주 얇은 막을 사이에 두고 돌돌 말려 있다.</p></div>
+<p>넓이가 \(A\)인 평행한 두 판이 짧은 거리 \(d\)만큼 떨어져 있고 그 사이가 빈 공간이나 공기일 때, 전기 용량은 다음과 같다.</p>
+<div class="eq">\[C=\varepsilon_0\,\frac{A}{d}\qquad\varepsilon_0=8.85\times10^{-12}\ \text{F/m}\]</div>
+<p><b>말로 하면:</b> 전기 용량은 어떤 상수에 판의 넓이를 곱하고 틈의 거리로 나눈 값이다. 상수 \(\varepsilon_0\)("엡실론 영"이라고 읽는다)는 쿨롱 상수를 다른 모양으로 쓴 것이다. \(\varepsilon_0=1\div(4\pi k)\)이다.</p>
+<p>이유는 세 단계로 따라갈 수 있다. 가우스 법칙(15장 8절)에 따르면 판 사이의 전기장은 \(E=Q\div(\varepsilon_0A)\)이다. 단위 넓이당 전하가 많을수록 전기장이 세다. 전압은 \(V=Ed\)이다. 따라서 \(V=Qd\div(\varepsilon_0A)\)이고 \(C=Q\div V=\varepsilon_0A\div d\)이다. 넓이가 넓으면 전하가 퍼져서 전기장이 약해진다. 틈이 좁으면 같은 전기장에서 전압이 낮아진다. 어느 쪽이든 전하 1 C을 저장하는 데 필요한 전압이 줄어든다.</p>
+<p><b>숫자로 하면:</b> 한 변이 0.1 m인 정사각형 판(넓이 0.01 m²) 두 장이 0.001 m 떨어져 있다. \(C=8.85\times10^{-12}\times0.01\div0.001=8.85\times10^{-11}\) F, 약 89 pF이다. 판이 크고 틈이 좁아도 전기 용량은 아주 작다. 패럿이 얼마나 큰 단위인지 알 수 있다.</p>
+<h3>틈에 넣는 절연체</h3>
+<p>틈을 플라스틱이나 세라믹 같은 절연체로 채우면 전기 용량이 커진다. 15장 2절에서처럼 판의 전하가 절연체 분자 하나하나 속의 전하를 조금씩 치우치게 한다. 치우친 전하가 만드는 전기장이 판의 전기장을 일부 상쇄한다. 같은 전하량에서 전압이 낮아지므로 \(C\)가 커진다. 커지는 배수를 그 물질의 <b>유전 상수</b>라 하고 \(\kappa\)(카파)로 쓴다.</p>
+<div class="scroll"><table><thead><tr><th>물질</th><th>유전 상수 \(\kappa\)</th></tr></thead><tbody>
+<tr><td>빈 공간</td><td>1 (정확히)</td></tr><tr><td>공기</td><td>1.0006</td></tr><tr><td>종이</td><td>약 3.5</td></tr><tr><td>유리</td><td>약 5~10</td></tr><tr><td>물</td><td>약 80</td></tr>
+</tbody></table></div>
+<p>틈에 \(\kappa=3.5\)인 종이를 넣으면 위의 축전기는 \(3.5\times89\approx310\) pF이 된다. 절연체는 두 판이 닿지 않게 해 주고, 불꽃이 튀기 전까지 더 높은 전압을 견디게도 해 준다.</p>
+</div></section>
+
+<section class="band pale" id="c16-8"><div class="in"><h2>8. 축전기에 저장된 에너지</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>축전기를 채우는 일은, 계속 높아지는 탑 위의 탱크로 물통을 나르는 일과 비슷하다. 첫 물통은 탑이 낮아서 쉽다. 뒤로 갈수록 더 높이 날라야 한다. 나르는 데 든 일은 모두 저장되었다가 탱크를 비울 때 되돌아온다.</p></div>
+<p>축전기가 충전되는 동안 전압은 전하량과 함께 0에서 마지막 값 \(V\)까지 올라간다. 처음 옮기는 전하는 거의 0인 전압을 건너고, 마지막 전하는 거의 \(V\) 전체를 건넌다. 평균으로 보면 전하 1 C마다 마지막 전압의 절반을 건넌다. 그래서 한 일, 곧 저장된 에너지는 전하량에 전압의 절반을 곱한 값이다.</p>
+<svg viewBox="0 0 600 275" role="img" aria-label="축전기의 전압을 전하량에 대해 그린 그래프. 원점을 지나는 직선이다. 직선 아래 삼각형의 넓이는 Q 곱하기 V의 절반이고, 이것이 저장된 에너지다."><path d="M90 240L490 60V240Z" fill="var(--mark)" opacity=".22"/><path d="M90 30V240H560" fill="none" stroke="currentColor" stroke-width="2"/><path d="M90 240L490 60" stroke="var(--mark)" stroke-width="4"/><path d="M490 60V240" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 6"/><path d="M90 60H490" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 6"/><text x="82" y="66" text-anchor="end" fill="currentColor">V</text><text x="490" y="262" text-anchor="middle" fill="currentColor">Q</text><text x="370" y="200" text-anchor="middle" fill="currentColor">넓이 = ½QV</text><text x="560" y="228" text-anchor="end" fill="currentColor">전하량</text><text x="98" y="26" text-anchor="start" fill="currentColor">전압</text></svg>
+<p class="note">1장에서는 그래프 아래의 넓이로 변하는 양을 더했다. 여기서는 전압-전하량 직선 아래의 넓이가 에너지다.</p>
+<div class="eq">\[U=\tfrac12QV=\tfrac12CV^2\]</div>
+<p><b>말로 하면:</b> 저장된 에너지는 전하량 곱하기 전압의 절반이다. \(Q=CV\)를 넣으면 둘째 꼴이 된다. 전기 용량 곱하기 전압의 제곱의 절반이다. 전압이 두 배가 되면 에너지는 네 배가 된다.</p>
+<p><b>숫자로 하면:</b> 300 V로 충전한 100 μF 축전기에는 \(\tfrac12\times0.03\times300=4.5\) J이 저장된다. 둘째 꼴로 계산해도 같다. \(\tfrac12\times100\times10^{-6}\times300^2=4.5\) J이다.</p>
+<p>심장 제세동기는 약 32 μF의 축전기를 5000 V로 충전해 쓴다. 저장되는 에너지는 \(\tfrac12\times32\times10^{-6}\times5000^2=400\) J이고, 그 대부분을 천분의 몇 초 동안 가슴으로 내보낸다. 그 순간의 일률은 수십 킬로와트로, 전지가 직접 낼 수 있는 것보다 훨씬 크다.</p>
+<div class="box"><h3>에너지는 어디에 있는가?</h3><p>에너지는 두 판 사이 틈의 전기장에 저장되어 있다고 생각할 수 있다. 전기장이 셀수록 1세제곱미터마다 더 많은 에너지가 들어 있고, 그 양은 \(E^2\)에 비례한다. 이 생각은 전기장과 자기장이 빈 공간을 지나 빛으로 에너지를 나르는 20장에서 꼭 필요해진다.</p></div>
+</div></section>
+
+<section class="band" id="c16-9"><div class="in"><h2>9. 축전기의 연결</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>물탱크 두 개를 나란히 놓고 바닥을 이으면 바닥이 더 넓은 탱크 하나처럼 된다. 축전기를 나란히 이어도 마찬가지로 더 큰 축전기 하나처럼 된다. 한 줄로 이으면 더 작은 축전기처럼 되는데, 이쪽은 덜 뻔하다.</p></div>
+<svg viewBox="0 0 600 250" role="img" aria-label="축전기 두 개를 잇는 두 가지 방법. 병렬에서는 같은 두 도선 사이에 나란히 놓인다. 직렬에서는 한 도선을 따라 차례로 놓인다."><path d="M40 70H115M125 70H200M40 150H115M125 150H200M40 70V150M200 70V150M40 110H14M200 110H226" fill="none" stroke="currentColor" stroke-width="2"/><path d="M115 48V92M125 48V92" stroke="var(--mark)" stroke-width="4"/><path d="M115 128V172M125 128V172" stroke="var(--mark)" stroke-width="4"/><text x="120" y="36" text-anchor="middle" fill="currentColor">C₁</text><text x="120" y="196" text-anchor="middle" fill="currentColor">C₂</text><text x="120" y="236" text-anchor="middle" fill="currentColor">병렬: C = C₁ + C₂</text><path d="M340 110H415M425 110H495M505 110H580" fill="none" stroke="currentColor" stroke-width="2"/><path d="M415 88V132M425 88V132" stroke="var(--mark)" stroke-width="4"/><path d="M495 88V132M505 88V132" stroke="var(--mark)" stroke-width="4"/><text x="420" y="76" text-anchor="middle" fill="currentColor">C₁</text><text x="500" y="76" text-anchor="middle" fill="currentColor">C₂</text><text x="460" y="236" text-anchor="middle" fill="currentColor">직렬: 1/C = 1/C₁ + 1/C₂</text></svg>
+<h3>병렬</h3>
+<p>병렬로 이은 축전기들은 같은 두 도선 사이에 연결되므로 전압 \(V\)가 모두 같다. 각각 \(C_1V\)와 \(C_2V\)의 전하를 저장한다. 전체 전하량은 \((C_1+C_2)V\)이다. 전체는 다음과 같은 축전기 하나처럼 된다.</p>
+<div class="eq">\[C=C_1+C_2\]</div>
+<p>이것은 평행판 공식과 맞는다. 축전기 둘을 나란히 놓으면 판의 넓이가 더 넓은 축전기 하나와 같다.</p>
+<h3>직렬</h3>
+<p>직렬로 이은 축전기들은 차례로 이어진다. 가운데 부분, 곧 두 축전기의 판 하나씩과 그 사이 도선은 다른 곳과 끊겨 있다. 처음에 중성이었으니 계속 중성이어야 한다. 그래서 그 한쪽 판이 \(-Q\)를 얻으면 다른 쪽 판에는 \(+Q\)가 남는다. 따라서 줄에 있는 모든 축전기의 전하량은 \(Q\)로 같다. 전압은 더해진다. \(V=Q\div C_1+Q\div C_2\)이다. 전체는 다음과 같은 축전기 하나처럼 된다.</p>
+<div class="eq">\[\frac1C=\frac1{C_1}+\frac1{C_2}\]</div>
+<p>결과는 언제나 그 줄에서 가장 작은 축전기보다 작다. 이것도 평행판 공식과 맞는다. 축전기를 한 줄로 이으면 틈이 더 넓은 축전기 하나와 같다.</p>
+<p><b>숫자로 하면:</b> 2 μF과 3 μF을 잇는다.</p>
+<div class="scroll"><table><thead><tr><th></th><th>병렬, 12 V에 연결</th><th>직렬, 12 V에 연결</th></tr></thead><tbody>
+<tr><td>합성 전기 용량</td><td>\(2+3=5\) μF</td><td>\(\tfrac12+\tfrac13=\tfrac56\)이므로 \(C=\tfrac65=1.2\) μF</td></tr>
+<tr><td>전하량</td><td>24 μC과 36 μC, 합 60 μC</td><td>각각 \(1.2\times12=14.4\) μC</td></tr>
+<tr><td>전압</td><td>각각 12 V</td><td>\(14.4\div2=7.2\) V와 \(14.4\div3=4.8\) V, 합 12 V</td></tr>
+</tbody></table></div>
+<p>직렬에서는 작은 축전기에 전압이 더 많이 걸린다.</p>
+</div></section>
+
+<section class="band pale" id="c16-10"><div class="in"><h2>10. 자주 하는 오해</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>"고전압"이라고 하면 "전기가 많다"는 말처럼 들린다. 꼭 그렇지는 않다. 전압은 전하 1 C이 나르는 에너지가 얼마인지를 말한다. 전하가 몇 쿨롬인지는 말하지 않는다. 문손잡이에서 튀는 불꽃은 수천 볼트가 될 수 있지만, 전하량이 아주 적어서 따끔할 뿐이다.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>오해</th><th>바른 이해</th></tr></thead><tbody>
+<tr><td><b>전압은 힘의 한 종류다.</b></td><td>전압은 단위 전하량당 에너지이고 단위는 줄 매 쿨롬이다. 전하가 받는 힘은 전기장에서 나온다.</td></tr>
+<tr><td><b>전위와 퍼텐셜 에너지는 같은 것이다.</b></td><td>전위는 자리의 성질이다. 퍼텐셜 에너지는 그 자리에 놓인 전하의 것이고 \(qV\)와 같다.</td></tr>
+<tr><td><b>전위가 0인 곳은 전기장도 0이다.</b></td><td>크기가 같고 부호가 반대인 두 전하의 한가운데는 전위가 0이지만 전기장은 세다. 전기장은 전위가 자리에 따라 얼마나 빨리 변하는가에 달려 있다.</td></tr>
+<tr><td><b>전기장이 0인 곳은 전위도 0이다.</b></td><td>대전된 금속 공의 내부는 전기장이 0이지만, 전위는 표면과 같고 0이 아니다.</td></tr>
+<tr><td><b>모든 전하는 전위가 낮은 쪽으로 움직인다.</b></td><td>양전하는 그렇다. 전자 같은 음전하는 전위가 높은 쪽으로 움직인다. 둘 다 퍼텐셜 에너지가 낮은 쪽으로 움직인다.</td></tr>
+<tr><td><b>충전된 축전기는 알짜 전하를 가진다.</b></td><td>한 판은 \(+Q\), 다른 판은 \(-Q\)를 가진다. 축전기 전체는 중성이다. 전하는 만들어진 것이 아니라 갈라놓은 것이다.</td></tr>
+<tr><td><b>축전기를 더 충전하면 전기 용량이 커진다.</b></td><td>전기 용량은 판의 크기, 간격, 채운 물질로 정해진다. 전하량이 늘면 전압도 같은 비로 늘어난다.</td></tr>
+<tr><td><b>축전기는 전지의 한 종류다.</b></td><td>전지는 화학 반응으로 일정한 전압에서 에너지를 내놓는다. 축전기는 넣어 준 것을 저장할 뿐이고, 비워질수록 전압이 내려간다.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band" id="c16-11"><div class="in"><h2>11. 연습 문제</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span><span>대학</span></p>
+<p>\(k=9.0\times10^{9}\) N m²/C², \(e=1.6\times10^{-19}\) C, \(\varepsilon_0=8.85\times10^{-12}\) F/m, 전자의 질량 \(9.11\times10^{-31}\) kg을 쓴다.</p>
+<h3>기본</h3>
+<p><b>문제 1.</b> (가) 9 V 전지는 전하 2 C에 에너지를 얼마나 주는가? (나) 전하 0.5 C이 어떤 전지를 지나며 6 J을 얻었다. 이 전지의 전압은 얼마인가?</p>
+<details><summary>풀이</summary>
+<p>(가) 에너지 = 전하량 × 전압 = \(2\times9=18\) J이다.</p>
+<p>(나) 전압 = 에너지 ÷ 전하량 = \(6\div0.5=12\) V이다.</p>
+</details>
+<p><b>문제 2.</b> 평행한 두 판이 0.05 m 떨어져 있고 그 사이의 전압이 200 V이다. (가) 전기장을 구하라. (나) 판 사이에 있는 전하량 \(3\times10^{-6}\) C인 전하가 받는 힘을 구하라. (다) 이 전하가 양극판에서 음극판까지 움직일 때 전기장이 한 일을 두 가지 방법으로 구하라.</p>
+<details><summary>풀이</summary>
+<p>(가) \(E=V\div d=200\div0.05=4000\) V/m이다.</p>
+<p>(나) \(F=qE=3\times10^{-6}\times4000=0.012\) N이다.</p>
+<p>(다) 힘 × 거리: \(0.012\times0.05=6\times10^{-4}\) J. 전하량 × 전압: \(3\times10^{-6}\times200=6\times10^{-4}\) J. 두 값은 당연히 같다.</p>
+</details>
+<h3>고등학교와 수능 수준</h3>
+<p><b>문제 3.</b> 전자가 정지 상태에서 출발해 500 V로 가속된다. (가) 운동 에너지를 eV와 J로 구하라. (나) 속력을 구하라.</p>
+<details><summary>풀이</summary>
+<p>(가) 500 eV이고, \(500\times1.6\times10^{-19}=8.0\times10^{-17}\) J이다.</p>
+<p>(나) \(v^2=2\times8.0\times10^{-17}\div(9.11\times10^{-31})=1.76\times10^{14}\) m²/s²이다. 제곱해서 이 값이 되는 수는 \(1.3\times10^{7}\) m/s이다.</p>
+</details>
+<p><b>문제 4.</b> 470 μF 축전기를 9 V로 충전했다. (가) 전하량과 저장된 에너지를 구하라. (나) 대신 18 V로 충전하면 각각 몇 배가 되는가?</p>
+<details><summary>풀이</summary>
+<p>(가) \(Q=CV=470\times10^{-6}\times9=4.2\times10^{-3}\) C이다. \(U=\tfrac12CV^2=\tfrac12\times470\times10^{-6}\times81=0.019\) J이다.</p>
+<p>(나) 전하량은 \(V\)에 비례하므로 두 배가 된다. 에너지는 \(V^2\)에 비례하므로 네 배인 0.076 J이 된다.</p>
+</details>
+<h3>대학 수준</h3>
+<p><b>문제 5.</b> \(+6\times10^{-9}\) C과 \(-2\times10^{-9}\) C의 전하가 0.4 m 떨어져 있다. (가) 둘의 한가운데의 전위를 구하라. (나) 두 전하를 잇는 선분 위에서 전위가 0인 점은 어디인가? (다) 그 점에서 전기장은 0인가?</p>
+<details><summary>풀이</summary>
+<p>(가) 각 전하에서 0.2 m 떨어져 있다. \(V=9.0\times10^{9}\times6\times10^{-9}\div0.2-9.0\times10^{9}\times2\times10^{-9}\div0.2=270-90=180\) V이다.</p>
+<p>(나) 전하량 ÷ 거리의 크기가 두 전하에 대해 같은 곳에서 전위가 상쇄된다. 양전하가 세 배 크므로 그 점은 양전하에서 세 배 멀어야 한다. 0.4 m를 3 대 1로 나누면 양전하에서 0.3 m, 음전하에서 0.1 m인 곳이다. 확인: \(9.0\times10^{9}\times6\times10^{-9}\div0.3=180\) V, \(9.0\times10^{9}\times2\times10^{-9}\div0.1=180\) V이고 부호가 반대다.</p>
+<p>(다) 아니다. 두 전하 사이에서 양전하의 전기장은 양전하에서 멀어지는 쪽, 음전하의 전기장은 음전하로 향하는 쪽이므로 둘이 같은 방향이고 더해진다. \(E=9.0\times10^{9}\times6\times10^{-9}\div0.09+9.0\times10^{9}\times2\times10^{-9}\div0.01=600+1800=2400\) N/C이다.</p>
+</details>
+<p><b>문제 6.</b> 4 μF과 12 μF의 축전기를 직렬로 이어 24 V에 연결했다. (가) 합성 전기 용량, 각 축전기의 전하량, 각 축전기의 전압을 구하라. (나) 저장된 전체 에너지를 구하라. (다) 같은 두 축전기를 병렬로 이어 24 V에 연결했다. 저장된 전체 에너지를 구하고 비교하라.</p>
+<details><summary>풀이</summary>
+<p>(가) \(\tfrac14+\tfrac1{12}=\tfrac4{12}=\tfrac13\)이므로 \(C=3\) μF이다. 각각의 전하량은 \(Q=3\times24=72\) μC이다. 전압은 \(72\div4=18\) V와 \(72\div12=6\) V이고 더하면 24 V이다.</p>
+<p>(나) \(U=\tfrac12CV^2=\tfrac12\times3\times10^{-6}\times24^2=8.6\times10^{-4}\) J이다.</p>
+<p>(다) 병렬에서는 \(C=16\) μF이고 \(U=\tfrac12\times16\times10^{-6}\times24^2=4.6\times10^{-3}\) J이다. \(16\div3\approx5.3\)배다. 같은 전압에서 합성 전기 용량이 그만큼 크기 때문이다.</p>
+</details>
+</div></section>
+</template>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
 <script>{
@@ -6803,6 +7191,15 @@ const MO={
    for(let x=100;x<=500;x+=50)s+=tx(x,32,'+','middle','var(--red)')+tx(x,282,'−','middle','var(--mark)');
    return s+`<circle cx="220" cy="${(72+d).toFixed(1)}" r="14" fill="var(--red)"/>`+tx(220,78+d,'+','middle','#fff')+(v?ar(244,72+d,244,72+d+v*.45):'')
     +`<circle cx="380" cy="${(228-d).toFixed(1)}" r="14" fill="var(--mark)"/>`+tx(380,234-d,'−','middle','#fff')+(v?ar(404,228-d,404,228-d-v*.45):'')+tx(548,156,'E','middle')}},
+ vfall:{d:6,h:320,f:t=>{const ko=L=='ko',k=Math.max(0,Math.min(1,t/4)),sd=k*k,x=82+sd*262,B=(bx,v,c,n)=>`<rect x="${bx}" y="${260-v*1.6}" width="56" height="${v*1.6}" fill="${c}"/>`+tx(bx+28,252-v*1.6,nn(v,0)+' eV')+tx(bx+28,284,n);
+   let s=`<rect x="50" y="50" width="14" height="200" fill="var(--red)"/><rect x="362" y="50" width="14" height="200" fill="var(--mark)"/>`;
+   [[135,'75 V'],[213,'50 V'],[291,'25 V']].forEach(([lx,l])=>{s+=`<path d="M${lx} 56V244" stroke="var(--line)" stroke-width="2" stroke-dasharray="7 6"/>`+tx(lx,272,l)});
+   return s+tx(57,272,'100 V')+tx(369,272,'0 V')+`<circle cx="${x.toFixed(1)}" cy="150" r="13" fill="var(--red)"/>`+tx(x,156,'+','middle','#fff')+(k>0&&k<1?ar(x+16,150,x+16+60*k,150):'')
+    +B(430,100*(1-sd),'var(--mark)',ko?'위치 E':'potential')+B(520,100*sd,'var(--red)',ko?'운동 E':'kinetic')+tx(213,34,ko?'양성자가 100 V에서 0 V로':'a proton falls from 100 V to 0 V')}},
+ capch:{d:8,h:320,f:t=>{const ko=L=='ko',k=Math.max(0,Math.min(1,t/6)),n=Math.round(10*k),X=q=>290+q/.03*250,Y=v=>270-v/300*200;let s=`<rect x="70" y="70" width="12" height="170" fill="var(--red)"/><rect x="150" y="70" width="12" height="170" fill="var(--mark)"/>`;
+   for(let i=0;i<n;i++)s+=tx(56,86+i*17,'+','middle','var(--red)')+tx(176,86+i*17,'−','middle','var(--mark)');
+   return s+`<path d="M290 50V270H560" fill="none" stroke="currentColor" stroke-width="2"/><path d="M290 270L${X(.03*k).toFixed(1)} ${Y(300*k).toFixed(1)}V270Z" fill="var(--mark)" opacity=".25"/><path d="M290 270L${X(.03*k).toFixed(1)} ${Y(300*k).toFixed(1)}" stroke="var(--mark)" stroke-width="4"/><circle cx="${X(.03*k).toFixed(1)}" cy="${Y(300*k).toFixed(1)}" r="7" fill="var(--red)"/>`
+    +tx(282,56,'300 V','end')+tx(540,292,'0.03 C')+tx(116,276,nn(300*k,0)+' V')+tx(116,300,(.03*k).toFixed(3)+' C')+tx(425,34,(ko?'저장된 에너지 ':'energy stored ')+nn(4.5*k*k)+' J')}},
  pend2:{d:8,h:320,f:t=>clock(t)+[[170,60,1,'0.25 m'],[420,240,2,'1 m']].map(([px,l,T,lab])=>{const a=Math.PI/9*Math.cos(2*Math.PI*t/T),x=px+l*Math.sin(a),y=30+l*Math.cos(a);
    return `<path d="M${px-50} 30H${px+50}" stroke="currentColor" stroke-width="3"/><path d="M${px} 30L${x} ${y}" stroke="currentColor" stroke-width="2"/><circle cx="${x}" cy="${y}" r="13" fill="var(--mark)"/>`+tx(px,306,lab+',  '+T+' s')}).join('')},
  cannon:{d:10,h:340,f:t=>{const R=90,cx=300,cy=185,r0=1.25,vc=Math.sqrt(1/r0),T=t*.95;
