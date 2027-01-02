@@ -59,6 +59,12 @@ const ball=(x,y,r,s)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="var(--bg)" str
 const clock=t=>tx(585,24,'t = '+nn(t)+' s','end'),clockL=t=>tx(20,24,'t = '+nn(t)+' s','start');
 const bar=(x,v,k,name,unit='J',d=0)=>`<rect x="${x}" y="${270-v*k}" width="70" height="${v*k}" fill="${name==M().pe?'var(--mark)':'var(--red)'}"/>`+tx(x+35,262-v*k,nn(v,d)+' '+unit)+tx(x+35,292,name);
 const MO={
+ rollrace:{d:2.05,h:290,f:t=>clock(t)+[[3,'hoop','고리'],[4,'disc','원판'],[30/7,'ball','공']].map(([a,en,ko],i)=>{const x0=40+185*i,s=Math.min(10+20*a*t*t/2,190),x=x0+.8*s+7.2,y=70+.6*s-9.6,r=12,g=s/r*180/Math.PI;
+   return `<path d="M${x0} 70V190H${x0+160}Z" fill="none" stroke="currentColor" stroke-width="3"/><g transform="translate(${x} ${y}) rotate(${g})"><circle r="${r}" fill="${i==0?'var(--bg)':i==1?'var(--pale)':'var(--mark)'}" stroke="var(--mark)" stroke-width="${i==0?5:3}"/><path d="M0 0H${r}" stroke="${i==2?'#fff':'var(--red)'}" stroke-width="3"/></g>`
+    +tx(x0+80,225,L=='en'?en:ko)+tx(x0+80,255,nn(Math.min(a*t,Math.sqrt(18*a)))+' m/s')}).join('')},
+ spinner:{d:8,h:300,f:t=>{const r=t<2?100:t<4?100-25*(t-2):50,turn=t<2?.25*t:t<4?.5+(1/(1-.25*(t-2))-1):1.5+(t-4),a=2*Math.PI*turn,c=Math.cos(a),q=Math.sin(a),n=.25*(100/r)**2;
+  return clock(t)+`<path d="M${200-110*c} ${150+110*q}L${200+110*c} ${150-110*q}" stroke="currentColor" stroke-width="3"/><circle cx="200" cy="150" r="5" fill="var(--red)"/><circle cx="${200+r*c}" cy="${150-r*q}" r="16" fill="var(--mark)"/><circle cx="${200-r*c}" cy="${150+r*q}" r="16" fill="var(--mark)"/>`
+   +tx(585,120,(L=='en'?'distance from centre: ':'중심에서의 거리: ')+nn(r/100,2)+' m','end')+tx(585,150,(L=='en'?'turns per second: ':'1초에 도는 횟수: ')+nn(n,2),'end')}},
  cars:{d:4.5,h:230,f:t=>{const a=50+25*4*t,b=50+25*t*t;
   return clock(t)+[[a,85,'4.0'],[b,195,nn(2*t)]].map(([x,y,v])=>`<path d="M20 ${y}H580" stroke="var(--line)" stroke-width="2"/>`+[0,5,10,15,20].map(k=>`<path d="M${50+25*k} ${y}v8" stroke="var(--line)" stroke-width="2"/>`+tx(50+25*k,y+26,k+' m')).join('')
    +`<rect x="${x-44}" y="${y-30}" width="44" height="24" rx="6" fill="var(--mark)"/>`+tx(x-22,y-40,v+' m/s')).join('')}},
