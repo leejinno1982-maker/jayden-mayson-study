@@ -58,6 +58,12 @@ const box=(x,y,w,h,s)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4
 const ball=(x,y,r,s)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="var(--bg)" stroke="var(--mark)" stroke-width="3"/>`+tx(x,y+6,s);
 const clock=t=>tx(585,24,'t = '+nn(t)+' s','end'),clockL=t=>tx(20,24,'t = '+nn(t)+' s','start');
 const bar=(x,v,k,name,unit='J',d=0)=>`<rect x="${x}" y="${270-v*k}" width="70" height="${v*k}" fill="${name==M().pe?'var(--mark)':'var(--red)'}"/>`+tx(x+35,262-v*k,nn(v,d)+' '+unit)+tx(x+35,292,name);
+const gasbox=(ox,W,n,sp,t,lab)=>{const H=170,w=W-14,h=H-14,fold=(u,m)=>{u=((u%(2*m))+2*m)%(2*m);return u>m?2*m-u:u};let hits=0,
+  s=`<rect x="${ox}" y="50" width="${W}" height="${H}" fill="none" stroke="currentColor" stroke-width="3"/><path d="M${ox+W} 50V${50+H}" stroke="var(--red)" stroke-width="5"/>`;
+ for(let i=0;i<n;i++){const a=i*2.399963+.7,vx=sp*Math.cos(a),vy=sp*Math.sin(a),u=((i*.754878+.13)%1)*w+vx*t,v=((i*.569840+.29)%1)*h+vy*t;
+  hits+=vx>0?Math.floor((u+w)/(2*w)):Math.floor((w-u)/(2*w));
+  s+=`<circle cx="${(ox+7+fold(u,w)).toFixed(1)}" cy="${(57+fold(v,h)).toFixed(1)}" r="6" fill="var(--mark)"/>`}
+ return s+tx(ox+W/2,38,lab)+tx(ox+W/2,250,(L=='ko'?'오른쪽 벽에 부딪힌 횟수: ':'hits on the right wall: ')+hits)};
 const MO={
  shadow:{d:8,h:310,f:t=>{const a=2*Math.PI*t/4,x=300+90*Math.cos(a),y=120-90*Math.sin(a);let p='M110 256';for(let i=0;i<20;i++)p+=`L${110+(x-22-110)*(i+.5)/20} ${256+(i%2?8:-8)}`;
   return clock(t)+`<circle cx="300" cy="120" r="90" fill="none" stroke="var(--line)" stroke-width="2"/><path d="M300 120L${x} ${y}" stroke="var(--line)" stroke-width="2"/><path d="M${x} ${y}V234" stroke="var(--red)" stroke-width="2" stroke-dasharray="5 5"/><circle cx="${x}" cy="${y}" r="9" fill="currentColor"/>`
@@ -85,6 +91,8 @@ const MO={
   for(let i=0;i<22;i++){const x=i/21,fr=t<.05?(i==0?1:0):erfc(x/(2*Math.sqrt(.02*t))),a=1.5+9*fr,px=78+i*22.5+a*Math.sin(17*t+i*2.1),py=120+a*Math.cos(13*t+i*3.7);
    s+=`<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="8" fill="var(--mark)"/><circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="8" fill="var(--red)" opacity="${fr.toFixed(2)}"/>`}
   return s+clock(t)}},
+ gasvol:{d:10,h:300,f:t=>{const ko=L=='ko';return gasbox(40,240,20,90,t,ko?'부피 V':'volume V')+gasbox(370,120,20,90,t,ko?'부피 V ÷ 2':'volume V ÷ 2')}},
+ gastemp:{d:10,h:300,f:t=>gasbox(50,200,16,55,t,'150 K')+gasbox(350,200,16,110,t,'600 K')},
  pend2:{d:8,h:320,f:t=>clock(t)+[[170,60,1,'0.25 m'],[420,240,2,'1 m']].map(([px,l,T,lab])=>{const a=Math.PI/9*Math.cos(2*Math.PI*t/T),x=px+l*Math.sin(a),y=30+l*Math.cos(a);
    return `<path d="M${px-50} 30H${px+50}" stroke="currentColor" stroke-width="3"/><path d="M${px} 30L${x} ${y}" stroke="currentColor" stroke-width="2"/><circle cx="${x}" cy="${y}" r="13" fill="var(--mark)"/>`+tx(px,306,lab+',  '+T+' s')}).join('')},
  cannon:{d:10,h:340,f:t=>{const R=90,cx=300,cy=185,r0=1.25,vc=Math.sqrt(1/r0),T=t*.95;
