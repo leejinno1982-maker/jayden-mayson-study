@@ -12,6 +12,7 @@ This repository holds study materials for two children, written as a web textboo
 
 - Science first: physics, then chemistry, life science, earth science. Social studies comes after science.
 - Physics runs from the middle school units of the Korean national curriculum through high school physics and the CSAT (수능) to first-year university general physics. The table of contents (25 chapters in 6 parts) is in `physics/toc.json`.
+- Chemistry follows the same plan: middle school matter units through high school chemistry and the CSAT to first-year university general chemistry (20 chapters in 7 parts, `chemistry/toc.json`). Its text is written after physics is complete.
 - It must be a real textbook with depth: explain why things work, derive results, work examples, and give problems with solutions. Not a light summary.
 
 ## How to write
