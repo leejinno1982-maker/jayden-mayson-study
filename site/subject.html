@@ -86,7 +86,7 @@ function section(c,id){const ps=DONE.flatMap(secs),i=ps.findIndex(p=>p.id===id),
 let was='';
 function route(){const m=location.hash.match(/^#c(\d+)(?:-\d+)?$/),c=m&&DONE.find(c=>c.n===+m[1]),id=c&&m[0].includes('-')&&tpl(c.n).getElementById(m[0].slice(1))?m[0].slice(1):'';
  const view=id?'section':c?'chapter':'subject';
- document.body.dataset.view=view;document.body.classList.remove('open');$('menu').setAttribute('aria-expanded',false);$('menu').textContent=T().menu;
+ document.body.dataset.view=view;document.body.classList.remove('open');$('menu').setAttribute('aria-expanded',false);$('menu').textContent='☰';$('menu').setAttribute('aria-label',T().menu);
  $('path').innerHTML=`<a href="../" aria-label="${SITE[L]}">${HOUSE}<span class="lg">${SITE[L]}</span></a><a href="../#${S.area.id}"${c?' class="lg"':''}><span>${S.area.name[L]}</span></a><a href="#"><span>${S.name[L]}</span></a>${c?`<a href="#c${c.n}"><span><i class="lg">${name(c)}</i><i class="sm">${T().short(c.n)}</i></span></a>`:''}`;
  $('path').lastElementChild.setAttribute('aria-current',id?'true':'page');
  // the bar and headers take the colour of the subject, or of the chapter's part

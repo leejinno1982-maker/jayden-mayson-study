@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:wght@700&family=Inter:wght@400;500;700&display=swap">
 <script>try{const s=localStorage.getItem('phys-theme');if(s==='dark'||s==='light')document.documentElement.dataset.theme=s}catch{}</script>
 
-<title>Study Room 공부방</title>
+<title>Jayden &amp; Mayson Study</title>
 <meta name="description" content="Textbooks in English and Korean, from middle school to first-year university. 중학교부터 대학 1학년까지의 교재.">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0d1622);--ink:light-dark(#121a24,#eaf0f6);--soft:light-dark(#4a5866,#adbccb);--navy:#0b2f5c;--mark:light-dark(#0b4a9e,#7db8ff);--red:light-dark(#c2311a,#ff8a6b);--pale:light-dark(#e8eef5,#18273a);--line:light-dark(#9aa9b8,#52667c)}
@@ -64,7 +64,7 @@ const $=i=>document.getElementById(i);
 const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 let L=store.get('phys-lang')==='ko'?'ko':'en';
 const HOUSE='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M2 10l8-7 8 7M4.5 8.5V17h11V8.5"/></svg>';
-const SITE={en:'Study Room',ko:'공부방'},MODE={en:{light:'Dark mode',dark:'Day mode'},ko:{light:'다크 모드',dark:'데이 모드'}};
+const SITE={en:'Jayden & Mayson Study',ko:'Jayden & Mayson Study'},MODE={en:{light:'Dark mode',dark:'Day mode'},ko:{light:'다크 모드',dark:'데이 모드'}};
 const mode=()=>document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
 // "physics/#c2-3": the section last opened, in any subject
 const last=()=>store.get('study-last')||(store.get('phys-last')?'physics/#'+store.get('phys-last'):'');

@@ -29,7 +29,7 @@ This repository holds study materials for two children, written as a web textboo
 ## Layout
 
 - The site works like an online lecture site: you enter one level at a time. Home (science, social studies) → area (its subjects) → subject (its chapters) → chapter (its sections) → section (reading).
-- The path at the top left (Study Room › Science › Physics › 1. Describing motion) leads back up. While reading, the left sidebar lists only the sections of the current chapter.
+- The path at the top left (Jayden & Mayson Study › Science › Physics › 1. Describing motion) leads back up. While reading, the left sidebar lists only the sections of the current chapter.
 - Buttons for English/Korean and for day/dark mode, shared by every page.
 - Formulas are rendered with KaTeX from a CDN, written as `\( … \)` and `\[ … \]`.
 
@@ -42,7 +42,7 @@ This repository holds study materials for two children, written as a web textboo
 - `site/home.html` is the home page and `site/subject.html` is the frame used by every subject. `site/base.css` and `site/base.js` are shared by both.
 - Run `python3 build.py` at the repository root. It writes `index.html` and `<subject>/index.html`; commit them, and do not edit them by hand.
 - To add a chapter, add its two source files. To add a subject, add `<subject>/toc.json` and its first chapter (and an entry under its area in `site/subjects.json` if it is not there). Lists, progress and links follow by themselves.
-- The section last opened is kept only in the reader's own browser. Add no names, photos or learning records to the site.
+- The section last opened is kept only in the reader's own browser. The site title is "Jayden & Mayson Study", chosen by the parent. Beyond that, add no names, photos or learning records to the site.
 - Classes used in chapters: `lead` and `lk` for the opening paragraph, `box` for boxes, `eq` for displayed formulas, `lv` for level tags, `scroll` around tables.
 
 ## Publishing
