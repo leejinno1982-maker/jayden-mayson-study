@@ -1,0 +1,187 @@
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>Physics · Part 1 Mechanics · Chapter 8</p>
+<h1>Gravitation</h1>
+<p style="margin-top:16px">The force that pulls an apple to the ground is the same force that holds the Moon in its orbit and the planets around the Sun. One short law covers them all. With it we can weigh the Earth, place satellites, and work out how fast a rocket must go to leave for good.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="A planet on an oval orbit around a star."><ellipse cx="250" cy="120" rx="190" ry="90" fill="none" stroke="#9bc5ef" stroke-width="2"/><circle cx="340" cy="120" r="22" fill="#ffc766"/><circle cx="96" cy="68" r="10" fill="#fff"/><g transform="translate(96 68) rotate(-37.41)" fill="#fff"><path d="M0 -1.5H30.8v3H0Z"/><path transform="translate(42.8)" d="M0 0L-15 -7V7Z"/></g></svg>
+</div></div></div></header>
+
+<section class="band" id="c8-1"><div class="in"><h2>1. The apple and the Moon</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Let go of a stone and it falls. The Moon is also being pulled towards the Earth, yet it never arrives. It is moving sideways so fast that as it falls, the ground curves away beneath it. The Moon is falling all the time, around the Earth instead of into it.</p></div>
+<p>Before Newton, people thought that the heavens followed different rules from things on the ground. Newton asked whether the pull that makes an apple fall might reach as far as the Moon. He could test the idea with numbers.</p>
+<p>The Moon goes round the Earth in a circle of radius about 384 000 km, once every 27.3 days, which is about 2 360 000 seconds. Its speed is one circumference divided by that time:</p>
+<div class="eq">\[v=\frac{2\times3.14\times384\,000\ \text{km}}{2\,360\,000\ \text{s}}\approx1.02\ \text{km/s}\]</div>
+<p>Chapter 2 showed that anything moving in a circle accelerates towards the centre at \(v^2\div r\). For the Moon, in metres, that is \(1020^2\div384\,000\,000\approx0.0027\) m/s². An apple at the Earth’s surface falls at 9.8 m/s². The Moon’s acceleration is smaller by a factor of \(9.8\div0.0027\approx3600\).</p>
+<p>Now compare distances. The apple is one Earth radius, 6370 km, from the centre of the Earth. The Moon is about 60 Earth radii away. And \(60\times60=3600\). The pull of the Earth has weakened by exactly the square of the distance. The apple and the Moon obey the same force.</p>
+<p class="note">This chapter uses the more exact value \(g=9.8\) m/s² where it matters.</p>
+</div></section>
+
+<section class="band pale" id="c8-2"><div class="in"><h2>2. The law of universal gravitation</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Everything pulls on everything else. You pull on this book and the book pulls on you. The pull is far too weak to notice unless at least one of the two objects is enormous, like a planet. It grows with the mass of each object and fades quickly as they move apart.</p></div>
+<div class="box">
+<h3>Newton’s law of universal gravitation</h3>
+<p>Every two objects attract each other with a force that is proportional to the product of their masses and inversely proportional to the square of the distance between their centres.</p>
+</div>
+<div class="eq">\[F=\frac{Gm_1m_2}{r^2}\]</div>
+<p>In words: multiply the two masses, multiply by the constant \(G\), and divide by the distance twice. The force acts along the line joining the two objects, and by the third law each pulls on the other equally hard. For round objects such as planets, \(r\) is measured between their centres.</p>
+<div class="box">
+<h3>Maths you need · Powers of ten</h3>
+<p>Very large and very small numbers are written with powers of ten. \(10^3\) means \(10\times10\times10=1000\), a 1 followed by three zeros. So \(5.97\times10^{24}\) is 597 followed by 22 more zeros. A negative power counts places after the decimal point: \(10^{-3}=0.001\). To multiply powers of ten, add the small raised numbers: \(10^{5}\times10^{3}=10^{8}\). To divide, subtract them: \(10^{5}\div10^{3}=10^{2}\).</p>
+</div>
+<p>The constant is \(G=6.67\times10^{-11}\) N m²/kg². It is tiny. Two 1 kg masses 1 m apart attract each other with only \(6.67\times10^{-11}\) N. Two people of 60 kg standing 1 m apart attract with \(6.67\times10^{-11}\times60\times60\div1^2\approx2.4\times10^{-7}\) N, about the weight of a grain of fine sand.</p>
+<h3>The inverse-square rule</h3>
+<svg viewBox="0 0 600 260" role="img" aria-label="Lines spreading from a point pass through one square at distance r, four squares at distance 2r and nine squares at distance 3r."><circle cx="40" cy="130" r="8" fill="var(--red)"/><path d="M40 130L540 25" stroke="var(--line)" stroke-width="1.5"/><path d="M40 130L540 235" stroke="var(--line)" stroke-width="1.5"/><rect x="204" y="95" width="4" height="70" fill="var(--mark)"/><path d="M198 95.0h16" stroke="var(--mark)" stroke-width="2"/><path d="M198 165.0h16" stroke="var(--mark)" stroke-width="2"/><text x="206" y="250" text-anchor="middle" fill="currentColor">r</text><text x="206" y="24" text-anchor="middle" fill="currentColor">1</text><rect x="371" y="60" width="4" height="140" fill="var(--mark)"/><path d="M365 60.0h16" stroke="var(--mark)" stroke-width="2"/><path d="M365 130.0h16" stroke="var(--mark)" stroke-width="2"/><path d="M365 200.0h16" stroke="var(--mark)" stroke-width="2"/><text x="373" y="250" text-anchor="middle" fill="currentColor">2r</text><text x="373" y="24" text-anchor="middle" fill="currentColor">1/4</text><rect x="538" y="25" width="4" height="210" fill="var(--mark)"/><path d="M532 25.0h16" stroke="var(--mark)" stroke-width="2"/><path d="M532 95.0h16" stroke="var(--mark)" stroke-width="2"/><path d="M532 165.0h16" stroke="var(--mark)" stroke-width="2"/><path d="M532 235.0h16" stroke="var(--mark)" stroke-width="2"/><text x="540" y="250" text-anchor="middle" fill="currentColor">3r</text><text x="540" y="24" text-anchor="middle" fill="currentColor">1/9</text></svg>
+<p>Whatever spreads out evenly from a point is shared over a larger area farther out. At twice the distance the area is four times as large, so the effect is one quarter as strong. Light from a lamp fades the same way.</p>
+<div class="scroll"><table><thead><tr><th>Distance</th><th>\(r\)</th><th>\(2r\)</th><th>\(3r\)</th><th>\(10r\)</th><th>\(60r\)</th></tr></thead><tbody>
+<tr><td>Force compared with the force at \(r\)</td><td>1</td><td>1/4</td><td>1/9</td><td>1/100</td><td>1/3600</td></tr>
+</tbody></table></div>
+<h3>Measuring \(G\)</h3>
+<p>In 1798 Henry Cavendish hung a light rod with a small lead ball on each end from a thin wire, and brought two large lead balls close. The tiny attraction twisted the wire by a measurable amount. Knowing \(G\), he could work out the mass of the Earth, as the next section shows. The experiment became known as weighing the Earth.</p>
+</div></section>
+
+<section class="band" id="c8-3"><div class="in"><h2>3. Weight and the value of g</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>On the Moon an astronaut in a heavy suit can jump like a child. The suit has the same mass as on Earth, but the Moon pulls on it only a sixth as hard. On Jupiter the same suit would weigh more than twice as much as on Earth. Your weight depends on where you are standing.</p></div>
+<p>Weight is the gravitational force from the planet. For an object of mass \(m\) at the surface of a planet of mass \(M\) and radius \(R\), the law of gravitation and the familiar \(mg\) must agree:</p>
+<div class="eq">\[mg=\frac{GMm}{R^2}\qquad\text{so}\qquad g=\frac{GM}{R^2}\]</div>
+<p>The mass \(m\) cancels. That is why all objects fall with the same acceleration, as Chapter 1 found. For the Earth, \(M=5.97\times10^{24}\) kg and \(R=6.37\times10^{6}\) m:</p>
+<div class="eq">\[g=\frac{6.67\times10^{-11}\times5.97\times10^{24}}{(6.37\times10^{6})^2}=\frac{3.98\times10^{14}}{4.06\times10^{13}}\approx9.8\ \text{m/s}^2\]</div>
+<p>Cavendish ran this sum the other way. He knew \(g\), \(R\) and his new value of \(G\), and solved for the one thing nobody could put on a balance, the mass of the Earth.</p>
+<div class="scroll"><table><thead><tr><th>World</th><th>Mass (kg)</th><th>Radius (m)</th><th>\(g\) at the surface (m/s²)</th></tr></thead><tbody>
+<tr><td>Earth</td><td>\(5.97\times10^{24}\)</td><td>\(6.37\times10^{6}\)</td><td>9.8</td></tr>
+<tr><td>Moon</td><td>\(7.35\times10^{22}\)</td><td>\(1.74\times10^{6}\)</td><td>1.6</td></tr>
+<tr><td>Mars</td><td>\(6.42\times10^{23}\)</td><td>\(3.39\times10^{6}\)</td><td>3.7</td></tr>
+<tr><td>Jupiter (cloud tops)</td><td>\(1.90\times10^{27}\)</td><td>\(6.99\times10^{7}\)</td><td>about 25</td></tr>
+</tbody></table></div>
+<h3>Higher up</h3>
+<p>Above the surface, \(r\) is larger than \(R\) and gravity is weaker. The International Space Station flies about 400 km up, so it is 6770 km from the centre instead of 6370 km. Gravity there is weaker by the factor \((6370\div6770)^2\approx0.89\), giving about 8.7 m/s². That is still nine tenths of its surface value. Astronauts do not float because gravity has gone. Section 4 explains why they float.</p>
+<p>At the top of Mount Everest, 8.8 km up, \(g\) is smaller by less than three parts in a thousand. Near the ground it is safe to treat \(g\) as constant, as the earlier chapters did.</p>
+</div></section>
+
+<section class="band pale" id="c8-4"><div class="in"><h2>4. Orbits and satellites</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Throw a ball level and it lands a little way off. Throw it harder and it lands farther away. Newton imagined a cannon on a very high mountain firing faster and faster. At one particular speed the ground curves away exactly as fast as the ball falls. The ball never lands. It has become a satellite.</p></div>
+<div class="mo" data-mo="cannon"></div>
+<p class="note">Three shots from the same mountain top. The slow ones fall to the ground. The fastest has just the right speed to keep falling around the Earth in a circle.</p>
+<p>For a satellite of mass \(m\) in a circular orbit of radius \(r\), gravity supplies the force towards the centre that circular motion needs (Chapter 4):</p>
+<div class="eq">\[\frac{GMm}{r^2}=\frac{mv^2}{r}\qquad\text{so}\qquad v^2=\frac{GM}{r}\]</div>
+<p>In words: the square of the orbital speed equals \(GM\) divided by the orbit radius. The satellite’s own mass cancels. A spanner let go by an astronaut stays in orbit beside the space station. Higher orbits are slower.</p>
+<p>Just above the Earth’s surface \(r\) is nearly \(R\), and \(GM\div R\) is the same as \(g\times R\). So \(v^2=9.8\times6.37\times10^{6}\approx6.24\times10^{7}\). The number whose square is this is about 7900. A low satellite travels at 7.9 km/s, and one trip around the Earth, 40 000 km, takes about 84 minutes.</p>
+<h3>Why astronauts float</h3>
+<p>Chapter 3 showed that a person in a lift falling freely would read zero on a bathroom scale, because the scale falls just as fast. An orbiting spacecraft is in free fall all the time, and everything inside falls together with it. Nothing presses on anything else. This is what is called weightlessness. Gravity is still acting. It is the only force acting, and it is what keeps the spacecraft in orbit.</p>
+<h3>A satellite that stays overhead</h3>
+<p>A satellite that takes exactly one day to go round, above the equator and in the direction the Earth turns, stays above the same spot on the ground. Section 5 gives a rule for the period that lets us find its orbit: the radius must be about 42 200 km, which is 35 800 km above the surface. Television dishes point at satellites parked there. Navigation satellites fly lower, at about 20 000 km, and go round twice a day.</p>
+</div></section>
+
+<section class="band" id="c8-5"><div class="in"><h2>5. Kepler’s laws</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A comet spends years drifting slowly through the cold outer parts of the Solar System. Then it swings close around the Sun in a few weeks and heads out again. Planets do the same thing less dramatically. The Earth is closest to the Sun in early January, and it moves fastest then.</p></div>
+<p>Early in the 1600s Johannes Kepler spent years studying Tycho Brahe’s measurements of the positions of the planets. He found three rules. Newton later showed that all three follow from the law of gravitation.</p>
+<div class="box">
+<h3>Kepler’s laws</h3>
+<p>1. Each planet moves on an ellipse with the Sun at one focus.<br>2. The line from the Sun to a planet sweeps out equal areas in equal times.<br>3. The square of a planet’s period is proportional to the cube of the size of its orbit.</p>
+</div>
+<h3>First law: ellipses</h3>
+<p>An ellipse is a stretched circle. To draw one, push two pins into a board, loop a string around them and move a pencil round inside the loop, keeping the string tight. Each pin marks a <b>focus</b>. The Sun sits at one focus and nothing is at the other. Most planets’ ellipses are so close to circles that a drawing to scale looks round. The size of an orbit is measured by half of its longest width, the <b>semi-major axis</b>. For a circle this is the radius.</p>
+<h3>Second law: equal areas</h3>
+<div class="mo" data-mo="kepler"></div>
+<p class="note">A planet on a stretched orbit. Each slice is covered in the same time, and all the slices have the same area. Near the Sun the slices are short and wide, so the planet must cover a long piece of its path.</p>
+<svg viewBox="0 0 600 290" role="img" aria-label="An oval orbit with the Sun at one focus. Two shaded slices, one near the Sun and one far from it, are swept out in equal times and have equal areas."><ellipse cx="290" cy="146" rx="170" ry="136.0" fill="none" stroke="currentColor" stroke-width="2"/><path d="M392.0 146L430.2 222.9L435.1 216.9L439.7 210.5L444.0 203.6L447.9 196.3L451.4 188.7L454.4 180.6L456.8 172.3L458.6 163.7L459.6 154.9L460.0 146.0L459.6 137.1L458.6 128.3L456.8 119.7L454.4 111.4L451.4 103.3L447.9 95.7L444.0 88.4L439.7 81.5L435.1 75.1L430.2 69.1Z" fill="var(--red)" fill-opacity=".3"/><path d="M392.0 146L122.3 123.8L121.8 126.0L121.5 128.2L121.1 130.4L120.8 132.7L120.6 134.9L120.4 137.1L120.2 139.3L120.1 141.5L120.0 143.8L120.0 146.0L120.0 148.2L120.1 150.5L120.2 152.7L120.4 154.9L120.6 157.1L120.8 159.3L121.1 161.6L121.5 163.8L121.8 166.0L122.3 168.2Z" fill="var(--mark)" fill-opacity=".3"/><circle cx="392" cy="146" r="12" fill="#e8a317"/><circle cx="188" cy="146" r="3" fill="currentColor"/><text x="392.0" y="180" text-anchor="middle" fill="currentColor">Sun</text><text x="468" y="76" text-anchor="start" fill="currentColor">fast</text><text x="112" y="116" text-anchor="end" fill="currentColor">slow</text></svg>
+<p>The second law is conservation of angular momentum (Chapter 7). The Sun’s pull points straight at the Sun, so it has no torque about the Sun. The planet’s angular momentum \(mvr\) stays the same. At the nearest and farthest points the velocity is at right angles to the line from the Sun, so there \(v\times r\) has the same value. A comet that is 30 times closer at its nearest point than at its farthest moves 30 times faster there.</p>
+<h3>Third law: periods</h3>
+<p>For a circular orbit the third law follows from Section 4. The speed is one circumference divided by the period, \(v=2\pi r\div T\). Squaring gives \(v^2=4\pi^2r^2\div T^2\). Set this equal to \(GM\div r\) and rearrange:</p>
+<div class="eq">\[T^2=\frac{4\pi^2}{GM}\times r^3\]</div>
+<p>Everything in front of \(r^3\) is the same for all planets of one star. Measure distances in astronomical units (1 AU is the Earth’s distance from the Sun) and periods in years, and the rule for the Solar System is simply \(T^2=r^3\).</p>
+<div class="scroll"><table><thead><tr><th>Planet</th><th>\(r\) (AU)</th><th>\(T\) (years)</th><th>\(r^3\)</th><th>\(T^2\)</th></tr></thead><tbody>
+<tr><td>Venus</td><td>0.723</td><td>0.615</td><td>0.378</td><td>0.378</td></tr>
+<tr><td>Earth</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>Mars</td><td>1.52</td><td>1.88</td><td>3.51</td><td>3.53</td></tr>
+<tr><td>Jupiter</td><td>5.20</td><td>11.86</td><td>140.6</td><td>140.7</td></tr>
+</tbody></table></div>
+<h3>Weighing the Sun, and parking a satellite</h3>
+<p>The third law contains the mass of the central body, so an orbit can be used as a balance. The Earth’s orbit has \(r=1.50\times10^{11}\) m and \(T=3.16\times10^{7}\) s. Solving for \(M\) gives \(M=4\pi^2r^3\div(GT^2)\approx2.0\times10^{30}\) kg for the Sun, about 330 000 times the mass of the Earth. The masses of planets with moons, of distant stars that orbit each other, and of whole galaxies are found the same way.</p>
+<p>For a satellite to go round the Earth in one day, \(T=86\,400\) s, the law gives \(r^3=GMT^2\div(4\pi^2)\approx7.5\times10^{22}\) m³. The number whose cube is this is \(4.22\times10^{7}\) m, the 42 200 km of Section 4.</p>
+</div></section>
+
+<section class="band pale" id="c8-6"><div class="in"><h2>6. Gravitational potential energy</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Climbing the first flight of stairs costs the same effort as the second. On the scale of planets that stops being true. Each kilometre farther from the Earth is a little easier than the one before, because the pull keeps getting weaker. So the total effort needed to get infinitely far away is not infinite.</p></div>
+<p>Chapter 5 used \(mgh\) for the potential energy gained in rising a height \(h\). That assumes the weight \(mg\) is the same all the way up, which is true only near the surface. Over large distances the force changes, and the work is the area under the force–distance graph. For the inverse-square force that area works out exactly:</p>
+<div class="eq">\[\text{work to move from } r_1 \text{ out to } r_2=\frac{GMm}{r_1}-\frac{GMm}{r_2}\]</div>
+<p>One way to see that this is reasonable: it equals the distance moved, \(r_2-r_1\), times \(GMm\div(r_1r_2)\), a force that lies between the force at the start, \(GMm\div r_1^2\), and the force at the end, \(GMm\div r_2^2\).</p>
+<p>Compare with \(mgh\) for a 1 kg mass raised from the surface to one Earth radius above it, so \(r_1=R\) and \(r_2=2R\). The exact work is \(GMm\div R-GMm\div(2R)=\tfrac12GMm\div R=\tfrac12mgR\approx3.1\times10^{7}\) J. The formula \(mgh\) with \(h=R\) would give twice as much, because it pretends that gravity stays at full strength all the way.</p>
+<h3>Choosing zero far away</h3>
+<p>Let \(r_2\) grow without limit. The second term shrinks to nothing, and the work needed to take a mass from \(r\) to very far away is \(GMm\div r\). It is natural to call the potential energy zero when the objects are very far apart. Then at distance \(r\) it must be lower than zero by that amount:</p>
+<div class="eq">\[E_p=-\frac{GMm}{r}\]</div>
+<svg viewBox="0 0 600 290" role="img" aria-label="Graph of gravitational potential energy against distance from the centre of the Earth. It is most negative at the surface and rises towards zero far away."><path d="M80 20V260M80 40H570" fill="none" stroke="currentColor" stroke-width="2"/><path d="M80.0 240.0 L91.0 221.8 L102.0 206.7 L113.0 193.8 L124.0 182.9 L135.0 173.3 L146.0 165.0 L157.0 157.6 L168.0 151.1 L179.0 145.3 L190.0 140.0 L201.0 135.2 L212.0 130.9 L223.0 127.0 L234.0 123.3 L245.0 120.0 L256.0 116.9 L267.0 114.1 L278.0 111.4 L289.0 109.0 L300.0 106.7 L311.0 104.5 L322.0 102.5 L333.0 100.6 L344.0 98.8 L355.0 97.1 L366.0 95.6 L377.0 94.1 L388.0 92.6 L399.0 91.3 L410.0 90.0 L421.0 88.8 L432.0 87.6 L443.0 86.5 L454.0 85.5 L465.0 84.4 L476.0 83.5 L487.0 82.6 L498.0 81.7 L509.0 80.8 L520.0 80.0 L531.0 79.2 L542.0 78.5 L553.0 77.7 L564.0 77.0" fill="none" stroke="var(--mark)" stroke-width="4"/><text x="70" y="45" text-anchor="end" fill="currentColor">0</text><text x="80" y="282" text-anchor="middle" fill="currentColor">R</text><text x="190" y="282" text-anchor="middle" fill="currentColor">2R</text><text x="300" y="282" text-anchor="middle" fill="currentColor">3R</text><text x="410" y="282" text-anchor="middle" fill="currentColor">4R</text><text x="520" y="282" text-anchor="middle" fill="currentColor">5R</text><path d="M190 36v8" stroke="currentColor" stroke-width="2"/><path d="M300 36v8" stroke="currentColor" stroke-width="2"/><path d="M410 36v8" stroke="currentColor" stroke-width="2"/><path d="M520 36v8" stroke="currentColor" stroke-width="2"/><circle cx="80" cy="240" r="6" fill="var(--red)"/><text x="92" y="246" text-anchor="start" fill="currentColor">surface</text><text x="560" y="30" text-anchor="end" fill="currentColor">far away</text></svg>
+<p>The minus sign means the mass is bound: energy has to be added to pull it free. The graph is like a well with the Earth at the bottom. Near the surface, over a small height, the curve is nearly a straight line, and its steepness gives back \(mgh\).</p>
+<h3>Escape speed</h3>
+<p>How fast must an object leave the surface to coast away and never fall back, ignoring the air? Its kinetic energy must be enough to climb out of the well:</p>
+<div class="eq">\[\tfrac12mv^2=\frac{GMm}{R}\qquad\text{so}\qquad v^2=\frac{2GM}{R}=2gR\]</div>
+<p>For the Earth, \(v^2=2\times6.24\times10^{7}\), and \(v\approx11.2\) km/s. The mass of the object cancels again. Notice that \(v^2\) is exactly twice the value for a low circular orbit. Rockets do not need to reach this speed at the ground, since they keep pushing as they climb, but the energy bill is the same.</p>
+<p>The Moon’s escape speed is only 2.4 km/s, too low to hold on to an atmosphere. If an object is so compact that its escape speed reaches the speed of light, \(3\times10^{8}\) m/s, nothing can leave it, not even light. It is a black hole. For the mass of the Sun that size would be a radius of about 3 km.</p>
+<h3>The energy of an orbit</h3>
+<p>A satellite in a circular orbit has \(v^2=GM\div r\), so its kinetic energy is \(\tfrac12mv^2=\tfrac12GMm\div r\). Its potential energy is \(-GMm\div r\). The total is</p>
+<div class="eq">\[E=\tfrac12\frac{GMm}{r}-\frac{GMm}{r}=-\tfrac12\frac{GMm}{r}\]</div>
+<p>The total is negative, as it must be for something that cannot escape. To move to a higher orbit a satellite needs more total energy, yet it ends up moving more slowly. The kinetic energy falls while the potential energy rises by twice as much.</p>
+</div></section>
+
+<section class="band" id="c8-7"><div class="in"><h2>7. The gravitational field and the tides</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>At the seaside the water creeps up the beach and back down twice every day. The times shift by about fifty minutes from one day to the next, keeping step with the Moon. The Moon is pulling on the oceans, but the surprising part is that there are two high tides a day and not one.</p></div>
+<h3>The field</h3>
+<p>How does the Earth pull on the Moon across empty space? A helpful picture is that every mass fills the space around it with a <b>gravitational field</b>. Any other mass placed there feels a force from the field at that spot. The strength of the field is the force on each kilogram placed there:</p>
+<div class="eq">\[g=\frac{F}{m}=\frac{GM}{r^2}\]</div>
+<p>This is the same \(g\) as before, now read in newtons per kilogram. At the Earth’s surface the field is 9.8 N/kg and points towards the centre. The field picture becomes essential in Part 4, where electric and magnetic fields carry energy and waves.</p>
+<h3>Tides</h3>
+<svg viewBox="0 0 600 240" role="img" aria-label="The Earth with two bulges of ocean, one facing the Moon and one on the opposite side. The Moon’s pull is stronger on the near side than at the centre and weaker on the far side."><ellipse cx="200" cy="120" rx="118" ry="82" fill="var(--mark)" fill-opacity=".25" stroke="var(--mark)" stroke-width="2"/><circle cx="200" cy="120" r="78" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="530" cy="120" r="22" fill="none" stroke="currentColor" stroke-width="3"/><g transform="translate(122 120) rotate(0.00)" fill="var(--red)"><path d="M0 -2.0H18.0v4H0Z"/><path transform="translate(30.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(200 120) rotate(0.00)" fill="var(--red)"><path d="M0 -2.0H33.0v4H0Z"/><path transform="translate(45.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(278 120) rotate(0.00)" fill="var(--red)"><path d="M0 -2.0H48.0v4H0Z"/><path transform="translate(60.0)" d="M0 0L-15 -7V7Z"/></g><text x="200" y="228" text-anchor="middle" fill="currentColor">Earth</text><text x="530" y="168" text-anchor="middle" fill="currentColor">Moon</text></svg>
+<p>The Moon’s field is not the same all across the Earth. The side of the Earth facing the Moon is closer to it and is pulled a little harder than the centre. The far side is pulled a little less than the centre. Compared with the Earth as a whole, water on the near side is pulled ahead and water on the far side is left behind. The ocean bulges on both sides. As the Earth turns once a day, each place passes through both bulges: two high tides.</p>
+<p>The Sun raises tides too, a little under half as high as the Moon’s. When the Sun, Earth and Moon are in line, at new and full moon, the two add up and the tides are especially large. Tides depend on the <i>difference</i> in pull across the Earth, which falls off with distance faster than the pull itself. That is why the nearby Moon wins, even though the Sun’s total pull on the Earth is far stronger.</p>
+</div></section>
+
+<section class="band pale" id="c8-8"><div class="in"><h2>8. What the law explained</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>In 1846 astronomers pointed a telescope at a spot in the sky where two people had calculated an unseen planet ought to be. It was there. Nobody had ever seen Neptune before, but its pull on Uranus had given it away.</p></div>
+<p>With one law and the laws of motion, Newton and those who followed explained the fall of objects, the orbits of the Moon, planets and comets, the tides, and the slightly flattened shape of the spinning Earth. Edmond Halley used it to predict that a comet seen in 1682 would return in 1758. It did, sixteen years after his death.</p>
+<p>Uranus, discovered in 1781, would not quite keep to its predicted path. Urbain Le Verrier and John Couch Adams each worked out where an unknown planet would have to be to disturb it so. Neptune was found within a degree of Le Verrier’s position on the first night of searching.</p>
+<p>The law has limits. The orbit of Mercury, closest to the Sun, slowly turns by a small amount that Newton’s law cannot fully explain. In 1915 Albert Einstein’s general theory of relativity described gravity as the bending of space and time by mass, and it gave the missing amount exactly. Chapter 23 introduces relativity. For spacecraft, satellites and nearly everything in the Solar System, Newton’s law is still what engineers use.</p>
+</div></section>
+
+<section class="band" id="c8-9"><div class="in"><h2>9. Common misconceptions</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Pictures of floating astronauts make it easy to believe that gravity stops at the edge of the atmosphere. It does not. It reaches the Moon, the Sun and the farthest galaxies.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Misconception</th><th>Correct understanding</th></tr></thead><tbody>
+<tr><td><b>There is no gravity in space.</b></td><td>At the height of the space station gravity is still about nine tenths as strong as on the ground.</td></tr>
+<tr><td><b>Astronauts float because they are far from the Earth.</b></td><td>They float because they and their spacecraft are falling together, in orbit.</td></tr>
+<tr><td><b>A satellite needs its engine running to stay up.</b></td><td>Above the air, an orbit needs no engine. Gravity alone bends the path into a circle or an ellipse.</td></tr>
+<tr><td><b>Heavier satellites must orbit faster or slower.</b></td><td>The satellite’s mass cancels. Orbital speed depends only on the central body and the radius.</td></tr>
+<tr><td><b>The Moon does not fall because nothing pulls on it.</b></td><td>The Earth pulls on it. That pull is what keeps bending its path. Without it the Moon would leave in a straight line.</td></tr>
+<tr><td><b>The Earth pulls on the Moon harder than the Moon pulls on the Earth.</b></td><td>The two forces are equal and opposite. The Earth moves less because its mass is 81 times larger.</td></tr>
+<tr><td><b>There is one high tide a day, under the Moon.</b></td><td>There are two bulges, one facing the Moon and one on the opposite side, so most coasts have two high tides a day.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band pale" id="c8-10"><div class="in"><h2>10. Problems</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Many problems about gravity need no constants at all. If the distance doubles, the force becomes one quarter. Comparing with a case you already know is often quicker and safer than putting in large numbers.</p></div>
+<p>Use \(G=6.67\times10^{-11}\) N m²/kg², and for the Earth \(g=9.8\) m/s² and \(R=6.37\times10^{6}\) m, so that \(gR=6.24\times10^{7}\) m²/s².</p>
+<h3>Foundation</h3>
+<p><b>Problem 1.</b> An object weighs 600 N at the Earth’s surface. What is the pull of the Earth on it at a distance of 2 Earth radii from the centre, and at 3 Earth radii?</p>
+<details><summary>Solution</summary>
+<p>The force falls with the square of the distance from the centre. At \(2R\): \(600\div4=150\) N. At \(3R\): \(600\div9\approx67\) N.</p>
+</details>
+<p><b>Problem 2.</b> An asteroid goes round the Sun in a nearly circular orbit of radius 4 AU. How long is its year?</p>
+<details><summary>Solution</summary>
+<p>\(T^2=r^3=4^3=64\), so \(T=8\) years.</p>
+</details>
+<h3>High school and CSAT level</h3>
+<p><b>Problem 3.</b> Mars has mass \(6.42\times10^{23}\) kg and radius \(3.39\times10^{6}\) m. Find \(g\) at its surface and the weight there of a 60 kg person.</p>
+<details><summary>Solution</summary>
+<p>\(g=GM\div R^2=(6.67\times10^{-11}\times6.42\times10^{23})\div(3.39\times10^{6})^2=4.28\times10^{13}\div1.15\times10^{13}\approx3.7\) m/s². The person weighs \(60\times3.7\approx220\) N, compared with about 590 N on Earth.</p>
+</details>
+<p><b>Problem 4.</b> A satellite is in a circular orbit one Earth radius above the surface. Find its speed and its period.</p>
+<details><summary>Solution</summary>
+<p>The orbit radius is \(2R\). \(v^2=GM\div(2R)=gR\div2=3.12\times10^{7}\), so \(v\approx5.6\) km/s. The circumference is \(2\times3.14\times2\times6.37\times10^{6}\approx8.0\times10^{7}\) m, so \(T\approx8.0\times10^{7}\div5590\approx14\,300\) s, about 4 hours.</p>
+</details>
+<h3>University level</h3>
+<p><b>Problem 5.</b> Find the escape speed from the surface of the Moon (mass \(7.35\times10^{22}\) kg, radius \(1.74\times10^{6}\) m).</p>
+<details><summary>Solution</summary>
+<p>\(v^2=2GM\div R=2\times6.67\times10^{-11}\times7.35\times10^{22}\div1.74\times10^{6}\approx5.63\times10^{6}\). The number whose square is this is about 2370, so \(v\approx2.4\) km/s.</p>
+</details>
+<p><b>Problem 6.</b> How much energy is needed to take a 1000 kg satellite from rest on the Earth’s surface and put it into the circular orbit of Problem 4? Ignore the Earth’s spin and the air.</p>
+<details><summary>Solution</summary>
+<p>Gain in potential energy: \(GMm\div R-GMm\div(2R)=\tfrac12mgR=\tfrac12\times1000\times6.24\times10^{7}=3.12\times10^{10}\) J. Kinetic energy in orbit: \(\tfrac12mv^2=\tfrac12\times1000\times3.12\times10^{7}=1.56\times10^{10}\) J. The total is \(4.68\times10^{10}\) J. Two thirds of it goes into height and one third into speed.</p>
+</details>
+</div></section>
