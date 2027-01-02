@@ -113,6 +113,16 @@ const MO={
    return `<path d="${p}" fill="none" stroke="var(--mark)" stroke-width="4"/>`+d+tx(30,y+6,''+n)+tx(514,y+6,l,'start')}).join('')+tx(300,308,ko?'빨간 점: 마디':'red dots: nodes','middle','var(--red)')}},
  doppler:{d:8,h:300,f:t=>{const ko=L=='ko',sx=150+40*t;let s='';for(let k=0;k*0.5<=t;k++){const r=120*(t-k*.5);if(r<520)s+=`<circle cx="${150+20*k}" cy="150" r="${r.toFixed(1)}" fill="none" stroke="var(--mark)" stroke-width="2.5"/>`}
   return s+`<circle cx="${sx.toFixed(1)}" cy="150" r="9" fill="var(--red)"/>`+ar(sx+14,150,sx+54,150)+`<rect x="0" y="262" width="600" height="38" fill="var(--bg)"/>`+tx(10,288,ko?'뒤: 낮은 소리':'behind: lower pitch','start')+tx(590,288,ko?'앞: 높은 소리':'ahead: higher pitch','end')}},
+ induct:{d:8,h:300,f:t=>{const ko=L=='ko',k=Math.max(0,Math.min(1,t/5)),rx=20+k*150,sh=34*k*k;let s=`<rect x="${rx.toFixed(1)}" y="135" width="130" height="30" rx="6" fill="var(--mark)"/>`;
+   for(let i=0;i<5;i++)s+=tx(rx+18+i*24,156,'−','middle','#fff');
+   s+=`<circle cx="430" cy="150" r="80" fill="none" stroke="currentColor" stroke-width="3"/>`;
+   for(let i=0;i<8;i++){const a=i*Math.PI/4+.39,x=430+52*Math.cos(a),y=150+52*Math.sin(a);s+=tx(x,y+6,'+','middle','var(--red)')+tx(Math.min(498,x+10+sh),y+6,'−','middle','var(--mark)')}
+   return s+tx(300,40,ko?'금속 공의 전자가 먼 쪽으로 밀린다':'electrons in the ball are pushed to the far side')+tx(300,272,ko?'공 전체의 전하는 변하지 않는다':'the ball as a whole is still neutral')}},
+ plates:{d:6,h:300,f:t=>{const ko=L=='ko',k=Math.max(0,t),d=Math.min(150,.5*34*k*k),v=d<150?34*k:0;let s=`<rect x="80" y="40" width="440" height="12" fill="var(--red)"/><rect x="80" y="248" width="440" height="12" fill="var(--mark)"/>`;
+   for(let x=110;x<=490;x+=76)s+=`<path d="M${x} 60V240" stroke="var(--line)" stroke-width="2"/><path d="M${x-6} 228L${x} 240L${x+6} 228" fill="none" stroke="var(--line)" stroke-width="2"/>`;
+   for(let x=100;x<=500;x+=50)s+=tx(x,32,'+','middle','var(--red)')+tx(x,282,'−','middle','var(--mark)');
+   return s+`<circle cx="220" cy="${(72+d).toFixed(1)}" r="14" fill="var(--red)"/>`+tx(220,78+d,'+','middle','#fff')+(v?ar(244,72+d,244,72+d+v*.45):'')
+    +`<circle cx="380" cy="${(228-d).toFixed(1)}" r="14" fill="var(--mark)"/>`+tx(380,234-d,'−','middle','#fff')+(v?ar(404,228-d,404,228-d-v*.45):'')+tx(548,156,'E','middle')}},
  pend2:{d:8,h:320,f:t=>clock(t)+[[170,60,1,'0.25 m'],[420,240,2,'1 m']].map(([px,l,T,lab])=>{const a=Math.PI/9*Math.cos(2*Math.PI*t/T),x=px+l*Math.sin(a),y=30+l*Math.cos(a);
    return `<path d="M${px-50} 30H${px+50}" stroke="currentColor" stroke-width="3"/><path d="M${px} 30L${x} ${y}" stroke="currentColor" stroke-width="2"/><circle cx="${x}" cy="${y}" r="13" fill="var(--mark)"/>`+tx(px,306,lab+',  '+T+' s')}).join('')},
  cannon:{d:10,h:340,f:t=>{const R=90,cx=300,cy=185,r0=1.25,vc=Math.sqrt(1/r0),T=t*.95;
