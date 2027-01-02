@@ -1,0 +1,205 @@
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>Physics · Part 1 Mechanics · Chapter 6</p>
+<h1>Momentum and collisions</h1>
+<p style="margin-top:16px">In a collision the forces are huge, brief and almost impossible to measure. Yet we can still predict what happens afterwards. The key is a quantity that the colliding objects pass between them without any being lost: momentum.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="Two balls moving towards each other."><circle cx="150" cy="130" r="42" fill="none" stroke="#9bc5ef" stroke-width="3"/><circle cx="360" cy="130" r="30" fill="#ffc766"/><g transform="translate(120 60) rotate(0.00)" fill="#fff"><path d="M0 -2.0H68.0v4H0Z"/><path transform="translate(80.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(390 70) rotate(180.00)" fill="#ffc766"><path d="M0 -2.0H58.0v4H0Z"/><path transform="translate(70.0)" d="M0 0L-15 -7V7Z"/></g><path d="M40 180H460" stroke="#a8bfd9" stroke-width="2"/></svg>
+</div></div></div></header>
+
+<section class="band" id="c6-1"><div class="in"><h2>1. Momentum</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A loaded lorry rolling at walking pace is hard to stop. So is a small car at motorway speed. A table-tennis ball at walking pace is stopped by a fingertip. How hard it is to stop something depends on two things together: how much mass it has and how fast it is going.</p></div>
+<p>The <b>momentum</b> of an object is its mass multiplied by its velocity. It is usually written \(p\).</p>
+<div class="eq">\[p=mv\]</div>
+<p>In words: momentum equals mass times velocity. Its unit is the kilogram metre per second, kg m/s. Momentum is a vector. It points the same way as the velocity. Along a straight line we choose a positive direction, and an object moving the other way has negative momentum.</p>
+<div class="scroll"><table><thead><tr><th>Object</th><th>Mass (kg)</th><th>Velocity (m/s)</th><th>Momentum (kg m/s)</th></tr></thead><tbody>
+<tr><td>Tennis ball, fast serve</td><td>0.06</td><td>50</td><td>3</td></tr>
+<tr><td>Runner</td><td>50</td><td>6</td><td>300</td></tr>
+<tr><td>Car on a fast road</td><td>1000</td><td>30</td><td>30 000</td></tr>
+<tr><td>Loaded lorry, walking pace</td><td>20 000</td><td>1.5</td><td>30 000</td></tr>
+<tr><td>The same car driving the other way</td><td>1000</td><td>−30</td><td>−30 000</td></tr>
+</tbody></table></div>
+<p>The car and the crawling lorry have the same momentum. They do not have the same kinetic energy. The car has \(\tfrac12\times1000\times900=450\,000\) J and the lorry only \(\tfrac12\times20\,000\times2.25=22\,500\) J. Momentum and kinetic energy both combine mass and speed, but they are different quantities that answer different questions. Momentum has a direction and energy does not. Section 2 shows that momentum tells how long a force must act to stop the object, while energy tells how far.</p>
+</div></section>
+
+<section class="band pale" id="c6-2"><div class="in"><h2>2. Impulse</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Catch a hard ball with a stiff arm and it stings. Let your hand move back with the ball and it hardly hurts. The ball is stopped either way. Drop an egg on a stone floor and it breaks. Drop it from the same height onto a pillow and it survives. Stopping slowly is gentler than stopping suddenly.</p></div>
+<h3>Force multiplied by time</h3>
+<p>Start from the second law, \(F=ma\). Acceleration is the change in velocity divided by the time taken, \(a=\Delta v\div\Delta t\). So</p>
+<div class="eq">\[F=m\times\frac{\Delta v}{\Delta t}\qquad\text{which gives}\qquad F\times\Delta t=m\times\Delta v\]</div>
+<p>The right-hand side is the change in momentum, because the mass stays the same while the velocity changes. The left-hand side, force times the time for which it acts, is called the <b>impulse</b>.</p>
+<div class="box">
+<h3>Impulse and momentum</h3>
+<p>The impulse given to an object equals the change in its momentum: \(F\Delta t=\Delta p\).</p>
+</div>
+<p>The unit of impulse is the newton second, N s. It is the same as kg m/s, since a newton is a kg m/s². This is really the second law in the form Newton himself wrote it: force is the rate at which momentum changes.</p>
+<h3>Soft landings</h3>
+<p>A ball of mass 0.15 kg arrives at 40 m/s and is caught. Its momentum changes from \(0.15\times40=6\) kg m/s to zero, so the hand must give it an impulse of 6 N s, however the catch is made. What can change is how that impulse is shared between force and time.</p>
+<div class="scroll"><table><thead><tr><th>How the ball is stopped</th><th>Stopping time (s)</th><th>Average force (N)</th></tr></thead><tbody>
+<tr><td>Bare hand held stiff</td><td>0.01</td><td>\(6\div0.01=600\)</td></tr>
+<tr><td>Padded glove, hand drawn back</td><td>0.1</td><td>\(6\div0.1=60\)</td></tr>
+</tbody></table></div>
+<svg viewBox="0 0 600 300" role="img" aria-label="Two force-time graphs with the same area. One is tall and narrow, reaching 600 N for 0.01 s. The other is low and wide, 60 N for 0.1 s."><path d="M80 20V250H570" fill="none" stroke="currentColor" stroke-width="2"/><rect x="80" y="40" width="42" height="210" fill="var(--red)" fill-opacity=".25" stroke="var(--red)" stroke-width="3"/><rect x="80" y="229" width="420" height="21" fill="var(--mark)" fill-opacity=".25" stroke="var(--mark)" stroke-width="3"/><text x="70" y="45" text-anchor="end" fill="currentColor">600</text><text x="70" y="234" text-anchor="end" fill="currentColor">60</text><text x="122" y="272" text-anchor="middle" fill="currentColor">0.01</text><text x="500" y="272" text-anchor="middle" fill="currentColor">0.1</text><text x="330" y="294" text-anchor="middle" fill="currentColor">Time (s)</text><text transform="rotate(-90 22 140)" x="22" y="140" text-anchor="middle" fill="currentColor">Force (N)</text><text x="140" y="120" text-anchor="start" fill="currentColor">bare hand, held stiff</text><text x="300" y="215" text-anchor="middle" fill="currentColor">glove, hand drawn back</text></svg>
+<p class="note">On a force–time graph the impulse is the area under the line. Both rectangles have area 6 N s.</p>
+<p>Ten times the time means one tenth of the force. This one idea lies behind airbags, seat belts, crumple zones at the front of cars, cycle helmets, padded running shoes, bending your knees when you land from a jump, and the sand in a long-jump pit. All of them make the stopping time longer so that the force is smaller.</p>
+<p>It works the other way too. To give a ball as much momentum as possible, a golfer or a tennis player “follows through”, keeping the club or racket in contact with the ball for as long as possible.</p>
+<h3>Bouncing</h3>
+<p>A ball of mass 0.5 kg hits the floor at 6 m/s and rebounds at 4 m/s. Take upwards as positive. The velocity changes from \(-6\) to \(+4\) m/s, a change of \(4-(-6)=10\) m/s. The change in momentum is \(0.5\times10=5\) kg m/s. If the ball had simply stopped, the change would have been only \(0.5\times6=3\) kg m/s. Bouncing needs a bigger impulse than stopping, because the floor must first stop the ball and then throw it back.</p>
+<h3>Forces that change</h3>
+<p>The force in a real collision rises sharply and falls again in a few thousandths of a second. As with work in Chapter 5, a changing force is handled by the area under its graph. The impulse is the area under the force–time graph. The average force is the constant force that would give the same area in the same time.</p>
+</div></section>
+
+<section class="band" id="c6-3"><div class="in"><h2>3. Conservation of momentum</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Two people on skates stand face to face and push each other away. Both were still. Now one glides left and the other right. If they have the same mass they move off at the same speed. If one is much heavier, that one moves slowly and the light one quickly. Whatever one gains towards the left, the other gains towards the right.</p></div>
+<p>When two objects push on each other, the third law says the forces are equal and opposite. They also last for exactly the same time, since contact begins and ends for both together. So the two impulses are equal and opposite, and the two changes in momentum are equal and opposite. What one object gains the other loses. The total does not change.</p>
+<div class="box">
+<h3>Conservation of momentum</h3>
+<p>If no net force acts from outside on a group of objects, the total momentum of the group stays the same, whatever the objects do to one another.</p>
+</div>
+<p>The group is called a <b>system</b>. Forces between members of the system are <b>internal</b> and cannot change the total momentum. Only <b>external</b> forces can. The law holds for collisions, explosions, gentle pushes and violent crashes alike. It does not matter whether energy is lost to heat.</p>
+<h3>Pushing apart</h3>
+<p>The skaters of Chapter 3 had masses 60 kg and 40 kg and pushed apart. Before the push both were at rest and the total momentum was zero. Afterwards A moved at 1 m/s one way and B at 1.5 m/s the other. Taking B’s direction as positive, the total is \(60\times(-1)+40\times1.5=-60+60=0\). It is still zero.</p>
+<p>The same happens when a gun is fired. A rifle of mass 4 kg fires a bullet of mass 0.01 kg at 400 m/s. The bullet gains \(0.01\times400=4\) kg m/s forwards, so the rifle gains 4 kg m/s backwards. Its recoil speed is \(4\div4=1\) m/s.</p>
+<h3>When the law can be used</h3>
+<p>Strictly, the net external force must be zero. On a level surface the weight and the normal force cancel, and if friction is small the condition is met. Even when outside forces such as friction are present, the law is a very good approximation during a collision. The collision lasts such a short time that the outside forces have no time to give any noticeable impulse, while the forces between the colliding objects are enormous. So we use conservation of momentum to connect the moment just before a collision with the moment just after it.</p>
+<p>The law also holds separately in each direction. If there is no outside force in the horizontal direction, horizontal momentum is conserved, even if gravity is changing the vertical momentum.</p>
+</div></section>
+
+<section class="band pale" id="c6-4"><div class="in"><h2>4. Collisions that stick</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A lump of modelling clay thrown at a toy truck sticks to it, and the truck rolls away with the clay on board. Two railway wagons bump and couple together, then roll on as one. After a collision like this there is only one speed to find.</p></div>
+<div class="mo" data-mo="stick"></div>
+<p class="note">The 2 kg cart moving at 3 m/s couples with the 1 kg cart. The momentum stays at 6 kg m/s while the kinetic energy falls from 9 J to 6 J.</p>
+<svg viewBox="0 0 600 250" role="img" aria-label="Before: a 2 kg cart moves right at 3 m/s towards a 1 kg cart at rest. After: the two carts are joined and move right at 2 m/s."><path d="M20 106H580M20 226H580" stroke="currentColor" stroke-width="2"/><rect x="90" y="54" width="100" height="40" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="102" cy="100" r="6" fill="currentColor"/><circle cx="178" cy="100" r="6" fill="currentColor"/><text x="140.0" y="80" text-anchor="middle" fill="currentColor">2 kg</text><rect x="380" y="54" width="70" height="40" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="392" cy="100" r="6" fill="currentColor"/><circle cx="438" cy="100" r="6" fill="currentColor"/><text x="415.0" y="80" text-anchor="middle" fill="currentColor">1 kg</text><g transform="translate(200 70) rotate(0.00)" fill="var(--red)"><path d="M0 -2.0H78.0v4H0Z"/><path transform="translate(90.0)" d="M0 0L-15 -7V7Z"/></g><text x="245" y="58" text-anchor="middle" fill="currentColor">3 m/s</text><text x="415" y="40" text-anchor="middle" fill="currentColor">at rest</text><rect x="250" y="174" width="100" height="40" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="262" cy="220" r="6" fill="currentColor"/><circle cx="338" cy="220" r="6" fill="currentColor"/><text x="300.0" y="200" text-anchor="middle" fill="currentColor">2 kg</text><rect x="350" y="174" width="70" height="40" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="362" cy="220" r="6" fill="currentColor"/><circle cx="408" cy="220" r="6" fill="currentColor"/><text x="385.0" y="200" text-anchor="middle" fill="currentColor">1 kg</text><g transform="translate(430 190) rotate(0.00)" fill="var(--red)"><path d="M0 -2.0H48.0v4H0Z"/><path transform="translate(60.0)" d="M0 0L-15 -7V7Z"/></g><text x="462" y="178" text-anchor="middle" fill="currentColor">2 m/s</text><text x="40" y="84" text-anchor="start" fill="currentColor">before</text><text x="40" y="204" text-anchor="start" fill="currentColor">after</text></svg>
+<p>A cart of mass 2 kg moving at 3 m/s runs into a cart of mass 1 kg at rest. They couple and move on together. Before the collision the total momentum is \(2\times3+1\times0=6\) kg m/s. Afterwards a single object of mass 3 kg moves at some velocity \(v\), with momentum \(3v\). Momentum is conserved:</p>
+<div class="eq">\[3v=6\qquad\text{so}\qquad v=2\ \text{m/s}\]</div>
+<p>In general, for two objects that stick together,</p>
+<div class="eq">\[m_1v_1+m_2v_2=(m_1+m_2)\,v\]</div>
+<p>In words: add the two momenta before the collision, then divide by the total mass to get the shared velocity afterwards. Remember the signs. If the 1 kg cart had been coming the other way at 3 m/s, the total would be \(6-3=3\) kg m/s and the shared velocity \(3\div3=1\) m/s.</p>
+<h3>Where did the energy go?</h3>
+<p>Work out the kinetic energy before and after.</p>
+<div class="scroll"><table><thead><tr><th></th><th>Momentum (kg m/s)</th><th>Kinetic energy (J)</th></tr></thead><tbody>
+<tr><td>Before</td><td>6</td><td>\(\tfrac12\times2\times3^2=9\)</td></tr>
+<tr><td>After</td><td>6</td><td>\(\tfrac12\times3\times2^2=6\)</td></tr>
+</tbody></table></div>
+<p>Momentum is the same. Kinetic energy is not: 3 J has gone. It has become thermal energy, sound and permanent bending of the carts. Total energy is still conserved, but kinetic energy alone is not.</p>
+<p>A collision in which kinetic energy is lost is called <b>inelastic</b>. When the objects stick together the loss is as large as it can be, and the collision is called <b>perfectly inelastic</b>. The kinetic energy cannot all disappear, because the combined object must keep moving to carry the momentum. The only exception is when the total momentum is zero. Two equal lumps of clay meeting head-on at equal speeds stop dead, and all the kinetic energy becomes heat.</p>
+</div></section>
+
+<section class="band" id="c6-5"><div class="in"><h2>5. Collisions that bounce</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Roll one marble straight into another of the same size that is sitting still. The moving marble stops dead and the other leaves with the speed the first one had. A row of hanging steel balls does the same trick: lift one at the end and let it go, and one ball jumps out at the far end.</p></div>
+<div class="mo" data-mo="bounce"></div>
+<p class="note">A 1 kg ball moving at 6 m/s strikes a 2 kg ball at rest and bounces back. Momentum and kinetic energy are both the same afterwards as before.</p>
+<p>Hard, springy objects such as steel balls or billiard balls squash a little as they collide and then spring back completely. Almost no kinetic energy is lost. A collision in which the total kinetic energy is the same afterwards as before is called <b>elastic</b>.</p>
+<p>After a bouncing collision there are two unknown velocities. Conservation of momentum gives one relation between them. Conservation of kinetic energy gives a second. Working with squared speeds is awkward, but for collisions along a line the two laws together lead to a simple rule:</p>
+<div class="box">
+<h3>The separation rule for elastic collisions</h3>
+<p>The two objects move apart after the collision exactly as fast as they came together before it.</p>
+</div>
+<p>This book does not prove the rule, but every example below can be checked against both conservation laws.</p>
+<h3>A worked case</h3>
+<svg viewBox="0 0 600 250" role="img" aria-label="Before: a 1 kg ball moves right at 6 m/s towards a 2 kg ball at rest. After: the 1 kg ball moves left at 2 m/s and the 2 kg ball moves right at 4 m/s."><circle cx="150" cy="75" r="22" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="400" cy="75" r="30" fill="none" stroke="var(--mark)" stroke-width="3"/><text x="150" y="81" text-anchor="middle" fill="currentColor">1 kg</text><text x="400" y="81" text-anchor="middle" fill="currentColor">2 kg</text><g transform="translate(180 75) rotate(0.00)" fill="var(--red)"><path d="M0 -2.0H108.0v4H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><text x="240" y="62" text-anchor="middle" fill="currentColor">6 m/s</text><text x="400" y="30" text-anchor="middle" fill="currentColor">at rest</text><circle cx="230" cy="190" r="22" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="350" cy="190" r="30" fill="none" stroke="var(--mark)" stroke-width="3"/><text x="230" y="196" text-anchor="middle" fill="currentColor">1 kg</text><text x="350" y="196" text-anchor="middle" fill="currentColor">2 kg</text><g transform="translate(202 190) rotate(180.00)" fill="var(--red)"><path d="M0 -2.0H28.0v4H0Z"/><path transform="translate(40.0)" d="M0 0L-15 -7V7Z"/></g><text x="150" y="178" text-anchor="end" fill="currentColor">2 m/s</text><g transform="translate(386 190) rotate(0.00)" fill="var(--red)"><path d="M0 -2.0H68.0v4H0Z"/><path transform="translate(80.0)" d="M0 0L-15 -7V7Z"/></g><text x="430" y="178" text-anchor="middle" fill="currentColor">4 m/s</text><text x="30" y="81" text-anchor="start" fill="currentColor">before</text><text x="30" y="196" text-anchor="start" fill="currentColor">after</text></svg>
+<p>A ball of mass 1 kg moving at 6 m/s strikes a ball of mass 2 kg at rest. Call the velocities afterwards \(v_1\) and \(v_2\), with the original direction positive. They came together at 6 m/s, so they must separate at 6 m/s.</p>
+<div class="eq">\[\text{momentum:}\quad 1\times v_1+2\times v_2=6\qquad\qquad\text{separation:}\quad v_2-v_1=6\]</div>
+<p>Add the two lines. The \(v_1\) terms cancel, leaving \(3v_2=12\), so \(v_2=4\) m/s. Then \(v_1=v_2-6=-2\) m/s. The light ball bounces back. Check the energy: before, \(\tfrac12\times1\times36=18\) J. After, \(\tfrac12\times1\times4+\tfrac12\times2\times16=2+16=18\) J.</p>
+<h3>Light and heavy</h3>
+<p>The same method gives the results below for a ball arriving at 6 m/s and striking a ball at rest.</p>
+<div class="scroll"><table><thead><tr><th>Moving ball (kg)</th><th>Ball at rest (kg)</th><th>Moving ball afterwards (m/s)</th><th>Struck ball afterwards (m/s)</th></tr></thead><tbody>
+<tr><td>1</td><td>1</td><td>0</td><td>6</td></tr>
+<tr><td>1</td><td>2</td><td>−2</td><td>4</td></tr>
+<tr><td>2</td><td>1</td><td>2</td><td>8</td></tr>
+<tr><td>1</td><td>100</td><td>about −5.9</td><td>about 0.12</td></tr>
+<tr><td>100</td><td>1</td><td>about 5.9</td><td>about 11.9</td></tr>
+</tbody></table></div>
+<p>Three patterns stand out. With equal masses the balls swap velocities. That is the marble trick. A light ball hitting a very heavy one bounces back with almost its full speed and the heavy one hardly moves, like a ball thrown at a wall. A very heavy ball hitting a light one carries on almost unchanged and sends the light one off at nearly twice its own speed, as when a bat meets a ball.</p>
+<h3>In between</h3>
+<p>Most real collisions lie between perfectly elastic and perfectly inelastic. The objects separate, but more slowly than they approached. The ratio of the separation speed to the approach speed is called the <b>coefficient of restitution</b>, \(e\). It is 1 for an elastic collision and 0 when the objects stick.</p>
+<p>A ball dropped from 1 m onto a hard floor rebounds to 0.64 m. From Chapter 5, speed squared is proportional to height, so the speed squared just after the bounce is 0.64 of that just before. The number whose square is 0.64 is 0.8, so \(e=0.8\). On the next bounce the ball reaches \(0.64\times0.64\approx0.41\) m.</p>
+</div></section>
+
+<section class="band pale" id="c6-6"><div class="in"><h2>6. Collisions in a plane</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>On a billiard table a ball rarely hits another dead centre. After a glancing hit the two balls leave in different directions. Two cars that meet at a crossroads slide off together along a line between their two roads. Momentum still decides the outcome, but now its direction matters.</p></div>
+<p>Momentum is a vector, so in a plane its arrows must be added tip to tail, as in Chapter 2. The easiest way is to treat the two directions separately. The total east–west momentum is conserved, and so is the total north–south momentum.</p>
+<svg viewBox="0 0 600 300" role="img" aria-label="Momentum arrows. 6 kg m/s to the east and 8 kg m/s to the north add to 10 kg m/s along the diagonal."><g transform="translate(180 260) rotate(0.00)" fill="var(--mark)"><path d="M0 -2.0H168.0v4H0Z"/><path transform="translate(180.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(360 260) rotate(-90.00)" fill="var(--mark)"><path d="M0 -2.0H228.0v4H0Z"/><path transform="translate(240.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(180 260) rotate(-53.13)" fill="var(--red)"><path d="M0 -2.0H288.0v4H0Z"/><path transform="translate(300.0)" d="M0 0L-15 -7V7Z"/></g><text x="270" y="285" text-anchor="middle" fill="currentColor">6</text><text x="385" y="145" text-anchor="start" fill="currentColor">8</text><text x="240" y="130" text-anchor="end" fill="currentColor">10</text></svg>
+<p>Two pucks of mass 2 kg each slide on ice. One moves east at 3 m/s and the other north at 4 m/s. They collide and stick. Before the collision the eastward momentum is \(2\times3=6\) kg m/s and the northward momentum is \(2\times4=8\) kg m/s. The combined puck has mass 4 kg.</p>
+<div class="eq">\[\text{east:}\quad 4v_x=6,\ \ v_x=1.5\ \text{m/s}\qquad\qquad\text{north:}\quad 4v_y=8,\ \ v_y=2\ \text{m/s}\]</div>
+<p>The speed afterwards is the number whose square is \(1.5^2+2^2=6.25\), which is 2.5 m/s. The direction is 2 north for every 1.5 east, which is the 3-4-5 direction, closer to north. Check with the arrows: the total momentum has size 10 kg m/s, and \(10\div4=2.5\) m/s.</p>
+<p>Police use this method to reconstruct road accidents. From the direction and length of the skid marks after a crash they work out the momentum just after the collision, and from that the speed of each car just before it.</p>
+<h3>A glancing elastic collision</h3>
+<p>When a moving billiard ball strikes an identical ball at rest off-centre, and the collision is elastic, the two balls leave along directions at right angles to each other. The reason is a nice use of Chapter 2. Because the masses are equal, conservation of momentum says the two velocity arrows after the collision add up to the velocity arrow before. The three arrows form a triangle. Conservation of kinetic energy says the squares of the two speeds after add up to the square of the speed before. A triangle whose sides obey that rule is a right-angled triangle, with the right angle between the two final velocities.</p>
+</div></section>
+
+<section class="band" id="c6-7"><div class="in"><h2>7. Centre of mass</h2><p class="lv"><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Balance a ruler on one finger and your finger ends up under the middle. Stick a lump of clay on one end and the balance point moves towards the clay. Throw a hammer so that it spins. The handle and head whirl round in a complicated way, but one point of the hammer travels along a smooth curve, just like a thrown ball.</p></div>
+<p>That special point is the <b>centre of mass</b>. For two masses on a line it lies between them, closer to the heavier one. Its position is a weighted average of the two positions, with the masses as weights.</p>
+<div class="eq">\[x_{\text{cm}}=\frac{m_1x_1+m_2x_2}{m_1+m_2}\]</div>
+<svg viewBox="0 0 600 220" role="img" aria-label="A bar with a 3 kg mass at its left end and a 1 kg mass at its right end, 4 m apart. It balances on a support 1 m from the 3 kg mass."><path d="M100 120H500" stroke="currentColor" stroke-width="5"/><circle cx="100" cy="92" r="28" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="500" cy="102" r="18" fill="none" stroke="var(--mark)" stroke-width="3"/><path d="M200 123L175 175H225Z" fill="var(--red)"/><text x="100" y="98" text-anchor="middle" fill="currentColor">3 kg</text><text x="500" y="108" text-anchor="middle" fill="currentColor">1 kg</text><path d="M100 195H500M100 188V202M200 188V202M500 188V202" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="150" y="215" text-anchor="middle" fill="currentColor">1 m</text><text x="350" y="215" text-anchor="middle" fill="currentColor">3 m</text></svg>
+<p>Put a 3 kg mass at position 0 and a 1 kg mass at position 4 m. Then \(x_{\text{cm}}=(3\times0+1\times4)\div(3+1)=1\) m. The centre of mass is 1 m from the heavy mass and 3 m from the light one. The distances are in the ratio 1 to 3, the opposite of the ratio of the masses. A light bar carrying the two masses would balance on a support placed there.</p>
+<div class="box">
+<h3>Maths you need · A weighted average</h3>
+<p>An ordinary average treats every value alike. A weighted average counts some values more than others. If three pupils score 10 and one pupil scores 2, the class average is \((3\times10+1\times2)\div4=8\), closer to 10 because more pupils scored it.</p>
+</div>
+<h3>How the centre of mass moves</h3>
+<p>If the objects move, the same weighted average applies to their velocities. The top line then becomes the total momentum.</p>
+<div class="eq">\[v_{\text{cm}}=\frac{m_1v_1+m_2v_2}{m_1+m_2}=\frac{\text{total momentum}}{\text{total mass}}\]</div>
+<p>This gives conservation of momentum a vivid meaning. If the total momentum of a system does not change, the velocity of its centre of mass does not change. For the carts of Section 4 the centre of mass moves at \(6\div3=2\) m/s before the collision, during it and after it. The collision changes how the carts move relative to each other, but the centre of mass glides on as if nothing had happened.</p>
+<p>When outside forces do act, the centre of mass moves as if all the mass were gathered there and all the outside forces acted at that point. That is why the spinning hammer’s centre of mass follows the simple curve of Chapter 2. A firework shell that bursts in the air sends sparks in all directions, yet the centre of mass of all the pieces carries on along the shell’s original path. It is also why Chapters 1 to 5 could treat cars and people as single points.</p>
+</div></section>
+
+<section class="band pale" id="c6-8"><div class="in"><h2>8. Rockets</h2><p class="lv"><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Sit on a trolley holding a pile of bricks and throw a brick backwards. You roll forwards a little. Throw another and you speed up again. A rocket does the same thing with hot gas. It needs nothing to push against except the gas it throws away, so it works in empty space.</p></div>
+<p>Imagine a small rocket at rest far from any planet. Its total mass is 4 kg, of which 2 kg is fuel. To keep the arithmetic simple, suppose it burns the fuel in four puffs of 0.5 kg each, and each puff leaves backwards at 100 m/s as seen from the rocket.</p>
+<p>Look at one puff from the viewpoint of someone moving along with the rocket just before it. In that view the total momentum is zero. Afterwards the gas has momentum \(0.5\times100=50\) kg m/s backwards, so the rest must gain 50 kg m/s forwards. If \(M\) is the mass before the puff, the rocket’s gain in speed is very nearly</p>
+<div class="eq">\[\Delta v=\frac{(\text{mass of gas})\times(\text{speed of gas})}{M}\]</div>
+<div class="scroll"><table><thead><tr><th>Puff</th><th>Mass before the puff (kg)</th><th>Gain in speed (m/s)</th><th>Speed afterwards (m/s)</th></tr></thead><tbody>
+<tr><td>1</td><td>4.0</td><td>\(50\div4.0=12.5\)</td><td>12.5</td></tr>
+<tr><td>2</td><td>3.5</td><td>\(50\div3.5\approx14.3\)</td><td>26.8</td></tr>
+<tr><td>3</td><td>3.0</td><td>\(50\div3.0\approx16.7\)</td><td>43.5</td></tr>
+<tr><td>4</td><td>2.5</td><td>\(50\div2.5=20.0\)</td><td>63.5</td></tr>
+</tbody></table></div>
+<p>Each puff is the same, yet each one adds more speed than the one before, because the rocket it pushes has become lighter. A real rocket burns its fuel smoothly. Cutting the fuel into more and smaller puffs brings the total closer and closer to the true value, which for this rocket is about 69 m/s.</p>
+<p>Two lessons follow. The final speed depends on how fast the gas is thrown out and on what fraction of the rocket is fuel. And carrying fuel is costly, because early fuel is spent speeding up the fuel that will be burned later. This is why space rockets are mostly fuel by mass and why they drop empty stages on the way up.</p>
+</div></section>
+
+<section class="band" id="c6-9"><div class="in"><h2>9. Common misconceptions</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Momentum and kinetic energy are easy to confuse, because both grow with mass and speed. Keeping them apart is the main skill of this chapter.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Misconception</th><th>Correct understanding</th></tr></thead><tbody>
+<tr><td><b>Momentum and kinetic energy are the same thing.</b></td><td>Momentum is \(mv\), has a direction, and is conserved in every collision. Kinetic energy is \(\tfrac12mv^2\), has no direction, and is conserved only in elastic collisions.</td></tr>
+<tr><td><b>Momentum is lost in a collision where things crumple.</b></td><td>Kinetic energy is lost. The total momentum just after the collision equals the total just before.</td></tr>
+<tr><td><b>The heavier object gets the smaller impulse.</b></td><td>The two impulses are always equal and opposite. The heavier object’s velocity changes less, because the same change of momentum is spread over more mass.</td></tr>
+<tr><td><b>A ball that bounces back feels less force than one that stops.</b></td><td>Bouncing is a bigger change of momentum than stopping, so for the same contact time the force is larger.</td></tr>
+<tr><td><b>Two objects at rest that push apart gain momentum from nowhere.</b></td><td>Their momenta are equal and opposite and still add to zero. Momentum has direction, so a total of zero does not mean nothing is moving.</td></tr>
+<tr><td><b>A rocket pushes against the air or the ground.</b></td><td>It pushes against its own exhaust gas. It works best in empty space, where there is no air resistance.</td></tr>
+<tr><td><b>Airbags reduce the impulse on a passenger.</b></td><td>The impulse is fixed by the change in momentum. Airbags lengthen the stopping time and so reduce the force.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band pale" id="c6-10"><div class="in"><h2>10. Problems</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>For a collision, draw two pictures: just before and just after. Choose a positive direction and give every velocity a sign. Add up the momentum in each picture and set the totals equal. Only then ask whether kinetic energy is conserved as well.</p></div>
+<p>Use \(g=10\) N per kilogram. Surfaces are smooth unless the problem says otherwise.</p>
+<h3>Foundation</h3>
+<p><b>Problem 1.</b> Find the momentum of a runner of mass 50 kg moving at 6 m/s and of a football of mass 0.4 kg moving at 25 m/s. How fast would the football have to move to have the runner’s momentum?</p>
+<details><summary>Solution</summary>
+<p>Runner: \(50\times6=300\) kg m/s. Football: \(0.4\times25=10\) kg m/s. To have 300 kg m/s the ball would need \(300\div0.4=750\) m/s, faster than a rifle bullet.</p>
+</details>
+<p><b>Problem 2.</b> A ball of mass 0.2 kg moving at 10 m/s is stopped by a glove in 0.05 s. Find the change in momentum and the average force on the ball.</p>
+<details><summary>Solution</summary>
+<p>The momentum changes from \(0.2\times10=2\) kg m/s to zero, a change of 2 kg m/s in size. The average force is \(2\div0.05=40\) N, against the motion.</p>
+</details>
+<h3>High school and CSAT level</h3>
+<p><b>Problem 3.</b> A cart of mass 3 kg moving at 4 m/s collides with a cart of mass 1 kg at rest and they stick together. Find their speed afterwards and the kinetic energy lost.</p>
+<details><summary>Solution</summary>
+<p>Total momentum before: \(3\times4=12\) kg m/s. Afterwards \(4v=12\), so \(v=3\) m/s. Kinetic energy before: \(\tfrac12\times3\times16=24\) J. After: \(\tfrac12\times4\times9=18\) J. The loss is 6 J.</p>
+</details>
+<p><b>Problem 4.</b> An astronaut of mass 60 kg, at rest beside a space station and 10 m from the hatch, throws a 2 kg tool directly away from the hatch at 6 m/s. Find the astronaut’s velocity afterwards and the time taken to reach the hatch.</p>
+<details><summary>Solution</summary>
+<p>The total momentum is zero before and after. The tool gains \(2\times6=12\) kg m/s away from the hatch, so the astronaut gains 12 kg m/s towards it. The speed is \(12\div60=0.2\) m/s. Covering 10 m takes \(10\div0.2=50\) s.</p>
+</details>
+<h3>University level</h3>
+<p><b>Problem 5.</b> A ball of mass 2 kg moving at 5 m/s makes an elastic head-on collision with a ball of mass 3 kg at rest. Find both velocities afterwards and check that kinetic energy is conserved.</p>
+<details><summary>Solution</summary>
+<p>Momentum: \(2v_1+3v_2=10\). Separation: \(v_2-v_1=5\), so \(v_1=v_2-5\). Putting this into the first line: \(2v_2-10+3v_2=10\), so \(5v_2=20\) and \(v_2=4\) m/s. Then \(v_1=-1\) m/s: the lighter ball bounces back. Kinetic energy before: \(\tfrac12\times2\times25=25\) J. After: \(\tfrac12\times2\times1+\tfrac12\times3\times16=1+24=25\) J.</p>
+</details>
+<p><b>Problem 6.</b> A bullet of mass 0.01 kg is fired horizontally into a wooden block of mass 0.99 kg hanging at rest on long strings. The bullet stays in the block, and the block swings up until it is 0.2 m higher than it started. Find the speed of the block just after the bullet enters, and the speed of the bullet. What fraction of the bullet’s kinetic energy remains as kinetic energy just after the impact?</p>
+<details><summary>Solution</summary>
+<p>This takes two steps, and a different law for each. During the swing, mechanical energy is conserved: \(v^2=2gh=2\times10\times0.2=4\), so the block and bullet start the swing at 2 m/s. During the impact, momentum is conserved but kinetic energy is not: \(0.01\times u=(0.01+0.99)\times2\), so the bullet’s speed was \(u=200\) m/s. The bullet had \(\tfrac12\times0.01\times200^2=200\) J. Just after the impact the block and bullet have \(\tfrac12\times1\times2^2=2\) J. Only one hundredth remains. The rest has become thermal energy in the wood. This device, the ballistic pendulum, was used to measure the speed of bullets before electronic timers existed.</p>
+</details>
+</div></section>

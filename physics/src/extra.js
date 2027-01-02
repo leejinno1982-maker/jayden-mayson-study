@@ -43,4 +43,77 @@ function graph(){if(!$('vt'))return;
  chart($('vt'),v,vm,t,T().vt,'m/s',(X,Y)=>{const tri=(s1,s2)=>`<path d="M${X(s1)} ${Y(0)}L${X(s1)} ${Y(v(s1))}L${X(s2)} ${Y(v(s2))}L${X(s2)} ${Y(0)}z" fill="${v((s1+s2)/2)>=0?'var(--mark)':'var(--red)'}" opacity=".3"/>`;return turned?tri(0,ts)+tri(ts,t):tri(0,t)});
  chart($('xt'),x,xm,t,T().xt,'m',(X,Y)=>{const k=v(t),d=1.2;return `<path d="M${X(t-d)} ${Y(x(t)-k*d)}L${X(t+d)} ${Y(x(t)+k*d)}" stroke="var(--red)" stroke-width="2.5"/>`})};
  ['v0','a','t'].forEach(i=>$(i).oninput=draw);draw()}
-return l=>{L=l;strobe();graph()}})();
+
+// Moving pictures. In a chapter write <div class="mo" data-mo="name"></div> followed by a caption.
+// Each entry: d = length in seconds, h = height of the 600-wide drawing, f(t) = the drawing at time t.
+// The numbers are the ones used in the chapter text, so a change there must be made here too.
+const MU={en:{play:'Play',pause:'Pause',again:'Play again',pe:'potential energy',ke:'kinetic energy',mom:'momentum',rest:'at rest'},
+ ko:{play:'재생',pause:'멈춤',again:'다시 보기',pe:'위치 에너지',ke:'운동 에너지',mom:'운동량',rest:'정지'}};
+const M=()=>MU[L];
+const ar=(x1,y1,x2,y2,c='var(--red)')=>{const d=Math.hypot(x2-x1,y2-y1);if(d<6)return'';const ux=(x2-x1)/d,uy=(y2-y1)/d,bx=x2-ux*10,by=y2-uy*10;
+ return `<path d="M${x1} ${y1}L${bx} ${by}" stroke="${c}" stroke-width="4"/><path d="M${x2} ${y2}L${bx-uy*6} ${by+ux*6}L${bx+uy*6} ${by-ux*6}z" fill="${c}"/>`};
+const tx=(x,y,s,a='middle',c='currentColor')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${c}">${s}</text>`;
+const nn=(x,d=1)=>(Math.abs(x)<.05?0:x).toFixed(d).replace('-','−');
+const box=(x,y,w,h,s)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="var(--bg)" stroke="var(--mark)" stroke-width="3"/>`+tx(x+w/2,y+h/2+6,s);
+const ball=(x,y,r,s)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="var(--bg)" stroke="var(--mark)" stroke-width="3"/>`+tx(x,y+6,s);
+const clock=t=>tx(585,24,'t = '+nn(t)+' s','end'),clockL=t=>tx(20,24,'t = '+nn(t)+' s','start');
+const bar=(x,v,k,name,unit='J',d=0)=>`<rect x="${x}" y="${270-v*k}" width="70" height="${v*k}" fill="${name==M().pe?'var(--mark)':'var(--red)'}"/>`+tx(x+35,262-v*k,nn(v,d)+' '+unit)+tx(x+35,292,name);
+const MO={
+ cars:{d:4.5,h:230,f:t=>{const a=50+25*4*t,b=50+25*t*t;
+  return clock(t)+[[a,85,'4.0'],[b,195,nn(2*t)]].map(([x,y,v])=>`<path d="M20 ${y}H580" stroke="var(--line)" stroke-width="2"/>`+[0,5,10,15,20].map(k=>`<path d="M${50+25*k} ${y}v8" stroke="var(--line)" stroke-width="2"/>`+tx(50+25*k,y+26,k+' m')).join('')
+   +`<rect x="${x-44}" y="${y-30}" width="44" height="24" rx="6" fill="var(--mark)"/>`+tx(x-22,y-40,v+' m/s')).join('')}},
+ drop:{d:2,h:310,f:t=>{const Y=s=>40+12*5*s*s;
+  return clock(t)+'<path d="M200 28V292" stroke="var(--line)" stroke-width="2"/>'+[.5,1,1.5,2].filter(s=>s<=t).map(s=>`<circle cx="260" cy="${Y(s)}" r="10" fill="var(--mark)" opacity=".35"/><path d="M194 ${Y(s)}h12" stroke="var(--line)" stroke-width="2"/>`+tx(186,Y(s)+6,nn(5*s*s,2).replace(/\.?0+$/,'')+' m','end')+tx(290,Y(s)+6,nn(s)+' s','start')).join('')
+   +`<circle cx="260" cy="${Y(t)}" r="10" fill="var(--mark)"/>`+ar(330,Y(t)-5*t*4,330,Y(t)+5*t*4)+tx(585,52,nn(10*t)+' m/s','end')}},
+ table:{d:2.5,h:300,f:t=>{const s=t/5,Y=u=>60+160*5*u*u,X=u=>210+160*2*u;
+  return tx(585,24,'t = '+nn(s,2)+' s','end')+'<path d="M120 260V60H200V260M20 260H580" fill="none" stroke="currentColor" stroke-width="3"/>'
+   +[0,.1,.2,.3,.4,.5].filter(u=>u<=s).map(u=>`<path d="M70 ${Y(u)-10}H${X(u)}" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="5 5"/><circle cx="70" cy="${Y(u)-10}" r="9" fill="var(--red)" opacity=".35"/><circle cx="${X(u)}" cy="${Y(u)-10}" r="9" fill="var(--mark)" opacity=".35"/>`).join('')
+   +`<circle cx="70" cy="${Y(s)-10}" r="9" fill="var(--red)"/><circle cx="${X(s)}" cy="${Y(s)-10}" r="9" fill="var(--mark)"/>`}},
+ circle:{d:8,h:300,f:t=>{const a=2*Math.PI*t/4,c=Math.cos(a),q=Math.sin(a),x=300+100*c,y=150-100*q;
+  return '<circle cx="300" cy="150" r="100" fill="none" stroke="var(--line)" stroke-width="2"/><circle cx="300" cy="150" r="4" fill="currentColor"/>'
+   +ar(x,y,x-70*q,y-70*c,'var(--mark)')+ar(x,y,x-55*c,y+55*q)+`<circle cx="${x}" cy="${y}" r="11" fill="currentColor"/>`+tx(x-80*q,y-80*c+6,'v','middle','var(--mark)')+tx(x-70*c,y+70*q+6,'a','middle','var(--red)')}},
+ fma:{d:3.2,h:250,f:t=>clock(t)+[[1,2,95,60],[2,1,205,90]].map(([m,a,y,w])=>{const x=90+35*a*t*t/2;
+  return `<path d="M20 ${y}H580" stroke="var(--line)" stroke-width="2"/>`+box(x,y-42,w,38,m+' kg')+ar(x-36,y-23,x-4,y-23)+tx(x-40,y-17,'2 N','end')+tx(x+w/2,y-52,nn(a*t)+' m/s')}).join('')},
+ skaters:{d:4.2,h:200,f:t=>{const p=Math.max(t-.8,0),a=270-45*p,b=330+67.5*p;
+  return clockL(t)+'<path d="M20 140H580" stroke="var(--line)" stroke-width="2"/>'+ball(a,108,30,'60 kg')+ball(b,112,26,'40 kg')
+   +(p?ar(a,70,a-40,70)+tx(a,58,'1 m/s')+ar(b,76,b+60,76)+tx(b+10,64,'1.5 m/s'):tx(300,64,M().rest))
+   +tx(300,180,M().mom+': '+(p?'60 × (−1) + 40 × 1.5 = 0':'0 + 0 = 0'))}},
+ atwood:{d:2,h:300,f:t=>{const y1=110+25*t*t,y2=210-25*t*t;
+  return clock(t)+`<path d="M270 ${y1}V50A30 30 0 0 1 330 50V${y2}" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="300" cy="50" r="30" fill="var(--bg)" stroke="var(--line)" stroke-width="3"/><circle cx="300" cy="50" r="4" fill="currentColor"/><path d="M300 8V50" stroke="currentColor" stroke-width="3"/>`
+   +box(242,y1,56,48,'3 kg')+box(308,y2,44,40,'2 kg')+ar(215,y1+4,215,y1+44)+ar(380,y2+40,380,y2)+tx(585,52,nn(2*t)+' m/s','end')}},
+ slope:{d:1.58,h:310,f:t=>{const s=30+120*t*t,x=100+.8*s,y=40+.6*s;
+  return clock(t)+'<path d="M100 40V280H420Z" fill="none" stroke="currentColor" stroke-width="3"/>'+tx(88,165,'6 m','end')+tx(260,302,'8 m')+tx(285,150,'10 m','start')
+   +`<g transform="translate(${x} ${y}) rotate(36.87)"><rect x="-22" y="-40" width="44" height="40" rx="4" fill="var(--bg)" stroke="var(--mark)" stroke-width="3"/></g>`
+   +tx(585,52,nn(6*t)+' m/s','end')+tx(585,80,nn(3*t*t)+' m','end')}},
+ fall:{d:2,h:300,f:t=>{const h=20-5*t*t,y=270-11.5*h;
+  return clock(t)+'<path d="M60 270H200M110 40V270" stroke="var(--line)" stroke-width="2"/>'+[0,5,10,15,20].map(k=>`<path d="M104 ${270-11.5*k}h12" stroke="var(--line)" stroke-width="2"/>`+tx(96,276-11.5*k,k+' m','end')).join('')
+   +`<circle cx="150" cy="${y-12}" r="12" fill="var(--mark)"/>`+tx(585,52,nn(10*t)+' m/s','end')
+   +'<path d="M270 70H530" stroke="var(--line)" stroke-width="2" stroke-dasharray="6 6"/><path d="M270 270H530" stroke="currentColor" stroke-width="2"/>'+tx(262,76,'200 J','end')
+   +bar(290,10*h,1,M().pe)+bar(440,200-10*h,1,M().ke)}},
+ pendulum:{d:5.62,h:300,f:t=>{const a=Math.PI/6*Math.cos(2*Math.PI*t/2.81),x=170+200*Math.sin(a),y=30+200*Math.cos(a),pe=20*(1-Math.cos(a)),top=20*(1-Math.cos(Math.PI/6));
+  return `<path d="M110 30H230" stroke="currentColor" stroke-width="3"/><path d="M40 230H300" stroke="var(--line)" stroke-width="2" stroke-dasharray="6 6"/><path d="M170 30L${x} ${y}" stroke="currentColor" stroke-width="2"/><circle cx="${x}" cy="${y}" r="14" fill="var(--mark)"/>`
+   +'<path d="M330 270H585" stroke="currentColor" stroke-width="2"/>'+bar(345,pe,60,M().pe,'J',1)+bar(495,top-pe,60,M().ke,'J',1)}},
+ stick:{d:2.7,h:190,f:t=>{const p=Math.max(t-1.2,0),a=p?240+100*p:60+150*t,b=340+100*p;
+  return clockL(t)+'<path d="M20 124H580" stroke="var(--line)" stroke-width="2"/>'+box(a,80,100,40,'2 kg')+box(b,80,70,40,'1 kg')
+   +(p?ar(a+60,62,a+110,62)+tx(a+85,50,'2 m/s'):ar(a+20,62,a+80,62)+tx(a+50,50,'3 m/s')+tx(b+35,62,M().rest))
+   +tx(20,158,M().mom+': '+(p?'3 × 2 = 6 kg m/s':'2 × 3 + 1 × 0 = 6 kg m/s'),'start')+tx(20,182,M().ke+': '+(p?'6 J':'9 J'),'start')}},
+ bounce:{d:2.77,h:190,f:t=>{const c=228/180,p=Math.max(t-c,0),a=p?328-60*p:100+180*t,b=380+120*p;
+  return clockL(t)+'<path d="M20 124H580" stroke="var(--line)" stroke-width="2"/>'+ball(a,100,22,'1 kg')+ball(b,92,30,'2 kg')
+   +(p?ar(a+15,58,a-25,58)+tx(a-5,46,'2 m/s')+ar(b-20,46,b+40,46)+tx(b+10,34,'4 m/s'):ar(a-30,62,a+40,62)+tx(a+5,50,'6 m/s')+tx(b,46,M().rest))
+   +tx(20,158,M().mom+': '+(p?'1 × (−2) + 2 × 4 = 6 kg m/s':'1 × 6 + 2 × 0 = 6 kg m/s'),'start')+tx(20,182,M().ke+': 18 J','start')}}
+};
+let moStop=[];
+function motion(){moStop.forEach(f=>f());moStop=[];
+ if(!document.getElementById('mo-css')){const c=document.createElement('style');c.id='mo-css';
+  c.textContent='.mo{margin:18px 0 8px;padding:12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg)}.mo svg{display:block;width:100%;height:auto;font:16px Inter,"Noto Sans KR",sans-serif}.mo button{margin-top:8px;font:500 14px Inter,"Noto Sans KR",sans-serif;min-height:36px;padding:0 14px;border-radius:8px;border:1.5px solid var(--mark);background:transparent;color:var(--mark);cursor:pointer}';
+  document.head.append(c)}
+ const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ document.querySelectorAll('.mo[data-mo]').forEach(el=>{const m=MO[el.dataset.mo];if(!m)return;
+  el.innerHTML=`<svg viewBox="0 0 600 ${m.h}" aria-hidden="true"></svg><button type="button"></button>`;
+  const svg=el.firstChild,btn=el.lastChild;let t=0,on=false,last=0,id=0;
+  const show=()=>{svg.innerHTML=m.f(Math.min(t,m.d));btn.textContent=on?M().pause:t>=m.d?M().again:M().play};
+  const step=now=>{if(!on)return;t+=Math.min((now-last)/1000,.05);last=now;if(t>m.d+1.5)t=0;show();id=requestAnimationFrame(step)};
+  const go=()=>{on=true;if(t>=m.d)t=0;last=performance.now();id=requestAnimationFrame(step)};
+  btn.onclick=()=>{if(on){on=false;cancelAnimationFrame(id);show()}else go()};
+  show();if(!still)go();moStop.push(()=>{on=false;cancelAnimationFrame(id)})})}
+return l=>{L=l;strobe();graph();motion()}})();
