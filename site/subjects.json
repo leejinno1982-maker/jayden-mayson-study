@@ -1,67 +1,141 @@
-[
- {
-  "id": "physics",
-  "name": {
-   "en": "Physics",
-   "ko": "물리"
+{
+ "areas": [
+  {
+   "id": "science",
+   "name": {
+    "en": "Science",
+    "ko": "과학"
+   },
+   "color": "#0b2f5c",
+   "subjects": [
+    {
+     "id": "physics",
+     "name": {
+      "en": "Physics",
+      "ko": "물리"
+     },
+     "about": {
+      "en": "From middle school to first-year university",
+      "ko": "중학교에서 대학 1학년까지"
+     },
+     "picture": "<rect x=\"-900\" y=\"168\" width=\"2120\" height=\"60\" fill=\"#0c2e6b\"/><path d=\"M-900 168H1220\" stroke=\"#7fb0ff\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"158.0\" r=\"8\" fill=\"#fff\" opacity=\"0.16\"/><circle cx=\"70\" cy=\"98.5\" r=\"8\" fill=\"#fff\" opacity=\"0.20\"/><circle cx=\"100\" cy=\"56.0\" r=\"8\" fill=\"#fff\" opacity=\"0.24\"/><circle cx=\"130\" cy=\"30.5\" r=\"8\" fill=\"#fff\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"22.0\" r=\"8\" fill=\"#fff\" opacity=\"0.32\"/><circle cx=\"190\" cy=\"30.5\" r=\"8\" fill=\"#fff\" opacity=\"0.36\"/><circle cx=\"220\" cy=\"56.0\" r=\"8\" fill=\"#fff\" opacity=\"0.40\"/><circle cx=\"250\" cy=\"98.5\" r=\"8\" fill=\"#fff\" opacity=\"0.44\"/><circle cx=\"280\" cy=\"158.0\" r=\"8\" fill=\"#fff\" opacity=\"0.48\"/><g class=\"fly-x\"><circle class=\"fly-y\" cx=\"40\" cy=\"158\" r=\"10\" fill=\"#ffb84d\"/></g>",
+     "color": "#123f8f"
+    },
+    {
+     "id": "chemistry",
+     "name": {
+      "en": "Chemistry",
+      "ko": "화학"
+     },
+     "about": {
+      "en": "Matter, atoms, bonds and reactions",
+      "ko": "물질, 원자, 결합, 화학 반응"
+     },
+     "picture": "<g transform=\"translate(160 84) rotate(0) scale(1.25)\"><circle cx=\"-21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle cx=\"21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle r=\"22\" fill=\"#ff7d5c\"/></g><g transform=\"translate(64 52) rotate(140) scale(0.7)\"><circle cx=\"-21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle cx=\"21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle r=\"22\" fill=\"#ff7d5c\"/></g><g transform=\"translate(262 140) rotate(-70) scale(0.75)\"><circle cx=\"-21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle cx=\"21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle r=\"22\" fill=\"#ff7d5c\"/></g><g transform=\"translate(70 158) rotate(40) scale(0.55)\"><circle cx=\"-21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle cx=\"21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle r=\"22\" fill=\"#ff7d5c\"/></g><g transform=\"translate(262 40) rotate(200) scale(0.55)\"><circle cx=\"-21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle cx=\"21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle r=\"22\" fill=\"#ff7d5c\"/></g>",
+     "color": "#0a6b5d"
+    },
+    {
+     "id": "life-science",
+     "name": {
+      "en": "Life science",
+      "ko": "생명과학"
+     },
+     "about": {
+      "en": "Cells, the body, heredity and ecosystems",
+      "ko": "세포, 우리 몸, 유전, 생태계"
+     },
+     "picture": "<ellipse cx=\"160\" cy=\"100\" rx=\"128\" ry=\"82\" fill=\"#8fbf5a\"/><ellipse cx=\"160\" cy=\"100\" rx=\"118\" ry=\"73\" fill=\"#dcebb5\"/><circle cx=\"132\" cy=\"96\" r=\"38\" fill=\"#7d4fa3\"/><circle cx=\"140\" cy=\"90\" r=\"13\" fill=\"#c99be6\"/><g transform=\"translate(218 66) rotate(-20)\"><ellipse rx=\"25\" ry=\"12\" fill=\"#e0703a\"/><path d=\"M-17 0l6 -6 6 12 6 -12 6 12 6 -12 4 6\" fill=\"none\" stroke=\"#ffe0c2\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><g transform=\"translate(226 122) rotate(25)\"><ellipse rx=\"25\" ry=\"12\" fill=\"#e0703a\"/><path d=\"M-17 0l6 -6 6 12 6 -12 6 12 6 -12 4 6\" fill=\"none\" stroke=\"#ffe0c2\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><g transform=\"translate(178 150) rotate(-8)\"><ellipse rx=\"25\" ry=\"12\" fill=\"#e0703a\"/><path d=\"M-17 0l6 -6 6 12 6 -12 6 12 6 -12 4 6\" fill=\"none\" stroke=\"#ffe0c2\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><circle cx=\"70\" cy=\"78\" r=\"3.5\" fill=\"#3a6a22\"/><circle cx=\"78\" cy=\"124\" r=\"3.5\" fill=\"#3a6a22\"/><circle cx=\"100\" cy=\"146\" r=\"3.5\" fill=\"#3a6a22\"/><circle cx=\"182\" cy=\"52\" r=\"3.5\" fill=\"#3a6a22\"/><circle cx=\"196\" cy=\"98\" r=\"3.5\" fill=\"#3a6a22\"/><circle cx=\"258\" cy=\"94\" r=\"3.5\" fill=\"#3a6a22\"/><circle cx=\"118\" cy=\"42\" r=\"3.5\" fill=\"#3a6a22\"/>",
+     "color": "#3a6a22"
+    },
+    {
+     "id": "earth-science",
+     "name": {
+      "en": "Earth science",
+      "ko": "지구과학"
+     },
+     "about": {
+      "en": "The Earth, its air and oceans, and space",
+      "ko": "지구, 대기와 바다, 우주"
+     },
+     "picture": "<circle cx=\"30\" cy=\"36\" r=\"1.6\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"58\" cy=\"120\" r=\"1.2\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"20\" cy=\"170\" r=\"1.5\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"290\" cy=\"150\" r=\"1.6\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"300\" cy=\"90\" r=\"1.1\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"236\" cy=\"24\" r=\"1.3\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"80\" cy=\"20\" r=\"1.1\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"160\" cy=\"104\" r=\"80\" fill=\"#2f86d1\"/><path d=\"M96 78q18 -32 46 -40q12 12 -4 24t-12 26q-16 10 -30 -10zM104 132q20 -8 30 8t-6 28q-20 -12 -24 -36z\" fill=\"#5fae58\"/><path d=\"M160 104V24A80 80 0 0 1 240 104Z\" fill=\"#a8401c\"/><path d=\"M160 104V60.3A43.7 43.7 0 0 1 203.7 104Z\" fill=\"#f08a2c\"/><path d=\"M160 104V88.7A15.3 15.3 0 0 1 175.3 104Z\" fill=\"#ffe08a\"/><circle cx=\"276\" cy=\"46\" r=\"13\" fill=\"#cfd6e4\"/><circle cx=\"272\" cy=\"42\" r=\"3\" fill=\"#aab4c8\"/><circle cx=\"280\" cy=\"50\" r=\"2\" fill=\"#aab4c8\"/>",
+     "color": "#1f2b52"
+    }
+   ]
   },
-  "about": {
-   "en": "From middle school to first-year university",
-   "ko": "중학교에서 대학 1학년까지"
-  },
-  "picture": "<rect x=\"-900\" y=\"168\" width=\"2120\" height=\"60\" fill=\"#0c2e6b\"/><path d=\"M-900 168H1220\" stroke=\"#7fb0ff\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"158.0\" r=\"8\" fill=\"#fff\" opacity=\"0.16\"/><circle cx=\"70\" cy=\"98.5\" r=\"8\" fill=\"#fff\" opacity=\"0.20\"/><circle cx=\"100\" cy=\"56.0\" r=\"8\" fill=\"#fff\" opacity=\"0.24\"/><circle cx=\"130\" cy=\"30.5\" r=\"8\" fill=\"#fff\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"22.0\" r=\"8\" fill=\"#fff\" opacity=\"0.32\"/><circle cx=\"190\" cy=\"30.5\" r=\"8\" fill=\"#fff\" opacity=\"0.36\"/><circle cx=\"220\" cy=\"56.0\" r=\"8\" fill=\"#fff\" opacity=\"0.40\"/><circle cx=\"250\" cy=\"98.5\" r=\"8\" fill=\"#fff\" opacity=\"0.44\"/><circle cx=\"280\" cy=\"158.0\" r=\"8\" fill=\"#fff\" opacity=\"0.48\"/><g class=\"fly-x\"><circle class=\"fly-y\" cx=\"40\" cy=\"158\" r=\"10\" fill=\"#ffb84d\"/></g>",
-  "color": "#123f8f"
- },
- {
-  "id": "chemistry",
-  "name": {
-   "en": "Chemistry",
-   "ko": "화학"
-  },
-  "about": {
-   "en": "Matter, atoms, bonds and reactions",
-   "ko": "물질, 원자, 결합, 화학 반응"
-  },
-  "picture": "<g transform=\"translate(160 84) rotate(0) scale(1.25)\"><circle cx=\"-21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle cx=\"21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle r=\"22\" fill=\"#ff7d5c\"/></g><g transform=\"translate(64 52) rotate(140) scale(0.7)\"><circle cx=\"-21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle cx=\"21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle r=\"22\" fill=\"#ff7d5c\"/></g><g transform=\"translate(262 140) rotate(-70) scale(0.75)\"><circle cx=\"-21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle cx=\"21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle r=\"22\" fill=\"#ff7d5c\"/></g><g transform=\"translate(70 158) rotate(40) scale(0.55)\"><circle cx=\"-21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle cx=\"21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle r=\"22\" fill=\"#ff7d5c\"/></g><g transform=\"translate(262 40) rotate(200) scale(0.55)\"><circle cx=\"-21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle cx=\"21.3\" cy=\"16.5\" r=\"14\" fill=\"#fff\"/><circle r=\"22\" fill=\"#ff7d5c\"/></g>",
-  "color": "#0a6b5d"
- },
- {
-  "id": "life-science",
-  "name": {
-   "en": "Life science",
-   "ko": "생명과학"
-  },
-  "about": {
-   "en": "Cells, the body, heredity and ecosystems",
-   "ko": "세포, 우리 몸, 유전, 생태계"
-  },
-  "picture": "<ellipse cx=\"160\" cy=\"100\" rx=\"128\" ry=\"82\" fill=\"#8fbf5a\"/><ellipse cx=\"160\" cy=\"100\" rx=\"118\" ry=\"73\" fill=\"#dcebb5\"/><circle cx=\"132\" cy=\"96\" r=\"38\" fill=\"#7d4fa3\"/><circle cx=\"140\" cy=\"90\" r=\"13\" fill=\"#c99be6\"/><g transform=\"translate(218 66) rotate(-20)\"><ellipse rx=\"25\" ry=\"12\" fill=\"#e0703a\"/><path d=\"M-17 0l6 -6 6 12 6 -12 6 12 6 -12 4 6\" fill=\"none\" stroke=\"#ffe0c2\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><g transform=\"translate(226 122) rotate(25)\"><ellipse rx=\"25\" ry=\"12\" fill=\"#e0703a\"/><path d=\"M-17 0l6 -6 6 12 6 -12 6 12 6 -12 4 6\" fill=\"none\" stroke=\"#ffe0c2\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><g transform=\"translate(178 150) rotate(-8)\"><ellipse rx=\"25\" ry=\"12\" fill=\"#e0703a\"/><path d=\"M-17 0l6 -6 6 12 6 -12 6 12 6 -12 4 6\" fill=\"none\" stroke=\"#ffe0c2\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><circle cx=\"70\" cy=\"78\" r=\"3.5\" fill=\"#3a6a22\"/><circle cx=\"78\" cy=\"124\" r=\"3.5\" fill=\"#3a6a22\"/><circle cx=\"100\" cy=\"146\" r=\"3.5\" fill=\"#3a6a22\"/><circle cx=\"182\" cy=\"52\" r=\"3.5\" fill=\"#3a6a22\"/><circle cx=\"196\" cy=\"98\" r=\"3.5\" fill=\"#3a6a22\"/><circle cx=\"258\" cy=\"94\" r=\"3.5\" fill=\"#3a6a22\"/><circle cx=\"118\" cy=\"42\" r=\"3.5\" fill=\"#3a6a22\"/>",
-  "color": "#3a6a22"
- },
- {
-  "id": "earth-science",
-  "name": {
-   "en": "Earth science",
-   "ko": "지구과학"
-  },
-  "about": {
-   "en": "The Earth, its air and oceans, and space",
-   "ko": "지구, 대기와 바다, 우주"
-  },
-  "picture": "<circle cx=\"30\" cy=\"36\" r=\"1.6\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"58\" cy=\"120\" r=\"1.2\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"20\" cy=\"170\" r=\"1.5\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"290\" cy=\"150\" r=\"1.6\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"300\" cy=\"90\" r=\"1.1\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"236\" cy=\"24\" r=\"1.3\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"80\" cy=\"20\" r=\"1.1\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"160\" cy=\"104\" r=\"80\" fill=\"#2f86d1\"/><path d=\"M96 78q18 -32 46 -40q12 12 -4 24t-12 26q-16 10 -30 -10zM104 132q20 -8 30 8t-6 28q-20 -12 -24 -36z\" fill=\"#5fae58\"/><path d=\"M160 104V24A80 80 0 0 1 240 104Z\" fill=\"#a8401c\"/><path d=\"M160 104V60.3A43.7 43.7 0 0 1 203.7 104Z\" fill=\"#f08a2c\"/><path d=\"M160 104V88.7A15.3 15.3 0 0 1 175.3 104Z\" fill=\"#ffe08a\"/><circle cx=\"276\" cy=\"46\" r=\"13\" fill=\"#cfd6e4\"/><circle cx=\"272\" cy=\"42\" r=\"3\" fill=\"#aab4c8\"/><circle cx=\"280\" cy=\"50\" r=\"2\" fill=\"#aab4c8\"/>",
-  "color": "#1f2b52"
- },
- {
-  "id": "social-studies",
-  "name": {
-   "en": "Social studies",
-   "ko": "사회"
-  },
-  "about": {
-   "en": "Comes after the sciences",
-   "ko": "과학 다음에 시작한다"
-  },
-  "picture": "<path d=\"M40 44l80 -18v130l-80 18z\" fill=\"#f3dcb4\"/><path d=\"M120 26l80 18v130l-80 -18z\" fill=\"#e6c892\"/><path d=\"M200 44l80 -18v130l-80 18z\" fill=\"#f3dcb4\"/><path d=\"M40 118q50 -30 80 -14t80 8 80 -26\" fill=\"none\" stroke=\"#5aa3c7\" stroke-width=\"12\"/><path d=\"M62 146L104 84L170 76L232 128\" fill=\"none\" stroke=\"#7a2f4f\" stroke-width=\"4\" stroke-dasharray=\"9 7\"/><circle cx=\"62\" cy=\"146\" r=\"7\" fill=\"#7a2f4f\"/><path d=\"M232 130c-22 -26 -20 -48 0 -48s22 22 0 48z\" fill=\"#e0532f\"/><circle cx=\"232\" cy=\"100\" r=\"7\" fill=\"#fff\"/>",
-  "color": "#7a2f4f"
- }
-]
+  {
+   "id": "social-studies",
+   "name": {
+    "en": "Social studies",
+    "ko": "사회"
+   },
+   "color": "#5c2340",
+   "subjects": [
+    {
+     "id": "geography",
+     "name": {
+      "en": "Geography",
+      "ko": "지리"
+     },
+     "about": {
+      "en": "Land, climate, cities and how people live in them",
+      "ko": "땅과 기후, 도시, 그 안의 삶"
+     },
+     "color": "#7a2f4f",
+     "picture": "<path d=\"M40 44l80 -18v130l-80 18z\" fill=\"#f3dcb4\"/><path d=\"M120 26l80 18v130l-80 -18z\" fill=\"#e6c892\"/><path d=\"M200 44l80 -18v130l-80 18z\" fill=\"#f3dcb4\"/><path d=\"M40 118q50 -30 80 -14t80 8 80 -26\" fill=\"none\" stroke=\"#5aa3c7\" stroke-width=\"12\"/><path d=\"M62 146L104 84L170 76L232 128\" fill=\"none\" stroke=\"#7a2f4f\" stroke-width=\"4\" stroke-dasharray=\"9 7\"/><circle cx=\"62\" cy=\"146\" r=\"7\" fill=\"#7a2f4f\"/><path d=\"M232 130c-22 -26 -20 -48 0 -48s22 22 0 48z\" fill=\"#e0532f\"/><circle cx=\"232\" cy=\"100\" r=\"7\" fill=\"#fff\"/>"
+    },
+    {
+     "id": "history",
+     "name": {
+      "en": "History",
+      "ko": "역사"
+     },
+     "about": {
+      "en": "Korea and the world, from the first people to today",
+      "ko": "한국과 세계, 선사 시대부터 오늘까지"
+     },
+     "color": "#8a4f1d",
+     "picture": "<rect x=\"-900\" y=\"176\" width=\"2120\" height=\"60\" fill=\"#5b3413\"/><circle cx=\"254\" cy=\"48\" r=\"17\" fill=\"#ffd98a\"/><g fill=\"#e9d3ae\"><path d=\"M96 176h128v-12H96zM108 164h104v-14H108z\"/><rect x=\"123.0\" y=\"120\" width=\"74\" height=\"30\"/><path d=\"M104.0 115L123.0 120H197.0L216.0 115L193.0 106H127.0Z\" fill=\"#c9a878\"/><rect x=\"131.0\" y=\"88\" width=\"58\" height=\"18\"/><path d=\"M114.0 83L131.0 88H189.0L206.0 83L185.0 74H135.0Z\" fill=\"#c9a878\"/><rect x=\"138.0\" y=\"60\" width=\"44\" height=\"14\"/><path d=\"M124.0 55L138.0 60H182.0L196.0 55L178.0 46H142.0Z\" fill=\"#c9a878\"/><path d=\"M157 46V20H163V46ZM150 38h20v4h-20z\"/></g><rect x=\"150\" y=\"128\" width=\"20\" height=\"22\" fill=\"#8a5a2b\"/>"
+    },
+    {
+     "id": "society-and-culture",
+     "name": {
+      "en": "Society and culture",
+      "ko": "사회와 문화"
+     },
+     "about": {
+      "en": "Groups, cultures, inequality and change",
+      "ko": "집단, 문화, 불평등, 변화"
+     },
+     "color": "#8c2f2a",
+     "picture": "<path d=\"M84 62L160 40L236 62\" fill=\"none\" stroke=\"#ffd9c9\" stroke-width=\"3\" stroke-dasharray=\"7 7\"/><g transform=\"translate(84 92) scale(1)\" fill=\"#ffb38a\"><circle r=\"17\"/><path d=\"M-30 58v-8a30 30 0 0 1 60 0v8z\"/></g><g transform=\"translate(236 92) scale(1)\" fill=\"#8fd0c8\"><circle r=\"17\"/><path d=\"M-30 58v-8a30 30 0 0 1 60 0v8z\"/></g><g transform=\"translate(160 76) scale(1.3)\" fill=\"#ffd98a\"><circle r=\"17\"/><path d=\"M-30 58v-8a30 30 0 0 1 60 0v8z\"/></g>"
+    },
+    {
+     "id": "politics-and-law",
+     "name": {
+      "en": "Politics and law",
+      "ko": "정치와 법"
+     },
+     "about": {
+      "en": "Government, rights and how rules are made",
+      "ko": "정부, 권리, 규칙이 만들어지는 과정"
+     },
+     "color": "#3a3d8f",
+     "picture": "<g fill=\"none\" stroke=\"#f0e2b8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M160 34V166M88 52H232\"/><path d=\"M88 52L62 112M88 52L114 112M232 52L206 112M232 52L258 112\" stroke-width=\"2.5\"/></g><path d=\"M56 112h64a32 24 0 0 1 -64 0zM200 112h64a32 24 0 0 1 -64 0z\" fill=\"#ffc766\"/><path d=\"M118 176q4 -14 42 -14t42 14z\" fill=\"#f0e2b8\"/><circle cx=\"160\" cy=\"34\" r=\"9\" fill=\"#ffc766\"/>"
+    },
+    {
+     "id": "economics",
+     "name": {
+      "en": "Economics",
+      "ko": "경제"
+     },
+     "about": {
+      "en": "Choices, prices, markets and money",
+      "ko": "선택, 가격, 시장, 돈"
+     },
+     "color": "#0c6464",
+     "picture": "<path d=\"M74 24V170H258\" fill=\"none\" stroke=\"#d3efe9\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M176.8 98.8H74M176.8 98.8V170\" fill=\"none\" stroke=\"#d3efe9\" stroke-width=\"2.5\" stroke-dasharray=\"6 6\"/><path d=\"M96 38Q138 88 242 128\" fill=\"none\" stroke=\"#ffc766\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M94 152Q178 112 236 36\" fill=\"none\" stroke=\"#ff8a6b\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"176.8\" cy=\"98.8\" r=\"9\" fill=\"#fff\"/>"
+    }
+   ]
+  }
+ ]
+}

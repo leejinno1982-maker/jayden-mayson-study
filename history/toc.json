@@ -1,0 +1,35 @@
+{
+ "lead": {"en": "How people lived, and why things changed. Korean history and world history are set side by side, so that events can be seen in both at once.", "ko": "사람들이 어떻게 살았고 세상이 왜 바뀌었는지를 다룬다. 한국사와 세계사를 나란히 놓아 같은 시대를 함께 볼 수 있게 한다."},
+ "note": {"en": "This is a plan. Chapters and their order may change as the book is written. The level marks are approximate.", "ko": "계획 단계의 차례다. 책을 쓰면서 장과 순서가 바뀔 수 있다. 수준 표시는 대략적인 것이다."},
+ "parts": [
+  {
+   "en": "Part 1 Beginnings",
+   "ko": "1부 시작",
+   "chapters": [
+    {"n": 1, "en": "How we know the past", "ko": "과거를 아는 방법", "topics": {"en": "Evidence, dating, archaeology, reading sources critically", "ko": "사료, 연대 측정, 고고학, 사료 비판"}, "levels": "MS"},
+    {"n": 2, "en": "First people and first civilisations", "ko": "선사 시대와 문명의 시작", "topics": {"en": "Stone and Bronze Ages, farming, early cities, Gojoseon", "ko": "석기와 청동기 시대, 농경, 초기 도시, 고조선"}, "levels": "MS"}
+   ]
+  },
+  {
+   "en": "Part 2 Kingdoms and empires",
+   "ko": "2부 왕국과 제국",
+   "chapters": [
+    {"n": 3, "en": "Ancient empires and the Three Kingdoms", "ko": "고대 제국과 삼국 시대", "topics": {"en": "Greece, Rome, Qin and Han, Goguryeo, Baekje, Silla and Gaya", "ko": "그리스, 로마, 진과 한, 고구려, 백제, 신라, 가야"}, "levels": "MS"},
+    {"n": 4, "en": "Unified Silla, Balhae and a wider world", "ko": "통일 신라, 발해와 넓어진 세계", "topics": {"en": "Tang, the rise of Islam, the Silk Roads, medieval Europe", "ko": "당, 이슬람의 등장, 비단길, 중세 유럽"}, "levels": "MS"},
+    {"n": 5, "en": "Goryeo and the Mongol age", "ko": "고려와 몽골의 시대", "topics": {"en": "Goryeo society, Song China, the Mongol Empire, printing", "ko": "고려 사회, 송, 몽골 제국, 인쇄술"}, "levels": "MS"},
+    {"n": 6, "en": "Joseon and the early modern world", "ko": "조선과 근세 세계", "topics": {"en": "Hangul, the Imjin War, the Renaissance, ocean voyages", "ko": "한글, 임진왜란, 르네상스, 대항해"}, "levels": "MS"}
+   ]
+  },
+  {
+   "en": "Part 3 The making of today",
+   "ko": "3부 오늘의 세계가 만들어지기까지",
+   "chapters": [
+    {"n": 7, "en": "Revolutions and industry", "ko": "혁명과 산업화", "topics": {"en": "American and French Revolutions, the Industrial Revolution, late Joseon society", "ko": "미국 독립 혁명, 프랑스 혁명, 산업 혁명, 조선 후기 사회"}, "levels": "MS"},
+    {"n": 8, "en": "Empires and the opening of Korea", "ko": "제국주의와 개항", "topics": {"en": "Imperialism, the opening of ports, reform, the Korean Empire", "ko": "제국주의, 개항, 개혁, 대한 제국"}, "levels": "MS"},
+    {"n": 9, "en": "World wars and the independence movement", "ko": "세계 대전과 독립운동", "topics": {"en": "Japanese rule, the March First Movement, two world wars, liberation", "ko": "일제 강점기, 3·1 운동, 두 차례의 세계 대전, 광복"}, "levels": "MS"},
+    {"n": 10, "en": "Division, war and the Cold War", "ko": "분단, 전쟁, 냉전", "topics": {"en": "Two governments, the Korean War, the Cold War and its end", "ko": "두 정부의 수립, 6·25 전쟁, 냉전과 그 끝"}, "levels": "MS"},
+    {"n": 11, "en": "Democracy and growth in Korea", "ko": "한국의 민주화와 경제 성장", "topics": {"en": "Industrial growth, the democracy movement, Korea in the world today", "ko": "산업화, 민주화 운동, 오늘날 세계 속의 한국"}, "levels": "MS"}
+   ]
+  }
+ ]
+}

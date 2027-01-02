@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2f5c'/%3E%3Cpath d='M16 10v14M16 10c-3-2-6-2-10-2v14c4 0 7 0 10 2 3-2 6-2 10-2V8c-4 0-7 0-10 2z' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:wght@700&family=Inter:wght@400;500;700&display=swap">
+<script>try{const s=localStorage.getItem('phys-theme');if(s==='dark'||s==='light')document.documentElement.dataset.theme=s}catch{}</script>
+
+<title>Politics and law 정치와 법</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1622);--ink:light-dark(#121a24,#eaf0f6);--soft:light-dark(#4a5866,#adbccb);--navy:#0b2f5c;--mark:light-dark(#0b4a9e,#7db8ff);--red:light-dark(#c2311a,#ff8a6b);--pale:light-dark(#e8eef5,#18273a);--line:light-dark(#9aa9b8,#52667c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 Inter,"Noto Sans KR",sans-serif;overflow-x:clip;overflow-wrap:break-word}
+:lang(ko){word-break:keep-all}
+.band{padding:clamp(28px,4vw,52px) max(4vw,16px)}.in{max-width:820px;margin:auto}.wide{max-width:1080px}
+h1,h2,h3{font-family:"Source Serif 4","Noto Serif KR",serif;font-weight:700;line-height:1.3;margin:0 0 12px}
+p{margin:0 0 14px}a{color:var(--mark)}b{font-weight:700}
+.top{background:var(--navy);color:#fff}.top a{color:#fff}.top p{max-width:60ch}
+.soft{color:var(--soft)}:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+svg{display:block;width:100%;height:auto}
+.top .go{display:inline-block;background:#fff;color:var(--navy);text-decoration:none;border-radius:10px;padding:12px 20px;line-height:1.4}.go b{display:block;font-size:18px}.go small{display:block;font-size:14px}
+/* top bar: path on the left, buttons on the right */
+#bar{display:flex;align-items:center;gap:12px;height:52px;padding:0 max(2vw,12px);background:var(--navy);color:#fff;border-bottom:1px solid #ffffff33}
+#path{display:flex;align-items:center;margin-right:auto;font-size:15px;line-height:1.3;white-space:nowrap}
+#path a{display:flex;align-items:center;gap:6px;min-height:40px;color:#fff;text-decoration:none}#path a:hover{text-decoration:underline}#path a:last-child{font-weight:700}
+#path a span{overflow:hidden;text-overflow:ellipsis}#path a+a:before{content:"›";margin:0 4px 0 10px;opacity:.7;font-weight:400}#path svg{width:20px;flex:none}#path a:first-child{flex:none}
+#bar button{font:500 15px Inter,"Noto Sans KR",sans-serif;min-height:40px;padding:0 12px;border-radius:8px;border:1.5px solid #fff;background:transparent;color:#fff;cursor:pointer;white-space:nowrap;flex:none}
+#bar i{font-style:normal}#bar .sm{display:none}
+#lang{display:flex;padding:0!important;overflow:hidden}#lang span{padding:0 12px;line-height:37px}#lang span.on{background:#fff;color:var(--navy);font-weight:700}
+@media(max-width:700px){#bar .lg{display:none}#bar .sm{display:inline}#bar{gap:8px}#lang span{padding:0 9px}}
+/* subject pictures: drawn in a 320 x 200 box, standing on the bottom edge */
+.scene{display:block;width:100%;height:100%;overflow:visible}
+.fly-x{animation:flyx 2.6s linear infinite}.fly-y{animation:flyy 2.6s infinite}
+@keyframes flyx{0%,8%{transform:translateX(0)}88%,100%{transform:translateX(240px)}}
+/* these two curves are exact parabolas, so the ball moves as a thrown ball does */
+@keyframes flyy{0%,8%{transform:translateY(0);animation-timing-function:cubic-bezier(.333,.667,.667,1)}48%{transform:translateY(-136px);animation-timing-function:cubic-bezier(.333,0,.667,.333)}88%,100%{transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.fly-x,.fly-y,.fly-x *{animation:none}}
+
+h1{font-size:clamp(32px,5vw,50px);line-height:1.1}h2{font-size:clamp(25px,3.2vw,33px);margin-top:8px}h3{font-size:20px;margin-top:28px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center}
+.scroll{overflow-x:auto}
+svg{display:block;width:100%;height:auto}svg text{font:500 20px Inter,"Noto Sans KR",sans-serif}
+.pale{background:var(--pale)}
+.lead{border-left:4px solid var(--mark);padding:2px 0 2px 18px;margin:4px 0 22px;font-size:18px}.lead p:last-child{margin:0}.lk{font:700 13px/1.4 Inter,"Noto Sans KR",sans-serif;letter-spacing:.04em;color:var(--mark);margin:0 0 4px}:lang(en) .lk{text-transform:uppercase}
+.box{background:var(--pale);padding:18px 22px;border-radius:10px;margin:18px 0}.pale .box{background:var(--bg)}.box>:last-child{margin-bottom:0}.box h3{margin-top:0}
+.eq{overflow-x:auto;overflow-y:hidden;padding:4px 0;margin:0 0 14px}
+details{border-top:2px solid var(--line);padding:4px 0}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--mark)}
+.tool{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px}
+.ctl{display:grid;grid-template-columns:8em minmax(0,1fr) 5.5em;gap:4px 12px;align-items:center}
+input[type=range]{width:100%;height:44px;accent-color:var(--mark)}
+.out{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0}.out b{display:block;font-size:clamp(18px,2vw,22px);line-height:1.3;white-space:nowrap}.out span{font-size:14px;color:var(--soft);line-height:1.3;display:block}
+table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;padding:9px 12px 9px 0;border-top:1px solid var(--line);vertical-align:top}th{font-weight:700}
+.note{font-size:14px;color:var(--soft)}:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
+.lv{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;font-size:13px;line-height:1.4}.lv span{border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--soft);white-space:nowrap}
+/* levels of the page: subject (list of chapters), chapter (list of sections), section (reading) */
+#main section[id]{scroll-margin-top:200vh} /* opening a section link directly starts at the top of the page */
+#menu{display:none}
+#side{display:none;border-right:1px solid var(--line);padding:18px 14px 40px 18px;font-size:15px;line-height:1.5}
+#side h2{font-size:18px;margin:0 0 10px;padding:0 8px}#side h2 a{color:inherit;text-decoration:none}#side h2 a:hover{text-decoration:underline}
+#side ul{list-style:none;padding:0;margin:0}#side li{margin:0}#side li a{display:block;padding:8px;border-radius:6px;text-decoration:none;color:var(--ink)}
+#side a.on{background:var(--pale);color:var(--mark);font-weight:700}
+@media(min-width:560px){html,body{height:100%}body{display:flex;flex-direction:column}#bar{flex:none}#wrap{flex:1;min-height:0;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr)}#side,#main{overflow-y:auto;position:relative}
+[data-view=section] #wrap{grid-template-columns:clamp(190px,25vw,270px) minmax(0,1fr)}[data-view=section] #side{display:block}}
+@media(max-width:559px){[data-view=section] #menu{display:block}#side{border-right:0;border-bottom:1px solid var(--line)}body.open #side{display:block}}
+.pager{display:flex;justify-content:space-between;gap:16px;padding:20px max(4vw,16px) 48px;border-top:1px solid var(--line)}.pager a{display:block;min-height:44px;padding:10px 0;font-weight:700;text-decoration:none;max-width:48%}.pager a:last-child{text-align:right;margin-left:auto}.pager small{display:block;font-weight:400;color:var(--soft);font-size:13px}
+.list{list-style:none;padding:0;margin:0 0 40px}.list li{margin:0;border-top:1px solid var(--line)}.list li:last-child{border-bottom:1px solid var(--line)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 24px;align-items:center;padding:16px 12px;color:var(--ink);text-decoration:none;line-height:1.55;font-size:16px}
+a.item:hover{background:var(--pale)}.item h3{margin:0;font-size:20px;color:var(--mark)}div.item h3{color:var(--soft)}.item p{margin:2px 0 0;color:var(--soft)}.item .lv{margin:8px 0 0}.item .end{font-size:14px;color:var(--soft);white-space:nowrap}a.item .end{color:var(--mark);font-weight:700}
+.clip{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* chapter cards */
+.cover .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:center}.cover{overflow:hidden;padding-bottom:0}.cover .say{padding-bottom:84px;position:relative;z-index:1}.cover .art{align-self:end;height:300px}
+.cards{list-style:none;padding:0;margin:0 0 52px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px}.cards li{margin:0}
+.card{display:flex;flex-direction:column;height:100%;border-radius:14px;overflow:hidden;background:var(--pale);color:var(--ink);text-decoration:none;font-size:15px;line-height:1.5}
+.tile{--a:#ffc766;--sign:var(--tile);display:grid;place-items:center;padding:16px;color:#fff;background:var(--tile)}.tile svg{width:auto;height:112px;max-width:100%}
+div.card .tile{--a:light-dark(#c2541a,#ffc766);--sign:light-dark(#fff,#0d1622);color:light-dark(var(--tile),color-mix(in srgb,var(--tile) 45%,#fff));background:light-dark(color-mix(in srgb,var(--tile) 16%,#fff),color-mix(in srgb,var(--tile) 32%,#0d1622))}
+.tile svg *{fill:none;stroke:currentColor;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}.tile svg .a{stroke:var(--a)}.tile svg .f{fill:var(--a);stroke:none}.tile svg .w{fill:currentColor;stroke:none}.tile svg .d{opacity:.5}
+.card .say{display:flex;flex-direction:column;flex:1;padding:16px 18px 18px}.card h3{margin:0 0 4px;font-size:20px}.card p{margin:0 0 12px;color:var(--soft)}.card .lv{margin:auto 0 0}.card .end{margin-top:12px;font-weight:700;color:var(--mark)}div.card .end{font-weight:500;color:var(--soft)}
+.tile b{font:700 64px/112px "Source Serif 4","Noto Serif KR",serif}
+a.card{transition:transform .2s}a.card:hover{transform:translateY(-4px)}a.card:hover h3{text-decoration:underline}
+@media(max-width:760px){.cover .in{grid-template-columns:minmax(0,1fr)}.cover .say{padding:0}.cover .art{height:190px}}
+@media(max-width:600px){.cards{gap:14px}.card{flex-direction:row}.card .tile{width:112px;flex:none;padding:8px}.tile svg{width:100%;height:auto}.card .say{padding:12px 14px}}
+@media(prefers-reduced-motion:reduce){a.card{transition:none}}
+@media(max-width:1040px){.hero,.tool{grid-template-columns:minmax(0,1fr)}.out{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{border:0;padding:2px 0}.item{grid-template-columns:minmax(0,1fr);padding:16px 0}}
+</style></head><body data-view="subject">
+<div id="bar"><button id="menu" aria-expanded="false" aria-controls="side"></button><nav id="path" aria-label="Path"></nav><button id="theme"></button><button id="lang" aria-label="Switch language, 언어 전환"><span data-l="en"><i class="lg">English</i><i class="sm">EN</i></span><span data-l="ko"><i class="lg">한국어</i><i class="sm">한</i></span></button></div>
+<div id="wrap"><nav id="side" aria-label="Contents"></nav><main id="main"></main></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{
+// Shared by the home page and every subject page: language, day/dark mode, the place last read.
+const $=i=>document.getElementById(i);
+const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+let L=store.get('phys-lang')==='ko'?'ko':'en';
+const HOUSE='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M2 10l8-7 8 7M4.5 8.5V17h11V8.5"/></svg>';
+const SITE={en:'Study Room',ko:'공부방'},MODE={en:{light:'Dark mode',dark:'Day mode'},ko:{light:'다크 모드',dark:'데이 모드'}};
+const mode=()=>document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+// "physics/#c2-3": the section last opened, in any subject
+const last=()=>store.get('study-last')||(store.get('phys-last')?'physics/#'+store.get('phys-last'):'');
+function bar(){document.documentElement.lang=L;
+ document.querySelectorAll('#lang span').forEach(s=>s.classList.toggle('on',s.dataset.l===L));
+ const m=MODE[L][mode()];$('theme').innerHTML=(mode()==='dark'?'☀':'☾')+`<i class="lg"> ${m}</i>`;$('theme').setAttribute('aria-label',m)}
+function start(draw){
+ $('theme').onclick=()=>{const n=mode()==='dark'?'light':'dark';document.documentElement.dataset.theme=n;store.set('phys-theme',n);bar()};
+ $('lang').onclick=()=>{L=L==='en'?'ko':'en';store.set('phys-lang',L);bar();draw()};
+ addEventListener('pageshow',e=>{if(!e.persisted)return;L=store.get('phys-lang')==='ko'?'ko':'en';const t=store.get('phys-theme');if(t)document.documentElement.dataset.theme=t;bar();draw()});
+ bar();draw()}
+const scene=s=>`<svg class="scene" viewBox="0 0 320 200" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${s.picture}</svg>`;
+
+const S={"id": "politics-and-law", "name": {"en": "Politics and law", "ko": "정치와 법"}, "about": {"en": "Government, rights and how rules are made", "ko": "정부, 권리, 규칙이 만들어지는 과정"}, "color": "#3a3d8f", "picture": "<g fill=\"none\" stroke=\"#f0e2b8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M160 34V166M88 52H232\"/><path d=\"M88 52L62 112M88 52L114 112M232 52L206 112M232 52L258 112\" stroke-width=\"2.5\"/><\/g><path d=\"M56 112h64a32 24 0 0 1 -64 0zM200 112h64a32 24 0 0 1 -64 0z\" fill=\"#ffc766\"/><path d=\"M118 176q4 -14 42 -14t42 14z\" fill=\"#f0e2b8\"/><circle cx=\"160\" cy=\"34\" r=\"9\" fill=\"#ffc766\"/>", "area": {"id": "social-studies", "name": {"en": "Social studies", "ko": "사회"}}, "lead": {"en": "How people who disagree decide things together, what the state may and may not do, and how law protects people in everyday life.", "ko": "생각이 다른 사람들이 함께 결정하는 방법, 국가가 할 수 있는 일과 할 수 없는 일, 법이 일상에서 사람을 보호하는 방식을 다룬다."}, "note": {"en": "This is a plan. Chapters and their order may change as the book is written. The level marks are approximate.", "ko": "계획 단계의 차례다. 책을 쓰면서 장과 순서가 바뀔 수 있다. 수준 표시는 대략적인 것이다."}, "parts": [{"en": "Part 1 Democracy", "ko": "1부 민주주의", "chapters": [{"n": 1, "en": "Politics and democracy", "ko": "정치와 민주주의", "topics": {"en": "What politics is, how democracy developed, its principles", "ko": "정치의 뜻, 민주주의의 발전, 민주주의의 원리"}, "levels": "MS"}, {"n": 2, "en": "The constitution and rights", "ko": "헌법과 기본권", "topics": {"en": "Why a constitution, basic rights, when rights may be limited", "ko": "헌법이 필요한 까닭, 기본권, 기본권의 제한"}, "levels": "MS"}, {"n": 3, "en": "How the state is organised", "ko": "국가 기관", "topics": {"en": "National Assembly, president and government, courts, separation of powers", "ko": "국회, 대통령과 행정부, 법원, 권력 분립"}, "levels": "MS"}, {"n": 4, "en": "Elections and taking part", "ko": "선거와 참여", "topics": {"en": "Electoral systems, parties, the press, local government", "ko": "선거 제도, 정당, 언론, 지방 자치"}, "levels": "MS"}]}, {"en": "Part 2 Law in life", "ko": "2부 생활 속의 법", "chapters": [{"n": 5, "en": "What law is", "ko": "법의 뜻과 종류", "topics": {"en": "Law and morality, public, private and social law, how a trial works", "ko": "법과 도덕, 공법과 사법과 사회법, 재판의 과정"}, "levels": "MS"}, {"n": 6, "en": "Contracts, family and harm", "ko": "계약, 가족, 손해 배상", "topics": {"en": "Civil law, contracts by minors, family law, compensation", "ko": "민법, 미성년자의 계약, 가족법, 손해 배상"}, "levels": "S"}, {"n": 7, "en": "Crime and punishment", "ko": "범죄와 형벌", "topics": {"en": "What counts as a crime, criminal procedure, rights of suspects, work and the law", "ko": "범죄의 성립, 형사 절차, 피의자의 권리, 근로자의 권리"}, "levels": "S"}]}, {"en": "Part 3 Between nations", "ko": "3부 국제 사회", "chapters": [{"n": 8, "en": "International politics", "ko": "국제 정치", "topics": {"en": "States and international organisations, international law, war and peace", "ko": "국가와 국제기구, 국제법, 전쟁과 평화"}, "levels": "MS"}]}]};
+
+const LV={en:{M:'Middle school',H:'High school · CSAT',U:'University',S:'High school'},ko:{M:'중학교',H:'고등학교 · 수능',U:'대학',S:'고등학교'}};
+const UI={en:{menu:'Contents',chap:n=>'Chapter '+n,short:n=>'Ch. '+n,soon:'In preparation',secs:n=>n+' sections',cont:'Continue reading',first:'Start reading',prev:'Previous',next:'Next'},
+ko:{menu:'목차',chap:n=>n+'장',short:n=>n+'장',soon:'준비 중',secs:n=>n+'개 절',cont:'이어서 읽기',first:'읽기 시작',prev:'이전',next:'다음'}};
+const T=()=>UI[L],tpl=n=>$('c'+n+'-'+L)?.content,CH=S.parts.flatMap(p=>p.chapters),DONE=CH.filter(c=>$('c'+c.n+'-en'));
+const secs=c=>[...tpl(c.n).querySelectorAll('section[id]')].map(s=>({c,id:s.id,t:s.querySelector('h2').textContent,lv:s.querySelector('.lv')?.outerHTML||'',p:s.querySelector('.lead p:not(.lk)')?.textContent||''}));
+const name=c=>`${c.n}. ${c[L]}`;
+function math(){try{renderMathInElement($('main'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})}catch(e){}}
+// Level 2: the subject, with its chapters
+function subject(){const [sid,id]=last().split('/#'),at=sid===S.id&&DONE.flatMap(secs).find(s=>s.id===id),f=DONE[0];
+ $('main').innerHTML=`<header class="band top cover"><div class="in wide"><div class="say"><h1>${S.name[L]}</h1><p style="font-size:20px">${S.about[L]}</p><p>${S.lead[L]}</p>
+ ${at?`<a class="go" href="#${at.id}"><small>${T().cont}</small><b>${at.t}</b><small>${name(at.c)}</small></a>`:f?`<a class="go" href="#c${f.n}"><small>${T().first}</small><b>${name(f)}</b></a>`:`<p style="font-weight:700">${T().soon}</p>`}</div><div class="art">${scene(S)}</div></div></header>
+ <div class="band"><div class="in wide">${S.parts.map(p=>`<h2>${p[L]}</h2><ul class="cards">${p.chapters.map(c=>{const on=DONE.includes(c),g=on?'a':'div';return `<li><${g} class="card" ${on?`href="#c${c.n}"`:''}><div class="tile" style="--tile:${p.color||S.color}">${c.picture?`<svg viewBox="0 0 120 76" aria-hidden="true">${c.picture}</svg>`:`<b>${c.n}</b>`}</div><div class="say"><h3>${name(c)}</h3><p>${c.topics[L]}</p><p class="lv">${[...c.levels].map(k=>`<span>${LV[L][k]}</span>`).join('')}</p><span class="end">${on?T().secs(secs(c).length):T().soon}</span></div></${g}></li>`}).join('')}</ul>`).join('')}<p class="note">${S.note[L]}</p></div></div>`}
+// Level 3: a chapter, with its sections
+function chapter(c){const main=$('main');main.replaceChildren(tpl(c.n).querySelector('header').cloneNode(true));
+ main.insertAdjacentHTML('beforeend',`<div class="band"><div class="in wide"><ul class="list">${secs(c).map(s=>`<li><a class="item" href="#${s.id}"><div><h3>${s.t}</h3><p class="clip">${s.p}</p></div>${s.lv}</a></li>`).join('')}</ul></div></div>`)}
+// Level 4: a section, for reading
+function section(c,id){const ps=DONE.flatMap(secs),i=ps.findIndex(p=>p.id===id),pv=ps[i-1],nx=ps[i+1],same=pv&&pv.c===c;
+ $('main').replaceChildren(tpl(c.n).getElementById(id).cloneNode(true));
+ const o=p=>p.c!==c?' · '+name(p.c):'';
+ $('main').insertAdjacentHTML('beforeend',`<nav class="pager"><a href="#${same?pv.id:'c'+c.n}"><small>${T().prev}</small>${same?pv.t:name(c)}</a>${nx?`<a href="#${nx.id}"><small>${T().next}${o(nx)}</small>${nx.t}</a>`:''}</nav>`);
+ $('side').innerHTML=`<h2><a href="#c${c.n}">${name(c)}</a></h2><ul>${secs(c).map(s=>`<li><a href="#${s.id}" ${s.id===id?'class="on" aria-current="page"':''}>${s.t}</a></li>`).join('')}</ul>`;
+ $('side').querySelector('.on').scrollIntoView({block:'nearest'});store.set('study-last',S.id+'/#'+id)}
+let was='';
+function route(){const m=location.hash.match(/^#c(\d+)(?:-\d+)?$/),c=m&&DONE.find(c=>c.n===+m[1]),id=c&&m[0].includes('-')&&tpl(c.n).getElementById(m[0].slice(1))?m[0].slice(1):'';
+ const view=id?'section':c?'chapter':'subject';
+ document.body.dataset.view=view;document.body.classList.remove('open');$('menu').setAttribute('aria-expanded',false);$('menu').textContent=T().menu;
+ $('path').innerHTML=`<a href="../" aria-label="${SITE[L]}">${HOUSE}<span class="lg">${SITE[L]}</span></a><a href="../#${S.area.id}"${c?' class="lg"':''}><span>${S.area.name[L]}</span></a><a href="#"><span>${S.name[L]}</span></a>${c?`<a href="#c${c.n}"><span><i class="lg">${name(c)}</i><i class="sm">${T().short(c.n)}</i></span></a>`:''}`;
+ $('path').lastElementChild.setAttribute('aria-current',id?'true':'page');
+ // the bar and headers take the colour of the subject, or of the chapter's part
+ document.documentElement.style.setProperty('--navy',(c&&S.parts.find(p=>p.chapters.includes(c)).color)||S.color);
+ id?section(c,id):c?chapter(c):subject();
+ document.title=(c?name(c)+' · ':'')+S.name[L];
+ math();if(typeof extra==='function')extra(L);
+ $('main').scrollTo(0,0);scrollTo(0,0);
+ // Going back up a level: bring the entry just left into view
+ if(!id&&was&&was!==location.hash)$('main').querySelector(`:is(.item,.card)[href="${c?was:was.split('-')[0]}"]`)?.scrollIntoView({block:'center'});
+ was=location.hash}
+$('menu').onclick=()=>$('menu').setAttribute('aria-expanded',document.body.classList.toggle('open'));
+$('side').onclick=e=>{if(e.target.closest('a'))document.body.classList.remove('open')};
+addEventListener('hashchange',route);start(route);
+}</script></body></html>
