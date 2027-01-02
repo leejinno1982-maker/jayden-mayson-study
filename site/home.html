@@ -43,14 +43,14 @@ function draw(){const t=UI[L],[sid,id]=last().split('/#'),s=SUBJECTS.find(s=>s.i
  <div style="padding:0 max(4vw,16px)"><div class="tabs in wide" role="tablist">${AREAS.map((a,i)=>`<button role="tab" id="t${i}" aria-controls="s${i}" style="--tone:${a.color}">${a.name[L]}</button>`).join('')}<div class="arrows"><button id="prev" aria-label="${t.prev}">‹</button><button id="next" aria-label="${t.next}">›</button></div></div></div>
  <div id="slides">${AREAS.map((a,i)=>`<section class="slide" id="s${i}" role="tabpanel" aria-labelledby="t${i}"><ul class="subs in wide" style="--cols:${n(a)%3===1?2:3}">${inside(a).map(card).join('')}</ul></section>`).join('')}</div>`;
  const el=$('slides'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
- go=(i,smooth)=>{i=Math.max(0,Math.min(AREAS.length-1,i));el.scrollTo({left:i*el.clientWidth,behavior:smooth&&!calm?'smooth':'instant'});mark(i)};
+ go=(i,smooth)=>{i=Math.max(0,Math.min(AREAS.length-1,i));el.scrollTo({left:i*el.clientWidth,behavior:smooth&&!calm?'smooth':'instant'});mark(i);aim=i;clearTimeout(timer);timer=setTimeout(()=>aim=-1,900)};
  AREAS.forEach((a,i)=>$('t'+i).onclick=()=>go(i,true));
  $('prev').onclick=()=>go(cur-1,true);$('next').onclick=()=>go(cur+1,true);
  document.querySelector('.tabs').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){go(cur+d,true);$('t'+cur).focus()}};
  // a swipe moves the slides by itself; this keeps the tabs, the colour and the address in step with it
- el.onscroll=()=>{const i=Math.round(el.scrollLeft/el.clientWidth);if(i!==cur)mark(i)};
+ el.onscroll=()=>{const i=Math.round(el.scrollLeft/el.clientWidth);if(i===aim)aim=-1;if(aim<0&&i!==cur)mark(i)}; // while a tab or arrow is moving the slides, wait for them to arrive
  go(cur)}
-let cur=Math.max(0,AREAS.findIndex(a=>'#'+a.id===location.hash)),go;
+let cur=Math.max(0,AREAS.findIndex(a=>'#'+a.id===location.hash)),go,aim=-1,timer;
 if(!location.hash)cur=Math.max(0,AREAS.findIndex(a=>a.id===store.get('study-area')));
 function mark(i){cur=i;const a=AREAS[i];
  AREAS.forEach((_,k)=>{$('t'+k).setAttribute('aria-selected',k===i);$('t'+k).tabIndex=k===i?0:-1});
