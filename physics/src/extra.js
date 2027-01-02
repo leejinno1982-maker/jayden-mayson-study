@@ -62,6 +62,17 @@ const MO={
  shadow:{d:8,h:310,f:t=>{const a=2*Math.PI*t/4,x=300+90*Math.cos(a),y=120-90*Math.sin(a);let p='M110 256';for(let i=0;i<20;i++)p+=`L${110+(x-22-110)*(i+.5)/20} ${256+(i%2?8:-8)}`;
   return clock(t)+`<circle cx="300" cy="120" r="90" fill="none" stroke="var(--line)" stroke-width="2"/><path d="M300 120L${x} ${y}" stroke="var(--line)" stroke-width="2"/><path d="M${x} ${y}V234" stroke="var(--red)" stroke-width="2" stroke-dasharray="5 5"/><circle cx="${x}" cy="${y}" r="9" fill="currentColor"/>`
    +`<path d="M110 226V280H500" fill="none" stroke="currentColor" stroke-width="3"/><path d="${p}L${x-22} 256" fill="none" stroke="currentColor" stroke-width="2"/><rect x="${x-22}" y="236" width="44" height="42" rx="4" fill="var(--bg)" stroke="var(--mark)" stroke-width="3"/><path d="M300 284v12" stroke="var(--line)" stroke-width="2"/>`}},
+ floaters:{d:6,h:320,f:t=>{const ko=L=='ko',sink=Math.min(170,150*t*t/(1+1.2*t));
+  const blk=(x,dep,n,pc)=>`<rect x="${x}" y="${130+dep-70}" width="70" height="70" rx="3" fill="var(--bg)" stroke="var(--mark)" stroke-width="3"/>`+tx(x+35,130+dep-32,pc)+tx(x+35,52,n);
+  return `<rect x="40" y="130" width="520" height="170" fill="var(--mark)" opacity=".12"/><path d="M40 130H560" stroke="var(--mark)" stroke-width="2"/><path d="M40 300H560" stroke="currentColor" stroke-width="3"/>`
+   +blk(100,42*(1-Math.exp(-1.2*t)*Math.cos(2*Math.PI*t/1.2)),ko?'나무':'wood',t>3.5?'60 %':'')
+   +blk(265,64.4*(1-Math.exp(-2*t)*Math.cos(2*Math.PI*t/1.4)),ko?'얼음':'ice',t>3.5?'92 %':'')
+   +blk(430,sink,ko?'철':'iron','')}},
+ pipe:{d:6,h:220,f:t=>{const hh=x=>x<200?50:x<240?50-25*(x-200)/40:x<360?25:x<400?25+25*(x-360)/40:50,X=[20,200,240,360,400,580];
+  let s=`<path d="M${X.map(x=>x+' '+(110-hh(x))).join('L')}" fill="none" stroke="currentColor" stroke-width="3"/><path d="M${X.map(x=>x+' '+(110+hh(x))).join('L')}" fill="none" stroke="currentColor" stroke-width="3"/>`;
+  for(let k=0;k<24;k++){const a=(t+k*.4)%9.6,x=a<4?20+50*a:a<5.6?220+100*(a-4):380+50*(a-5.6);
+   for(const j of[-.6,0,.6])s+=`<circle cx="${x.toFixed(1)}" cy="${(110+j*hh(x)).toFixed(1)}" r="4.5" fill="${k==0&&j==0?'var(--red)':'var(--mark)'}"/>`}
+  return s+tx(110,40,'2 m/s')+tx(300,66,'4 m/s')+tx(490,40,'2 m/s')}},
  pend2:{d:8,h:320,f:t=>clock(t)+[[170,60,1,'0.25 m'],[420,240,2,'1 m']].map(([px,l,T,lab])=>{const a=Math.PI/9*Math.cos(2*Math.PI*t/T),x=px+l*Math.sin(a),y=30+l*Math.cos(a);
    return `<path d="M${px-50} 30H${px+50}" stroke="currentColor" stroke-width="3"/><path d="M${px} 30L${x} ${y}" stroke="currentColor" stroke-width="2"/><circle cx="${x}" cy="${y}" r="13" fill="var(--mark)"/>`+tx(px,306,lab+',  '+T+' s')}).join('')},
  cannon:{d:10,h:340,f:t=>{const R=90,cx=300,cy=185,r0=1.25,vc=Math.sqrt(1/r0),T=t*.95;
