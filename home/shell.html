@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Study Room 공부방</title>
+<meta name="description" content="Science textbooks in English and Korean, from middle school to first-year university. 중학교부터 대학 1학년까지의 과학 교재.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2f5c'/%3E%3Cpath d='M16 10v14M16 10c-3-2-6-2-10-2v14c4 0 7 0 10 2 3-2 6-2 10-2V8c-4 0-7 0-10 2z' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:wght@700&family=Inter:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1622);--ink:light-dark(#121a24,#eaf0f6);--soft:light-dark(#4a5866,#adbccb);--navy:#0b2f5c;--mark:light-dark(#0b4a9e,#7db8ff);--pale:light-dark(#e8eef5,#18273a);--line:light-dark(#9aa9b8,#52667c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,"Noto Sans KR",sans-serif;overflow-wrap:break-word}
+:lang(ko){word-break:keep-all}
+h1,h2,h3{font-family:"Source Serif 4","Noto Serif KR",serif;font-weight:700;line-height:1.25;margin:0}
+p{margin:0}a{color:var(--mark)}:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+.in{max-width:1080px;margin:auto}.band{padding:clamp(32px,5vw,60px) max(4vw,16px)}
+.top{background:var(--navy);color:#fff}
+#bar{display:flex;justify-content:flex-end;align-items:center;gap:12px;height:52px;padding:0 max(2vw,12px);background:var(--navy);border-bottom:1px solid #ffffff33}
+#bar button{font:500 15px Inter,"Noto Sans KR",sans-serif;min-height:40px;padding:0 12px;border-radius:8px;border:1.5px solid #fff;background:transparent;color:#fff;cursor:pointer;white-space:nowrap}
+#lang{display:flex;padding:0!important;overflow:hidden}#lang span{padding:0 12px;line-height:37px}#lang span.on{background:#fff;color:var(--navy);font-weight:700}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:center}
+h1{font-size:clamp(44px,8vw,80px);line-height:1.05}.hero .sub{font-size:19px;margin:14px 0 26px;max-width:34ch}
+.go{display:inline-block;background:#fff;color:var(--navy);text-decoration:none;border-radius:10px;padding:13px 22px;line-height:1.4}.go b{display:block;font-size:18px}.go small{display:block;font-size:14px}
+svg{display:block;width:100%;height:auto}.cap{font-size:14px;color:#d5e2f0;margin-top:6px}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 24px}
+h2{font-size:clamp(28px,4vw,38px)}h2 a{color:inherit;text-decoration:none}h2 a:hover{text-decoration:underline}
+.soft{color:var(--soft)}.count{font-weight:700}
+.parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 32px;list-style:none;margin:24px 0 32px;padding:0;font-size:15px;line-height:1.4}
+.ticks{display:flex;gap:4px;margin-top:8px}.ticks i{height:8px;width:22px;border-radius:2px;box-shadow:inset 0 0 0 1.5px var(--line)}.ticks i.on{background:var(--mark);box-shadow:none}
+.chs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ch{display:block;background:var(--pale);border-radius:10px;padding:18px 22px;color:var(--ink);text-decoration:none;line-height:1.55;font-size:16px}.ch:hover h3{text-decoration:underline}
+.ch h3{font-size:21px;color:var(--mark);margin-bottom:6px}
+.all{display:inline-block;margin-top:18px;padding:8px 0;font-weight:700}
+.next{border-top:1px solid var(--line)}.next h2{font-size:26px}
+.subs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:24px;font-size:15px;line-height:1.5}
+.subs svg{width:96px;color:var(--soft);margin-bottom:10px}.subs h3{font-size:20px;margin-bottom:4px}
+@media(max-width:860px){.subs{grid-template-columns:repeat(2,minmax(0,1fr))}.parts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.hero,.chs{grid-template-columns:minmax(0,1fr)}.parts{gap:16px 20px}.ticks i{flex:0 1 22px}}
+</style>
+<script>try{const s=localStorage.getItem('phys-theme');if(s==='dark'||s==='light')document.documentElement.dataset.theme=s}catch{}</script>
+</head><body>
+<div id="bar"><button id="theme"></button><button id="lang" aria-label="Switch language, 언어 전환"><span data-l="en">English</span><span data-l="ko">한국어</span></button></div>
+<main id="main"></main>
+<noscript><p style="padding:24px"><a href="physics/">Physics 물리</a></p></noscript>
+<script>{
+/*DATA*/
+const $=i=>document.getElementById(i);
+const UI={
+en:{title:'Study Room',sub:'Textbooks to read at your own pace, in English and Korean.',start:'Start reading physics',cont:'Continue reading',chap:n=>`Chapter ${n}`,cap:'A thrown ball, recorded at equal time intervals.',
+ phys:'Physics',physSub:'From middle school to first-year university',count:(a,b)=>`${a} of ${b} chapters ready`,tick:(a,b)=>`${a} of ${b} ready`,all:'Open the physics book',next:'In preparation'},
+ko:{title:'공부방',sub:'자기 속도로 읽는 교재. 영어와 한국어로 볼 수 있다.',start:'물리 읽기 시작',cont:'이어서 읽기',chap:n=>`${n}장`,cap:'던진 공을 같은 시간 간격으로 기록한 모습.',
+ phys:'물리',physSub:'중학교에서 대학 1학년까지',count:(a,b)=>`전체 ${b}장 중 ${a}장 완성`,tick:(a,b)=>`${b}장 중 ${a}장 완성`,all:'물리 교재 열기',next:'준비 중'}};
+const fig=s=>`<svg viewBox="0 0 96 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${s}</svg>`;
+const SUBS=[
+ {en:['Chemistry','Matter, atoms, bonds and reactions'],ko:['화학','물질, 원자, 결합, 화학 반응'],f:'<circle cx="48" cy="30" r="20"/><circle cx="21" cy="56" r="12"/><circle cx="75" cy="56" r="12"/>'},
+ {en:['Life science','Cells, the body, heredity and ecosystems'],ko:['생명과학','세포, 우리 몸, 유전, 생태계'],f:'<ellipse cx="48" cy="40" rx="42" ry="32"/><circle cx="38" cy="38" r="12"/><circle cx="38" cy="38" r="3" fill="currentColor"/><ellipse cx="69" cy="30" rx="9" ry="5"/><ellipse cx="64" cy="55" rx="9" ry="5"/>'},
+ {en:['Earth science','The Earth, its air and oceans, and space'],ko:['지구과학','지구, 대기와 바다, 우주'],f:'<circle cx="48" cy="40" r="36"/><circle cx="48" cy="40" r="19.7"/><circle cx="48" cy="40" r="6.9" fill="currentColor"/>'},
+ {en:['Social studies','Comes after the sciences'],ko:['사회','과학 다음에 시작한다'],f:'<path d="M8 16l27-8 26 8 27-8v56l-27 8-26-8-27 8zM35 8v56M61 16v56"/>'}];
+// 9 positions of a projectile, equal time steps: equal steps across, height falling behind the straight line as the square of the step
+const ball=()=>{let s='<path d="M10 232H510" stroke="#ffffff88" stroke-width="2"/>';for(let i=0;i<=8;i++)s+=`<circle cx="${36+i*56}" cy="${218-12*i*(8-i)}" r="12" fill="${i===8?'#ff8a6b':'#fff'}" opacity="${i===8?1:.35+i*.07}"/>`;return s};
+let L='en';try{const s=localStorage.getItem('phys-lang');if(s==='ko'||s==='en')L=s}catch{}
+let last='';try{last=localStorage.getItem('phys-last')||''}catch{}
+const ready=n=>!!SECS['c'+n+'-1'],CH=TOC.flatMap(p=>p.ch),done=CH.filter(c=>ready(c.n));
+function draw(){const t=UI[L],sec=Object.hasOwn(SECS,last)&&SECS[last],c=sec&&CH.find(c=>c.n===+last.match(/\d+/)[0]);
+ document.documentElement.lang=L;document.title=t.title;
+ document.querySelectorAll('#lang span').forEach(s=>s.classList.toggle('on',s.dataset.l===L));
+ const first=done[0];
+ $('main').innerHTML=`<header class="band top"><div class="in hero"><div><h1>${t.title}</h1><p class="sub">${t.sub}</p>
+ ${c?`<a class="go" href="physics/#${last}"><small>${t.cont}</small><b>${sec[L]}</b><small>${t.phys}, ${t.chap(c.n)}</small></a>`:`<a class="go" href="physics/#c${first.n}-1"><b>${t.start}</b><small>${t.chap(first.n)}. ${first[L]}</small></a>`}</div>
+ <div><svg viewBox="0 0 520 240" role="img" aria-label="${t.cap}">${ball()}</svg><p class="cap">${t.cap}</p></div></div></header>
+ <section class="band"><div class="in"><div class="head"><h2><a href="physics/">${t.phys}</a></h2><p class="count">${t.count(done.length,CH.length)}</p></div><p class="soft">${t.physSub}</p>
+ <ul class="parts">${TOC.map(p=>{const k=p.ch.filter(c=>ready(c.n)).length;return `<li>${p[L]}<div class="ticks" role="img" aria-label="${t.tick(k,p.ch.length)}">${p.ch.map(c=>`<i${ready(c.n)?' class="on"':''}></i>`).join('')}</div></li>`}).join('')}</ul>
+ <div class="chs">${done.map(c=>`<a class="ch" href="physics/#c${c.n}-1"><h3>${c.n}. ${c[L]}</h3>${c['d'+L]}</a>`).join('')}</div>
+ <a class="all" href="physics/">${t.all}</a></div></section>
+ <section class="band next"><div class="in"><h2>${t.next}</h2><div class="subs">${SUBS.map(s=>`<div>${fig(s.f)}<h3>${s[L][0]}</h3><p class="soft">${s[L][1]}</p></div>`).join('')}</div></div></section>`;
+ theme()}
+const TL={en:{light:'Dark mode',dark:'Day mode'},ko:{light:'다크 모드',dark:'데이 모드'}};
+const cur=()=>document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+function theme(){$('theme').textContent=(cur()==='dark'?'☀ ':'☾ ')+TL[L][cur()]}
+$('theme').onclick=()=>{const n=cur()==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('phys-theme',n)}catch{}theme()};
+$('lang').onclick=()=>{L=L==='en'?'ko':'en';try{localStorage.setItem('phys-lang',L)}catch{}draw()};
+// Back button can restore this page from memory: read the saved place and settings again
+addEventListener('pageshow',e=>{if(!e.persisted)return;try{last=localStorage.getItem('phys-last')||'';L=localStorage.getItem('phys-lang')||L;const s=localStorage.getItem('phys-theme');if(s)document.documentElement.dataset.theme=s}catch{}draw()});
+draw();
+}</script></body></html>
