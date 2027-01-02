@@ -96,7 +96,7 @@ const $=i=>document.getElementById(i);
 const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 let L=store.get('phys-lang')==='ko'?'ko':'en';
 const HOUSE='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M2 10l8-7 8 7M4.5 8.5V17h11V8.5"/></svg>';
-const SITE={en:'Study Room',ko:'공부방'},MODE={en:{light:'Dark mode',dark:'Day mode'},ko:{light:'다크 모드',dark:'데이 모드'}};
+const SITE={en:'Jayden & Mayson Study',ko:'Jayden & Mayson Study'},MODE={en:{light:'Dark mode',dark:'Day mode'},ko:{light:'다크 모드',dark:'데이 모드'}};
 const mode=()=>document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
 // "physics/#c2-3": the section last opened, in any subject
 const last=()=>store.get('study-last')||(store.get('phys-last')?'physics/#'+store.get('phys-last'):'');
@@ -137,7 +137,7 @@ function section(c,id){const ps=DONE.flatMap(secs),i=ps.findIndex(p=>p.id===id),
 let was='';
 function route(){const m=location.hash.match(/^#c(\d+)(?:-\d+)?$/),c=m&&DONE.find(c=>c.n===+m[1]),id=c&&m[0].includes('-')&&tpl(c.n).getElementById(m[0].slice(1))?m[0].slice(1):'';
  const view=id?'section':c?'chapter':'subject';
- document.body.dataset.view=view;document.body.classList.remove('open');$('menu').setAttribute('aria-expanded',false);$('menu').textContent=T().menu;
+ document.body.dataset.view=view;document.body.classList.remove('open');$('menu').setAttribute('aria-expanded',false);$('menu').textContent='☰';$('menu').setAttribute('aria-label',T().menu);
  $('path').innerHTML=`<a href="../" aria-label="${SITE[L]}">${HOUSE}<span class="lg">${SITE[L]}</span></a><a href="../#${S.area.id}"${c?' class="lg"':''}><span>${S.area.name[L]}</span></a><a href="#"><span>${S.name[L]}</span></a>${c?`<a href="#c${c.n}"><span><i class="lg">${name(c)}</i><i class="sm">${T().short(c.n)}</i></span></a>`:''}`;
  $('path').lastElementChild.setAttribute('aria-current',id?'true':'page');
  // the bar and headers take the colour of the subject, or of the chapter's part
