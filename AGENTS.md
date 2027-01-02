@@ -35,8 +35,8 @@ This repository holds study materials for two children, written as a web textboo
 
 ## Files and build
 
-- `site/subjects.json` lists the subjects on the home page, in order: id (also the folder name), names, one-line description, picture.
-- `<subject>/toc.json` holds that subject's introduction, parts and chapters. A subject without this file shows as "in preparation".
+- `site/subjects.json` lists the subjects on the home page, in order: id (also the folder name), names, one-line description, colour, and a picture (SVG drawn in a 320 × 200 box).
+- `<subject>/toc.json` holds that subject's introduction, parts (each with a colour) and chapters (each with a small SVG picture in a 120 × 76 box; classes `a` accent line, `f` accent fill, `w` white fill, `d` faint). Pictures must be right as science, not decoration. A subject without this file shows as "in preparation".
 - `<subject>/src/c<N>.en.html` and `c<N>.ko.html` are chapter N in each language. Each starts with a `<header>`, and the two files must have the same sections with the same ids, `c<N>-<k>`.
 - `<subject>/src/extra.js` is optional: code for interactive pictures in that subject (see physics).
 - `site/home.html` is the home page and `site/subject.html` is the frame used by every subject. `site/base.css` and `site/base.js` are shared by both.

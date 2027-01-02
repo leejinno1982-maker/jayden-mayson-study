@@ -54,7 +54,7 @@ for s in subjects:
     script = here / "src" / "extra.js"
     (here / "index.html").write_text(fill(read("site/subject.html"), **{
         "<!--TITLE-->": f"{s['name']['en']} {s['name']['ko']}",
-        "/*SUBJECT*/": js({**{k: s[k] for k in ("id", "name", "about")}, **toc}),
+        "/*SUBJECT*/": js({**{k: s[k] for k in ("id", "name", "about", "color", "picture")}, **toc}),
         "/*EXTRA.JS*/": script.read_text(encoding="utf-8") if script.exists() else "",
         "<!--CHAPTERS-->": "\n".join(chapters),
     }), encoding="utf-8")

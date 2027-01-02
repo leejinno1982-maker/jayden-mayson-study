@@ -9,7 +9,7 @@ p{margin:0 0 14px}a{color:var(--mark)}b{font-weight:700}
 .top{background:var(--navy);color:#fff}.top a{color:#fff}.top p{max-width:60ch}
 .soft{color:var(--soft)}:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
 svg{display:block;width:100%;height:auto}
-.top .go{display:inline-block;background:#fff;color:#0b2f5c;text-decoration:none;border-radius:10px;padding:12px 20px;line-height:1.4}.go b{display:block;font-size:18px}.go small{display:block;font-size:14px}
+.top .go{display:inline-block;background:#fff;color:var(--navy);text-decoration:none;border-radius:10px;padding:12px 20px;line-height:1.4}.go b{display:block;font-size:18px}.go small{display:block;font-size:14px}
 /* top bar: path on the left, buttons on the right */
 #bar{display:flex;align-items:center;gap:12px;height:52px;padding:0 max(2vw,12px);background:var(--navy);color:#fff;border-bottom:1px solid #ffffff33}
 #path{display:flex;align-items:center;margin-right:auto;font-size:15px;line-height:1.3;white-space:nowrap}
@@ -19,3 +19,10 @@ svg{display:block;width:100%;height:auto}
 #bar i{font-style:normal}#bar .sm{display:none}
 #lang{display:flex;padding:0!important;overflow:hidden}#lang span{padding:0 12px;line-height:37px}#lang span.on{background:#fff;color:var(--navy);font-weight:700}
 @media(max-width:700px){#bar .lg{display:none}#bar .sm{display:inline}#bar{gap:8px}#lang span{padding:0 9px}}
+/* subject pictures: drawn in a 320 x 200 box, standing on the bottom edge */
+.scene{display:block;width:100%;height:100%;overflow:visible}
+.fly-x{animation:flyx 2.6s linear infinite}.fly-y{animation:flyy 2.6s infinite}
+@keyframes flyx{0%,8%{transform:translateX(0)}88%,100%{transform:translateX(240px)}}
+/* these two curves are exact parabolas, so the ball moves as a thrown ball does */
+@keyframes flyy{0%,8%{transform:translateY(0);animation-timing-function:cubic-bezier(.333,.667,.667,1)}48%{transform:translateY(-136px);animation-timing-function:cubic-bezier(.333,0,.667,.333)}88%,100%{transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.fly-x,.fly-y,.fly-x *{animation:none}}

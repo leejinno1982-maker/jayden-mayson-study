@@ -15,3 +15,4 @@ function start(draw){
  $('lang').onclick=()=>{L=L==='en'?'ko':'en';store.set('phys-lang',L);bar();draw()};
  addEventListener('pageshow',e=>{if(!e.persisted)return;L=store.get('phys-lang')==='ko'?'ko':'en';const t=store.get('phys-theme');if(t)document.documentElement.dataset.theme=t;bar();draw()});
  bar();draw()}
+const scene=s=>`<svg class="scene" viewBox="0 0 320 200" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${s.picture}</svg>`;

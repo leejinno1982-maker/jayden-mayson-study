@@ -36,6 +36,18 @@ ol,ul{padding-left:1.3em;margin:0 0 14px}li{margin-bottom:6px}
 .item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 24px;align-items:center;padding:16px 12px;color:var(--ink);text-decoration:none;line-height:1.55;font-size:16px}
 a.item:hover{background:var(--pale)}.item h3{margin:0;font-size:20px;color:var(--mark)}div.item h3{color:var(--soft)}.item p{margin:2px 0 0;color:var(--soft)}.item .lv{margin:8px 0 0}.item .end{font-size:14px;color:var(--soft);white-space:nowrap}a.item .end{color:var(--mark);font-weight:700}
 .clip{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* chapter cards */
+.cover .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:center}.cover{overflow:hidden;padding-bottom:0}.cover .say{padding-bottom:84px;position:relative;z-index:1}.cover .art{align-self:end;height:300px}
+.cards{list-style:none;padding:0;margin:0 0 52px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px}.cards li{margin:0}
+.card{display:flex;flex-direction:column;height:100%;border-radius:14px;overflow:hidden;background:var(--pale);color:var(--ink);text-decoration:none;font-size:15px;line-height:1.5}
+.tile{--a:#ffc766;--sign:var(--tile);display:grid;place-items:center;padding:16px;color:#fff;background:var(--tile)}.tile svg{width:auto;height:112px;max-width:100%}
+div.card .tile{--a:light-dark(#c2541a,#ffc766);--sign:light-dark(#fff,#0d1622);color:light-dark(var(--tile),color-mix(in srgb,var(--tile) 45%,#fff));background:light-dark(color-mix(in srgb,var(--tile) 16%,#fff),color-mix(in srgb,var(--tile) 32%,#0d1622))}
+.tile svg *{fill:none;stroke:currentColor;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}.tile svg .a{stroke:var(--a)}.tile svg .f{fill:var(--a);stroke:none}.tile svg .w{fill:currentColor;stroke:none}.tile svg .d{opacity:.5}
+.card .say{display:flex;flex-direction:column;flex:1;padding:16px 18px 18px}.card h3{margin:0 0 4px;font-size:20px}.card p{margin:0 0 12px;color:var(--soft)}.card .lv{margin:auto 0 0}.card .end{margin-top:12px;font-weight:700;color:var(--mark)}div.card .end{font-weight:500;color:var(--soft)}
+a.card{transition:transform .2s}a.card:hover{transform:translateY(-4px)}a.card:hover h3{text-decoration:underline}
+@media(max-width:760px){.cover .in{grid-template-columns:minmax(0,1fr)}.cover .say{padding:0}.cover .art{height:190px}}
+@media(max-width:600px){.cards{gap:14px}.card{flex-direction:row}.card .tile{width:112px;flex:none;padding:8px}.tile svg{width:100%;height:auto}.card .say{padding:12px 14px}}
+@media(prefers-reduced-motion:reduce){a.card{transition:none}}
 @media(max-width:1040px){.hero,.tool{grid-template-columns:minmax(0,1fr)}.out{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{border:0;padding:2px 0}.item{grid-template-columns:minmax(0,1fr);padding:16px 0}}
 </style></head><body data-view="subject">
@@ -57,9 +69,9 @@ const name=c=>`${c.n}. ${c[L]}`;
 function math(){try{renderMathInElement($('main'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})}catch(e){}}
 // Level 2: the subject, with its chapters
 function subject(){const [sid,id]=last().split('/#'),at=sid===S.id&&DONE.flatMap(secs).find(s=>s.id===id),f=DONE[0];
- $('main').innerHTML=`<header class="band top"><div class="in wide"><h1>${S.name[L]}</h1><p style="font-size:20px">${S.about[L]}</p><p>${S.lead[L]}</p>
- ${at?`<a class="go" href="#${at.id}"><small>${T().cont}</small><b>${at.t}</b><small>${name(at.c)}</small></a>`:`<a class="go" href="#c${f.n}"><small>${T().first}</small><b>${name(f)}</b></a>`}</div></header>
- <div class="band"><div class="in wide">${S.parts.map(p=>`<h2>${p[L]}</h2><ul class="list">${p.chapters.map(c=>{const on=DONE.includes(c),g=on?'a':'div';return `<li><${g} class="item" ${on?`href="#c${c.n}"`:''}><div><h3>${name(c)}</h3><p>${c.topics[L]}</p><p class="lv">${[...c.levels].map(k=>`<span>${LV[L][k]}</span>`).join('')}</p></div><span class="end">${on?T().secs(secs(c).length):T().soon}</span></${g}></li>`}).join('')}</ul>`).join('')}<p class="note">${S.note[L]}</p></div></div>`}
+ $('main').innerHTML=`<header class="band top cover"><div class="in wide"><div class="say"><h1>${S.name[L]}</h1><p style="font-size:20px">${S.about[L]}</p><p>${S.lead[L]}</p>
+ ${at?`<a class="go" href="#${at.id}"><small>${T().cont}</small><b>${at.t}</b><small>${name(at.c)}</small></a>`:`<a class="go" href="#c${f.n}"><small>${T().first}</small><b>${name(f)}</b></a>`}</div><div class="art">${scene(S)}</div></div></header>
+ <div class="band"><div class="in wide">${S.parts.map(p=>`<h2>${p[L]}</h2><ul class="cards">${p.chapters.map(c=>{const on=DONE.includes(c),g=on?'a':'div';return `<li><${g} class="card" ${on?`href="#c${c.n}"`:''}><div class="tile" style="--tile:${p.color||S.color}">${c.picture?`<svg viewBox="0 0 120 76" aria-hidden="true">${c.picture}</svg>`:''}</div><div class="say"><h3>${name(c)}</h3><p>${c.topics[L]}</p><p class="lv">${[...c.levels].map(k=>`<span>${LV[L][k]}</span>`).join('')}</p><span class="end">${on?T().secs(secs(c).length):T().soon}</span></div></${g}></li>`}).join('')}</ul>`).join('')}<p class="note">${S.note[L]}</p></div></div>`}
 // Level 3: a chapter, with its sections
 function chapter(c){const main=$('main');main.replaceChildren(tpl(c.n).querySelector('header').cloneNode(true));
  main.insertAdjacentHTML('beforeend',`<div class="band"><div class="in wide"><ul class="list">${secs(c).map(s=>`<li><a class="item" href="#${s.id}"><div><h3>${s.t}</h3><p class="clip">${s.p}</p></div>${s.lv}</a></li>`).join('')}</ul></div></div>`)}
@@ -76,12 +88,14 @@ function route(){const m=location.hash.match(/^#c(\d+)(?:-\d+)?$/),c=m&&DONE.fin
  document.body.dataset.view=view;document.body.classList.remove('open');$('menu').setAttribute('aria-expanded',false);$('menu').textContent=T().menu;
  $('path').innerHTML=`<a href="../" aria-label="${SITE[L]}">${HOUSE}<span class="lg">${SITE[L]}</span></a><a href="#"><span>${S.name[L]}</span></a>${c?`<a href="#c${c.n}"><span><i class="lg">${name(c)}</i><i class="sm">${T().short(c.n)}</i></span></a>`:''}`;
  $('path').lastElementChild.setAttribute('aria-current',id?'true':'page');
+ // the bar and headers take the colour of the subject, or of the chapter's part
+ document.documentElement.style.setProperty('--navy',(c&&S.parts.find(p=>p.chapters.includes(c)).color)||S.color);
  id?section(c,id):c?chapter(c):subject();
  document.title=(c?name(c)+' · ':'')+S.name[L];
  math();if(typeof extra==='function')extra(L);
  $('main').scrollTo(0,0);scrollTo(0,0);
  // Going back up a level: bring the entry just left into view
- if(!id&&was&&was!==location.hash)$('main').querySelector(`.item[href="${c?was:was.split('-')[0]}"]`)?.scrollIntoView({block:'center'});
+ if(!id&&was&&was!==location.hash)$('main').querySelector(`:is(.item,.card)[href="${c?was:was.split('-')[0]}"]`)?.scrollIntoView({block:'center'});
  was=location.hash}
 $('menu').onclick=()=>$('menu').setAttribute('aria-expanded',document.body.classList.toggle('open'));
 $('side').onclick=e=>{if(e.target.closest('a'))document.body.classList.remove('open')};
