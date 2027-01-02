@@ -1,0 +1,232 @@
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>Physics · Part 4 Electricity and magnetism · Chapter 17</p>
+<h1>Current and circuits</h1>
+<p style="margin-top:16px">So far the charges have been at rest. Now they move. A steady flow of charge round a closed path carries energy from a battery to a lamp, a motor or a phone. This chapter gives the rules that every circuit obeys.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="A loop of wire joining a battery to a glowing lamp, with dots of charge moving round the loop."><path d="M90 60H410V190H90Z" fill="none" stroke="#9bc5ef" stroke-width="4"/><rect x="70" y="100" width="40" height="50" fill="#1b2a3a"/><path d="M68 112H112" stroke="#fff" stroke-width="5"/><path d="M78 138H102" stroke="#fff" stroke-width="8"/><circle cx="410" cy="125" r="26" fill="#ffc766"/><path d="M396 139l28 -28M396 111l28 28" stroke="#1b2a3a" stroke-width="3"/><circle cx="150" cy="60" r="5" fill="#fff"/><circle cx="220" cy="60" r="5" fill="#fff"/><circle cx="290" cy="60" r="5" fill="#fff"/><circle cx="360" cy="60" r="5" fill="#fff"/><circle cx="350" cy="190" r="5" fill="#fff"/><circle cx="280" cy="190" r="5" fill="#fff"/><circle cx="210" cy="190" r="5" fill="#fff"/><circle cx="140" cy="190" r="5" fill="#fff"/></svg>
+</div></div></div></header>
+
+<section class="band" id="c17-1"><div class="in"><h2>1. Electric current</h2><p class="lv"><span>Middle school</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Water flowing in a pipe is a current of water. You could measure it by counting the litres that pass one point each second. An electric current is charge flowing in a wire. We measure it by the amount of charge that passes one point each second.</p></div>
+<div class="mo" data-mo="drift"></div>
+<p class="note">Electrons jiggle about and drift slowly to the left. The current, by agreement, points the other way. At 2 A, two coulombs pass the dashed line every second.</p>
+<p>In a metal, some electrons are free to move through the whole piece (Chapter 15). When they all drift in one direction, charge is carried along the wire. The <b>current</b> \(I\) is the charge that passes a point divided by the time taken.</p>
+<div class="eq">\[I=\frac{Q}{t}\]</div>
+<p><b>In words:</b> current is charge per second. Its unit, the coulomb per second, is called the <b>ampere</b> (A), often shortened to "amp".</p>
+<p><b>With numbers:</b> if 10 C pass a point in 5 s, the current is \(10\div5=2\) A. Turned round, a current of 0.5 A flowing for 60 s carries \(0.5\times60=30\) C.</p>
+<h3>Which way does it flow?</h3>
+<p>The direction of current was agreed long before electrons were discovered. It is the direction in which positive charge would move, from the positive terminal of a battery, round the circuit, to the negative terminal. In a metal wire the moving charges are electrons, which are negative and travel the opposite way. Negative charge moving left has the same effect as positive charge moving right, so the agreement causes no trouble. It is called <b>conventional current</b>.</p>
+<h3>How fast do the electrons move?</h3>
+<p>Surprisingly slowly. A copper wire 1 mm² in cross-section contains \(8.5\times10^{28}\) free electrons in each cubic metre. For a current of 1 A, their drift speed works out at</p>
+<div class="eq">\[\frac{1}{8.5\times10^{28}\times1\times10^{-6}\times1.6\times10^{-19}}\approx7\times10^{-5}\ \text{m/s}\]</div>
+<p>This is 0.07 mm each second, about a quarter of a metre in an hour. Yet a lamp lights the moment the switch is closed. The wire is already full of electrons, and the push travels along it at close to the speed of light, so electrons everywhere in the circuit start to drift almost at once. A long hose that is already full of water behaves in the same way: water comes out of the far end as soon as the tap is opened.</p>
+<div class="box vid"><h3>Watch · videos from outside this book</h3><p><a href="https://www.youtube.com/watch?v=HXOok3mfMLM" target="_blank" rel="noopener">Electric Current: Crash Course Physics #28</a> · <a href="https://www.youtube.com/watch?v=-w-VTw0tQlE" target="_blank" rel="noopener">Circuit Analysis: Crash Course Physics #30</a> (CrashCourse, on YouTube, in English). They cover the same topics as this chapter in about ten minutes each. They move quickly and in places use mathematics that this book avoids, so watch them for the ideas and the examples, and skip over those parts.</p></div>
+</div></section>
+
+<section class="band pale" id="c17-2"><div class="in"><h2>2. Batteries and closed circuits</h2><p class="lv"><span>Middle school</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Water in a level pond does not flow. To keep water moving round a garden fountain you need a pump that lifts it, and a complete path that brings it back to the pump. A battery is the pump of an electric circuit, and the wires are the path. Break the path anywhere and the flow stops everywhere.</p></div>
+<svg viewBox="0 0 600 256" role="img" aria-label="A circuit: a battery on the left joined by wires to a lamp on the right, making a closed loop. The current arrow goes from the positive terminal round through the lamp to the negative terminal. Electrons move the opposite way."><path d="M100 123V60H500V100M500 160V200H100V137" fill="none" stroke="currentColor" stroke-width="2"/><path d="M82 123H118" stroke="var(--red)" stroke-width="4"/><path d="M91 137H109" stroke="currentColor" stroke-width="6"/><text x="70" y="126" text-anchor="middle" fill="var(--red)">+</text><text x="70" y="146" text-anchor="middle" fill="currentColor">−</text><path d="M500 100l-10 5l20 10l-20 10l20 10l-20 10l20 10l-10 5" fill="none" stroke="var(--mark)" stroke-width="3"/><g transform="translate(230 44) rotate(0.00)" fill="var(--red)"><path d="M0 -1.5H88.0v3H0Z"/><path transform="translate(100.0)" d="M0 0L-15 -7V7Z"/></g><text x="280" y="32" text-anchor="middle" fill="var(--red)">current I</text><g transform="translate(330 218) rotate(180.00)" fill="var(--mark)"><path d="M0 -1.5H88.0v3H0Z"/><path transform="translate(100.0)" d="M0 0L-15 -7V7Z"/></g><text x="280" y="244" text-anchor="middle" fill="var(--mark)">electrons move the other way</text><text x="150" y="136" text-anchor="start" fill="currentColor">battery</text><text x="478" y="136" text-anchor="end" fill="currentColor">lamp</text></svg>
+<p>A battery uses chemical reactions to keep one terminal at a higher potential than the other. The difference is its voltage (Chapter 16). When a conducting path joins the terminals, charge flows round it. Each coulomb leaves the battery with energy, gives that energy to the lamp or motor on the way, and returns to the battery to be lifted again.</p>
+<p>Three points are worth stating clearly.</p>
+<ul>
+<li><b>The path must be closed.</b> A complete loop is called a <b>circuit</b>. A switch works by opening a gap in the loop.</li>
+<li><b>Charge is not used up.</b> The current going into a lamp equals the current coming out. What the lamp takes from the charges is energy.</li>
+<li><b>The battery does not supply the charges.</b> They are already in the wires. The battery supplies the push.</li>
+</ul>
+<p>The energy a battery gives to each coulomb is called its <b>electromotive force</b>, or <b>emf</b>, written \(\varepsilon\). In spite of the name it is a voltage and not a force. A 1.5 V cell gives 1.5 J to every coulomb that passes through it.</p>
+<p>A battery gives <b>direct current</b> (DC), which always flows the same way. The sockets in a house give <b>alternating current</b> (AC), which changes direction many times each second. Chapter 19 explains why. The rules of this chapter apply to both.</p>
+</div></section>
+
+<section class="band" id="c17-3"><div class="in"><h2>3. Resistance and Ohm's law</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Blow through a wide straw and then through a thin coffee stirrer. The same push from your lungs sends much less air through the thin tube. Wires and other parts of a circuit also hold back the flow of charge, some much more than others. How strongly a part holds back the current is its resistance.</p></div>
+<p>Drifting electrons keep bumping into the vibrating atoms of the metal and handing over energy to them. That is why a wire carrying current gets warm. The <b>resistance</b> \(R\) of a component is the voltage across it divided by the current through it.</p>
+<div class="eq">\[R=\frac{V}{I}\qquad\text{so}\qquad V=IR\qquad\text{and}\qquad I=\frac{V}{R}\]</div>
+<p><b>In words:</b> resistance is the voltage needed for each ampere of current. Its unit, the volt per ampere, is called the <b>ohm</b> (Ω). The three forms say the same thing, arranged to give whichever quantity is wanted.</p>
+<p><b>With numbers:</b> a 1.5 V cell connected across 10 Ω drives \(1.5\div10=0.15\) A. To drive 2 A through 6 Ω needs \(2\times6=12\) V. If 9 V drives 0.03 A, the resistance is \(9\div0.03=300\) Ω.</p>
+<h3>Ohm's law</h3>
+<p>In 1827 Georg Ohm found that for a metal wire kept at a steady temperature, the current is proportional to the voltage. Double the voltage and the current doubles. The resistance stays the same whatever the voltage. This is <b>Ohm's law</b>. A graph of current against voltage is then a straight line through the origin.</p>
+<svg viewBox="0 0 600 272" role="img" aria-label="Graph of current against voltage for two resistors. Both are straight lines through the origin. The 4 ohm resistor reaches 3 amperes at 12 volts. The 8 ohm resistor reaches 1.5 amperes at 12 volts, so its line is half as steep."><path d="M90 40V240H540" fill="none" stroke="currentColor" stroke-width="2"/><path d="M230 240v6" stroke="currentColor" stroke-width="1.5"/><text x="230" y="262" text-anchor="middle" fill="currentColor">4 V</text><path d="M370 240v6" stroke="currentColor" stroke-width="1.5"/><text x="370" y="262" text-anchor="middle" fill="currentColor">8 V</text><path d="M510 240v6" stroke="currentColor" stroke-width="1.5"/><text x="510" y="262" text-anchor="middle" fill="currentColor">12 V</text><path d="M84 180h6" stroke="currentColor" stroke-width="1.5"/><text x="78" y="185" text-anchor="end" fill="currentColor">1 A</text><path d="M84 120h6" stroke="currentColor" stroke-width="1.5"/><text x="78" y="125" text-anchor="end" fill="currentColor">2 A</text><path d="M84 60h6" stroke="currentColor" stroke-width="1.5"/><text x="78" y="65" text-anchor="end" fill="currentColor">3 A</text><path d="M90 240L510 60" stroke="var(--red)" stroke-width="4"/><path d="M90 240L510 150.0" stroke="var(--mark)" stroke-width="4"/><text x="518" y="65" text-anchor="start" fill="var(--red)">4 Ω</text><text x="518" y="155.0" text-anchor="start" fill="var(--mark)">8 Ω</text><text x="98" y="36" text-anchor="start" fill="currentColor">current</text><text x="540" y="226" text-anchor="end" fill="currentColor">voltage</text></svg>
+<p class="note">A larger resistance gives a less steep line: less current for the same voltage.</p>
+<p>Ohm's law is not a law of nature in the way Newton's laws are. It describes how many materials behave, and some do not follow it. The filament of a lamp gets hotter as the current rises, and its resistance rises with it, so its line curves. A diode lets current pass one way and almost none the other way. For these, \(R=V\div I\) still defines the resistance at each moment, but the value changes.</p>
+</div></section>
+
+<section class="band pale" id="c17-4"><div class="in"><h2>4. What sets the resistance of a wire</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A long corridor slows a crowd more than a short one. A wide corridor lets more people through at once than a narrow one. A wire is the same for electrons. A longer wire resists more, a thicker wire resists less, and the material matters as well.</p></div>
+<p>For a wire of length \(L\) and cross-section area \(A\),</p>
+<div class="eq">\[R=\rho\,\frac{L}{A}\]</div>
+<p><b>In words:</b> resistance is proportional to the length and inversely proportional to the area. The constant \(\rho\) (the Greek letter rho) is the <b>resistivity</b> of the material, measured in ohm metres.</p>
+<div class="scroll"><table><thead><tr><th>Material at room temperature</th><th>Resistivity (Ω m)</th></tr></thead><tbody>
+<tr><td>Silver</td><td>\(1.6\times10^{-8}\)</td></tr><tr><td>Copper</td><td>\(1.7\times10^{-8}\)</td></tr><tr><td>Aluminium</td><td>\(2.8\times10^{-8}\)</td></tr><tr><td>Tungsten</td><td>\(5.6\times10^{-8}\)</td></tr><tr><td>Nichrome (heater wire)</td><td>\(1.1\times10^{-6}\)</td></tr><tr><td>Glass</td><td>\(10^{10}\) to \(10^{14}\)</td></tr><tr><td>Rubber</td><td>about \(10^{13}\)</td></tr>
+</tbody></table></div>
+<p>The range is enormous. Rubber resists more than a billion billion times as strongly as copper. This is the difference between conductors and insulators, now given as a number.</p>
+<p><b>With numbers:</b> a copper wire 1 m long with a cross-section of 1 mm², which is \(1\times10^{-6}\) m², has \(R=1.7\times10^{-8}\times1\div(1\times10^{-6})=0.017\) Ω. The same wire made of nichrome has \(1.1\) Ω. Connecting wires are made of copper so that their resistance can usually be ignored. Heater elements are made of nichrome so that the heat appears where it is wanted.</p>
+<p>Temperature matters too. In a hot metal the atoms vibrate more and the electrons collide more often, so resistance rises. A tungsten lamp filament has about ten times the resistance when glowing as when cold. Some materials, cooled far enough, lose all resistance and become <b>superconductors</b>. A current started in a superconducting ring keeps flowing for years with no battery.</p>
+</div></section>
+
+<section class="band" id="c17-5"><div class="in"><h2>5. Electric power</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Every electrical appliance has a number of watts printed on it: 10 W for a lamp, 2000 W for a kettle. The number says how fast the appliance takes energy. The electricity bill charges for the total energy taken, which is that rate multiplied by the time it was switched on.</p></div>
+<p>Each coulomb that passes through a component across a voltage \(V\) hands over \(V\) joules. With a current \(I\), there are \(I\) coulombs each second. So the energy handed over each second, the <b>power</b> (Chapter 5), is</p>
+<div class="eq">\[P=VI\]</div>
+<p><b>In words:</b> power is voltage times current. Volts times amperes gives joules per second, which are watts.</p>
+<p>For a resistor, \(V=IR\) lets us write the same power in two more ways.</p>
+<div class="eq">\[P=I^2R\qquad P=\frac{V^2}{R}\]</div>
+<p><b>With numbers:</b> a 60 W lamp on a 220 V supply carries \(60\div220=0.27\) A. Its resistance is \(220^2\div60\approx810\) Ω. A 2000 W kettle carries \(2000\div220=9.1\) A, more than thirty times as much.</p>
+<h3>Energy and the kilowatt hour</h3>
+<p>Energy is power times time. The kettle running for 3 minutes (180 s) takes \(2000\times180=360\,000\) J. Joules are small for household use, so suppliers sell energy by the <b>kilowatt hour</b> (kWh): the energy taken by 1 kW in 1 hour, which is \(1000\times3600=3.6\times10^{6}\) J. The kettle used \(2\ \text{kW}\times0.05\ \text{h}=0.1\) kWh.</p>
+<h3>Why power lines use high voltage</h3>
+<p>Wires waste power as heat at the rate \(I^2R\). A power station that sends out 1 000 000 W at 10 000 V must send 100 A. In a line of resistance 5 Ω, the loss is \(100^2\times5=50\,000\) W, which is 5% of the power. At 100 000 V the current is only 10 A and the loss is \(10^2\times5=500\) W. Ten times the voltage cuts the loss a hundred times. This is why long-distance lines run at hundreds of thousands of volts.</p>
+</div></section>
+
+<section class="band pale" id="c17-6"><div class="in"><h2>6. Series circuits</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Cars on a single-lane road must all pass through every narrow stretch, one after another. Components joined in a single line, with no side roads, are in series. The same current has to pass through each one in turn.</p></div>
+<svg viewBox="0 0 600 220" role="img" aria-label="Series circuit. An 18 volt battery, then a 3 ohm resistor and a 6 ohm resistor one after the other on a single loop. The current is 2 amperes everywhere. The voltages across the resistors are 6 volts and 12 volts."><path d="M100 123V60H200M260 60H360M420 60H500V200H100V137" fill="none" stroke="currentColor" stroke-width="2"/><path d="M82 123H118" stroke="var(--red)" stroke-width="4"/><path d="M91 137H109" stroke="currentColor" stroke-width="6"/><text x="70" y="126" text-anchor="middle" fill="var(--red)">+</text><text x="70" y="146" text-anchor="middle" fill="currentColor">−</text><path d="M200 60l5 -10l10 20l10 -20l10 20l10 -20l10 20l5 -10" fill="none" stroke="var(--mark)" stroke-width="3"/><path d="M360 60l5 -10l10 20l10 -20l10 20l10 -20l10 20l5 -10" fill="none" stroke="var(--mark)" stroke-width="3"/><text x="230" y="36" text-anchor="middle" fill="currentColor">3 Ω</text><text x="390" y="36" text-anchor="middle" fill="currentColor">6 Ω</text><text x="230" y="96" text-anchor="middle" fill="var(--red)">6 V</text><text x="390" y="96" text-anchor="middle" fill="var(--red)">12 V</text><text x="150" y="136" text-anchor="start" fill="currentColor">18 V</text><g transform="translate(330 186) rotate(180.00)" fill="var(--red)"><path d="M0 -1.5H48.0v3H0Z"/><path transform="translate(60.0)" d="M0 0L-15 -7V7Z"/></g><text x="300" y="176" text-anchor="middle" fill="var(--red)">2 A</text></svg>
+<p>Two rules describe a series circuit.</p>
+<ul>
+<li><b>The current is the same everywhere.</b> Charge cannot pile up or leak away, so what flows into one component flows out of it and into the next.</li>
+<li><b>The voltages add up to the battery voltage.</b> Each coulomb spends part of its energy in each component and all of it by the time it gets back.</li>
+</ul>
+<p>With resistors \(R_1\) and \(R_2\) carrying current \(I\), the voltages are \(IR_1\) and \(IR_2\). Their sum is \(I(R_1+R_2)\). The pair behaves as a single resistance</p>
+<div class="eq">\[R=R_1+R_2\]</div>
+<p><b>With numbers:</b> 3 Ω and 6 Ω in series across 18 V.</p>
+<div class="scroll"><table><thead><tr><th>Quantity</th><th>Calculation</th><th>Result</th></tr></thead><tbody>
+<tr><td>Total resistance</td><td>\(3+6\)</td><td>9 Ω</td></tr>
+<tr><td>Current</td><td>\(18\div9\)</td><td>2 A</td></tr>
+<tr><td>Voltage across 3 Ω</td><td>\(2\times3\)</td><td>6 V</td></tr>
+<tr><td>Voltage across 6 Ω</td><td>\(2\times6\)</td><td>12 V</td></tr>
+<tr><td>Power in each</td><td>\(6\times2\) and \(12\times2\)</td><td>12 W and 24 W</td></tr>
+</tbody></table></div>
+<p>The voltage is shared in proportion to the resistances: the 6 Ω resistor has twice the resistance and takes twice the voltage. The battery supplies \(18\times2=36\) W, which equals \(12+24\). Energy is conserved.</p>
+<p>A series circuit has one weakness. If any component breaks, the loop is open and everything stops. Old strings of festive lights went dark when a single bulb failed.</p>
+</div></section>
+
+<section class="band" id="c17-7"><div class="in"><h2>7. Parallel circuits</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Open a second checkout in a shop and the queue moves faster, even if the new checkout is a slow one. Every extra path lets more through. Components on separate branches between the same two points are in parallel. Adding a branch always makes it easier for current to flow.</p></div>
+<svg viewBox="0 0 600 220" role="img" aria-label="Parallel circuit. An 18 volt battery with a 3 ohm resistor and a 6 ohm resistor on two separate branches between the same two wires. The battery current of 9 amperes splits into 6 amperes through the 3 ohm resistor and 3 amperes through the 6 ohm resistor."><path d="M100 123V60H460V100M460 160V200H100V137M300 60V100M300 160V200" fill="none" stroke="currentColor" stroke-width="2"/><path d="M82 123H118" stroke="var(--red)" stroke-width="4"/><path d="M91 137H109" stroke="currentColor" stroke-width="6"/><text x="70" y="126" text-anchor="middle" fill="var(--red)">+</text><text x="70" y="146" text-anchor="middle" fill="currentColor">−</text><path d="M300 100l-10 5l20 10l-20 10l20 10l-20 10l20 10l-10 5" fill="none" stroke="var(--mark)" stroke-width="3"/><path d="M460 100l-10 5l20 10l-20 10l20 10l-20 10l20 10l-10 5" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="300" cy="60" r="4" fill="currentColor"/><circle cx="300" cy="200" r="4" fill="currentColor"/><text x="322" y="126" text-anchor="start" fill="currentColor">3 Ω</text><text x="322" y="148" text-anchor="start" fill="var(--red)">6 A</text><text x="482" y="126" text-anchor="start" fill="currentColor">6 Ω</text><text x="482" y="148" text-anchor="start" fill="var(--red)">3 A</text><text x="150" y="136" text-anchor="start" fill="currentColor">18 V</text><g transform="translate(170 44) rotate(0.00)" fill="var(--red)"><path d="M0 -1.5H48.0v3H0Z"/><path transform="translate(60.0)" d="M0 0L-15 -7V7Z"/></g><text x="200" y="32" text-anchor="middle" fill="var(--red)">9 A</text></svg>
+<p>Two rules describe a parallel circuit.</p>
+<ul>
+<li><b>The voltage is the same across every branch.</b> Both ends of each branch are joined to the same two wires.</li>
+<li><b>The branch currents add up to the total current.</b> Charge reaching a junction divides among the branches, and none is lost.</li>
+</ul>
+<p>With voltage \(V\) across \(R_1\) and \(R_2\), the currents are \(V\div R_1\) and \(V\div R_2\). The total is \(V\div R\) for the single resistance that would replace the pair, so</p>
+<div class="eq">\[\frac1R=\frac1{R_1}+\frac1{R_2}\]</div>
+<p><b>With numbers:</b> 3 Ω and 6 Ω in parallel across 18 V.</p>
+<div class="scroll"><table><thead><tr><th>Quantity</th><th>Calculation</th><th>Result</th></tr></thead><tbody>
+<tr><td>Current in 3 Ω</td><td>\(18\div3\)</td><td>6 A</td></tr>
+<tr><td>Current in 6 Ω</td><td>\(18\div6\)</td><td>3 A</td></tr>
+<tr><td>Total current</td><td>\(6+3\)</td><td>9 A</td></tr>
+<tr><td>Combined resistance</td><td>\(18\div9\), or \(\tfrac13+\tfrac16=\tfrac12\)</td><td>2 Ω</td></tr>
+<tr><td>Power in each</td><td>\(18\times6\) and \(18\times3\)</td><td>108 W and 54 W</td></tr>
+</tbody></table></div>
+<p>The combined resistance, 2 Ω, is smaller than either resistor. The smaller resistor carries the larger current and takes the larger power. This is the reverse of the series case, where the larger resistor took more power.</p>
+<p>The sockets and lamps of a house are wired in parallel. Each one gets the full supply voltage and works whether or not the others are switched on. Every appliance switched on adds its current to the total in the supply wires. If the total becomes too large the wires overheat, so a <b>fuse</b> or <b>circuit breaker</b> opens the circuit first.</p>
+<div class="box"><h3>Compare with capacitors</h3><p>Resistances add in series and capacitances add in parallel (Chapter 16). The rules are swapped. A resistor holds back current, while a capacitor stores charge, so joining things side by side lowers resistance but raises capacitance.</p></div>
+</div></section>
+
+<section class="band pale" id="c17-8"><div class="in"><h2>8. Kirchhoff's rules</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Two simple ideas have run through the last two sections. Charge does not pile up anywhere, and a coulomb that goes right round a loop ends with the energy it started with. Gustav Kirchhoff wrote these down as two rules that work for any circuit, however tangled.</p></div>
+<ul>
+<li><b>Junction rule.</b> The currents flowing into a junction add up to the currents flowing out. This is conservation of charge.</li>
+<li><b>Loop rule.</b> Going once round any closed loop, the rises in potential add up to the falls. This is conservation of energy.</li>
+</ul>
+<p>When following a loop, a battery crossed from its negative to its positive terminal is a rise of \(\varepsilon\). A resistor crossed in the direction of the current is a fall of \(IR\).</p>
+<h3>A circuit with a junction</h3>
+<svg viewBox="0 0 600 220" role="img" aria-label="A 12 volt battery joined to a 2 ohm resistor, followed by a junction where the wire splits into two branches holding a 6 ohm and a 3 ohm resistor. The current is 3 amperes in the 2 ohm resistor, 1 ampere in the 6 ohm and 2 amperes in the 3 ohm."><path d="M100 123V60H200M260 60H520V100M520 160V200H100V137M380 60V100M380 160V200" fill="none" stroke="currentColor" stroke-width="2"/><path d="M82 123H118" stroke="var(--red)" stroke-width="4"/><path d="M91 137H109" stroke="currentColor" stroke-width="6"/><text x="70" y="126" text-anchor="middle" fill="var(--red)">+</text><text x="70" y="146" text-anchor="middle" fill="currentColor">−</text><path d="M200 60l5 -10l10 20l10 -20l10 20l10 -20l10 20l5 -10" fill="none" stroke="var(--mark)" stroke-width="3"/><path d="M380 100l-10 5l20 10l-20 10l20 10l-20 10l20 10l-10 5" fill="none" stroke="var(--mark)" stroke-width="3"/><path d="M520 100l-10 5l20 10l-20 10l20 10l-20 10l20 10l-10 5" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="380" cy="60" r="4" fill="currentColor"/><circle cx="380" cy="200" r="4" fill="currentColor"/><text x="230" y="36" text-anchor="middle" fill="currentColor">2 Ω</text><text x="230" y="96" text-anchor="middle" fill="var(--red)">3 A</text><text x="402" y="126" text-anchor="start" fill="currentColor">6 Ω</text><text x="402" y="148" text-anchor="start" fill="var(--red)">1 A</text><text x="542" y="126" text-anchor="start" fill="currentColor">3 Ω</text><text x="542" y="148" text-anchor="start" fill="var(--red)">2 A</text><text x="150" y="136" text-anchor="start" fill="currentColor">12 V</text><text x="380" y="40" text-anchor="middle" fill="currentColor">junction</text></svg>
+<p>The 6 Ω and 3 Ω resistors are in parallel: \(\tfrac16+\tfrac13=\tfrac12\), so together they act as 2 Ω. This is in series with the other 2 Ω, giving 4 Ω in all. The battery current is \(12\div4=3\) A. The 2 Ω resistor takes \(3\times2=6\) V, which leaves 6 V across the parallel pair. Their currents are \(6\div6=1\) A and \(6\div3=2\) A.</p>
+<p>Now check both rules. At the junction, 3 A flows in and \(1+2=3\) A flows out. Round the loop through the battery, the 2 Ω resistor and the 6 Ω resistor: a rise of 12 V, then falls of 6 V and 6 V. Round the loop through the 3 Ω resistor instead, the falls are again 6 V and \(2\times3=6\) V. Both rules hold.</p>
+<h3>Two batteries in one loop</h3>
+<p>A 12 V battery and a 4 V battery are joined in one loop with resistors of 2 Ω and 6 Ω. The batteries face opposite ways, positive terminal to positive terminal. Go round in the direction the 12 V battery drives: a rise of 12 V, a fall of 4 V through the smaller battery (crossed from positive to negative), and falls of \(2I\) and \(6I\).</p>
+<div class="eq">\[12-4-2I-6I=0\qquad\text{so}\qquad I=\frac{8}{8}=1\ \text{A}\]</div>
+<p>The stronger battery wins, and current is forced backwards through the weaker one. Energy is being put into the 4 V battery at \(4\times1=4\) W. This is what happens when a rechargeable battery is charged.</p>
+<p>For circuits with several loops the rules give several equations to be solved together. The method is the same: name the currents, write the junction rule and the loop rule, and solve.</p>
+</div></section>
+
+<section class="band" id="c17-9"><div class="in"><h2>9. Real batteries and meters</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Car headlamps dim for a moment when the engine is started. The starter motor draws a very large current, and the battery cannot hold its full voltage while supplying it. Every real battery behaves as if a small resistor were hidden inside it.</p></div>
+<svg viewBox="0 0 600 238" role="img" aria-label="A real battery drawn as an ideal 1.5 volt cell in series with a small internal resistance of 0.5 ohm, inside a dashed box. It is connected to a 2.5 ohm resistor. The current is 0.5 ampere and the voltage across the terminals is 1.25 volts."><path d="M140 93V60H480V100M480 160V200H140V187M140 107V127" fill="none" stroke="currentColor" stroke-width="2"/><path d="M122 93H158" stroke="var(--red)" stroke-width="4"/><path d="M131 107H149" stroke="currentColor" stroke-width="6"/><text x="110" y="96" text-anchor="middle" fill="var(--red)">+</text><text x="110" y="116" text-anchor="middle" fill="currentColor">−</text><path d="M140 127l-10 5l20 10l-20 10l20 10l-20 10l20 10l-10 5" fill="none" stroke="var(--red)" stroke-width="3"/><path d="M480 100l-10 5l20 10l-20 10l20 10l-20 10l20 10l-10 5" fill="none" stroke="var(--mark)" stroke-width="3"/><rect x="96" y="70" width="176" height="124" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 6"/><text x="166" y="106" text-anchor="start" fill="currentColor">ε = 1.5 V</text><text x="166" y="162" text-anchor="start" fill="var(--red)">r = 0.5 Ω</text><text x="502" y="136" text-anchor="start" fill="currentColor">2.5 Ω</text><text x="184" y="226" text-anchor="middle" fill="currentColor">real battery</text><g transform="translate(290 44) rotate(0.00)" fill="var(--red)"><path d="M0 -1.5H48.0v3H0Z"/><path transform="translate(60.0)" d="M0 0L-15 -7V7Z"/></g><text x="320" y="32" text-anchor="middle" fill="var(--red)">0.5 A</text><text x="374" y="136" text-anchor="middle" fill="currentColor">terminals: 1.25 V</text></svg>
+<p>The chemicals inside a battery resist the flow of charge a little. We picture a real battery as an ideal one of emf \(\varepsilon\) in series with an <b>internal resistance</b> \(r\). When a current \(I\) flows, the voltage \(Ir\) is lost inside. The voltage between the terminals is what is left.</p>
+<div class="eq">\[V=\varepsilon-Ir\]</div>
+<p><b>In words:</b> terminal voltage equals emf minus current times internal resistance. With no current, the terminal voltage equals the emf. The more current is drawn, the lower it falls.</p>
+<p><b>With numbers:</b> a cell with \(\varepsilon=1.5\) V and \(r=0.5\) Ω is connected to a 2.5 Ω lamp. The total resistance is 3 Ω, so \(I=1.5\div3=0.5\) A. The terminal voltage is \(1.5-0.5\times0.5=1.25\) V, which is also \(0.5\times2.5\), the voltage across the lamp.</p>
+<p>A car battery has \(\varepsilon=12\) V and \(r\) of about 0.02 Ω. When the starter draws 200 A, the terminal voltage falls to \(12-200\times0.02=8\) V, and the lamps dim. If the terminals of a battery are joined by a thick wire, a <b>short circuit</b>, only \(r\) limits the current. For the car battery that is \(12\div0.02=600\) A, enough to melt the wire. This is why short circuits are dangerous.</p>
+<h3>Measuring current and voltage</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Meter</th><th>How it is connected</th><th>Why</th></tr></thead><tbody>
+<tr><td><b>Ammeter</b> (measures current)</td><td>In series, so the current flows through it</td><td>Its own resistance is made very small, so that it hardly changes the current it measures.</td></tr>
+<tr><td><b>Voltmeter</b> (measures voltage)</td><td>In parallel, across the two points</td><td>Its own resistance is made very large, so that it draws almost no current of its own.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band pale" id="c17-10"><div class="in"><h2>10. Charging a capacitor through a resistor</h2><p class="lv"><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Fill a bottle by holding it under water with a small hole in its cap. Water rushes in at first. As the bottle fills, the push gets weaker and the flow slows to a trickle. A capacitor fills with charge in the same way when it is charged through a resistor. It fills quickly at first and then more and more slowly.</p></div>
+<div class="mo" data-mo="rc"></div>
+<p class="note">A 100 μF capacitor charges from a 12 V battery through 10 000 Ω. Every 0.7 s the gap between the capacitor voltage and 12 V is halved.</p>
+<p>A battery of 12 V is connected through a resistor \(R=10\,000\) Ω to an empty capacitor \(C=100\) μF. By the loop rule, the battery voltage is shared between the resistor and the capacitor.</p>
+<ul>
+<li>At the start the capacitor has no voltage, so all 12 V is across the resistor. The current is \(12\div10\,000=1.2\) mA (thousandths of an ampere).</li>
+<li>As charge arrives, the capacitor voltage rises. Less voltage is left for the resistor, so the current falls.</li>
+<li>A smaller current charges the capacitor more slowly. The voltage creeps towards 12 V and the current towards zero.</li>
+</ul>
+<p>The rate of filling is always proportional to the gap that remains. Chapter 1 met the same pattern with an object approaching its terminal speed, and the same rule holds here. <b>The gap is halved in equal times.</b> The halving time is about \(0.7\times RC\).</p>
+<div class="eq">\[RC=10\,000\ \Omega\times100\times10^{-6}\ \text{F}=1\ \text{s}\qquad\text{halving time}\approx0.7\ \text{s}\]</div>
+<p>The product \(RC\) is called the <b>time constant</b>. Ohms times farads gives seconds. A larger resistor lets less current through and a larger capacitor needs more charge, so either one makes the charging slower.</p>
+<div class="scroll"><table><thead><tr><th>Time (s)</th><th>0</th><th>0.7</th><th>1.4</th><th>2.1</th><th>2.8</th><th>3.5</th></tr></thead><tbody>
+<tr><td>Gap to 12 V (V)</td><td>12</td><td>6</td><td>3</td><td>1.5</td><td>0.75</td><td>0.38</td></tr>
+<tr><td>Capacitor voltage (V)</td><td>0</td><td>6</td><td>9</td><td>10.5</td><td>11.25</td><td>11.62</td></tr>
+<tr><td>Current (mA)</td><td>1.2</td><td>0.6</td><td>0.3</td><td>0.15</td><td>0.075</td><td>0.038</td></tr>
+</tbody></table></div>
+<p>After five halvings the capacitor is about 97% full. Discharging follows the same rule in reverse. Connect the charged capacitor across the resistor alone, and its voltage halves every 0.7 s: 12, 6, 3, 1.5 V.</p>
+<p>Circuits like this set the timing in many devices: the blinking of an indicator lamp, the delay before a light switches off, the pause between the beats of a pacemaker.</p>
+</div></section>
+
+<section class="band" id="c17-11"><div class="in"><h2>11. Common misconceptions</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>People often say that a lamp "uses up electricity". The current that leaves a lamp is exactly as large as the current that enters it. What the lamp takes is energy, and what the electricity company sells is energy.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Misconception</th><th>Correct understanding</th></tr></thead><tbody>
+<tr><td><b>Current is used up as it goes round a circuit.</b></td><td>Current is the same all the way round a single loop. Energy is what is transferred.</td></tr>
+<tr><td><b>A battery is a store of charge that slowly empties.</b></td><td>The charges are already in the wires. A battery stores chemical energy and uses it to push them round.</td></tr>
+<tr><td><b>Electrons race round the circuit at nearly the speed of light.</b></td><td>They drift at less than a millimetre per second. It is the push that travels fast.</td></tr>
+<tr><td><b>A battery always supplies the same current.</b></td><td>It supplies roughly the same voltage. The current depends on what is connected to it.</td></tr>
+<tr><td><b>Adding a resistor always reduces the current from the battery.</b></td><td>In series it does. In parallel it opens another path, and the battery current rises.</td></tr>
+<tr><td><b>Current takes only the path of least resistance.</b></td><td>It takes every available path. More flows through the paths of lower resistance.</td></tr>
+<tr><td><b>High voltage is always dangerous and low voltage always safe.</b></td><td>Harm depends on the current through the body and how long it flows. A static spark of thousands of volts carries very little charge. Mains voltage can drive a deadly current.</td></tr>
+<tr><td><b>A larger resistance always gives more heat.</b></td><td>With the same current (series), yes: \(P=I^2R\). With the same voltage (parallel), the smaller resistance heats more: \(P=V^2\div R\).</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band pale" id="c17-12"><div class="in"><h2>12. Problems</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span><span>University</span></p>
+<h3>Foundation</h3>
+<p><b>Problem 1.</b> A current of 0.3 A flows through a lamp for 2 minutes. (a) How much charge passes through the lamp? (b) How many electrons is that? (The charge of one electron is \(1.6\times10^{-19}\) C.)</p>
+<details><summary>Solution</summary>
+<p>(a) \(Q=It=0.3\times120=36\) C.</p>
+<p>(b) \(36\div(1.6\times10^{-19})\approx2.3\times10^{20}\) electrons.</p>
+</details>
+<p><b>Problem 2.</b> A 4.5 V battery is connected across a 15 Ω resistor. Find (a) the current, (b) the power, and (c) the energy transferred in 1 minute.</p>
+<details><summary>Solution</summary>
+<p>(a) \(I=V\div R=4.5\div15=0.3\) A.</p>
+<p>(b) \(P=VI=4.5\times0.3=1.35\) W.</p>
+<p>(c) \(1.35\times60=81\) J.</p>
+</details>
+<h3>High school and CSAT level</h3>
+<p><b>Problem 3.</b> Resistors of 4 Ω and 12 Ω are connected to a 24 V battery, first in series and then in parallel. For each case find the combined resistance, the current from the battery, and the total power.</p>
+<details><summary>Solution</summary>
+<p>Series: \(R=4+12=16\) Ω. \(I=24\div16=1.5\) A. \(P=24\times1.5=36\) W. (The voltages are 6 V and 18 V.)</p>
+<p>Parallel: the branch currents are \(24\div4=6\) A and \(24\div12=2\) A, so the battery supplies 8 A. \(R=24\div8=3\) Ω. \(P=24\times8=192\) W.</p>
+<p>The same two resistors take more than five times the power in parallel.</p>
+</details>
+<p><b>Problem 4.</b> A heater is marked "220 V, 1100 W". (a) Find its current and resistance in normal use. (b) It is taken to a country where the supply is 110 V. What power does it give there, if its resistance stays the same?</p>
+<details><summary>Solution</summary>
+<p>(a) \(I=P\div V=1100\div220=5\) A. \(R=V\div I=220\div5=44\) Ω.</p>
+<p>(b) \(P=V^2\div R=110^2\div44=275\) W. Half the voltage gives a quarter of the power, because the current is halved as well.</p>
+</details>
+<h3>University level</h3>
+<p><b>Problem 5.</b> A battery has an emf of 9 V and an internal resistance of 1 Ω. (a) It is connected to an 8 Ω resistor. Find the current, the terminal voltage, the power delivered to the resistor and the power wasted inside the battery. (b) Repeat for a 1 Ω resistor. What do you notice?</p>
+<details><summary>Solution</summary>
+<p>(a) \(I=9\div(8+1)=1\) A. Terminal voltage \(=9-1\times1=8\) V. Power in the resistor \(=8\times1=8\) W. Power wasted \(=I^2r=1\) W. The battery's chemicals supply \(9\times1=9\) W in all.</p>
+<p>(b) \(I=9\div(1+1)=4.5\) A. Terminal voltage \(=9-4.5=4.5\) V. Power in the resistor \(=4.5\times4.5\approx20\) W. Power wasted \(=4.5^2\times1\approx20\) W.</p>
+<p>The smaller resistor receives more power, but half of all the energy is now wasted as heat inside the battery, and the terminal voltage has fallen to half the emf.</p>
+</details>
+<p><b>Problem 6.</b> A 24 V battery is connected to a 4 Ω resistor, which is followed by a 12 Ω and a 6 Ω resistor in parallel with each other. (a) Find the current in each resistor. (b) Check the junction rule and the loop rule. (c) Find the power in each resistor and compare the total with the power supplied.</p>
+<details><summary>Solution</summary>
+<p>(a) The parallel pair: \(\tfrac1{12}+\tfrac16=\tfrac3{12}=\tfrac14\), so 4 Ω. Total \(4+4=8\) Ω. Battery current \(24\div8=3\) A, which flows through the 4 Ω resistor. It takes \(3\times4=12\) V, leaving 12 V across the pair. Currents: \(12\div12=1\) A and \(12\div6=2\) A.</p>
+<p>(b) Junction: 3 A in, \(1+2=3\) A out. Loop through the 12 Ω branch: \(24-12-12=0\). Loop through the 6 Ω branch: \(24-12-2\times6=0\).</p>
+<p>(c) \(P=I^2R\): \(3^2\times4=36\) W, \(1^2\times12=12\) W, \(2^2\times6=24\) W. Total 72 W. The battery supplies \(24\times3=72\) W.</p>
+</details>
+</div></section>
