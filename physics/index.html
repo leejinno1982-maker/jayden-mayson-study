@@ -1707,6 +1707,448 @@ a.card{transition:transform .2s}a.card:hover{transform:translateY(-4px)}a.card:h
 </details>
 </div></section>
 </template>
+<template id="c4-en">
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>Physics · Part 1 Mechanics · Chapter 4</p>
+<h1>Applying Newton’s laws</h1>
+<p style="margin-top:16px">Chapter 3 gave three laws. This chapter puts them to work on friction, ropes and pulleys, slopes and bends in the road. The method is the same every time: choose an object, draw the forces on it, and let the second law do the rest.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="A block on a slope with arrows for the forces on it."><path d="M40 210H440V-90" stroke="none" fill="none"/><path d="M40 210H440L440 60Z" fill="none" stroke="#9bc5ef" stroke-width="3"/><g transform="translate(240 135) rotate(-20.56)"><rect x="-40" y="-52" width="80" height="50" rx="5" fill="none" stroke="#fff" stroke-width="3"/></g><g transform="translate(232 112) rotate(90.00)" fill="#ffc766"><path d="M0 -2.5H76.0v5H0Z"/><path transform="translate(88.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(232 112) rotate(-110.73)" fill="#fff"><path d="M0 -2.0H67.1v4H0Z"/><path transform="translate(79.1)" d="M0 0L-15 -7V7Z"/></g></svg>
+</div></div></div></header>
+
+<section class="band" id="c4-1"><div class="in"><h2>1. One method for every problem</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A mechanic who meets a strange engine does not guess. She checks the fuel, the spark and the air, in the same order every time. Force problems can be handled the same way. They look different from one another, but one routine opens all of them.</p></div>
+<p>Every problem in this chapter is solved with the steps below. They are the steps of Chapter 3, Section 8, with one addition: the choice of directions.</p>
+<div class="box">
+<h3>The routine</h3>
+<p>1. Choose the object. If several things move together, you may treat them as one object or take them one at a time.</p>
+<p>2. Draw a free-body diagram: the weight, then one force for each thing that touches the object.</p>
+<p>3. Choose two directions at right angles. Make one of them the direction in which the object accelerates, or could accelerate.</p>
+<p>4. In the direction with no acceleration, the forces balance. This usually gives the normal force.</p>
+<p>5. In the direction of the acceleration, the net force equals mass times acceleration.</p>
+</div>
+<p>Step 3 saves a great deal of work. On a level floor the natural directions are along the floor and straight up. On a slope they are along the slope and straight out of it. For an object moving in a circle they are towards the centre and along the path.</p>
+<p>Unless a problem says otherwise, this chapter uses \(g=10\) N per kilogram, so a mass of 1 kg weighs 10 N.</p>
+</div></section>
+
+<section class="band pale" id="c4-2"><div class="in"><h2>2. Friction</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Try to slide a heavy wardrobe. You push and nothing happens. You push harder and still nothing. Then suddenly it breaks free, and to your surprise it is easier to keep it moving than it was to start it. Friction behaved in two different ways, before and after the wardrobe began to slide.</p></div>
+<h3>Friction at rest</h3>
+<p>A box of mass 10 kg stands on a floor. Push it sideways with 10 N and it does not move. The net force must be zero, so the floor must be pushing back along the surface with exactly 10 N. Push with 30 N and the box still does not move. Friction is now 30 N. Friction on an object at rest is called <b>static friction</b>. It is not a fixed amount. It adjusts itself to match the push, whatever is needed to prevent sliding.</p>
+<p>It cannot grow for ever. At some push the surfaces let go and the box starts to slide. The largest value static friction can reach is called the <b>maximum static friction</b>.</p>
+<h3>Friction while sliding</h3>
+<p>Once the box is sliding, the friction on it is called <b>kinetic friction</b>. It points against the sliding. It stays nearly the same whether the box slides slowly or quickly, and it is usually smaller than the maximum static friction. That is why the wardrobe is easier to keep moving than to start.</p>
+<svg viewBox="0 0 600 300" role="img" aria-label="Graph of friction against push. Friction rises in step with the push up to 50 N, then drops to a steady 40 N once the box slides."><path d="M70 20V250H570" fill="none" stroke="currentColor" stroke-width="2"/><path d="M70 250L270 50" stroke="var(--mark)" stroke-width="4" fill="none"/><path d="M270 50V90" stroke="var(--mark)" stroke-width="2" stroke-dasharray="5 4"/><path d="M270 90H560" stroke="var(--red)" stroke-width="4" fill="none"/><path d="M70 50H270M70 90H270M270 250V90" stroke="var(--line)" stroke-dasharray="4 5"/><text x="60" y="55" text-anchor="end" fill="currentColor">50</text><text x="60" y="95" text-anchor="end" fill="currentColor">40</text><text x="270" y="272" text-anchor="middle" fill="currentColor">50</text><text x="70" y="272" text-anchor="middle" fill="currentColor">0</text><text x="330" y="290" text-anchor="middle" fill="currentColor">Push (N)</text><text transform="rotate(-90 22 150)" x="22" y="150" text-anchor="middle" fill="currentColor">Friction (N)</text><text x="150" y="120" text-anchor="middle" fill="currentColor">at rest</text><text x="420" y="78" text-anchor="middle" fill="currentColor">sliding</text></svg>
+<p class="note">Friction on the 10 kg box as the push is slowly increased. Up to 50 N the friction matches the push and the box stays at rest. Beyond that the box slides and the friction is 40 N.</p>
+<h3>What friction depends on</h3>
+<p>Put a second box on top of the first and it becomes about twice as hard to start and to slide. Experiments show that both the maximum static friction and the kinetic friction are proportional to the normal force, the force with which the surfaces press together. The ratio of friction to normal force is called the <b>coefficient of friction</b>, written with the Greek letter \(\mu\), read “mu”. There is one for starting, \(\mu_s\), and one for sliding, \(\mu_k\).</p>
+<div class="eq">\[f_{\text{max}}=\mu_s N,\qquad f_k=\mu_k N\]</div>
+<p>In words: the largest possible static friction is \(\mu_s\) times the normal force, and the kinetic friction is \(\mu_k\) times the normal force. For the 10 kg box on a level floor the normal force equals the weight, 100 N. The graph shows a maximum static friction of 50 N, so \(\mu_s=50\div100=0.5\). The kinetic friction is 40 N, so \(\mu_k=40\div100=0.4\). A coefficient is a ratio of two forces, so it has no unit.</p>
+<div class="scroll"><table><thead><tr><th>Surfaces</th><th>\(\mu_s\) (starting)</th><th>\(\mu_k\) (sliding)</th></tr></thead><tbody>
+<tr><td>Rubber tyre on a dry road</td><td>about 0.9</td><td>about 0.7</td></tr>
+<tr><td>Rubber tyre on a wet road</td><td>about 0.6</td><td>about 0.4</td></tr>
+<tr><td>Wood on wood</td><td>about 0.5</td><td>about 0.3</td></tr>
+<tr><td>Steel skate on ice</td><td>about 0.03</td><td>about 0.01</td></tr>
+</tbody></table></div>
+<p class="note">These are rough values. Real surfaces vary with dirt, moisture and temperature.</p>
+<p>Two things friction hardly depends on are surprising. It is almost the same whether a brick lies on its wide face or stands on its narrow end, so the area of contact hardly matters. And kinetic friction hardly changes with the speed of sliding.</p>
+<h3>Why friction exists</h3>
+<p>Even a polished surface is rough when seen under a microscope. Two surfaces touch only at the tips of their bumps. At those tiny points the materials press together hard and stick. Sliding means breaking these sticking points again and again. Pressing the surfaces together harder makes more of them, which is why friction grows with the normal force.</p>
+<p>Friction is often useful. Without it you could not walk, a car could not start, stop or turn, and a knot would not hold.</p>
+</div></section>
+
+<section class="band" id="c4-3"><div class="in"><h2>3. Solving problems with friction</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A car travelling twice as fast does not need twice the distance to stop. It needs four times the distance. Drivers who know this leave long gaps on fast roads. The reason comes straight out of friction and the second law.</p></div>
+<h3>Will it move, and how fast?</h3>
+<p>Take the 10 kg box again, with \(\mu_s=0.5\) and \(\mu_k=0.4\). Vertically nothing accelerates, so the normal force equals the weight, 100 N. The maximum static friction is \(0.5\times100=50\) N and the kinetic friction is \(0.4\times100=40\) N.</p>
+<div class="scroll"><table><thead><tr><th>Push (N)</th><th>Does it slide?</th><th>Friction (N)</th><th>Net force (N)</th><th>Acceleration (m/s²)</th></tr></thead><tbody>
+<tr><td>30</td><td>No. 30 is less than 50.</td><td>30 (static)</td><td>0</td><td>0</td></tr>
+<tr><td>50</td><td>On the point of sliding.</td><td>50 (static, maximum)</td><td>0</td><td>0</td></tr>
+<tr><td>60</td><td>Yes.</td><td>40 (kinetic)</td><td>\(60-40=20\)</td><td>\(20\div10=2\)</td></tr>
+<tr><td>100</td><td>Yes.</td><td>40 (kinetic)</td><td>\(100-40=60\)</td><td>\(60\div10=6\)</td></tr>
+</tbody></table></div>
+<p>Always test first whether the object slides. The formula \(\mu_s N\) gives only the limit of static friction, not its actual value. Below the limit, static friction is whatever balances the other forces.</p>
+<h3>Stopping distance</h3>
+<p>A car of mass \(m\) brakes so hard on a level road that its wheels lock and the tyres slide. The only horizontal force is kinetic friction, \(\mu_k N\). The normal force equals the weight \(mg\), so the friction is \(\mu_k mg\). Divide by the mass to get the size of the acceleration.</p>
+<div class="eq">\[a=\frac{\mu_k mg}{m}=\mu_k g\]</div>
+<p>The mass cancels. A heavy lorry and a small car with the same tyres slow down at the same rate. With \(\mu_k=0.8\), the deceleration is \(0.8\times10=8\) m/s².</p>
+<p>Chapter 1 gave the link between speed and distance for steady acceleration: the square of the starting speed equals twice the deceleration times the stopping distance. So the distance is the speed squared divided by twice the deceleration.</p>
+<div class="scroll"><table><thead><tr><th>Speed (m/s)</th><th>Speed squared</th><th>Stopping distance (m), dry, \(a=8\)</th><th>Stopping distance (m), wet, \(a=4\)</th></tr></thead><tbody>
+<tr><td>10</td><td>100</td><td>\(100\div16\approx6.3\)</td><td>\(100\div8=12.5\)</td></tr>
+<tr><td>20</td><td>400</td><td>\(400\div16=25\)</td><td>\(400\div8=50\)</td></tr>
+<tr><td>30</td><td>900</td><td>\(900\div16\approx56\)</td><td>\(900\div8\approx113\)</td></tr>
+</tbody></table></div>
+<p>Doubling the speed from 10 to 20 m/s multiplies the stopping distance by four. Tripling it multiplies the distance by nine. A wet road, with half the friction, doubles every distance. Real stopping distances are longer still, because the car travels on at full speed while the driver reacts.</p>
+<div class="box">
+<h3>Why anti-lock brakes help</h3>
+<p>A rolling tyre does not slide on the road. The patch touching the road is momentarily at rest, so the grip is static friction, which can be larger than kinetic friction. Anti-lock brakes release the wheels for an instant whenever they begin to lock. The tyres keep rolling, the friction stays near its larger static limit, and the driver can still steer.</p>
+</div>
+</div></section>
+
+<section class="band pale" id="c4-4"><div class="in"><h2>4. Ropes and pulleys</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A bucket in a well hangs from a rope that runs over a wheel at the top. You pull the rope down and the bucket comes up. The wheel changes the direction of your pull. Hang a second bucket on your end of the rope instead, and the heavier bucket goes down while the lighter one goes up.</p></div>
+<p>Two simplifications make rope problems easy. First, the rope is light: its mass is tiny compared with the objects it joins. Then the tension is the same all the way along it. Second, the pulley is light and turns without friction. Then it only changes the direction of the rope, and the tension is still the same on both sides. A rope that stays tight also forces the objects at its ends to move with the same speed and the same size of acceleration.</p>
+<svg viewBox="0 0 600 300" role="img" aria-label="Left: two masses of 3 kg and 2 kg hang from a cord over a pulley. Right: a 4 kg cart on a table joined by a cord over a pulley to a hanging 1 kg mass."><circle cx="130" cy="50" r="30" fill="none" stroke="currentColor" stroke-width="3"/><path d="M130 50V10M90 10H170M100 50V200M160 50V140" stroke="currentColor" stroke-width="2.5" fill="none"/><rect x="72" y="200" width="56" height="56" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><rect x="138" y="140" width="44" height="44" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><text x="100" y="234" text-anchor="middle" fill="currentColor">3 kg</text><text x="160" y="168" text-anchor="middle" fill="currentColor">2 kg</text><g transform="translate(45 205) rotate(90.00)" fill="var(--red)"><path d="M0 -1.5H38.0v3H0Z"/><path transform="translate(50.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(215 185) rotate(-90.00)" fill="var(--red)"><path d="M0 -1.5H33.0v3H0Z"/><path transform="translate(45.0)" d="M0 0L-15 -7V7Z"/></g><text x="45" y="195" text-anchor="middle" fill="currentColor">a</text><text x="215" y="205" text-anchor="middle" fill="currentColor">a</text><path d="M300 130H520V280M300 130V280" stroke="currentColor" stroke-width="3" fill="none"/><circle cx="535" cy="115" r="16" fill="none" stroke="currentColor" stroke-width="3"/><rect x="350" y="80" width="90" height="42" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="370" cy="124" r="6" fill="currentColor"/><circle cx="420" cy="124" r="6" fill="currentColor"/><path d="M440 100H535M551 115V200" stroke="currentColor" stroke-width="2.5" fill="none"/><rect x="531" y="200" width="40" height="40" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><text x="395" y="107" text-anchor="middle" fill="currentColor">4 kg</text><text x="551" y="226" text-anchor="middle" fill="currentColor">1 kg</text><g transform="translate(360 60) rotate(0.00)" fill="var(--red)"><path d="M0 -1.5H58.0v3H0Z"/><path transform="translate(70.0)" d="M0 0L-15 -7V7Z"/></g><text x="395" y="50" text-anchor="middle" fill="currentColor">a</text></svg>
+<h3>Two masses over a pulley</h3>
+<p>Masses of 3 kg and 2 kg hang from the ends of a cord over a pulley, as on the left. Their weights are 30 N and 20 N. The heavier one goes down and the lighter one up, with the same acceleration \(a\). The tension \(T\) pulls up on both.</p>
+<p>Take each mass alone and count the direction in which it moves as positive.</p>
+<div class="eq">\[\text{3 kg (down):}\quad 30-T=3a\qquad\qquad \text{2 kg (up):}\quad T-20=2a\]</div>
+<p>Add the two lines. On the left the tension appears once with a minus and once with a plus, so it drops out: \(30-20=10\). On the right \(3a+2a=5a\). So \(10=5a\) and \(a=2\) m/s². Put this back into the second line: \(T-20=4\), so \(T=24\) N. Check with the first line: \(30-24=6\), and \(3\times2=6\).</p>
+<p>The result makes sense. The driving force is the difference of the weights, 10 N. It has to accelerate both masses, 5 kg in all. The tension, 24 N, lies between the two weights. It is more than 20 N, so the light mass rises, and less than 30 N, so the heavy mass falls.</p>
+<p>If the two masses were equal, the difference would be zero and nothing would accelerate. If one mass were removed, the other would simply fall freely. This arrangement was used in the 1780s by George Atwood to slow falling down enough to measure it.</p>
+<h3>A cart pulled by a hanging mass</h3>
+<p>On the right of the figure a cart of mass 4 kg on a smooth table is joined to a hanging mass of 1 kg. The hanging weight is 10 N. The cart’s weight is balanced by the normal force from the table and does not help or hinder.</p>
+<div class="eq">\[\text{hanging mass (down):}\quad 10-T=1\times a\qquad\qquad \text{cart (along the table):}\quad T=4a\]</div>
+<p>Adding gives \(10=5a\), so \(a=2\) m/s², and \(T=4\times2=8\) N. Notice that the tension is not 10 N. If the cord pulled up on the hanging mass with its full weight, that mass would not accelerate at all.</p>
+<p>Now let the table be rough, with \(\mu_k=0.1\) for the cart. The normal force on the cart is 40 N, so the friction is \(0.1\times40=4\) N, against the motion. The cart’s line becomes \(T-4=4a\). Adding now gives \(10-4=5a\), so \(a=1.2\) m/s². The tension is \(10-1.2=8.8\) N.</p>
+</div></section>
+
+<section class="band" id="c4-5"><div class="in"><h2>5. Slopes</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A ball released on level ground stays where it is. On a gentle slope it rolls away slowly. On a steep slope it races off. Dropped beside a cliff it falls freely. The Earth pulls equally hard in all four cases. The slope decides how much of that pull is available to move the ball along.</p></div>
+<p>Put a block on a smooth slope. Two forces act on it: its weight, straight down, and the normal force, straight out of the surface. They are not in line, so they cannot cancel. The block accelerates down the slope.</p>
+<p>The useful directions here are along the slope and at right angles to it. The normal force already points along one of them. The weight does not, so we split it into two parts, one along the slope and one pressing into it. Chapter 2, Section 3, showed how to split an arrow using similar triangles.</p>
+<svg viewBox="0 0 520 330" role="img" aria-label="A block on a slope that rises 3 for every 5 along it. The weight W points straight down. It is split into a part along the slope, three fifths of W, and a part pressing into the slope, four fifths of W."><path d="M60 300H420V30Z" fill="none" stroke="currentColor" stroke-width="3"/><g transform="translate(240 165) rotate(-36.87)"><rect x="-34" y="-46" width="68" height="44" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/></g><g transform="translate(228 146) rotate(143.13)" fill="var(--mark)"><path d="M0 -1.5H48.0v3H0Z"/><path transform="translate(60.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(228 146) rotate(53.13)" fill="var(--mark)"><path d="M0 -1.5H68.0v3H0Z"/><path transform="translate(80.0)" d="M0 0L-15 -7V7Z"/></g><path d="M180 182L228 246L276 210" stroke="var(--line)" stroke-dasharray="5 4" fill="none"/><g transform="translate(228 146) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H88.0v4H0Z"/><path transform="translate(100.0)" d="M0 0L-15 -7V7Z"/></g><text x="240" y="320" text-anchor="middle" fill="currentColor">4</text><text x="438" y="170" text-anchor="middle" fill="currentColor">3</text><text x="330" y="85" text-anchor="middle" fill="currentColor">5</text><text x="240" y="268" text-anchor="middle" fill="currentColor">W</text><text x="150" y="182" text-anchor="middle" fill="currentColor">3/5 W</text><text x="318" y="218" text-anchor="middle" fill="currentColor">4/5 W</text></svg>
+<p class="note">The slope is a 3-4-5 triangle. The small triangle made by the weight and its two parts has the same shape, so its sides are in the same ratio.</p>
+<h3>Why the two triangles have the same shape</h3>
+<p>The weight is at right angles to the ground, and the pressing part is at right angles to the slope. So the angle between the weight and the pressing part is the same as the angle between the ground and the slope. Both triangles also contain a right angle, so they have the same shape. In the weight triangle the weight \(W\) is the longest side, like the length of the slope. The part along the slope lies opposite the shared angle, like the height. The pressing part lies next to it, like the base.</p>
+<div class="eq">\[\text{part along the slope}=W\times\frac{\text{height}}{\text{length}},\qquad \text{part into the slope}=W\times\frac{\text{base}}{\text{length}}\]</div>
+<p>Here “length” means the distance measured along the slope. For the slope in the figure these fractions are \(3/5\) and \(4/5\). A block of mass 5 kg weighs 50 N. The part along the slope is \(50\times3/5=30\) N and the part into the slope is \(50\times4/5=40\) N. Check: \(30^2+40^2=2500=50^2\).</p>
+<h3>Sliding down a smooth slope</h3>
+<p>At right angles to the slope nothing accelerates. The normal force balances the pressing part, so \(N=40\) N. It is less than the weight. Along the slope the only force is the 30 N part, so the acceleration is \(30\div5=6\) m/s².</p>
+<p>In letters, the force along the slope is \(mg\) times height over length. Dividing by the mass \(m\):</p>
+<div class="eq">\[a=g\times\frac{\text{height}}{\text{length}}\]</div>
+<p>The mass has cancelled again. All objects slide down a smooth slope with the same acceleration. The acceleration is the fraction height over length of \(g\).</p>
+<div class="scroll"><table><thead><tr><th>Slope</th><th>Height ÷ length</th><th>Acceleration (m/s²)</th></tr></thead><tbody>
+<tr><td>Level ground</td><td>0</td><td>0</td></tr>
+<tr><td>Rises 1 m for every 10 m along</td><td>0.1</td><td>1</td></tr>
+<tr><td>Rises 3 m for every 5 m along</td><td>0.6</td><td>6</td></tr>
+<tr><td>Vertical cliff</td><td>1</td><td>10</td></tr>
+</tbody></table></div>
+<p>This is how Galileo studied falling. Free fall was too quick for the clocks of his time. On a gentle slope the same kind of motion happens slowly enough to measure.</p>
+</div></section>
+
+<section class="band pale" id="c4-6"><div class="in"><h2>6. Slopes with friction</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Put a coin on a book and slowly tilt the book. For a while the coin stays put. At a certain tilt it suddenly slides. A rubber eraser on the same book holds on until the book is much steeper. The tilt at which a thing lets go tells you how much friction there is.</p></div>
+<h3>Will it slide?</h3>
+<p>Take the 5 kg block on the 3-4-5 slope again. The part of the weight along the slope is 30 N and the normal force is 40 N. Let \(\mu_s=0.5\). The maximum static friction is \(0.5\times40=20\) N. The pull down the slope, 30 N, is more than friction can hold. The block slides.</p>
+<p>Now use a gentler slope, a 5-12-13 triangle, which rises 5 for every 13 along. The part along the slope is \(50\times5/13\approx19.2\) N. The normal force is \(50\times12/13\approx46.2\) N, so the maximum static friction is \(0.5\times46.2\approx23.1\) N. That is more than 19.2 N. The block stays, and the static friction on it is 19.2 N, just enough.</p>
+<p>There is a neat rule behind this. The block is on the point of sliding when the part along the slope equals \(\mu_s\) times the normal force. Both contain the weight and the length of the slope, which cancel, leaving</p>
+<div class="eq">\[\frac{\text{height}}{\text{base}}=\mu_s\]</div>
+<p>The block slides if the slope’s height divided by its base is greater than \(\mu_s\). For the first slope \(3/4=0.75\), greater than 0.5. For the second \(5/12\approx0.42\), less than 0.5. Neither the mass nor \(g\) matters. This is the coin-on-a-book experiment: measure height and base at the moment the coin lets go, divide, and you have \(\mu_s\).</p>
+<h3>How fast does it slide?</h3>
+<p>On the 3-4-5 slope the block slides. Let \(\mu_k=0.25\). The kinetic friction is \(0.25\times40=10\) N, pointing up the slope. The net force down the slope is \(30-10=20\) N, and the acceleration is \(20\div5=4\) m/s². Without friction it was 6 m/s².</p>
+<p>If the block is given a push up the slope, friction points the other way, down the slope, because friction always opposes the sliding. Both forces along the slope now act downhill. The net force is \(30+10=40\) N and the block slows at \(40\div5=8\) m/s². A block slows down faster on the way up than it speeds up on the way down.</p>
+</div></section>
+
+<section class="band" id="c4-7"><div class="in"><h2>7. Forces in circular motion</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Whirl a ball on a string in a circle above your head. You have to keep pulling the string inwards. Let go, and the ball does not fly straight outwards. It leaves along the direction it was moving at that moment, in a straight line. The string was what kept bending its path.</p></div>
+<p>Chapter 2, Section 9, showed that an object moving round a circle at steady speed is accelerating towards the centre, with acceleration equal to the speed squared divided by the radius. The second law now tells us what this requires. There must be a net force towards the centre, equal to the mass times that acceleration.</p>
+<div class="eq">\[F_{\text{net, inward}}=\frac{mv^2}{r}\]</div>
+<p>In words: the net inward force equals mass times speed squared, divided by the radius. This net inward force is called the <b>centripetal force</b>. It is not a new kind of force and it never appears as an extra arrow in a free-body diagram. It is the name for the job done by ordinary forces, such as tension, friction or gravity, when they add up to point at the centre.</p>
+<div class="scroll"><table><thead><tr><th>Motion</th><th>Force that points inward</th></tr></thead><tbody>
+<tr><td>Ball whirled on a string</td><td>Tension in the string</td></tr>
+<tr><td>Car on a level bend</td><td>Static friction from the road on the tyres</td></tr>
+<tr><td>Moon going round the Earth</td><td>Gravity</td></tr>
+<tr><td>Clothes in a spinning washing drum</td><td>Normal force from the drum wall</td></tr>
+</tbody></table></div>
+<h3>A ball on a string</h3>
+<p>A ball of mass 0.2 kg moves on a smooth table in a circle of radius 0.5 m at 3 m/s, held by a string. The tension is the only horizontal force, so \(T=0.2\times3^2\div0.5=3.6\) N. At 6 m/s the speed squared is four times as large and the tension is 14.4 N. Going faster, or in a tighter circle, needs more force.</p>
+<h3>A car on a level bend</h3>
+<svg viewBox="0 0 600 280" role="img" aria-label="A car seen from above on a curved road. Its velocity points along the road. The friction force from the road points sideways, towards the centre of the curve."><path d="M60 250A230 230 0 0 1 520 250" fill="none" stroke="var(--line)" stroke-width="44"/><circle cx="290" cy="250" r="5" fill="currentColor"/><g transform="translate(290 20)"><rect x="-26" y="-14" width="52" height="28" rx="6" fill="none" stroke="var(--mark)" stroke-width="3"/></g><g transform="translate(316 20) rotate(0.00)" fill="var(--mark)"><path d="M0 -2.0H92.0v4H0Z"/><path transform="translate(104.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(290 36) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H82.0v4H0Z"/><path transform="translate(94.0)" d="M0 0L-15 -7V7Z"/></g><path d="M290 130V245" stroke="var(--line)" stroke-dasharray="5 5"/><text x="400" y="10" text-anchor="middle" fill="currentColor">v</text><text x="312" y="100" text-anchor="start" fill="currentColor">friction</text><text x="310" y="230" text-anchor="start" fill="currentColor">r</text><text x="290" y="272" text-anchor="middle" fill="currentColor">centre</text></svg>
+<p>The tyres are not sliding sideways, so the inward force is static friction. A car of mass 1000 kg takes a bend of radius 50 m at 10 m/s. It needs an inward force of \(1000\times10^2\div50=2000\) N. On a dry road with \(\mu_s=0.8\) the road can supply up to \(0.8\times10\,000=8000\) N, so the car is safe.</p>
+<p>The fastest possible speed is reached when the friction needed equals the largest friction available, \(\mu_s mg\).</p>
+<div class="eq">\[\frac{mv^2}{r}=\mu_s mg\qquad\text{so}\qquad v^2=\mu_s g r\]</div>
+<p>The mass cancels. Here \(v^2=0.8\times10\times50=400\), so the limit is 20 m/s. On a wet road with \(\mu_s=0.4\), \(v^2=200\) and the limit is about 14 m/s. Beyond the limit the road cannot bend the car’s path sharply enough. The car does not get thrown outwards. It simply follows a wider curve than the road does.</p>
+<div class="box">
+<h3>“Centrifugal force”</h3>
+<p>In a car turning left you feel pressed against the right-hand door, as if a force were flinging you outwards. Seen from the ground, no such force exists. Your body tries to go straight on, as the first law says. The door gets in the way and pushes you to the left, into the turn. What you feel is the door pushing inwards on you. The outward “force” appears only when you describe things from inside the turning car, which is not an inertial frame.</p>
+</div>
+</div></section>
+
+<section class="band pale" id="c4-8"><div class="in"><h2>8. Circles that stand upright, and falling through air</h2><p class="lv"><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Swing a bucket of water in a big circle over your head. If you swing fast enough, the water stays in the bucket even when the bucket is upside down. Swing too slowly and you get wet. On a roller coaster you feel squashed into the seat at the bottom of a dip and almost weightless over the top of a hill.</p></div>
+<h3>The bottom and the top of a loop</h3>
+<svg viewBox="0 0 600 300" role="img" aria-label="A vertical circle. At the top, the weight and the push from the track both point down, towards the centre. At the bottom the push from the track points up, towards the centre, and the weight points down."><circle cx="300" cy="150" r="115" fill="none" stroke="var(--line)" stroke-width="3"/><circle cx="300" cy="150" r="4" fill="currentColor"/><circle cx="300" cy="35" r="9" fill="currentColor"/><circle cx="300" cy="265" r="9" fill="currentColor"/><g transform="translate(285 45) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H48.0v4H0Z"/><path transform="translate(60.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(315 45) rotate(90.00)" fill="var(--mark)"><path d="M0 -2.0H38.0v4H0Z"/><path transform="translate(50.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(300 255) rotate(-90.00)" fill="var(--mark)"><path d="M0 -2.0H78.0v4H0Z"/><path transform="translate(90.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(330 265) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H21.0v4H0Z"/><path transform="translate(33.0)" d="M0 0L-15 -7V7Z"/></g><text x="270" y="95" text-anchor="end" fill="currentColor">W</text><text x="330" y="90" text-anchor="start" fill="currentColor">N</text><text x="316" y="200" text-anchor="start" fill="currentColor">N</text><text x="348" y="292" text-anchor="start" fill="currentColor">W</text><text x="180" y="40" text-anchor="middle" fill="currentColor">top</text><text x="170" y="270" text-anchor="middle" fill="currentColor">bottom</text></svg>
+<p>When a circle stands upright, weight helps at some points and hinders at others. Take a rider of mass 50 kg, weight 500 N, on a roller coaster. The inward direction is towards the centre of the circle.</p>
+<p><b>At the bottom</b> the centre is above. The seat pushes up with force \(N\) and the weight pulls down. The net inward force is \(N-W\). With speed 10 m/s and radius 20 m:</p>
+<div class="eq">\[N-500=\frac{50\times10^2}{20}=250\qquad\text{so}\qquad N=750\ \text{N}\]</div>
+<p>The seat pushes with one and a half times the rider’s weight. The rider feels heavy, just as in a lift accelerating upwards.</p>
+<p><b>At the top of a loop</b>, with the rider upside down inside the track, the centre is below. Both the weight and the push of the seat point down, towards the centre. The net inward force is \(N+W\). If the speed there is 15 m/s:</p>
+<div class="eq">\[N+500=\frac{50\times15^2}{20}=562.5\qquad\text{so}\qquad N=62.5\ \text{N}\]</div>
+<p>The seat still pushes, though gently. Go more slowly and \(N\) shrinks. It cannot become negative, because a seat can push but cannot pull. The slowest safe speed is the one at which \(N\) just reaches zero and the weight alone supplies the whole inward force.</p>
+<div class="eq">\[mg=\frac{mv^2}{r}\qquad\text{so}\qquad v^2=gr\]</div>
+<p>For this loop \(v^2=10\times20=200\), about 14 m/s. The same rule explains the bucket. For a circle of radius 0.9 m, \(v^2=10\times0.9=9\), so the bucket must pass the top at 3 m/s or more. At exactly that speed the water and the bucket are both in free fall along the same curved path, so the water does not leave the bucket.</p>
+<h3>Falling through air</h3>
+<p>Chapter 1, Section 10, described terminal velocity with numbers. Forces explain it. A falling object feels its weight downwards and air resistance upwards. Air resistance grows as the speed grows. At first it is small and the object accelerates at nearly \(g\). As the speed rises, the net force \(W\) minus air resistance shrinks, and so does the acceleration. When air resistance has grown to equal the weight, the net force is zero. By the first law the object then falls at a steady speed, the <b>terminal velocity</b>.</p>
+<p>A skydiver of weight 800 N reaches terminal velocity when the air resistance is 800 N. Opening the parachute suddenly makes the air resistance much larger than the weight. The net force points upwards and the skydiver slows down, until at a much lower speed the air resistance is again 800 N. At both steady speeds the air resistance is the same. Only the speed needed to produce it differs.</p>
+</div></section>
+
+<section class="band" id="c4-9"><div class="in"><h2>9. Common misconceptions</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Formulas for friction and circular motion are short, and it is easy to use them where they do not apply. Each idea on the left is a mistake that careful students often make.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Misconception</th><th>Correct understanding</th></tr></thead><tbody>
+<tr><td><b>Static friction always equals \(\mu_s N\).</b></td><td>That is only its largest possible value. Below the limit, static friction equals whatever is needed to prevent sliding.</td></tr>
+<tr><td><b>The normal force always equals the weight.</b></td><td>Only on a level surface with no other vertical forces and no vertical acceleration. On the 3-4-5 slope it was four fifths of the weight. In a lift it changes with the acceleration.</td></tr>
+<tr><td><b>Friction always opposes motion.</b></td><td>Friction opposes sliding between surfaces. When you walk, friction on your foot points forwards. It is the force that moves you.</td></tr>
+<tr><td><b>The tension in a rope equals the weight hanging from it.</b></td><td>Only if the hanging object is not accelerating. For the falling 1 kg mass in Section 4 the tension was 8 N, not 10 N.</td></tr>
+<tr><td><b>An object moving in a circle is pushed outwards.</b></td><td>The net force points inwards. Without it the object would leave along a straight line in the direction it is moving.</td></tr>
+<tr><td><b>Centripetal force is an extra force to draw.</b></td><td>It is the sum of the real forces in the inward direction. Draw tension, friction, gravity and normal forces only.</td></tr>
+<tr><td><b>A heavier car needs a longer distance to stop.</b></td><td>With the same tyres and road, friction and mass grow together and the deceleration \(\mu_k g\) is the same.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band pale" id="c4-10"><div class="in"><h2>10. Problems</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Before any calculation, decide which way the object could move and draw every force on it. Then ask two questions. Which forces balance? Which forces are left over to cause acceleration?</p></div>
+<p>Use \(g=10\) N per kilogram. Cords and pulleys are light, and pulleys turn without friction.</p>
+<h3>Foundation</h3>
+<p><b>Problem 1.</b> A crate of mass 20 kg stands on a level floor. Between crate and floor \(\mu_s=0.4\) and \(\mu_k=0.3\). Find the friction and the acceleration when the crate is pushed horizontally with 60 N, and with 100 N.</p>
+<details><summary>Solution</summary>
+<p>The normal force equals the weight, 200 N. The maximum static friction is \(0.4\times200=80\) N. A push of 60 N is below this, so the crate stays at rest and the friction is 60 N. A push of 100 N is above it, so the crate slides. The kinetic friction is \(0.3\times200=60\) N, the net force is \(100-60=40\) N and the acceleration is \(40\div20=2\) m/s².</p>
+</details>
+<p><b>Problem 2.</b> A sledge of mass 8 kg is on a smooth, icy slope that rises 1 m for every 4 m along it. Find the force pulling the sledge along the slope and its acceleration.</p>
+<details><summary>Solution</summary>
+<p>The weight is 80 N. The part along the slope is \(80\times1/4=20\) N. The acceleration is \(20\div8=2.5\) m/s², which is \(g\times1/4\).</p>
+</details>
+<h3>High school and CSAT level</h3>
+<p><b>Problem 3.</b> Masses of 5 kg and 3 kg hang from the ends of a cord over a pulley and are released from rest. Find the acceleration and the tension. How fast are they moving after 2 s, and how far has each moved?</p>
+<details><summary>Solution</summary>
+<p>For the 5 kg mass, \(50-T=5a\). For the 3 kg mass, \(T-30=3a\). Adding, \(20=8a\), so \(a=2.5\) m/s². Then \(T=30+3\times2.5=37.5\) N. Check: \(50-37.5=12.5=5\times2.5\). After 2 s the speed is \(2.5\times2=5\) m/s and the distance is \(\tfrac12\times2.5\times2^2=5\) m, one up and the other down.</p>
+</details>
+<p><b>Problem 4.</b> A level bend has radius 80 m, and \(\mu_s=0.5\) between tyres and road. Find the greatest speed at which a car can take the bend. How large is the friction force on a car of mass 1200 kg that takes it at 10 m/s?</p>
+<details><summary>Solution</summary>
+<p>At the limit \(v^2=\mu_s g r=0.5\times10\times80=400\), so the greatest speed is 20 m/s. At 10 m/s the friction is only what is needed: \(1200\times10^2\div80=1500\) N. The largest available is \(0.5\times12\,000=6000\) N.</p>
+</details>
+<h3>University level</h3>
+<p><b>Problem 5.</b> A block is released from rest on a slope that rises 3 m for every 5 m along it (and 4 m along the ground). Between block and slope \(\mu_k=0.5\). Find the acceleration, and the speed after the block has slid 4 m along the slope. What value of \(\mu_k\) would let the block slide at constant velocity?</p>
+<details><summary>Solution</summary>
+<p>Let the weight be \(W\). The part along the slope is \(0.6W\) and the normal force is \(0.8W\). The friction is \(0.5\times0.8W=0.4W\). The net force is \(0.6W-0.4W=0.2W\), one fifth of the weight, so the acceleration is one fifth of \(g\), 2 m/s². From rest, the speed squared is twice the acceleration times the distance: \(2\times2\times4=16\), so the speed is 4 m/s. For constant velocity the friction must equal the part along the slope: \(\mu_k\times0.8W=0.6W\), so \(\mu_k=0.6\div0.8=0.75\), the height divided by the base.</p>
+</details>
+<p><b>Problem 6.</b> A ball of mass 0.2 kg is whirled on a string in an upright circle of radius 0.5 m. At the top its speed is 3 m/s. At the bottom its speed squared is 29, so its speed is about 5.4 m/s. Find the tension at the top and at the bottom. What is the least speed at the top for the string to stay tight?</p>
+<details><summary>Solution</summary>
+<p>The weight is 2 N. At the top, tension and weight both point down, towards the centre: \(T+2=0.2\times9\div0.5=3.6\), so \(T=1.6\) N. At the bottom the tension points up, towards the centre, and the weight down: \(T-2=0.2\times29\div0.5=11.6\), so \(T=13.6\) N. The string is most likely to break at the bottom. The string goes slack when the tension at the top falls to zero: \(v^2=gr=10\times0.5=5\), so the least speed is about 2.2 m/s.</p>
+</details>
+</div></section>
+</template>
+<template id="c4-ko">
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>물리 · 1부 역학 · 4장</p>
+<h1>운동 법칙의 적용</h1>
+<p style="margin-top:16px">3장에서 세 법칙을 배웠다. 이 장에서는 그 법칙을 마찰, 줄과 도르래, 빗면, 굽은 길에 써 본다. 방법은 언제나 같다. 물체를 고르고, 그 물체가 받는 힘을 그리고, 나머지는 제2법칙에 맡긴다.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="빗면 위의 물체와 그 물체가 받는 힘의 화살표."><path d="M40 210H440V-90" stroke="none" fill="none"/><path d="M40 210H440L440 60Z" fill="none" stroke="#9bc5ef" stroke-width="3"/><g transform="translate(240 135) rotate(-20.56)"><rect x="-40" y="-52" width="80" height="50" rx="5" fill="none" stroke="#fff" stroke-width="3"/></g><g transform="translate(232 112) rotate(90.00)" fill="#ffc766"><path d="M0 -2.5H76.0v5H0Z"/><path transform="translate(88.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(232 112) rotate(-110.73)" fill="#fff"><path d="M0 -2.0H67.1v4H0Z"/><path transform="translate(79.1)" d="M0 0L-15 -7V7Z"/></g></svg>
+</div></div></div></header>
+
+<section class="band" id="c4-1"><div class="in"><h2>1. 모든 문제에 쓰는 한 가지 방법</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>처음 보는 엔진을 만난 정비사는 짐작으로 고치지 않는다. 연료, 점화, 공기를 언제나 같은 순서로 살핀다. 힘 문제도 그렇게 다룰 수 있다. 문제마다 겉모습은 달라도 한 가지 순서로 모두 풀린다.</p></div>
+<p>이 장의 모든 문제는 아래 순서로 푼다. 3장 8절의 순서에 방향을 고르는 단계가 하나 더해졌다.</p>
+<div class="box">
+<h3>푸는 순서</h3>
+<p>1. 물체를 고른다. 여러 물체가 함께 움직이면 한 물체로 보아도 되고 하나씩 따로 보아도 된다.</p>
+<p>2. 자유 물체 그림을 그린다. 무게를 그리고, 물체에 닿아 있는 것마다 힘을 하나씩 그린다.</p>
+<p>3. 서로 수직인 두 방향을 고른다. 그중 하나는 물체가 가속하는 방향, 또는 가속할 수 있는 방향으로 한다.</p>
+<p>4. 가속도가 없는 방향에서는 힘이 평형을 이룬다. 보통 여기서 수직 항력이 나온다.</p>
+<p>5. 가속하는 방향에서는 알짜힘이 질량과 가속도의 곱과 같다.</p>
+</div>
+<p>3번 단계가 계산을 크게 줄여 준다. 수평한 바닥에서는 바닥을 따르는 방향과 똑바로 위가 자연스럽다. 빗면에서는 빗면을 따르는 방향과 빗면에 수직인 방향이다. 원을 따라 도는 물체에서는 중심을 향하는 방향과 길을 따르는 방향이다.</p>
+<p>문제에서 따로 말하지 않으면 이 장에서는 \(g\)를 1 kg마다 10 N으로 한다. 질량 1 kg인 물체의 무게가 10 N이다.</p>
+</div></section>
+
+<section class="band pale" id="c4-2"><div class="in"><h2>2. 마찰력</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>무거운 옷장을 밀어 옮겨 보자. 밀어도 꿈쩍하지 않는다. 더 세게 밀어도 그대로다. 그러다 갑자기 움직이기 시작하는데, 뜻밖에도 움직이기 시작한 뒤에는 처음보다 덜 힘들다. 옷장이 미끄러지기 전과 후에 마찰력이 서로 다르게 작용한 것이다.</p></div>
+<h3>정지해 있을 때의 마찰력</h3>
+<p>질량 10 kg인 상자가 바닥에 놓여 있다. 옆으로 10 N으로 밀어도 움직이지 않는다. 알짜힘이 0이어야 하므로 바닥이 면을 따라 정확히 10 N으로 되밀고 있다. 30 N으로 밀어도 상자는 움직이지 않는다. 이때 마찰력은 30 N이다. 정지한 물체가 받는 마찰력을 <b>정지 마찰력</b>이라 한다. 정지 마찰력은 정해진 값이 아니다. 미끄러지지 않는 데 필요한 만큼, 미는 힘에 맞추어 스스로 달라진다.</p>
+<p>그렇다고 끝없이 커질 수는 없다. 어느 세기에 이르면 두 면이 떨어지며 상자가 미끄러지기 시작한다. 정지 마찰력이 가질 수 있는 가장 큰 값을 <b>최대 정지 마찰력</b>이라 한다.</p>
+<h3>미끄러질 때의 마찰력</h3>
+<p>상자가 미끄러지는 동안 받는 마찰력을 <b>운동 마찰력</b>이라 한다. 미끄러지는 방향과 반대로 작용한다. 천천히 미끄러지든 빨리 미끄러지든 크기가 거의 같고, 보통 최대 정지 마찰력보다 작다. 옷장을 움직이기 시작할 때보다 계속 밀 때가 쉬운 까닭이다.</p>
+<svg viewBox="0 0 600 300" role="img" aria-label="미는 힘에 따른 마찰력 그래프. 마찰력은 미는 힘과 똑같이 50 N까지 커지다가 상자가 미끄러지기 시작하면 40 N으로 떨어져 일정하다."><path d="M70 20V250H570" fill="none" stroke="currentColor" stroke-width="2"/><path d="M70 250L270 50" stroke="var(--mark)" stroke-width="4" fill="none"/><path d="M270 50V90" stroke="var(--mark)" stroke-width="2" stroke-dasharray="5 4"/><path d="M270 90H560" stroke="var(--red)" stroke-width="4" fill="none"/><path d="M70 50H270M70 90H270M270 250V90" stroke="var(--line)" stroke-dasharray="4 5"/><text x="60" y="55" text-anchor="end" fill="currentColor">50</text><text x="60" y="95" text-anchor="end" fill="currentColor">40</text><text x="270" y="272" text-anchor="middle" fill="currentColor">50</text><text x="70" y="272" text-anchor="middle" fill="currentColor">0</text><text x="330" y="290" text-anchor="middle" fill="currentColor">미는 힘 (N)</text><text transform="rotate(-90 22 150)" x="22" y="150" text-anchor="middle" fill="currentColor">마찰력 (N)</text><text x="150" y="120" text-anchor="middle" fill="currentColor">정지</text><text x="420" y="78" text-anchor="middle" fill="currentColor">미끄러짐</text></svg>
+<p class="note">미는 힘을 천천히 키울 때 10 kg 상자가 받는 마찰력. 50 N까지는 마찰력이 미는 힘과 같고 상자는 정지해 있다. 그보다 세게 밀면 상자가 미끄러지고 마찰력은 40 N이다.</p>
+<h3>마찰력을 정하는 것</h3>
+<p>상자 위에 상자를 하나 더 올리면 움직이기 시작하게 하기도, 계속 밀기도 약 두 배로 힘들어진다. 실험해 보면 최대 정지 마찰력과 운동 마찰력은 모두 두 면이 서로 누르는 힘인 수직 항력에 비례한다. 마찰력을 수직 항력으로 나눈 비를 <b>마찰 계수</b>라 하고 그리스 문자 \(\mu\)(뮤)로 쓴다. 움직이기 시작할 때의 정지 마찰 계수 \(\mu_s\)와 미끄러질 때의 운동 마찰 계수 \(\mu_k\)가 있다.</p>
+<div class="eq">\[f_{\text{max}}=\mu_s N,\qquad f_k=\mu_k N\]</div>
+<p>말로 하면, 정지 마찰력의 가장 큰 값은 \(\mu_s\)에 수직 항력을 곱한 값이고, 운동 마찰력은 \(\mu_k\)에 수직 항력을 곱한 값이다. 수평한 바닥 위의 10 kg 상자에서 수직 항력은 무게와 같은 100 N이다. 그래프에서 최대 정지 마찰력이 50 N이므로 \(\mu_s=50\div100=0.5\)다. 운동 마찰력이 40 N이므로 \(\mu_k=40\div100=0.4\)다. 마찰 계수는 두 힘의 비이므로 단위가 없다.</p>
+<div class="scroll"><table><thead><tr><th>맞닿은 면</th><th>\(\mu_s\) (정지)</th><th>\(\mu_k\) (운동)</th></tr></thead><tbody>
+<tr><td>고무 타이어와 마른 도로</td><td>약 0.9</td><td>약 0.7</td></tr>
+<tr><td>고무 타이어와 젖은 도로</td><td>약 0.6</td><td>약 0.4</td></tr>
+<tr><td>나무와 나무</td><td>약 0.5</td><td>약 0.3</td></tr>
+<tr><td>스케이트 날과 얼음</td><td>약 0.03</td><td>약 0.01</td></tr>
+</tbody></table></div>
+<p class="note">대략적인 값이다. 실제 면에서는 먼지, 물기, 온도에 따라 달라진다.</p>
+<p>마찰력이 거의 영향을 받지 않는 것 두 가지는 뜻밖이다. 벽돌을 넓은 면으로 눕히든 좁은 면으로 세우든 마찰력은 거의 같다. 닿는 넓이는 거의 상관이 없다는 뜻이다. 그리고 운동 마찰력은 미끄러지는 빠르기에 따라 거의 달라지지 않는다.</p>
+<h3>마찰력이 생기는 까닭</h3>
+<p>매끈하게 닦은 면도 현미경으로 보면 울퉁불퉁하다. 두 면은 튀어나온 곳의 끝에서만 닿는다. 그 작은 점들에서 물질이 세게 눌려 서로 달라붙는다. 미끄러진다는 것은 이 달라붙은 곳을 끊고 또 끊는 일이다. 두 면을 세게 누를수록 달라붙는 곳이 늘어나므로 마찰력은 수직 항력과 함께 커진다.</p>
+<p>마찰력은 쓸모가 많다. 마찰이 없으면 걸을 수 없고, 자동차는 출발하지도 멈추지도 돌지도 못하며, 매듭은 풀려 버린다.</p>
+</div></section>
+
+<section class="band" id="c4-3"><div class="in"><h2>3. 마찰력이 있는 문제 풀기</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>두 배로 빨리 달리는 자동차는 멈추는 데 두 배의 거리가 필요한 것이 아니다. 네 배가 필요하다. 이것을 아는 운전자는 빠른 도로에서 앞차와 거리를 넉넉히 둔다. 그 까닭은 마찰력과 제2법칙에서 곧바로 나온다.</p></div>
+<h3>움직일까, 얼마나 빨라질까</h3>
+<p>\(\mu_s=0.5\), \(\mu_k=0.4\)인 10 kg 상자를 다시 보자. 연직 방향으로는 가속하지 않으므로 수직 항력은 무게와 같은 100 N이다. 최대 정지 마찰력은 \(0.5\times100=50\) N, 운동 마찰력은 \(0.4\times100=40\) N이다.</p>
+<div class="scroll"><table><thead><tr><th>미는 힘 (N)</th><th>미끄러지는가?</th><th>마찰력 (N)</th><th>알짜힘 (N)</th><th>가속도 (m/s²)</th></tr></thead><tbody>
+<tr><td>30</td><td>아니다. 30은 50보다 작다.</td><td>30 (정지)</td><td>0</td><td>0</td></tr>
+<tr><td>50</td><td>미끄러지기 직전이다.</td><td>50 (정지, 최대)</td><td>0</td><td>0</td></tr>
+<tr><td>60</td><td>그렇다.</td><td>40 (운동)</td><td>\(60-40=20\)</td><td>\(20\div10=2\)</td></tr>
+<tr><td>100</td><td>그렇다.</td><td>40 (운동)</td><td>\(100-40=60\)</td><td>\(60\div10=6\)</td></tr>
+</tbody></table></div>
+<p>언제나 물체가 미끄러지는지부터 확인한다. \(\mu_s N\)은 정지 마찰력의 한계일 뿐 실제 값이 아니다. 한계에 못 미칠 때 정지 마찰력은 다른 힘과 평형을 이루는 데 필요한 만큼이다.</p>
+<h3>제동 거리</h3>
+<p>질량 \(m\)인 자동차가 수평한 도로에서 바퀴가 잠길 만큼 세게 제동해 타이어가 미끄러진다. 수평 방향의 힘은 운동 마찰력 \(\mu_k N\)뿐이다. 수직 항력은 무게 \(mg\)와 같으므로 마찰력은 \(\mu_k mg\)다. 이것을 질량으로 나누면 가속도의 크기가 나온다.</p>
+<div class="eq">\[a=\frac{\mu_k mg}{m}=\mu_k g\]</div>
+<p>질량이 약분된다. 타이어가 같다면 무거운 화물차와 작은 승용차가 같은 비율로 느려진다. \(\mu_k=0.8\)이면 느려지는 가속도의 크기는 \(0.8\times10=8\) m/s²이다.</p>
+<p>1장에서 가속도가 일정할 때 속력과 거리의 관계를 배웠다. 처음 속력의 제곱은 느려지는 가속도의 두 배에 제동 거리를 곱한 것과 같다. 따라서 제동 거리는 속력의 제곱을 가속도의 두 배로 나눈 값이다.</p>
+<div class="scroll"><table><thead><tr><th>속력 (m/s)</th><th>속력의 제곱</th><th>마른 도로의 제동 거리 (m), \(a=8\)</th><th>젖은 도로의 제동 거리 (m), \(a=4\)</th></tr></thead><tbody>
+<tr><td>10</td><td>100</td><td>\(100\div16\approx6.3\)</td><td>\(100\div8=12.5\)</td></tr>
+<tr><td>20</td><td>400</td><td>\(400\div16=25\)</td><td>\(400\div8=50\)</td></tr>
+<tr><td>30</td><td>900</td><td>\(900\div16\approx56\)</td><td>\(900\div8\approx113\)</td></tr>
+</tbody></table></div>
+<p>속력이 10에서 20 m/s로 두 배가 되면 제동 거리는 네 배가 된다. 세 배가 되면 아홉 배가 된다. 마찰이 절반인 젖은 도로에서는 모든 거리가 두 배다. 실제 정지 거리는 이보다 더 길다. 운전자가 반응하는 동안 차가 원래 속력으로 계속 가기 때문이다.</p>
+<div class="box">
+<h3>잠김 방지 브레이크가 도움이 되는 까닭</h3>
+<p>구르는 타이어는 도로 위에서 미끄러지지 않는다. 도로에 닿은 부분은 그 순간 정지해 있으므로 도로가 타이어를 잡는 힘은 정지 마찰력이고, 이것은 운동 마찰력보다 클 수 있다. 잠김 방지 브레이크는 바퀴가 잠기려 할 때마다 잠깐씩 풀어 준다. 타이어는 계속 구르고, 마찰력은 더 큰 정지 마찰력의 한계 가까이에 머물며, 운전자는 방향도 바꿀 수 있다.</p>
+</div>
+</div></section>
+
+<section class="band pale" id="c4-4"><div class="in"><h2>4. 줄과 도르래</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>우물의 두레박은 위쪽 바퀴에 걸친 줄에 매달려 있다. 줄을 아래로 당기면 두레박이 올라온다. 바퀴가 당기는 힘의 방향을 바꾸어 준다. 손으로 당기는 대신 줄의 이쪽 끝에도 두레박을 매달면 무거운 쪽이 내려가고 가벼운 쪽이 올라간다.</p></div>
+<p>두 가지를 단순하게 잡으면 줄 문제가 쉬워진다. 첫째, 줄이 가볍다. 줄의 질량이 줄로 이은 물체에 비해 아주 작다는 뜻이다. 그러면 장력은 줄 어디에서나 같다. 둘째, 도르래가 가볍고 마찰 없이 돈다. 그러면 도르래는 줄의 방향만 바꾸고 장력은 양쪽에서 여전히 같다. 또 팽팽한 줄로 이어진 물체들은 같은 속력, 같은 크기의 가속도로 움직일 수밖에 없다.</p>
+<svg viewBox="0 0 600 300" role="img" aria-label="왼쪽: 도르래에 걸친 줄 양 끝에 3 kg과 2 kg인 물체가 매달려 있다. 오른쪽: 탁자 위의 4 kg 수레가 도르래에 걸친 줄로 매달린 1 kg 물체와 이어져 있다."><circle cx="130" cy="50" r="30" fill="none" stroke="currentColor" stroke-width="3"/><path d="M130 50V10M90 10H170M100 50V200M160 50V140" stroke="currentColor" stroke-width="2.5" fill="none"/><rect x="72" y="200" width="56" height="56" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><rect x="138" y="140" width="44" height="44" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><text x="100" y="234" text-anchor="middle" fill="currentColor">3 kg</text><text x="160" y="168" text-anchor="middle" fill="currentColor">2 kg</text><g transform="translate(45 205) rotate(90.00)" fill="var(--red)"><path d="M0 -1.5H38.0v3H0Z"/><path transform="translate(50.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(215 185) rotate(-90.00)" fill="var(--red)"><path d="M0 -1.5H33.0v3H0Z"/><path transform="translate(45.0)" d="M0 0L-15 -7V7Z"/></g><text x="45" y="195" text-anchor="middle" fill="currentColor">a</text><text x="215" y="205" text-anchor="middle" fill="currentColor">a</text><path d="M300 130H520V280M300 130V280" stroke="currentColor" stroke-width="3" fill="none"/><circle cx="535" cy="115" r="16" fill="none" stroke="currentColor" stroke-width="3"/><rect x="350" y="80" width="90" height="42" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><circle cx="370" cy="124" r="6" fill="currentColor"/><circle cx="420" cy="124" r="6" fill="currentColor"/><path d="M440 100H535M551 115V200" stroke="currentColor" stroke-width="2.5" fill="none"/><rect x="531" y="200" width="40" height="40" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/><text x="395" y="107" text-anchor="middle" fill="currentColor">4 kg</text><text x="551" y="226" text-anchor="middle" fill="currentColor">1 kg</text><g transform="translate(360 60) rotate(0.00)" fill="var(--red)"><path d="M0 -1.5H58.0v3H0Z"/><path transform="translate(70.0)" d="M0 0L-15 -7V7Z"/></g><text x="395" y="50" text-anchor="middle" fill="currentColor">a</text></svg>
+<h3>도르래에 걸친 두 물체</h3>
+<p>왼쪽 그림처럼 도르래에 걸친 줄 양 끝에 3 kg과 2 kg인 물체가 매달려 있다. 무게는 30 N과 20 N이다. 무거운 쪽이 내려가고 가벼운 쪽이 올라가며 가속도 \(a\)는 같다. 장력 \(T\)는 두 물체를 모두 위로 당긴다.</p>
+<p>물체를 하나씩 따로 보고, 각 물체가 움직이는 방향을 양으로 잡는다.</p>
+<div class="eq">\[\text{3 kg (아래로):}\quad 30-T=3a\qquad\qquad \text{2 kg (위로):}\quad T-20=2a\]</div>
+<p>두 식을 더한다. 왼쪽에서 장력은 한 번은 빼고 한 번은 더하므로 사라지고 \(30-20=10\)이 남는다. 오른쪽은 \(3a+2a=5a\)다. 따라서 \(10=5a\)이고 \(a=2\) m/s²이다. 이것을 둘째 식에 넣으면 \(T-20=4\)이므로 \(T=24\) N이다. 첫째 식으로 확인하면 \(30-24=6\)이고 \(3\times2=6\)이다.</p>
+<p>결과를 따져 보면 이치에 맞는다. 운동을 일으키는 힘은 두 무게의 차인 10 N이다. 이 힘이 두 물체, 모두 5 kg을 가속시켜야 한다. 장력 24 N은 두 무게 사이의 값이다. 20 N보다 크므로 가벼운 물체가 올라가고, 30 N보다 작으므로 무거운 물체가 내려간다.</p>
+<p>두 질량이 같다면 차가 0이어서 가속하지 않는다. 한쪽 물체를 떼어 내면 다른 쪽은 그냥 자유 낙하한다. 1780년대에 조지 애트우드는 이 장치로 낙하를 잴 수 있을 만큼 느리게 만들었다.</p>
+<h3>매달린 물체가 끄는 수레</h3>
+<p>그림 오른쪽에서는 매끄러운 탁자 위의 4 kg 수레가 매달린 1 kg 물체와 이어져 있다. 매달린 물체의 무게는 10 N이다. 수레의 무게는 탁자의 수직 항력과 평형을 이루어 운동을 돕지도 막지도 않는다.</p>
+<div class="eq">\[\text{매달린 물체 (아래로):}\quad 10-T=1\times a\qquad\qquad \text{수레 (탁자를 따라):}\quad T=4a\]</div>
+<p>더하면 \(10=5a\)이므로 \(a=2\) m/s²이고 \(T=4\times2=8\) N이다. 장력이 10 N이 아니라는 점을 눈여겨보자. 줄이 매달린 물체를 그 무게만큼 위로 당긴다면 그 물체는 가속할 수 없다.</p>
+<p>이제 탁자가 거칠어 수레의 \(\mu_k=0.1\)이라 하자. 수레가 받는 수직 항력은 40 N이므로 마찰력은 \(0.1\times40=4\) N이고 운동과 반대 방향이다. 수레의 식은 \(T-4=4a\)가 된다. 더하면 \(10-4=5a\)이므로 \(a=1.2\) m/s²이다. 장력은 \(10-1.2=8.8\) N이다.</p>
+</div></section>
+
+<section class="band" id="c4-5"><div class="in"><h2>5. 빗면</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>평평한 땅에 놓은 공은 그 자리에 있다. 완만한 비탈에서는 천천히 굴러 내려간다. 가파른 비탈에서는 쏜살같이 내려간다. 절벽 옆에서 놓으면 그대로 떨어진다. 네 경우 모두 지구가 당기는 힘은 같다. 그 힘 가운데 얼마가 공을 비탈을 따라 움직이는 데 쓰이는지를 비탈이 정한다.</p></div>
+<p>매끄러운 빗면에 물체를 놓는다. 물체가 받는 힘은 둘이다. 똑바로 아래를 향하는 무게와 빗면에서 수직으로 나오는 수직 항력이다. 두 힘은 한 직선 위에 있지 않으므로 상쇄될 수 없다. 물체는 빗면을 따라 아래로 가속한다.</p>
+<p>여기서 쓸모 있는 두 방향은 빗면을 따르는 방향과 빗면에 수직인 방향이다. 수직 항력은 이미 그중 한 방향을 향한다. 무게는 그렇지 않으므로 빗면을 따르는 성분과 빗면을 누르는 성분으로 나눈다. 닮은 삼각형으로 화살표를 나누는 방법은 2장 3절에서 배웠다.</p>
+<svg viewBox="0 0 520 330" role="img" aria-label="경사를 따라 5만큼 갈 때 3만큼 높아지는 빗면 위의 물체. 무게 W는 똑바로 아래를 향한다. 이것을 빗면을 따라 내려가는 성분(W의 오분의 삼)과 빗면을 누르는 성분(W의 오분의 사)으로 나눈다."><path d="M60 300H420V30Z" fill="none" stroke="currentColor" stroke-width="3"/><g transform="translate(240 165) rotate(-36.87)"><rect x="-34" y="-46" width="68" height="44" rx="4" fill="none" stroke="var(--mark)" stroke-width="3"/></g><g transform="translate(228 146) rotate(143.13)" fill="var(--mark)"><path d="M0 -1.5H48.0v3H0Z"/><path transform="translate(60.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(228 146) rotate(53.13)" fill="var(--mark)"><path d="M0 -1.5H68.0v3H0Z"/><path transform="translate(80.0)" d="M0 0L-15 -7V7Z"/></g><path d="M180 182L228 246L276 210" stroke="var(--line)" stroke-dasharray="5 4" fill="none"/><g transform="translate(228 146) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H88.0v4H0Z"/><path transform="translate(100.0)" d="M0 0L-15 -7V7Z"/></g><text x="240" y="320" text-anchor="middle" fill="currentColor">4</text><text x="438" y="170" text-anchor="middle" fill="currentColor">3</text><text x="330" y="85" text-anchor="middle" fill="currentColor">5</text><text x="240" y="268" text-anchor="middle" fill="currentColor">W</text><text x="150" y="182" text-anchor="middle" fill="currentColor">3/5 W</text><text x="318" y="218" text-anchor="middle" fill="currentColor">4/5 W</text></svg>
+<p class="note">빗면은 변의 비가 3, 4, 5인 삼각형이다. 무게와 두 성분이 만드는 작은 삼각형은 모양이 같아 변의 비도 같다.</p>
+<h3>두 삼각형의 모양이 같은 까닭</h3>
+<p>무게는 지면에 수직이고, 누르는 성분은 빗면에 수직이다. 따라서 무게와 누르는 성분 사이의 각은 지면과 빗면 사이의 각과 같다. 두 삼각형에는 직각도 하나씩 있으므로 모양이 같다. 무게 삼각형에서 무게 \(W\)는 빗면의 길이처럼 가장 긴 변이다. 빗면을 따르는 성분은 높이처럼 그 각과 마주 보고, 누르는 성분은 밑변처럼 그 각 옆에 있다.</p>
+<div class="eq">\[\text{빗면을 따르는 성분}=W\times\frac{\text{높이}}{\text{빗면 길이}},\qquad \text{빗면을 누르는 성분}=W\times\frac{\text{밑변}}{\text{빗면 길이}}\]</div>
+<p>빗면 길이는 빗면을 따라 잰 거리다. 그림의 빗면에서 두 비는 \(3/5\)과 \(4/5\)다. 질량 5 kg인 물체의 무게는 50 N이다. 빗면을 따르는 성분은 \(50\times3/5=30\) N, 빗면을 누르는 성분은 \(50\times4/5=40\) N이다. 확인해 보면 \(30^2+40^2=2500=50^2\)이다.</p>
+<h3>매끄러운 빗면을 내려가는 운동</h3>
+<p>빗면에 수직인 방향으로는 가속하지 않는다. 수직 항력이 누르는 성분과 평형을 이루므로 \(N=40\) N이다. 무게보다 작다. 빗면을 따르는 방향의 힘은 30 N뿐이므로 가속도는 \(30\div5=6\) m/s²이다.</p>
+<p>문자로 쓰면 빗면을 따르는 힘은 \(mg\)에 높이와 빗면 길이의 비를 곱한 값이다. 이것을 질량 \(m\)으로 나눈다.</p>
+<div class="eq">\[a=g\times\frac{\text{높이}}{\text{빗면 길이}}\]</div>
+<p>이번에도 질량이 약분되었다. 매끄러운 빗면에서는 모든 물체가 같은 가속도로 내려간다. 그 가속도는 \(g\)에 높이와 빗면 길이의 비를 곱한 값이다.</p>
+<div class="scroll"><table><thead><tr><th>빗면</th><th>높이 ÷ 빗면 길이</th><th>가속도 (m/s²)</th></tr></thead><tbody>
+<tr><td>평평한 땅</td><td>0</td><td>0</td></tr>
+<tr><td>빗면을 따라 10 m 갈 때 1 m 높아짐</td><td>0.1</td><td>1</td></tr>
+<tr><td>빗면을 따라 5 m 갈 때 3 m 높아짐</td><td>0.6</td><td>6</td></tr>
+<tr><td>수직 절벽</td><td>1</td><td>10</td></tr>
+</tbody></table></div>
+<p>갈릴레이는 이 방법으로 낙하를 연구했다. 자유 낙하는 당시의 시계로 재기에는 너무 빨랐다. 완만한 빗면에서는 같은 종류의 운동이 잴 수 있을 만큼 천천히 일어난다.</p>
+</div></section>
+
+<section class="band pale" id="c4-6"><div class="in"><h2>6. 마찰이 있는 빗면</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>책 위에 동전을 올리고 책을 천천히 기울여 보자. 한동안 동전은 그 자리에 있다. 어느 기울기에 이르면 갑자기 미끄러진다. 같은 책 위에서 고무 지우개는 훨씬 더 가파르게 기울일 때까지 버틴다. 물체가 미끄러지기 시작하는 기울기가 마찰이 얼마나 큰지 알려 준다.</p></div>
+<h3>미끄러질까</h3>
+<p>변의 비가 3, 4, 5인 빗면 위의 5 kg 물체를 다시 보자. 무게의 빗면 방향 성분은 30 N, 수직 항력은 40 N이다. \(\mu_s=0.5\)라 하자. 최대 정지 마찰력은 \(0.5\times40=20\) N이다. 빗면 아래로 당기는 30 N은 마찰력이 버틸 수 있는 것보다 크다. 물체는 미끄러진다.</p>
+<p>이번에는 더 완만한 빗면, 변의 비가 5, 12, 13이어서 빗면을 따라 13만큼 갈 때 5만큼 높아지는 빗면을 쓰자. 빗면 방향 성분은 \(50\times5/13\approx19.2\) N이다. 수직 항력은 \(50\times12/13\approx46.2\) N이므로 최대 정지 마찰력은 \(0.5\times46.2\approx23.1\) N이다. 19.2 N보다 크다. 물체는 그 자리에 있고, 이때 정지 마찰력은 꼭 필요한 만큼인 19.2 N이다.</p>
+<p>여기에는 깔끔한 규칙이 숨어 있다. 빗면 방향 성분이 \(\mu_s\)에 수직 항력을 곱한 값과 같을 때 물체는 미끄러지기 직전이다. 양쪽에 모두 들어 있는 무게와 빗면 길이가 약분되어 다음이 남는다.</p>
+<div class="eq">\[\frac{\text{높이}}{\text{밑변}}=\mu_s\]</div>
+<p>빗면의 높이를 밑변으로 나눈 값이 \(\mu_s\)보다 크면 물체가 미끄러진다. 첫째 빗면은 \(3/4=0.75\)로 0.5보다 크다. 둘째 빗면은 \(5/12\approx0.42\)로 0.5보다 작다. 질량도 \(g\)도 상관없다. 책 위의 동전 실험이 바로 이것이다. 동전이 미끄러지는 순간의 높이와 밑변을 재어 나누면 \(\mu_s\)가 나온다.</p>
+<h3>얼마나 빨리 미끄러질까</h3>
+<p>3, 4, 5 빗면에서 물체는 미끄러진다. \(\mu_k=0.25\)라 하자. 운동 마찰력은 \(0.25\times40=10\) N이고 빗면 위쪽을 향한다. 빗면 아래 방향의 알짜힘은 \(30-10=20\) N이고 가속도는 \(20\div5=4\) m/s²이다. 마찰이 없을 때에는 6 m/s²이었다.</p>
+<p>물체를 빗면 위쪽으로 밀어 올려 보내면 마찰력은 반대로 빗면 아래쪽을 향한다. 마찰력은 언제나 미끄러짐을 방해하기 때문이다. 이제 빗면 방향의 두 힘이 모두 아래쪽을 향한다. 알짜힘은 \(30+10=40\) N이고 물체는 \(40\div5=8\) m/s²으로 느려진다. 물체는 내려올 때 빨라지는 것보다 올라갈 때 더 빨리 느려진다.</p>
+</div></section>
+
+<section class="band" id="c4-7"><div class="in"><h2>7. 원운동과 힘</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>줄에 맨 공을 머리 위에서 원을 그리며 돌려 보자. 줄을 계속 안쪽으로 당기고 있어야 한다. 줄을 놓으면 공은 바깥쪽으로 곧장 날아가지 않는다. 놓는 순간 움직이던 방향으로 곧게 나아간다. 공의 길을 계속 휘게 하던 것은 줄이었다.</p></div>
+<p>2장 9절에서 원을 따라 일정한 속력으로 도는 물체는 중심 쪽으로 가속하며, 그 가속도는 속력의 제곱을 반지름으로 나눈 값이라는 것을 보았다. 제2법칙은 여기에 무엇이 필요한지 알려 준다. 중심을 향하는 알짜힘이 있어야 하고, 그 크기는 질량에 이 가속도를 곱한 값이다.</p>
+<div class="eq">\[F_{\text{중심 방향 알짜힘}}=\frac{mv^2}{r}\]</div>
+<p>말로 하면, 중심을 향하는 알짜힘은 질량에 속력의 제곱을 곱하고 반지름으로 나눈 값이다. 이 알짜힘을 <b>구심력</b>이라 한다. 구심력은 새로운 종류의 힘이 아니며 자유 물체 그림에 따로 그리는 화살표가 아니다. 장력, 마찰력, 중력 같은 보통의 힘이 합쳐져 중심을 향할 때 그 힘들이 맡는 역할의 이름이다.</p>
+<div class="scroll"><table><thead><tr><th>운동</th><th>중심을 향하는 힘</th></tr></thead><tbody>
+<tr><td>줄에 매여 도는 공</td><td>줄의 장력</td></tr>
+<tr><td>수평한 굽은 길을 도는 자동차</td><td>도로가 타이어에 주는 정지 마찰력</td></tr>
+<tr><td>지구 둘레를 도는 달</td><td>중력</td></tr>
+<tr><td>돌아가는 세탁기 통 안의 빨래</td><td>통의 벽이 미는 수직 항력</td></tr>
+</tbody></table></div>
+<h3>줄에 매인 공</h3>
+<p>질량 0.2 kg인 공이 줄에 매여 매끄러운 탁자 위에서 반지름 0.5 m인 원을 따라 3 m/s로 돈다. 수평 방향의 힘은 장력뿐이므로 \(T=0.2\times3^2\div0.5=3.6\) N이다. 6 m/s라면 속력의 제곱이 네 배이므로 장력은 14.4 N이다. 더 빨리 돌거나 더 작은 원을 돌려면 더 큰 힘이 필요하다.</p>
+<h3>수평한 굽은 길을 도는 자동차</h3>
+<svg viewBox="0 0 600 280" role="img" aria-label="굽은 길 위의 자동차를 위에서 본 그림. 속도는 길을 따라 향한다. 도로가 주는 마찰력은 옆으로, 굽은 길의 중심을 향한다."><path d="M60 250A230 230 0 0 1 520 250" fill="none" stroke="var(--line)" stroke-width="44"/><circle cx="290" cy="250" r="5" fill="currentColor"/><g transform="translate(290 20)"><rect x="-26" y="-14" width="52" height="28" rx="6" fill="none" stroke="var(--mark)" stroke-width="3"/></g><g transform="translate(316 20) rotate(0.00)" fill="var(--mark)"><path d="M0 -2.0H92.0v4H0Z"/><path transform="translate(104.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(290 36) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H82.0v4H0Z"/><path transform="translate(94.0)" d="M0 0L-15 -7V7Z"/></g><path d="M290 130V245" stroke="var(--line)" stroke-dasharray="5 5"/><text x="400" y="10" text-anchor="middle" fill="currentColor">v</text><text x="312" y="100" text-anchor="start" fill="currentColor">마찰력</text><text x="310" y="230" text-anchor="start" fill="currentColor">r</text><text x="290" y="272" text-anchor="middle" fill="currentColor">중심</text></svg>
+<p>타이어가 옆으로 미끄러지지 않으므로 중심을 향하는 힘은 정지 마찰력이다. 질량 1000 kg인 자동차가 반지름 50 m인 굽은 길을 10 m/s로 돈다. 필요한 중심 방향의 힘은 \(1000\times10^2\div50=2000\) N이다. \(\mu_s=0.8\)인 마른 도로는 \(0.8\times10\,000=8000\) N까지 줄 수 있으므로 자동차는 안전하다.</p>
+<p>필요한 마찰력이 낼 수 있는 가장 큰 마찰력 \(\mu_s mg\)와 같아질 때가 돌 수 있는 가장 빠른 속력이다.</p>
+<div class="eq">\[\frac{mv^2}{r}=\mu_s mg\qquad\text{따라서}\qquad v^2=\mu_s g r\]</div>
+<p>질량이 약분된다. 여기서는 \(v^2=0.8\times10\times50=400\)이므로 한계는 20 m/s다. \(\mu_s=0.4\)인 젖은 도로에서는 \(v^2=200\)이어서 한계가 약 14 m/s다. 한계를 넘으면 도로가 자동차의 길을 충분히 휘게 하지 못한다. 자동차가 바깥으로 내던져지는 것이 아니다. 도로보다 더 완만한 곡선을 따라갈 뿐이다.</p>
+<div class="box">
+<h3>‘원심력’</h3>
+<p>왼쪽으로 도는 자동차 안에서는 어떤 힘이 몸을 바깥으로 내던지는 것처럼 오른쪽 문에 눌리는 느낌이 든다. 지면에서 보면 그런 힘은 없다. 몸은 제1법칙대로 곧게 가려 한다. 문이 그 길을 막고 몸을 왼쪽으로, 곧 도는 쪽으로 민다. 우리가 느끼는 것은 문이 안쪽으로 미는 힘이다. 바깥을 향하는 ‘힘’은 돌고 있는 자동차 안에서 설명할 때에만 나타나는데, 도는 자동차는 관성 기준계가 아니다.</p>
+</div>
+</div></section>
+
+<section class="band pale" id="c4-8"><div class="in"><h2>8. 세워진 원, 그리고 공기 속의 낙하</h2><p class="lv"><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>물이 든 양동이를 머리 위로 크게 원을 그리며 돌려 보자. 충분히 빨리 돌리면 양동이가 거꾸로 되었을 때에도 물이 쏟아지지 않는다. 너무 천천히 돌리면 물을 뒤집어쓴다. 롤러코스터에서는 골짜기 바닥에서 몸이 의자에 눌리고 언덕 꼭대기를 넘을 때에는 거의 떠오르는 느낌이 든다.</p></div>
+<h3>원의 맨 아래와 맨 위</h3>
+<svg viewBox="0 0 600 300" role="img" aria-label="연직면에 놓인 원. 맨 위에서는 무게와 트랙이 미는 힘이 모두 아래, 곧 중심을 향한다. 맨 아래에서는 트랙이 미는 힘이 위, 곧 중심을 향하고 무게는 아래를 향한다."><circle cx="300" cy="150" r="115" fill="none" stroke="var(--line)" stroke-width="3"/><circle cx="300" cy="150" r="4" fill="currentColor"/><circle cx="300" cy="35" r="9" fill="currentColor"/><circle cx="300" cy="265" r="9" fill="currentColor"/><g transform="translate(285 45) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H48.0v4H0Z"/><path transform="translate(60.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(315 45) rotate(90.00)" fill="var(--mark)"><path d="M0 -2.0H38.0v4H0Z"/><path transform="translate(50.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(300 255) rotate(-90.00)" fill="var(--mark)"><path d="M0 -2.0H78.0v4H0Z"/><path transform="translate(90.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(330 265) rotate(90.00)" fill="var(--red)"><path d="M0 -2.0H21.0v4H0Z"/><path transform="translate(33.0)" d="M0 0L-15 -7V7Z"/></g><text x="270" y="95" text-anchor="end" fill="currentColor">W</text><text x="330" y="90" text-anchor="start" fill="currentColor">N</text><text x="316" y="200" text-anchor="start" fill="currentColor">N</text><text x="348" y="292" text-anchor="start" fill="currentColor">W</text><text x="180" y="40" text-anchor="middle" fill="currentColor">맨 위</text><text x="170" y="270" text-anchor="middle" fill="currentColor">맨 아래</text></svg>
+<p>원이 세워져 있으면 무게가 어떤 곳에서는 돕고 어떤 곳에서는 방해한다. 질량 50 kg, 무게 500 N인 사람이 롤러코스터를 탄다고 하자. 안쪽은 원의 중심을 향하는 방향이다.</p>
+<p><b>맨 아래</b>에서는 중심이 위에 있다. 의자가 힘 \(N\)으로 위로 밀고 무게가 아래로 당긴다. 중심 방향의 알짜힘은 \(N-W\)다. 속력이 10 m/s, 반지름이 20 m라면 다음과 같다.</p>
+<div class="eq">\[N-500=\frac{50\times10^2}{20}=250\qquad\text{따라서}\qquad N=750\ \text{N}\]</div>
+<p>의자가 무게의 한 배 반으로 민다. 위로 가속하는 승강기에서처럼 몸이 무겁게 느껴진다.</p>
+<p><b>원형 트랙의 맨 위</b>에서 사람이 트랙 안쪽에 거꾸로 있을 때에는 중심이 아래에 있다. 무게와 의자가 미는 힘이 모두 아래, 곧 중심을 향한다. 중심 방향의 알짜힘은 \(N+W\)다. 그곳에서 속력이 15 m/s라면 다음과 같다.</p>
+<div class="eq">\[N+500=\frac{50\times15^2}{20}=562.5\qquad\text{따라서}\qquad N=62.5\ \text{N}\]</div>
+<p>의자는 약하게나마 여전히 민다. 더 천천히 가면 \(N\)이 줄어든다. \(N\)은 음수가 될 수 없다. 의자는 밀 수는 있어도 당길 수는 없기 때문이다. 안전한 가장 느린 속력은 \(N\)이 막 0이 되어 무게 혼자서 중심 방향의 힘을 모두 대는 때의 속력이다.</p>
+<div class="eq">\[mg=\frac{mv^2}{r}\qquad\text{따라서}\qquad v^2=gr\]</div>
+<p>이 트랙에서는 \(v^2=10\times20=200\)이므로 약 14 m/s다. 양동이도 같은 규칙을 따른다. 반지름 0.9 m인 원에서는 \(v^2=10\times0.9=9\)이므로 양동이는 맨 위를 3 m/s 이상으로 지나야 한다. 꼭 그 속력일 때 물과 양동이는 같은 곡선을 따라 함께 자유 낙하하고 있으므로 물이 양동이를 떠나지 않는다.</p>
+<h3>공기 속의 낙하</h3>
+<p>1장 10절에서 종단 속도를 숫자로 살펴보았다. 힘으로 보면 까닭을 알 수 있다. 떨어지는 물체는 아래로 무게를, 위로 공기 저항을 받는다. 공기 저항은 속력이 커질수록 커진다. 처음에는 공기 저항이 작아 물체가 거의 \(g\)로 가속한다. 속력이 커지면 무게에서 공기 저항을 뺀 알짜힘이 줄고 가속도도 준다. 공기 저항이 무게와 같아지면 알짜힘이 0이다. 제1법칙에 따라 물체는 그때부터 일정한 속력으로 떨어진다. 이 속력이 <b>종단 속도</b>다.</p>
+<p>무게 800 N인 스카이다이버는 공기 저항이 800 N일 때 종단 속도에 이른다. 낙하산을 펴면 공기 저항이 갑자기 무게보다 훨씬 커진다. 알짜힘이 위를 향해 스카이다이버는 느려지고, 훨씬 낮은 속력에서 공기 저항이 다시 800 N이 된다. 두 일정한 속력에서 공기 저항의 크기는 같다. 그 크기를 만드는 데 필요한 속력이 다를 뿐이다.</p>
+</div></section>
+
+<section class="band" id="c4-9"><div class="in"><h2>9. 자주 하는 오해</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>마찰력과 원운동의 식은 짧아서, 맞지 않는 곳에 쓰기 쉽다. 왼쪽의 생각은 꼼꼼한 학생도 자주 하는 실수다.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>오해</th><th>바른 이해</th></tr></thead><tbody>
+<tr><td><b>정지 마찰력은 언제나 \(\mu_s N\)이다.</b></td><td>그것은 가장 큰 값일 뿐이다. 한계에 못 미칠 때 정지 마찰력은 미끄러지지 않는 데 필요한 만큼이다.</td></tr>
+<tr><td><b>수직 항력은 언제나 무게와 같다.</b></td><td>수평한 면 위에 있고 다른 연직 방향의 힘과 연직 가속도가 없을 때에만 그렇다. 3, 4, 5 빗면에서는 무게의 오분의 사였다. 승강기에서는 가속도에 따라 달라진다.</td></tr>
+<tr><td><b>마찰력은 언제나 운동을 방해한다.</b></td><td>마찰력은 두 면 사이의 미끄러짐을 방해한다. 걸을 때 발이 받는 마찰력은 앞쪽을 향한다. 몸을 앞으로 가게 하는 힘이다.</td></tr>
+<tr><td><b>줄의 장력은 매달린 물체의 무게와 같다.</b></td><td>매달린 물체가 가속하지 않을 때에만 그렇다. 4절에서 내려가는 1 kg 물체의 장력은 10 N이 아니라 8 N이었다.</td></tr>
+<tr><td><b>원을 도는 물체는 바깥으로 밀린다.</b></td><td>알짜힘은 안쪽을 향한다. 그 힘이 없으면 물체는 움직이던 방향으로 곧게 나아간다.</td></tr>
+<tr><td><b>구심력은 따로 그려야 하는 힘이다.</b></td><td>구심력은 실제 힘들을 중심 방향으로 더한 것이다. 장력, 마찰력, 중력, 수직 항력만 그린다.</td></tr>
+<tr><td><b>무거운 자동차는 멈추는 데 더 긴 거리가 필요하다.</b></td><td>타이어와 도로가 같으면 마찰력과 질량이 함께 커져 느려지는 가속도 \(\mu_k g\)는 같다.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band pale" id="c4-10"><div class="in"><h2>10. 연습 문제</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>계산하기 전에 물체가 어느 쪽으로 움직일 수 있는지 정하고 물체가 받는 힘을 모두 그린다. 그런 다음 두 가지를 묻는다. 어떤 힘들이 평형을 이루는가? 어떤 힘이 남아 가속도를 만드는가?</p></div>
+<p>\(g\)는 1 kg마다 10 N으로 한다. 줄과 도르래는 가볍고 도르래는 마찰 없이 돈다.</p>
+<h3>기본</h3>
+<p><b>문제 1.</b> 질량 20 kg인 나무 상자가 수평한 바닥에 놓여 있다. 상자와 바닥 사이에서 \(\mu_s=0.4\), \(\mu_k=0.3\)이다. 상자를 수평으로 60 N으로 밀 때와 100 N으로 밀 때 마찰력과 가속도를 각각 구하여라.</p>
+<details><summary>풀이</summary>
+<p>수직 항력은 무게와 같은 200 N이다. 최대 정지 마찰력은 \(0.4\times200=80\) N이다. 60 N은 이보다 작으므로 상자는 정지해 있고 마찰력은 60 N이다. 100 N은 이보다 크므로 상자가 미끄러진다. 운동 마찰력은 \(0.3\times200=60\) N, 알짜힘은 \(100-60=40\) N, 가속도는 \(40\div20=2\) m/s²이다.</p>
+</details>
+<p><b>문제 2.</b> 질량 8 kg인 썰매가 매끄러운 얼음 비탈에 있다. 비탈은 빗면을 따라 4 m 갈 때 1 m 높아진다. 썰매를 비탈을 따라 당기는 힘과 가속도를 구하여라.</p>
+<details><summary>풀이</summary>
+<p>무게는 80 N이다. 빗면 방향 성분은 \(80\times1/4=20\) N이다. 가속도는 \(20\div8=2.5\) m/s²이고, 이것은 \(g\times1/4\)이다.</p>
+</details>
+<h3>고등학교와 수능 수준</h3>
+<p><b>문제 3.</b> 도르래에 걸친 줄 양 끝에 5 kg과 3 kg인 물체를 매달고 정지 상태에서 놓았다. 가속도와 장력을 구하여라. 2초 뒤의 속력과 각 물체가 움직인 거리는 얼마인가?</p>
+<details><summary>풀이</summary>
+<p>5 kg 물체에서 \(50-T=5a\), 3 kg 물체에서 \(T-30=3a\)다. 더하면 \(20=8a\)이므로 \(a=2.5\) m/s²이다. \(T=30+3\times2.5=37.5\) N이다. 확인하면 \(50-37.5=12.5=5\times2.5\)다. 2초 뒤 속력은 \(2.5\times2=5\) m/s이고 거리는 \(\tfrac12\times2.5\times2^2=5\) m다. 한쪽은 올라가고 다른 쪽은 내려간다.</p>
+</details>
+<p><b>문제 4.</b> 수평한 굽은 길의 반지름이 80 m이고 타이어와 도로 사이에서 \(\mu_s=0.5\)다. 자동차가 이 길을 돌 수 있는 가장 빠른 속력을 구하여라. 질량 1200 kg인 자동차가 10 m/s로 돌 때 받는 마찰력은 얼마인가?</p>
+<details><summary>풀이</summary>
+<p>한계에서 \(v^2=\mu_s g r=0.5\times10\times80=400\)이므로 가장 빠른 속력은 20 m/s다. 10 m/s일 때 마찰력은 필요한 만큼만 작용한다. \(1200\times10^2\div80=1500\) N이다. 낼 수 있는 가장 큰 값은 \(0.5\times12\,000=6000\) N이다.</p>
+</details>
+<h3>대학 수준</h3>
+<p><b>문제 5.</b> 빗면을 따라 5 m 갈 때 3 m 높아지는(지면을 따라서는 4 m) 빗면에 물체를 가만히 놓았다. 물체와 빗면 사이에서 \(\mu_k=0.5\)다. 가속도와, 빗면을 따라 4 m 미끄러진 뒤의 속력을 구하여라. \(\mu_k\)가 얼마이면 물체가 일정한 속도로 미끄러지는가?</p>
+<details><summary>풀이</summary>
+<p>무게를 \(W\)라 하자. 빗면 방향 성분은 \(0.6W\), 수직 항력은 \(0.8W\)다. 마찰력은 \(0.5\times0.8W=0.4W\)다. 알짜힘은 \(0.6W-0.4W=0.2W\)로 무게의 오분의 일이므로 가속도는 \(g\)의 오분의 일인 2 m/s²이다. 정지 상태에서 출발했으므로 속력의 제곱은 가속도의 두 배에 거리를 곱한 값이다. \(2\times2\times4=16\)이므로 속력은 4 m/s다. 일정한 속도로 가려면 마찰력이 빗면 방향 성분과 같아야 한다. \(\mu_k\times0.8W=0.6W\)이므로 \(\mu_k=0.6\div0.8=0.75\)이고, 이것은 높이를 밑변으로 나눈 값이다.</p>
+</details>
+<p><b>문제 6.</b> 질량 0.2 kg인 공을 줄에 매어 반지름 0.5 m인 세워진 원을 그리며 돌린다. 맨 위에서 속력은 3 m/s다. 맨 아래에서 속력의 제곱은 29이므로 속력은 약 5.4 m/s다. 맨 위와 맨 아래에서 장력을 구하여라. 줄이 팽팽하려면 맨 위에서 속력이 적어도 얼마여야 하는가?</p>
+<details><summary>풀이</summary>
+<p>무게는 2 N이다. 맨 위에서는 장력과 무게가 모두 아래, 곧 중심을 향한다. \(T+2=0.2\times9\div0.5=3.6\)이므로 \(T=1.6\) N이다. 맨 아래에서는 장력이 위, 곧 중심을 향하고 무게는 아래를 향한다. \(T-2=0.2\times29\div0.5=11.6\)이므로 \(T=13.6\) N이다. 줄이 끊어진다면 맨 아래에서 끊어지기 쉽다. 맨 위에서 장력이 0이 되면 줄이 느슨해진다. \(v^2=gr=10\times0.5=5\)이므로 가장 느린 속력은 약 2.2 m/s다.</p>
+</details>
+</div></section>
+</template>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
 <script>{
