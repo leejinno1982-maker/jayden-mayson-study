@@ -1,0 +1,31 @@
+{
+ "lead": {"en": "How people live together: how we learn to belong, how cultures differ, why inequality appears, and how to study all of this carefully.", "ko": "사람들이 함께 사는 모습을 다룬다. 소속되는 법을 배우는 과정, 문화의 차이, 불평등이 생기는 까닭과 그것을 엄밀하게 탐구하는 방법을 살핀다."},
+ "note": {"en": "This is a plan. Chapters and their order may change as the book is written. The level marks are approximate.", "ko": "계획 단계의 차례다. 책을 쓰면서 장과 순서가 바뀔 수 있다. 수준 표시는 대략적인 것이다."},
+ "parts": [
+  {
+   "en": "Part 1 Person and society",
+   "ko": "1부 개인과 사회",
+   "chapters": [
+    {"n": 1, "en": "Studying society", "ko": "사회를 탐구하는 법", "topics": {"en": "Asking questions, surveys, interviews, reading graphs and statistics", "ko": "질문 세우기, 질문지와 면접, 그래프와 통계 읽기"}, "levels": "MS"},
+    {"n": 2, "en": "Growing up in society", "ko": "사회화와 역할", "topics": {"en": "Socialisation, status, roles and role conflict", "ko": "사회화, 지위, 역할과 역할 갈등"}, "levels": "MS"},
+    {"n": 3, "en": "Groups and organisations", "ko": "사회 집단과 조직", "topics": {"en": "Kinds of groups, organisations, rules and breaking them", "ko": "집단의 종류, 조직, 규범과 일탈"}, "levels": "MS"}
+   ]
+  },
+  {
+   "en": "Part 2 Culture",
+   "ko": "2부 문화",
+   "chapters": [
+    {"n": 4, "en": "What culture is", "ko": "문화의 뜻", "topics": {"en": "Features of culture, comparing cultures, respect and its limits", "ko": "문화의 속성, 문화 비교, 존중과 그 한계"}, "levels": "MS"},
+    {"n": 5, "en": "Media and changing culture", "ko": "미디어와 문화 변동", "topics": {"en": "Popular culture, media, how cultures mix and change", "ko": "대중문화, 미디어, 문화의 접촉과 변동"}, "levels": "MS"}
+   ]
+  },
+  {
+   "en": "Part 3 Inequality and change",
+   "ko": "3부 불평등과 변화",
+   "chapters": [
+    {"n": 6, "en": "Inequality and welfare", "ko": "불평등과 복지", "topics": {"en": "Social class, poverty, discrimination, welfare systems", "ko": "계층, 빈곤, 차별, 복지 제도"}, "levels": "S"},
+    {"n": 7, "en": "A changing society", "ko": "변화하는 사회", "topics": {"en": "Ageing, a multicultural society, the information age, sustainability", "ko": "고령화, 다문화 사회, 정보 사회, 지속 가능성"}, "levels": "MS"}
+   ]
+  }
+ ]
+}

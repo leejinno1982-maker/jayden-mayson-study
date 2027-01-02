@@ -44,6 +44,7 @@ a.item:hover{background:var(--pale)}.item h3{margin:0;font-size:20px;color:var(-
 div.card .tile{--a:light-dark(#c2541a,#ffc766);--sign:light-dark(#fff,#0d1622);color:light-dark(var(--tile),color-mix(in srgb,var(--tile) 45%,#fff));background:light-dark(color-mix(in srgb,var(--tile) 16%,#fff),color-mix(in srgb,var(--tile) 32%,#0d1622))}
 .tile svg *{fill:none;stroke:currentColor;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}.tile svg .a{stroke:var(--a)}.tile svg .f{fill:var(--a);stroke:none}.tile svg .w{fill:currentColor;stroke:none}.tile svg .d{opacity:.5}
 .card .say{display:flex;flex-direction:column;flex:1;padding:16px 18px 18px}.card h3{margin:0 0 4px;font-size:20px}.card p{margin:0 0 12px;color:var(--soft)}.card .lv{margin:auto 0 0}.card .end{margin-top:12px;font-weight:700;color:var(--mark)}div.card .end{font-weight:500;color:var(--soft)}
+.tile b{font:700 64px/112px "Source Serif 4","Noto Serif KR",serif}
 a.card{transition:transform .2s}a.card:hover{transform:translateY(-4px)}a.card:hover h3{text-decoration:underline}
 @media(max-width:760px){.cover .in{grid-template-columns:minmax(0,1fr)}.cover .say{padding:0}.cover .art{height:190px}}
 @media(max-width:600px){.cards{gap:14px}.card{flex-direction:row}.card .tile{width:112px;flex:none;padding:8px}.tile svg{width:100%;height:auto}.card .say{padding:12px 14px}}
@@ -60,7 +61,7 @@ a.card{transition:transform .2s}a.card:hover{transform:translateY(-4px)}a.card:h
 /*BASE.JS*/
 const S=/*SUBJECT*/;
 /*EXTRA.JS*/
-const LV={en:{M:'Middle school',H:'High school · CSAT',U:'University'},ko:{M:'중학교',H:'고등학교 · 수능',U:'대학'}};
+const LV={en:{M:'Middle school',H:'High school · CSAT',U:'University',S:'High school'},ko:{M:'중학교',H:'고등학교 · 수능',U:'대학',S:'고등학교'}};
 const UI={en:{menu:'Contents',chap:n=>'Chapter '+n,short:n=>'Ch. '+n,soon:'In preparation',secs:n=>n+' sections',cont:'Continue reading',first:'Start reading',prev:'Previous',next:'Next'},
 ko:{menu:'목차',chap:n=>n+'장',short:n=>n+'장',soon:'준비 중',secs:n=>n+'개 절',cont:'이어서 읽기',first:'읽기 시작',prev:'이전',next:'다음'}};
 const T=()=>UI[L],tpl=n=>$('c'+n+'-'+L)?.content,CH=S.parts.flatMap(p=>p.chapters),DONE=CH.filter(c=>$('c'+c.n+'-en'));
@@ -70,8 +71,8 @@ function math(){try{renderMathInElement($('main'),{delimiters:[{left:'\\[',right
 // Level 2: the subject, with its chapters
 function subject(){const [sid,id]=last().split('/#'),at=sid===S.id&&DONE.flatMap(secs).find(s=>s.id===id),f=DONE[0];
  $('main').innerHTML=`<header class="band top cover"><div class="in wide"><div class="say"><h1>${S.name[L]}</h1><p style="font-size:20px">${S.about[L]}</p><p>${S.lead[L]}</p>
- ${at?`<a class="go" href="#${at.id}"><small>${T().cont}</small><b>${at.t}</b><small>${name(at.c)}</small></a>`:`<a class="go" href="#c${f.n}"><small>${T().first}</small><b>${name(f)}</b></a>`}</div><div class="art">${scene(S)}</div></div></header>
- <div class="band"><div class="in wide">${S.parts.map(p=>`<h2>${p[L]}</h2><ul class="cards">${p.chapters.map(c=>{const on=DONE.includes(c),g=on?'a':'div';return `<li><${g} class="card" ${on?`href="#c${c.n}"`:''}><div class="tile" style="--tile:${p.color||S.color}">${c.picture?`<svg viewBox="0 0 120 76" aria-hidden="true">${c.picture}</svg>`:''}</div><div class="say"><h3>${name(c)}</h3><p>${c.topics[L]}</p><p class="lv">${[...c.levels].map(k=>`<span>${LV[L][k]}</span>`).join('')}</p><span class="end">${on?T().secs(secs(c).length):T().soon}</span></div></${g}></li>`}).join('')}</ul>`).join('')}<p class="note">${S.note[L]}</p></div></div>`}
+ ${at?`<a class="go" href="#${at.id}"><small>${T().cont}</small><b>${at.t}</b><small>${name(at.c)}</small></a>`:f?`<a class="go" href="#c${f.n}"><small>${T().first}</small><b>${name(f)}</b></a>`:`<p style="font-weight:700">${T().soon}</p>`}</div><div class="art">${scene(S)}</div></div></header>
+ <div class="band"><div class="in wide">${S.parts.map(p=>`<h2>${p[L]}</h2><ul class="cards">${p.chapters.map(c=>{const on=DONE.includes(c),g=on?'a':'div';return `<li><${g} class="card" ${on?`href="#c${c.n}"`:''}><div class="tile" style="--tile:${p.color||S.color}">${c.picture?`<svg viewBox="0 0 120 76" aria-hidden="true">${c.picture}</svg>`:`<b>${c.n}</b>`}</div><div class="say"><h3>${name(c)}</h3><p>${c.topics[L]}</p><p class="lv">${[...c.levels].map(k=>`<span>${LV[L][k]}</span>`).join('')}</p><span class="end">${on?T().secs(secs(c).length):T().soon}</span></div></${g}></li>`}).join('')}</ul>`).join('')}<p class="note">${S.note[L]}</p></div></div>`}
 // Level 3: a chapter, with its sections
 function chapter(c){const main=$('main');main.replaceChildren(tpl(c.n).querySelector('header').cloneNode(true));
  main.insertAdjacentHTML('beforeend',`<div class="band"><div class="in wide"><ul class="list">${secs(c).map(s=>`<li><a class="item" href="#${s.id}"><div><h3>${s.t}</h3><p class="clip">${s.p}</p></div>${s.lv}</a></li>`).join('')}</ul></div></div>`)}
@@ -86,7 +87,7 @@ let was='';
 function route(){const m=location.hash.match(/^#c(\d+)(?:-\d+)?$/),c=m&&DONE.find(c=>c.n===+m[1]),id=c&&m[0].includes('-')&&tpl(c.n).getElementById(m[0].slice(1))?m[0].slice(1):'';
  const view=id?'section':c?'chapter':'subject';
  document.body.dataset.view=view;document.body.classList.remove('open');$('menu').setAttribute('aria-expanded',false);$('menu').textContent=T().menu;
- $('path').innerHTML=`<a href="../" aria-label="${SITE[L]}">${HOUSE}<span class="lg">${SITE[L]}</span></a><a href="#"><span>${S.name[L]}</span></a>${c?`<a href="#c${c.n}"><span><i class="lg">${name(c)}</i><i class="sm">${T().short(c.n)}</i></span></a>`:''}`;
+ $('path').innerHTML=`<a href="../" aria-label="${SITE[L]}">${HOUSE}<span class="lg">${SITE[L]}</span></a><a href="../#${S.area.id}"${c?' class="lg"':''}><span>${S.area.name[L]}</span></a><a href="#"><span>${S.name[L]}</span></a>${c?`<a href="#c${c.n}"><span><i class="lg">${name(c)}</i><i class="sm">${T().short(c.n)}</i></span></a>`:''}`;
  $('path').lastElementChild.setAttribute('aria-current',id?'true':'page');
  // the bar and headers take the colour of the subject, or of the chapter's part
  document.documentElement.style.setProperty('--navy',(c&&S.parts.find(p=>p.chapters.includes(c)).color)||S.color);

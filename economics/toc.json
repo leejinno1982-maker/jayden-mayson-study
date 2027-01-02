@@ -1,0 +1,38 @@
+{
+ "lead": {"en": "How people choose when they cannot have everything, how prices carry information, and how a whole country's economy is measured and steered.", "ko": "모든 것을 가질 수 없을 때 사람들이 어떻게 선택하는지, 가격이 어떤 정보를 전하는지, 한 나라의 경제를 어떻게 재고 이끄는지 다룬다."},
+ "note": {"en": "This is a plan. Chapters and their order may change as the book is written. The level marks are approximate.", "ko": "계획 단계의 차례다. 책을 쓰면서 장과 순서가 바뀔 수 있다. 수준 표시는 대략적인 것이다."},
+ "parts": [
+  {
+   "en": "Part 1 Choosing",
+   "ko": "1부 선택",
+   "chapters": [
+    {"n": 1, "en": "Scarcity and choice", "ko": "희소성과 선택", "topics": {"en": "Opportunity cost, thinking about one more, incentives", "ko": "기회비용, 하나 더의 생각법, 유인"}, "levels": "MS"},
+    {"n": 2, "en": "Exchange and economic systems", "ko": "교환과 경제 체제", "topics": {"en": "Specialisation, money, markets and planning", "ko": "분업과 특화, 화폐, 시장 경제와 계획 경제"}, "levels": "MS"}
+   ]
+  },
+  {
+   "en": "Part 2 Markets",
+   "ko": "2부 시장",
+   "chapters": [
+    {"n": 3, "en": "Demand, supply and price", "ko": "수요, 공급, 가격", "topics": {"en": "How a price forms, why it moves, how strongly buyers react", "ko": "가격의 결정, 가격의 변동, 가격 변화에 대한 반응"}, "levels": "MS"},
+    {"n": 4, "en": "When markets fail", "ko": "시장이 실패할 때", "topics": {"en": "Monopoly, pollution, public goods, what governments can do", "ko": "독과점, 오염, 공공재, 정부의 역할과 한계"}, "levels": "S"}
+   ]
+  },
+  {
+   "en": "Part 3 The whole economy",
+   "ko": "3부 나라 경제",
+   "chapters": [
+    {"n": 5, "en": "Measuring an economy", "ko": "나라 경제 재기", "topics": {"en": "GDP, growth, what GDP leaves out", "ko": "국내 총생산, 경제 성장, 국내 총생산이 담지 못하는 것"}, "levels": "MS"},
+    {"n": 6, "en": "Prices, jobs and policy", "ko": "물가, 일자리, 정책", "topics": {"en": "Inflation, unemployment, the central bank, taxes and spending", "ko": "물가 상승, 실업, 중앙은행, 세금과 정부 지출"}, "levels": "MS"},
+    {"n": 7, "en": "Trade and exchange rates", "ko": "무역과 환율", "topics": {"en": "Why nations trade, comparative advantage, exchange rates", "ko": "무역을 하는 까닭, 비교 우위, 환율"}, "levels": "MS"}
+   ]
+  },
+  {
+   "en": "Part 4 Your money",
+   "ko": "4부 나의 돈",
+   "chapters": [
+    {"n": 8, "en": "Saving, investing and risk", "ko": "저축, 투자, 위험", "topics": {"en": "Interest, credit, shares and bonds, insurance, planning a lifetime", "ko": "이자, 신용, 주식과 채권, 보험, 생애 설계"}, "levels": "MS"}
+   ]
+  }
+ ]
+}

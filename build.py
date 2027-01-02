@@ -1,7 +1,7 @@
 """Builds the whole site. Run: python3 build.py
 
-site/subjects.json          the subjects on the home page, in order
-<subject>/toc.json          a subject's parts and chapters (a subject without it shows as "in preparation")
+site/subjects.json          the areas on the home page (science, social studies) and their subjects, in order
+<subject>/toc.json          a subject's parts and chapters (a subject with no toc.json has a card but no page yet)
 <subject>/src/c<N>.<en|ko>.html   chapter N in each language
 <subject>/src/extra.js      optional script for that subject's interactive pictures
 
@@ -23,12 +23,15 @@ def fill(page, **extra):
     return page
 
 
-subjects = json.loads(read("site/subjects.json"))
+areas = json.loads(read("site/subjects.json"))["areas"]
+subjects = [(a, s) for a in areas for s in a["subjects"]]
+ids = [s["id"] for _, s in subjects] + [a["id"] for a in areas]
+assert len(ids) == len(set(ids)), "an id is used twice in subjects.json"
 home = []
-for s in subjects:
+for area, s in subjects:
     here = root / s["id"]
     if not (here / "toc.json").exists():
-        home.append({**s, "ready": 0})
+        home.append({**s, "area": area["id"], "ready": 0})
         continue
     toc = json.loads((here / "toc.json").read_text(encoding="utf-8"))
     planned = [c["n"] for p in toc["parts"] for c in p["chapters"]]
@@ -48,15 +51,16 @@ for s in subjects:
     bad = [k for k, v in secs.items() if len(v) != 2]
     assert not bad, f"{s['id']}: sections missing in one language: {bad}"
     ready = len({n for n, _ in files})
-    home.append({**s, "ready": ready, "total": len(planned), "secs": secs})
-    if not ready:
-        continue
+    home.append({**s, "area": area["id"], "ready": ready, "total": len(planned), "secs": secs})
     script = here / "src" / "extra.js"
     (here / "index.html").write_text(fill(read("site/subject.html"), **{
         "<!--TITLE-->": f"{s['name']['en']} {s['name']['ko']}",
-        "/*SUBJECT*/": js({**{k: s[k] for k in ("id", "name", "about", "color", "picture")}, **toc}),
+        "/*SUBJECT*/": js({**{k: s[k] for k in ("id", "name", "about", "color", "picture")}, "area": {"id": area["id"], "name": area["name"]}, **toc}),
         "/*EXTRA.JS*/": script.read_text(encoding="utf-8") if script.exists() else "",
         "<!--CHAPTERS-->": "\n".join(chapters),
     }), encoding="utf-8")
     print(s["id"], ready, "of", len(planned), "chapters")
-(root / "index.html").write_text(fill(read("site/home.html"), **{"/*SUBJECTS*/": js(home)}), encoding="utf-8")
+(root / "index.html").write_text(fill(read("site/home.html"), **{
+    "/*SUBJECTS*/": js(home),
+    "/*AREAS*/": js([{k: v for k, v in a.items() if k != "subjects"} for a in areas]),
+}), encoding="utf-8")

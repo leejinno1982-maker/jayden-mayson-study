@@ -23,25 +23,25 @@ This repository holds study materials for two children, written as a web textboo
 - **After each equation, work it with numbers.** Say the equation in words as well.
 - **Not childish.** Plain language does not mean a young tone. Write like a good textbook. In Korean use the plain "~다" style.
 - **English and Korean carry the same content**, written with equal care. English is not a rough translation of the Korean, or the reverse. The page opens in English.
-- Tag each section with its level (Middle school / High school · CSAT / University) and end each chapter with problems in steps of difficulty, with solutions.
+- Tag each section with its level (Middle school / High school · CSAT / University; social studies uses Middle school / High school) and end each chapter with problems in steps of difficulty, with solutions.
 - Check every number and every physical claim. Problems in the CSAT style are original, not copied from past papers.
 
 ## Layout
 
-- The site works like an online lecture site: you enter one level at a time. Home (subjects) → subject (its chapters) → chapter (its sections) → section (reading).
-- The path at the top left (Study Room › Physics › 1. Describing motion) leads back up. While reading, the left sidebar lists only the sections of the current chapter.
+- The site works like an online lecture site: you enter one level at a time. Home (science, social studies) → area (its subjects) → subject (its chapters) → chapter (its sections) → section (reading).
+- The path at the top left (Study Room › Science › Physics › 1. Describing motion) leads back up. While reading, the left sidebar lists only the sections of the current chapter.
 - Buttons for English/Korean and for day/dark mode, shared by every page.
 - Formulas are rendered with KaTeX from a CDN, written as `\( … \)` and `\[ … \]`.
 
 ## Files and build
 
-- `site/subjects.json` lists the subjects on the home page, in order: id (also the folder name), names, one-line description, colour, and a picture (SVG drawn in a 320 × 200 box).
-- `<subject>/toc.json` holds that subject's introduction, parts (each with a colour) and chapters (each with a small SVG picture in a 120 × 76 box; classes `a` accent line, `f` accent fill, `w` white fill, `d` faint). Pictures must be right as science, not decoration. A subject without this file shows as "in preparation".
+- `site/subjects.json` lists the two areas on the home page (science, social studies) and the subjects inside each, in order. An area has an id, names and a colour. A subject has an id (also the folder name), names, a one-line description, a colour, and a picture (SVG drawn in a 320 × 200 box).
+- `<subject>/toc.json` holds that subject's introduction, parts (each with a colour) and chapters (each with a small SVG picture in a 120 × 76 box; classes `a` accent line, `f` accent fill, `w` white fill, `d` faint). Pictures must be right as science, not decoration. Until its first chapter is written, a subject with this file shows its planned contents, marked "in preparation". A subject without it has only a card. A chapter with no picture shows its number. The contents of the social studies subjects are drafts: check them against the curriculum before writing.
 - `<subject>/src/c<N>.en.html` and `c<N>.ko.html` are chapter N in each language. Each starts with a `<header>`, and the two files must have the same sections with the same ids, `c<N>-<k>`.
 - `<subject>/src/extra.js` is optional: code for interactive pictures in that subject (see physics).
 - `site/home.html` is the home page and `site/subject.html` is the frame used by every subject. `site/base.css` and `site/base.js` are shared by both.
 - Run `python3 build.py` at the repository root. It writes `index.html` and `<subject>/index.html`; commit them, and do not edit them by hand.
-- To add a chapter, add its two source files. To add a subject, add `<subject>/toc.json` and its first chapter (and an entry in `site/subjects.json` if it is not there). Lists, progress and links follow by themselves.
+- To add a chapter, add its two source files. To add a subject, add `<subject>/toc.json` and its first chapter (and an entry under its area in `site/subjects.json` if it is not there). Lists, progress and links follow by themselves.
 - The section last opened is kept only in the reader's own browser. Add no names, photos or learning records to the site.
 - Classes used in chapters: `lead` and `lk` for the opening paragraph, `box` for boxes, `eq` for displayed formulas, `lv` for level tags, `scroll` around tables.
 

@@ -1,0 +1,32 @@
+{
+ "lead": {"en": "How people who disagree decide things together, what the state may and may not do, and how law protects people in everyday life.", "ko": "생각이 다른 사람들이 함께 결정하는 방법, 국가가 할 수 있는 일과 할 수 없는 일, 법이 일상에서 사람을 보호하는 방식을 다룬다."},
+ "note": {"en": "This is a plan. Chapters and their order may change as the book is written. The level marks are approximate.", "ko": "계획 단계의 차례다. 책을 쓰면서 장과 순서가 바뀔 수 있다. 수준 표시는 대략적인 것이다."},
+ "parts": [
+  {
+   "en": "Part 1 Democracy",
+   "ko": "1부 민주주의",
+   "chapters": [
+    {"n": 1, "en": "Politics and democracy", "ko": "정치와 민주주의", "topics": {"en": "What politics is, how democracy developed, its principles", "ko": "정치의 뜻, 민주주의의 발전, 민주주의의 원리"}, "levels": "MS"},
+    {"n": 2, "en": "The constitution and rights", "ko": "헌법과 기본권", "topics": {"en": "Why a constitution, basic rights, when rights may be limited", "ko": "헌법이 필요한 까닭, 기본권, 기본권의 제한"}, "levels": "MS"},
+    {"n": 3, "en": "How the state is organised", "ko": "국가 기관", "topics": {"en": "National Assembly, president and government, courts, separation of powers", "ko": "국회, 대통령과 행정부, 법원, 권력 분립"}, "levels": "MS"},
+    {"n": 4, "en": "Elections and taking part", "ko": "선거와 참여", "topics": {"en": "Electoral systems, parties, the press, local government", "ko": "선거 제도, 정당, 언론, 지방 자치"}, "levels": "MS"}
+   ]
+  },
+  {
+   "en": "Part 2 Law in life",
+   "ko": "2부 생활 속의 법",
+   "chapters": [
+    {"n": 5, "en": "What law is", "ko": "법의 뜻과 종류", "topics": {"en": "Law and morality, public, private and social law, how a trial works", "ko": "법과 도덕, 공법과 사법과 사회법, 재판의 과정"}, "levels": "MS"},
+    {"n": 6, "en": "Contracts, family and harm", "ko": "계약, 가족, 손해 배상", "topics": {"en": "Civil law, contracts by minors, family law, compensation", "ko": "민법, 미성년자의 계약, 가족법, 손해 배상"}, "levels": "S"},
+    {"n": 7, "en": "Crime and punishment", "ko": "범죄와 형벌", "topics": {"en": "What counts as a crime, criminal procedure, rights of suspects, work and the law", "ko": "범죄의 성립, 형사 절차, 피의자의 권리, 근로자의 권리"}, "levels": "S"}
+   ]
+  },
+  {
+   "en": "Part 3 Between nations",
+   "ko": "3부 국제 사회",
+   "chapters": [
+    {"n": 8, "en": "International politics", "ko": "국제 정치", "topics": {"en": "States and international organisations, international law, war and peace", "ko": "국가와 국제기구, 국제법, 전쟁과 평화"}, "levels": "MS"}
+   ]
+  }
+ ]
+}
