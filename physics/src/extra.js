@@ -93,6 +93,18 @@ const MO={
   return s+clock(t)}},
  gasvol:{d:10,h:300,f:t=>{const ko=L=='ko';return gasbox(40,240,20,90,t,ko?'부피 V':'volume V')+gasbox(370,120,20,90,t,ko?'부피 V ÷ 2':'volume V ÷ 2')}},
  gastemp:{d:10,h:300,f:t=>gasbox(50,200,16,55,t,'150 K')+gasbox(350,200,16,110,t,'600 K')},
+ piston:{d:9,h:320,f:t=>{const ko=L=='ko',k=Math.max(0,Math.min(1,t/7)),y=200-k*90,B=(x,v,c,n)=>`<rect x="${x}" y="${270-v*.4}" width="64" height="${v*.4}" fill="${c}"/>`+tx(x+32,262-v*.4,nn(v,0)+' J')+tx(x+32,292,n);
+  return `<path d="M60 40V270H200V40" fill="none" stroke="currentColor" stroke-width="3"/><rect x="63" y="${y}" width="134" height="${268-y}" fill="var(--red)" opacity="${(.1+.18*k).toFixed(2)}"/><rect x="63" y="${y-14}" width="134" height="14" fill="var(--mark)"/><rect x="105" y="${y-40}" width="50" height="26" fill="var(--bg)" stroke="var(--mark)" stroke-width="3"/>`
+   +(k<1?ar(130,312,130,278)+tx(146,306,ko?'열':'heat','start','var(--red)'):'')
+   +tx(130,246,nn(2+2*k)+' L')+tx(130,224,nn(300+300*k,0)+' K')+tx(210,y-2,'100 kPa','start')
+   +B(300,500*k,'var(--red)',ko?'열 Q':'heat Q')+B(405,200*k,'var(--mark)',ko?'일 W':'work W')+B(510,300*k,'currentColor','ΔU')}},
+ cycle:{d:12,h:320,f:t=>{const ko=L=='ko',X=v=>60+v*70,Y=p=>270-p*.7,q=Math.max(0,Math.min(3.999,t/3)),i=Math.floor(q),f=q-i,
+   C=[[1,100],[1,300],[3,300],[3,100],[1,100]],v=C[i][0]+(C[i+1][0]-C[i][0])*f,p=C[i][1]+(C[i+1][1]-C[i][1])*f,
+   S=ko?['1 부피 일정, 가열: 압력이 오른다','2 팽창: 기체가 피스톤을 민다 (일 600 J)','3 부피 일정, 냉각: 압력이 내린다','4 압축: 피스톤이 기체를 민다 (일 200 J)']:['1 heated at fixed volume: pressure rises','2 expands: the gas pushes the piston (600 J)','3 cooled at fixed volume: pressure falls','4 squeezed: the piston pushes the gas (200 J)'],px=360+v*60;
+  return `<path d="M60 30V270H300" fill="none" stroke="currentColor" stroke-width="2"/><rect x="${X(1)}" y="${Y(300)}" width="${X(3)-X(1)}" height="${Y(100)-Y(300)}" fill="var(--mark)" opacity=".2" stroke="var(--mark)" stroke-width="3"/><circle cx="${X(v).toFixed(1)}" cy="${Y(p).toFixed(1)}" r="8" fill="var(--red)"/>`
+   +tx(X(2),Y(200)+6,ko?'알짜 일 400 J':'net work 400 J')+tx(52,Y(100)+5,'100','end')+tx(52,Y(300)+5,'300','end')+tx(52,34,'kPa','end')+tx(X(1),290,'1 L')+tx(X(3),290,'3 L')
+   +`<path d="M560 110H360V190H560" fill="none" stroke="currentColor" stroke-width="3"/><rect x="363" y="113" width="${(px-363).toFixed(1)}" height="74" fill="var(--red)" opacity="${(.08+p/1200).toFixed(2)}"/><rect x="${px.toFixed(1)}" y="113" width="12" height="74" fill="var(--mark)"/><path d="M${(px+12).toFixed(1)} 150H585" stroke="var(--mark)" stroke-width="5"/>`
+   +tx(460,90,nn(v)+' L, '+nn(p,0)+' kPa')+tx(330,312,S[i])}},
  pend2:{d:8,h:320,f:t=>clock(t)+[[170,60,1,'0.25 m'],[420,240,2,'1 m']].map(([px,l,T,lab])=>{const a=Math.PI/9*Math.cos(2*Math.PI*t/T),x=px+l*Math.sin(a),y=30+l*Math.cos(a);
    return `<path d="M${px-50} 30H${px+50}" stroke="currentColor" stroke-width="3"/><path d="M${px} 30L${x} ${y}" stroke="currentColor" stroke-width="2"/><circle cx="${x}" cy="${y}" r="13" fill="var(--mark)"/>`+tx(px,306,lab+',  '+T+' s')}).join('')},
  cannon:{d:10,h:340,f:t=>{const R=90,cx=300,cy=185,r0=1.25,vc=Math.sqrt(1/r0),T=t*.95;

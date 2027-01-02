@@ -5489,6 +5489,372 @@ a.card{transition:transform .2s}a.card:hover{transform:translateY(-4px)}a.card:h
 </details>
 </div></section>
 </template>
+<template id="c13-en">
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>Physics · Part 2 Thermal physics · Chapter 13</p>
+<h1>Laws of thermodynamics</h1>
+<p style="margin-top:16px">Heat can be turned into work, which is how engines run. Two laws govern the exchange. The first says energy is never lost. The second says that heat, left alone, flows only one way, and that sets a limit no engine can beat.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="A cylinder of gas with a piston. Heat flows in from a flame below and the piston is pushed up."><path d="M180 60V200H320V60" fill="none" stroke="#a8bfd9" stroke-width="4"/><rect x="184" y="100" width="132" height="16" fill="#9bc5ef"/><path d="M250 100V40" stroke="#9bc5ef" stroke-width="6"/><circle cx="205" cy="140" r="6" fill="#ffc766"/><circle cx="240" cy="175" r="6" fill="#ffc766"/><circle cx="270" cy="135" r="6" fill="#ffc766"/><circle cx="300" cy="165" r="6" fill="#ffc766"/><circle cx="225" cy="160" r="6" fill="#ffc766"/><circle cx="285" cy="185" r="6" fill="#ffc766"/><g transform="translate(250 236) rotate(-90.00)" fill="#ffc766"><path d="M0 -3.0H18.0v6H0Z"/><path transform="translate(30.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(350 110) rotate(-90.00)" fill="#fff"><path d="M0 -2.0H48.0v4H0Z"/><path transform="translate(60.0)" d="M0 0L-15 -7V7Z"/></g><text x="250" y="232" dx="24" fill="#ffc766">Q</text><text x="364" y="84" fill="#fff">W</text></svg>
+</div></div></div></header>
+
+<section class="band" id="c13-1"><div class="in"><h2>1. Two ways to warm something</h2><p class="lv"><span>Middle school</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Your hands are cold. You can hold them near a fire, or you can rub them together. Either way they get warm. The fire warms them with heat. Rubbing warms them with work. Afterwards nobody could tell, from the hands alone, which way was used.</p></div>
+<p>Chapter 12 showed that the <b>internal energy</b> of a gas is the kinetic energy of its molecules. More generally, the internal energy \(U\) of any object is the total energy of the random motion of its particles and of the forces between them. There are two ways to change it.</p>
+<div class="scroll"><table><thead><tr><th>Way</th><th>What happens</th><th>Examples</th></tr></thead><tbody>
+<tr><td><b>Heat</b>, \(Q\)</td><td>Energy passes from a hotter object to a colder one because of the difference in temperature (Chapter 11).</td><td>A pan on a stove. A hand near a fire.</td></tr>
+<tr><td><b>Work</b>, \(W\)</td><td>Energy passes because a force moves something (Chapter 5).</td><td>Rubbing hands. Pumping a tyre. Stirring a liquid hard.</td></tr>
+</tbody></table></div>
+<p>Pump up a bicycle tyre quickly and the pump gets hot. No flame was used. You did work on the air by squeezing it, and that work became internal energy.</p>
+<p>The reverse also happens. Hot gas in a cylinder can push a piston and so do work, and the gas cools as it does. <b>Thermodynamics</b> is the study of these exchanges between heat, work and internal energy. It grew up in the 1800s from the practical question of how to get the most work out of a steam engine.</p>
+<div class="box vid"><h3>Watch · a video from outside this book</h3><p><a href="https://www.youtube.com/watch?v=4i1MUWJoI0U" target="_blank" rel="noopener">Thermodynamics: Crash Course Physics #23</a> · <a href="https://www.youtube.com/watch?v=p1woKh2mdVQ" target="_blank" rel="noopener">Engines: Crash Course Physics #24</a> (CrashCourse, on YouTube, in English). They cover the same topics as this chapter in about ten minutes each. They move quickly and in places use mathematics that this book avoids, so watch them for the ideas and the examples, and skip over those parts.</p></div>
+</div></section>
+
+<section class="band pale" id="c13-2"><div class="in"><h2>2. The first law</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Think of internal energy as money in a bank account. Heat coming in is a deposit. Work the gas does on its surroundings is a withdrawal. The balance changes by what came in minus what went out. Nothing appears from nowhere and nothing vanishes.</p></div>
+<p><b>The first law of thermodynamics</b>: the change in the internal energy of a system equals the heat that flows into it minus the work it does on its surroundings.</p>
+<div class="eq">\[\Delta U=Q-W\]</div>
+<p>This is the conservation of energy from Chapter 5, with heat included. A "system" is whatever we choose to watch, such as the gas in a cylinder.</p>
+<div class="box"><h3>Maths you need · keeping the signs straight</h3><p>\(Q\) is positive when heat flows <b>into</b> the system and negative when heat flows out. \(W\) is positive when the system does work <b>on</b> its surroundings, for example a gas pushing a piston out. \(W\) is negative when the surroundings do work on the system, for example a piston squeezing the gas.</p></div>
+<div class="scroll"><table><thead><tr><th>What happens to the gas</th><th>\(Q\)</th><th>\(W\)</th><th>\(\Delta U=Q-W\)</th><th>Temperature</th></tr></thead><tbody>
+<tr><td>Takes in 500 J of heat and does 200 J of work pushing a piston</td><td>+500 J</td><td>+200 J</td><td>+300 J</td><td>rises</td></tr>
+<tr><td>Is squeezed with 150 J of work, so fast that no heat escapes</td><td>0</td><td>−150 J</td><td>+150 J</td><td>rises</td></tr>
+<tr><td>Loses 400 J of heat in a rigid container</td><td>−400 J</td><td>0</td><td>−400 J</td><td>falls</td></tr>
+<tr><td>Takes in 300 J of heat and does 300 J of work</td><td>+300 J</td><td>+300 J</td><td>0</td><td>stays the same</td></tr>
+</tbody></table></div>
+<p>The first law also rules out a machine that people tried for centuries to build: one that does work for ever with no energy supplied. If nothing comes in, \(Q=0\), and the machine can only do work by using up its own internal energy, which runs out.</p>
+</div></section>
+
+<section class="band" id="c13-3"><div class="in"><h2>3. Work done by a gas</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Heat a pan of popcorn with a loose lid and the lid lifts. The hot gas inside pushes it up against the air outside and against its weight. The gas has done work, and the more it expands the more work it does.</p></div>
+<div class="mo" data-mo="piston"></div>
+<p class="note">A gas of single atoms is heated under a piston that is free to move, so the pressure stays at 100 kPa. The volume doubles from 2 L to 4 L and the temperature doubles from 300 K to 600 K. Of the 500 J of heat, 200 J is spent lifting the piston and 300 J stays in the gas as internal energy.</p>
+<p>Let a gas at pressure \(P\) push a piston of area \(A\) outwards by a distance \(d\). The force on the piston is \(P\times A\) (Chapter 10), so the work is \(P\times A\times d\). But \(A\times d\) is the extra volume the gas now fills. So, while the pressure stays constant,</p>
+<div class="eq">\[W=P\,\Delta V\]</div>
+<p>In words: the work done by a gas is its pressure times its change in volume. Use pascals and cubic metres. A gas that expands from 0.002 m³ to 0.005 m³ at 100 000 Pa does \(100\,000\times0.003=300\) J of work. A gas that is squeezed has a negative \(\Delta V\), so \(W\) is negative: work is done on it.</p>
+<svg viewBox="0 0 600 275" role="img" aria-label="Graph of pressure against volume. A gas expands from 2 litres to 5 litres at a constant pressure of 100 kilopascals. The shaded rectangle under the line is the work done, 300 joules."><rect x="250" y="120.0" width="240" height="120.0" fill="var(--mark)" opacity=".22"/><path d="M90 30V240H560" fill="none" stroke="currentColor" stroke-width="2"/><path d="M250 120.0H490" stroke="var(--mark)" stroke-width="4"/><circle cx="250" cy="120.0" r="6" fill="var(--red)"/><circle cx="490" cy="120.0" r="6" fill="var(--red)"/><g transform="translate(310 104.0) rotate(0.00)" fill="var(--red)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><text x="370.0" y="186.0" text-anchor="middle" fill="currentColor">area = work = 300 J</text><text x="82" y="126.0" text-anchor="end" fill="currentColor">100 kPa</text><text x="250" y="262" text-anchor="middle" fill="currentColor">2 L</text><text x="490" y="262" text-anchor="middle" fill="currentColor">5 L</text><text x="560" y="228" text-anchor="end" fill="currentColor">volume</text><text x="98" y="26" text-anchor="start" fill="currentColor">pressure</text></svg>
+<p>On a graph of pressure against volume this work is the area under the line, just as distance was the area under a speed–time graph in Chapter 1. The same is true when the pressure changes during the expansion: the work is still the area under the curve, and it can be found by counting squares.</p>
+<p>For an ideal gas, \(PV=nRT\), so at constant pressure \(P\,\Delta V=nR\,\Delta T\). In the moving picture, \(W=100\,000\times0.002=200\) J. The internal energy of a gas of single atoms is \(\tfrac32nRT\), which here is \(\tfrac32PV\). It rises from \(\tfrac32\times100\,000\times0.002=300\) J to 600 J, a gain of 300 J. The first law then gives the heat needed: \(Q=\Delta U+W=300+200=500\) J.</p>
+</div></section>
+
+<section class="band pale" id="c13-4"><div class="in"><h2>4. Four simple processes</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Let the air out of a tyre and the valve feels cold. Pump a tyre up and the pump feels hot. In both cases things happen too fast for heat to flow in or out, so the gas pays for its work, or is paid, in internal energy.</p></div>
+<p>A gas can be taken from one state to another in many ways. Four are simple because one quantity is held fixed.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Process</th><th>What is fixed</th><th>First law becomes</th><th>Example</th></tr></thead><tbody>
+<tr><td><b>Constant volume</b></td><td>\(V\). No work is done.</td><td>\(Q=\Delta U\)</td><td>A sealed spray can warming in the sun.</td></tr>
+<tr><td><b>Constant pressure</b></td><td>\(P\). Work is \(P\,\Delta V\).</td><td>\(Q=\Delta U+P\,\Delta V\)</td><td>Air in a balloon warming. The piston of section 3.</td></tr>
+<tr><td><b>Constant temperature</b> (isothermal)</td><td>\(T\), so for an ideal gas \(\Delta U=0\).</td><td>\(Q=W\)</td><td>A gas squeezed very slowly in a metal cylinder, so that heat leaks out as fast as work goes in.</td></tr>
+<tr><td><b>No heat</b> (adiabatic)</td><td>\(Q=0\)</td><td>\(\Delta U=-W\)</td><td>A bicycle pump. Air rising up a mountain. A diesel engine.</td></tr>
+</tbody></table></div>
+<h3>Heating at constant volume and at constant pressure</h3>
+<p>Take one mole of helium from 300 K to 400 K. Its internal energy rises by \(\tfrac32\times8.31\times100\approx1250\) J whichever way it is done.</p>
+<p>In a rigid container no work is done, so 1250 J of heat is enough. Under a free piston the gas also expands and does \(nR\,\Delta T=8.31\times100\approx830\) J of work, so it needs \(1250+830=2080\) J. <b>A gas takes more heat to warm at constant pressure than at constant volume</b>, because some of the heat leaves again as work.</p>
+<h3>With no heat: adiabatic changes</h3>
+<p>When a gas is squeezed quickly, or inside good insulation, no heat has time to flow. All the work done on it becomes internal energy and the gas gets hotter. A diesel engine has no spark plug. It squeezes air to about one twentieth of its volume, which heats it to over 500 °C, hot enough to set the fuel alight as it is sprayed in.</p>
+<p>When a gas expands with no heat coming in, it does work at the cost of its own internal energy and cools. Air rising up a mountainside moves into lower pressure, expands and cools by about 1 °C for every 100 m it climbs. When it has cooled enough, its water vapour condenses. That is how most clouds form.</p>
+<svg viewBox="0 0 600 275" role="img" aria-label="Graph of pressure against volume for two expansions from the same starting point. At constant temperature the pressure falls along a curve. With no heat flowing in, the pressure falls along a steeper curve, because the gas cools as it expands."><path d="M90 30V240H560" fill="none" stroke="currentColor" stroke-width="2"/><path d="M180.0 54.0L184.5 62.9L189.0 70.9L193.5 78.3L198.0 85.0L202.5 91.2L207.0 96.9L211.5 102.2L216.0 107.1L220.5 111.7L225.0 116.0L229.5 120.0L234.0 123.8L238.5 127.3L243.0 130.6L247.5 133.7L252.0 136.7L256.5 139.5L261.0 142.1L265.5 144.6L270.0 147.0L274.5 149.3L279.0 151.4L283.5 153.5L288.0 155.5L292.5 157.3L297.0 159.1L301.5 160.9L306.0 162.5L310.5 164.1L315.0 165.6L319.5 167.1L324.0 168.5L328.5 169.8L333.0 171.1L337.5 172.4L342.0 173.6L346.5 174.7L351.0 175.9L355.5 176.9L360.0 178.0L364.5 179.0L369.0 180.0L373.5 181.0L378.0 181.9L382.5 182.8L387.0 183.6L391.5 184.5L396.0 185.3L400.5 186.1L405.0 186.9L409.5 187.6L414.0 188.3L418.5 189.0L423.0 189.7L427.5 190.4L432.0 191.1L436.5 191.7L441.0 192.3L445.5 192.9L450.0 193.5L454.5 194.1L459.0 194.6L463.5 195.2L468.0 195.7L472.5 196.2L477.0 196.7L481.5 197.2L486.0 197.7L490.5 198.2L495.0 198.7L499.5 199.1L504.0 199.6L508.5 200.0L513.0 200.4L517.5 200.8L522.0 201.2L526.5 201.6L531.0 202.0L535.5 202.4L540.0 202.8" fill="none" stroke="var(--mark)" stroke-width="3"/><path d="M180.0 54.0L184.5 68.5L189.0 81.3L193.5 92.7L198.0 102.7L202.5 111.8L207.0 119.9L211.5 127.2L216.0 133.8L220.5 139.9L225.0 145.4L229.5 150.4L234.0 155.0L238.5 159.3L243.0 163.2L247.5 166.8L252.0 170.2L256.5 173.3L261.0 176.2L265.5 178.9L270.0 181.4L274.5 183.8L279.0 186.0L283.5 188.1L288.0 190.0L292.5 191.9L297.0 193.6L301.5 195.2L306.0 196.8L310.5 198.2L315.0 199.6L319.5 200.9L324.0 202.2L328.5 203.3L333.0 204.5L337.5 205.5L342.0 206.6L346.5 207.5L351.0 208.5L355.5 209.3L360.0 210.2L364.5 211.0L369.0 211.8L373.5 212.5L378.0 213.2L382.5 213.9L387.0 214.6L391.5 215.2L396.0 215.8L400.5 216.4L405.0 216.9L409.5 217.5L414.0 218.0L418.5 218.5L423.0 219.0L427.5 219.5L432.0 219.9L436.5 220.3L441.0 220.8L445.5 221.2L450.0 221.5L454.5 221.9L459.0 222.3L463.5 222.6L468.0 223.0L472.5 223.3L477.0 223.6L481.5 224.0L486.0 224.3L490.5 224.6L495.0 224.8L499.5 225.1L504.0 225.4L508.5 225.6L513.0 225.9L517.5 226.1L522.0 226.4L526.5 226.6L531.0 226.8L535.5 227.1L540.0 227.3" fill="none" stroke="var(--red)" stroke-width="3"/><circle cx="180" cy="54.0" r="6" fill="currentColor"/><text x="378.0" y="167.875" text-anchor="start" fill="var(--mark)">constant temperature</text><text x="193.5" y="228" text-anchor="start" fill="var(--red)">no heat in or out</text><text x="560" y="262" text-anchor="end" fill="currentColor">volume</text><text x="98" y="26" text-anchor="start" fill="currentColor">pressure</text></svg>
+<p>Both curves show a gas expanding from the same start. At constant temperature, \(PV\) stays the same (Boyle’s law). With no heat coming in, the gas cools as it expands, so its pressure falls faster and the curve is steeper.</p>
+</div></section>
+
+<section class="band" id="c13-5"><div class="in"><h2>5. Heat engines</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A car engine burns fuel to make hot gas, the gas pushes pistons, and the pistons turn the wheels. But feel the exhaust pipe and the radiator: a great deal of heat is thrown away. Every engine that turns heat into work does this. It takes in heat at a high temperature, turns part of it into work, and gives out the rest at a lower temperature.</p></div>
+<svg viewBox="0 0 600 340" role="img" aria-label="Energy flow in a heat engine. 1000 joules of heat leave the hot place. The engine turns 300 joules into work and passes 700 joules on to the cold place."><rect x="170" y="20" width="260" height="50" rx="6" fill="var(--red)" opacity=".18" stroke="var(--red)" stroke-width="2"/><rect x="170" y="270" width="260" height="50" rx="6" fill="var(--mark)" opacity=".18" stroke="var(--mark)" stroke-width="2"/><circle cx="300" cy="170" r="44" fill="none" stroke="currentColor" stroke-width="3"/><text x="300" y="51" text-anchor="middle" fill="currentColor">hot</text><text x="300" y="301" text-anchor="middle" fill="currentColor">cold</text><text x="300" y="176" text-anchor="middle" fill="currentColor">engine</text><g transform="translate(300 72) rotate(90.00)" fill="var(--red)"><path d="M0 -5.0H40.0v10H0Z"/><path transform="translate(52.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(300 216) rotate(90.00)" fill="var(--mark)"><path d="M0 -3.5H40.0v7H0Z"/><path transform="translate(52.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(346 170) rotate(0.00)" fill="currentColor"><path d="M0 -2.0H82.0v4H0Z"/><path transform="translate(94.0)" d="M0 0L-15 -7V7Z"/></g><text x="316" y="104" text-anchor="start" fill="currentColor">1000 J</text><text x="316" y="250" text-anchor="start" fill="currentColor">700 J</text><text x="450" y="176" text-anchor="start" fill="currentColor">work 300 J</text></svg>
+<p>An engine works in a <b>cycle</b>: its gas comes back to the same state again and again, so that it can keep running. Over a whole cycle the internal energy of the gas returns to where it started, \(\Delta U=0\). The first law then says that the work done equals the heat taken in minus the heat given out:</p>
+<div class="eq">\[W=Q_H-Q_C\]</div>
+<p>Here \(Q_H\) is the heat taken from the hot place and \(Q_C\) is the heat given to the cold place, both counted as positive amounts. The <b>efficiency</b> is the fraction of the heat taken in that becomes work:</p>
+<div class="eq">\[e=\frac{W}{Q_H}=1-\frac{Q_C}{Q_H}\]</div>
+<p>The engine in the picture takes in 1000 J, does 300 J of work and gives out 700 J. Its efficiency is \(300\div1000=0.3\), or 30 per cent. A petrol car engine turns roughly a quarter to a third of the fuel’s energy into work. A large power station manages about 40 per cent.</p>
+<h3>A cycle on the pressure–volume graph</h3>
+<div class="mo" data-mo="cycle"></div>
+<p class="note">A gas is taken round a cycle of four steps. While it expands at 300 kPa it does 600 J of work. While it is squeezed at 100 kPa, 200 J of work is done on it. The net work in one cycle is 400 J, which is the area of the rectangle.</p>
+<p>The work done by the gas as it expands is the area under the top line: \(300\,000\times0.002=600\) J. The work done on the gas as it is squeezed is the area under the bottom line: \(100\,000\times0.002=200\) J. The difference, 400 J, is the area enclosed by the loop. <b>The net work in one cycle is the area enclosed on the pressure–volume graph.</b></p>
+<p>The trick of every engine is here: let the gas expand while it is hot and at high pressure, and squeeze it back while it is cool and at low pressure. Squeezing then costs less work than the expansion gave.</p>
+<p>For a gas of single atoms, steps 1 and 2 need 300 J and 1500 J of heat, 1800 J in all. So this cycle has an efficiency of \(400\div1800\approx0.22\). The other 1400 J must be removed in steps 3 and 4 to bring the gas back to its start.</p>
+</div></section>
+
+<section class="band pale" id="c13-6"><div class="in"><h2>6. The second law</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>A cup of hot tea left on a table cools to the temperature of the room. Nobody has ever seen a cool cup of tea heat itself up by cooling the room a little further, although that would not break the conservation of energy. Some things happen in only one direction.</p></div>
+<p>The first law says how much energy there is. It does not say which way things go. That is the job of the second law, which can be stated in two ways that turn out to mean the same thing.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Statement</th><th>What it says</th><th>What it rules out</th></tr></thead><tbody>
+<tr><td><b>About heat flow</b> (Clausius)</td><td>Heat does not flow by itself from a colder object to a hotter one.</td><td>A refrigerator that needs no power.</td></tr>
+<tr><td><b>About engines</b> (Kelvin)</td><td>No engine working in a cycle can turn all the heat it takes in into work. Some heat must be given out to a colder place.</td><td>An engine with an efficiency of 100 per cent.</td></tr>
+</tbody></table></div>
+<p>A ship that drove its engines by drawing heat from the sea, leaving a trail of slightly cooler water, would not break the first law. The oceans hold an enormous amount of internal energy. The second law is why no such ship exists: there is no colder place for it to give heat to.</p>
+<h3>Refrigerators and heat pumps</h3>
+<svg viewBox="0 0 600 340" role="img" aria-label="Energy flow in a refrigerator. 100 joules of work go in. 300 joules of heat are taken from the cold place and 400 joules are given to the hot place."><rect x="170" y="20" width="260" height="50" rx="6" fill="var(--red)" opacity=".18" stroke="var(--red)" stroke-width="2"/><rect x="170" y="270" width="260" height="50" rx="6" fill="var(--mark)" opacity=".18" stroke="var(--mark)" stroke-width="2"/><circle cx="300" cy="170" r="44" fill="none" stroke="currentColor" stroke-width="3"/><text x="300" y="51" text-anchor="middle" fill="currentColor">hot</text><text x="300" y="301" text-anchor="middle" fill="currentColor">cold</text><text x="300" y="176" text-anchor="middle" fill="currentColor">fridge</text><g transform="translate(300 124) rotate(-90.00)" fill="var(--red)"><path d="M0 -4.0H40.0v8H0Z"/><path transform="translate(52.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(300 268) rotate(-90.00)" fill="var(--mark)"><path d="M0 -3.0H40.0v6H0Z"/><path transform="translate(52.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(440 170) rotate(180.00)" fill="currentColor"><path d="M0 -1.5H82.0v3H0Z"/><path transform="translate(94.0)" d="M0 0L-15 -7V7Z"/></g><text x="316" y="104" text-anchor="start" fill="currentColor">400 J</text><text x="316" y="250" text-anchor="start" fill="currentColor">300 J</text><text x="450" y="176" text-anchor="start" fill="currentColor">work 100 J</text></svg>
+<p>Heat can be made to flow from cold to hot, but only by doing work. A refrigerator is a heat engine run backwards. Its motor does work \(W\), it takes heat \(Q_C\) out of the cold inside, and it gives out \(Q_H=Q_C+W\) from the coils at the back, which is why they feel warm.</p>
+<p>The refrigerator in the picture moves 300 J of heat out of the food for every 100 J of electrical work. It gives 400 J to the kitchen. Leaving its door open cannot cool the kitchen: the 300 J it takes from the room comes back out with 100 J added.</p>
+<p>A <b>heat pump</b> is the same machine used for heating. It takes heat from the cold air outside and delivers it indoors. With the numbers above, 100 J of electricity delivers 400 J of heating. An ordinary electric heater would deliver only 100 J. An air conditioner is a heat pump facing the other way.</p>
+</div></section>
+
+<section class="band" id="c13-7"><div class="in"><h2>7. The best possible engine</h2><p class="lv"><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Engineers have improved engines for two hundred years. Is there an end to it? In 1824 a young French engineer, Sadi Carnot, showed that there is. However cleverly an engine is built, its efficiency cannot pass a limit set only by two temperatures: how hot its heat source is and how cold the place is where it gives heat out.</p></div>
+<p>Carnot imagined an ideal engine with no friction and no wasted flow of heat, in which heat moves only between things at the same temperature. Such an engine could be run backwards exactly, as a refrigerator. He proved that no engine working between the same two temperatures can be more efficient than this one. If one were, it could be used to drive the ideal engine backwards, and the pair together would make heat flow from cold to hot with no work, which the second law forbids.</p>
+<p>The efficiency of the ideal engine depends only on the kelvin temperatures \(T_H\) and \(T_C\):</p>
+<div class="eq">\[e_{\max}=1-\frac{T_C}{T_H}\]</div>
+<div class="scroll"><table><thead><tr><th>Engine</th><th>\(T_H\)</th><th>\(T_C\)</th><th>Limit</th><th>Real value</th></tr></thead><tbody>
+<tr><td>An example</td><td>600 K</td><td>300 K</td><td>\(1-\tfrac{300}{600}=0.50\)</td><td></td></tr>
+<tr><td>Steam power station</td><td>850 K</td><td>300 K</td><td>\(1-\tfrac{300}{850}\approx0.65\)</td><td>about 0.40</td></tr>
+<tr><td>Engine using warm surface sea water and cold deep water</td><td>298 K</td><td>278 K</td><td>\(1-\tfrac{278}{298}\approx0.07\)</td><td>about 0.03</td></tr>
+</tbody></table></div>
+<p>Three things follow. To raise the limit, make the hot side hotter or the cold side colder. That is why power stations use steam at the highest temperature and pressure their pipes can stand. An efficiency of 100 per cent would need a cold place at absolute zero, which does not exist. And real engines always fall below the limit, because they have friction and because heat leaks across differences in temperature.</p>
+</div></section>
+
+<section class="band pale" id="c13-8"><div class="in"><h2>8. Entropy and the direction of time</h2><p class="lv"><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Drop a glass and it shatters. Run the film backwards and the pieces leap together into a whole glass. Everybody knows at once that the film is running backwards. Yet every single collision between atoms would look just as possible either way. What tells us the direction of time is not any one event. It is the pattern of the whole.</p></div>
+<h3>Counting the ways</h3>
+<p>Toss 10 coins. There is only one way to get all heads. There are 252 ways to get five heads and five tails, because there are that many choices of which five coins are the heads.</p>
+<svg viewBox="0 0 600 300" role="img" aria-label="Bar chart of the number of ways 10 coins can show each number of heads. There is 1 way for no heads, 10 for one, 45 for two, 120 for three, 210 for four and 252 for five, then the same numbers in reverse. Half heads is the most likely."><path d="M50 250H570" stroke="currentColor" stroke-width="2"/><rect x="62" y="249.2" width="34" height="0.8" fill="var(--mark)"/><text x="79" y="243.2" text-anchor="middle" fill="currentColor">1</text><text x="79" y="270" text-anchor="middle" fill="currentColor">0</text><rect x="108" y="242.0" width="34" height="8.0" fill="var(--mark)"/><text x="125" y="236.0" text-anchor="middle" fill="currentColor">10</text><text x="125" y="270" text-anchor="middle" fill="currentColor">1</text><rect x="154" y="214.0" width="34" height="36.0" fill="var(--mark)"/><text x="171" y="208.0" text-anchor="middle" fill="currentColor">45</text><text x="171" y="270" text-anchor="middle" fill="currentColor">2</text><rect x="200" y="154.0" width="34" height="96.0" fill="var(--mark)"/><text x="217" y="148.0" text-anchor="middle" fill="currentColor">120</text><text x="217" y="270" text-anchor="middle" fill="currentColor">3</text><rect x="246" y="82.0" width="34" height="168.0" fill="var(--mark)"/><text x="263" y="76.0" text-anchor="middle" fill="currentColor">210</text><text x="263" y="270" text-anchor="middle" fill="currentColor">4</text><rect x="292" y="48.4" width="34" height="201.6" fill="var(--red)"/><text x="309" y="42.39999999999998" text-anchor="middle" fill="currentColor">252</text><text x="309" y="270" text-anchor="middle" fill="currentColor">5</text><rect x="338" y="82.0" width="34" height="168.0" fill="var(--mark)"/><text x="355" y="76.0" text-anchor="middle" fill="currentColor">210</text><text x="355" y="270" text-anchor="middle" fill="currentColor">6</text><rect x="384" y="154.0" width="34" height="96.0" fill="var(--mark)"/><text x="401" y="148.0" text-anchor="middle" fill="currentColor">120</text><text x="401" y="270" text-anchor="middle" fill="currentColor">7</text><rect x="430" y="214.0" width="34" height="36.0" fill="var(--mark)"/><text x="447" y="208.0" text-anchor="middle" fill="currentColor">45</text><text x="447" y="270" text-anchor="middle" fill="currentColor">8</text><rect x="476" y="242.0" width="34" height="8.0" fill="var(--mark)"/><text x="493" y="236.0" text-anchor="middle" fill="currentColor">10</text><text x="493" y="270" text-anchor="middle" fill="currentColor">9</text><rect x="522" y="249.2" width="34" height="0.8" fill="var(--mark)"/><text x="539" y="243.2" text-anchor="middle" fill="currentColor">1</text><text x="539" y="270" text-anchor="middle" fill="currentColor">10</text><text x="310" y="292" text-anchor="middle" fill="currentColor">number of heads among 10 coins</text></svg>
+<p>There are \(2^{10}=1024\) ways altogether, each equally likely. All heads turns up once in 1024 tries. Four, five or six heads turn up \(210+252+210=672\) times in 1024, about two thirds of the time. An even mix is likely only because there are more ways to make it.</p>
+<p>Now let each coin be a molecule of gas in a box, heads meaning "in the left half" and tails "in the right half". With 100 molecules, the chance that all are in the left half at some moment is 1 in \(2^{100}\), about 1 in \(10^{30}\). With the \(10^{22}\) molecules in a real box it never happens. A gas let into an empty box spreads out to fill it, and it never gathers itself back into one half. No law forbids it. It is just overwhelmingly unlikely.</p>
+<h3>Entropy</h3>
+<p><b>Entropy</b>, \(S\), measures the number of ways the molecules of a system can be arranged while it looks the same from outside. Spread-out, mixed-up states can be made in more ways, so they have more entropy. Rudolf Clausius, who invented the idea in 1865, found a way to measure changes in it without counting anything. When heat \(Q\) flows into something at kelvin temperature \(T\),</p>
+<div class="eq">\[\Delta S=\frac{Q}{T}\]</div>
+<p>In words: the gain in entropy is the heat taken in divided by the kelvin temperature. Its unit is J/K. Heat flowing out counts as negative. A kilogram of ice melting at 273 K takes in 334 000 J (Chapter 11), so its entropy rises by \(334\,000\div273\approx1220\) J/K. The molecules of the liquid can be arranged in far more ways than those of the crystal.</p>
+<h3>The second law again</h3>
+<p>Let 1000 J of heat flow from a hot block at 500 K to a cool block at 250 K.</p>
+<div class="scroll"><table><thead><tr><th>Block</th><th>Heat</th><th>Temperature</th><th>Change in entropy</th></tr></thead><tbody>
+<tr><td>Hot</td><td>−1000 J</td><td>500 K</td><td>\(-1000\div500=-2\) J/K</td></tr>
+<tr><td>Cool</td><td>+1000 J</td><td>250 K</td><td>\(+1000\div250=+4\) J/K</td></tr>
+<tr><td>Both together</td><td></td><td></td><td>\(+2\) J/K</td></tr>
+</tbody></table></div>
+<p>The cool block gains more entropy than the hot block loses, because the same heat is divided by a smaller temperature. Had the heat flowed the other way, the total would have fallen by 2 J/K. So the rule about heat flow can be put more generally.</p>
+<p><b>The second law of thermodynamics</b>: the total entropy of a system and its surroundings never decreases. It stays the same only in an ideal process that can be run backwards exactly, and it rises in every real one.</p>
+<p>This is why an engine must give out heat. Taking \(Q_H\) from the hot place lowers the entropy there by \(Q_H\div T_H\). Work carries no entropy. So the engine must give at least as much entropy to the cold place, \(Q_C\div T_C\), which means giving out some heat. In the ideal case the two are exactly equal, and that is where Carnot’s limit \(1-T_C\div T_H\) comes from.</p>
+<p>Entropy can fall in one place as long as it rises by more somewhere else. A refrigerator lowers the entropy of the food and raises that of the kitchen by more. A living thing builds its ordered body by taking in food and giving out heat.</p>
+<p>The laws of motion in Part 1 work equally well forwards and backwards in time. The second law does not. The past is the direction in which the entropy of the world was lower. Energy is never used up, but each time heat flows from hot to cold it becomes more spread out and less able to do work.</p>
+</div></section>
+
+<section class="band" id="c13-9"><div class="in"><h2>9. Common misconceptions</h2><p class="lv"><span>High school · CSAT</span></p>
+<div class="lead"><p class="lk">Start here</p><p>People say "we are running out of energy". Energy cannot run out: the first law forbids it. What runs out is energy in a useful, concentrated form. That is the second law. Many mistakes come from mixing the two up.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Misconception</th><th>Correct understanding</th></tr></thead><tbody>
+<tr><td><b>A perfect engine with no friction would turn all its heat into work.</b></td><td>Even an ideal engine must give out heat to a colder place. Its limit is \(1-T_C\div T_H\).</td></tr>
+<tr><td><b>A gas gets hotter only when it is heated.</b></td><td>Squeezing a gas does work on it and raises its temperature with no heat at all.</td></tr>
+<tr><td><b>"Adiabatic" means the temperature does not change.</b></td><td>It means no heat flows. The temperature usually changes a great deal. Constant temperature is "isothermal".</td></tr>
+<tr><td><b>Leaving the refrigerator door open cools the kitchen.</b></td><td>The refrigerator gives out more heat at the back than it removes at the front. The kitchen warms.</td></tr>
+<tr><td><b>A heat pump that delivers 400 J for 100 J of electricity breaks the conservation of energy.</b></td><td>The other 300 J is heat moved from outdoors. Nothing is created.</td></tr>
+<tr><td><b>Entropy can never decrease anywhere.</b></td><td>It can decrease in one place if it rises by at least as much elsewhere. Only the total never falls.</td></tr>
+<tr><td><b>Energy gets used up.</b></td><td>The amount of energy stays the same. It becomes spread out and less useful.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band pale" id="c13-10"><div class="in"><h2>10. Problems</h2><p class="lv"><span>Middle school</span><span>High school · CSAT</span><span>University</span></p>
+<div class="lead"><p class="lk">Start here</p><p>Decide first what the system is. Then give each amount of heat and work its sign: heat in is positive, work done by the system is positive. Use kelvin for every temperature.</p></div>
+<p>Use \(R=8.31\) J for each mole and kelvin.</p>
+<h3>Foundation</h3>
+<p><b>Problem 1.</b> A gas takes in 800 J of heat and does 300 J of work on a piston. Find the change in its internal energy.</p>
+<details><summary>Solution</summary>
+<p>\(\Delta U=Q-W=800-300=500\) J. The internal energy rises by 500 J.</p>
+</details>
+<p><b>Problem 2.</b> A gas expands from 0.01 m³ to 0.04 m³ at a constant pressure of 200 000 Pa. Find the work it does.</p>
+<details><summary>Solution</summary>
+<p>\(W=P\,\Delta V=200\,000\times0.03=6000\) J.</p>
+</details>
+<h3>High school and CSAT level</h3>
+<p><b>Problem 3.</b> In each cycle an engine takes in 2000 J of heat and gives out 1500 J. Find the work done in a cycle and the efficiency. If it completes 40 cycles each second, what is its power?</p>
+<details><summary>Solution</summary>
+<p>\(W=2000-1500=500\) J. Efficiency: \(500\div2000=0.25\). Power: \(500\times40=20\,000\) W, or 20 kW.</p>
+</details>
+<p><b>Problem 4.</b> A gas is taken round a rectangular cycle on the pressure–volume graph. It expands from 2 L to 5 L at 400 kPa and is squeezed back from 5 L to 2 L at 100 kPa. The other two steps are at constant volume. Find the net work in one cycle.</p>
+<details><summary>Solution</summary>
+<p>Work done by the gas: \(400\,000\times0.003=1200\) J. Work done on the gas: \(100\,000\times0.003=300\) J. Net work: \(1200-300=900\) J, the area of the rectangle.</p>
+</details>
+<h3>University level</h3>
+<p><b>Problem 5.</b> An ideal engine works between 500 K and 300 K and takes in 1000 J of heat in each cycle. (a) Find its efficiency, the work done and the heat given out. (b) Find the change in the entropy of the hot place, of the cold place and of the two together.</p>
+<details><summary>Solution</summary>
+<p>(a) \(e=1-300\div500=0.4\). Work: \(0.4\times1000=400\) J. Heat given out: \(1000-400=600\) J.</p>
+<p>(b) Hot place: \(-1000\div500=-2\) J/K. Cold place: \(+600\div300=+2\) J/K. Total: 0. The ideal engine leaves the total entropy unchanged, which is why it can be run backwards.</p>
+</details>
+<p><b>Problem 6.</b> (a) One mole of helium is heated from 300 K to 500 K under a free piston. Find the work done by the gas, the rise in its internal energy and the heat supplied. (b) 600 J of heat flows from a body at 400 K to a body at 300 K. Find the change in total entropy.</p>
+<details><summary>Solution</summary>
+<p>(a) \(W=nR\,\Delta T=1\times8.31\times200\approx1660\) J. \(\Delta U=\tfrac32\times8.31\times200\approx2490\) J. \(Q=\Delta U+W\approx4150\) J.</p>
+<p>(b) \(-600\div400+600\div300=-1.5+2=+0.5\) J/K. The total entropy rises, as it must.</p>
+</details>
+</div></section>
+</template>
+<template id="c13-ko">
+<header class="band top"><div class="in wide"><div class="hero"><div>
+<p>물리 · 2부 열물리 · 13장</p>
+<h1>열역학 법칙</h1>
+<p style="margin-top:16px">열은 일로 바꿀 수 있고, 기관은 그렇게 돌아간다. 이 바꿈을 두 법칙이 다스린다. 첫째 법칙은 에너지가 결코 사라지지 않는다고 말한다. 둘째 법칙은 열이 저절로는 한쪽으로만 흐른다고 말하며, 어떤 기관도 넘을 수 없는 한계를 정한다.</p>
+</div><div>
+<svg viewBox="0 0 500 240" role="img" aria-label="피스톤이 달린 기체 통. 아래의 불꽃에서 열이 들어오고 피스톤이 위로 밀린다."><path d="M180 60V200H320V60" fill="none" stroke="#a8bfd9" stroke-width="4"/><rect x="184" y="100" width="132" height="16" fill="#9bc5ef"/><path d="M250 100V40" stroke="#9bc5ef" stroke-width="6"/><circle cx="205" cy="140" r="6" fill="#ffc766"/><circle cx="240" cy="175" r="6" fill="#ffc766"/><circle cx="270" cy="135" r="6" fill="#ffc766"/><circle cx="300" cy="165" r="6" fill="#ffc766"/><circle cx="225" cy="160" r="6" fill="#ffc766"/><circle cx="285" cy="185" r="6" fill="#ffc766"/><g transform="translate(250 236) rotate(-90.00)" fill="#ffc766"><path d="M0 -3.0H18.0v6H0Z"/><path transform="translate(30.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(350 110) rotate(-90.00)" fill="#fff"><path d="M0 -2.0H48.0v4H0Z"/><path transform="translate(60.0)" d="M0 0L-15 -7V7Z"/></g><text x="250" y="232" dx="24" fill="#ffc766">Q</text><text x="364" y="84" fill="#fff">W</text></svg>
+</div></div></div></header>
+
+<section class="band" id="c13-1"><div class="in"><h2>1. 데우는 두 가지 방법</h2><p class="lv"><span>중학교</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>손이 시리다. 불 가까이에 손을 대도 되고, 두 손을 비벼도 된다. 어느 쪽이든 손은 따뜻해진다. 불은 열로 손을 데우고, 비비기는 일로 손을 데운다. 나중에 손만 보고서는 어느 방법을 썼는지 아무도 알 수 없다.</p></div>
+<p>12장에서 기체의 <b>내부 에너지</b>는 분자들의 운동 에너지임을 보았다. 더 일반적으로, 어떤 물체의 내부 에너지 \(U\)는 입자들의 무질서한 운동과 입자 사이의 힘에 담긴 에너지를 모두 더한 것이다. 내부 에너지를 바꾸는 방법은 두 가지다.</p>
+<div class="scroll"><table><thead><tr><th>방법</th><th>일어나는 일</th><th>예</th></tr></thead><tbody>
+<tr><td><b>열</b>, \(Q\)</td><td>온도 차이 때문에 에너지가 뜨거운 물체에서 차가운 물체로 옮겨 간다(11장).</td><td>불 위의 냄비. 불 가까이 댄 손.</td></tr>
+<tr><td><b>일</b>, \(W\)</td><td>힘이 무언가를 움직여서 에너지가 옮겨 간다(5장).</td><td>손 비비기. 타이어에 공기 넣기. 액체를 세게 젓기.</td></tr>
+</tbody></table></div>
+<p>자전거 타이어에 공기를 빠르게 넣으면 펌프가 뜨거워진다. 불은 쓰지 않았다. 공기를 눌러서 공기에 일을 했고, 그 일이 내부 에너지가 되었다.</p>
+<p>거꾸로도 일어난다. 통 속의 뜨거운 기체는 피스톤을 밀어 일을 할 수 있고, 그러는 동안 기체는 식는다. <b>열역학</b>은 열, 일, 내부 에너지 사이의 이런 주고받음을 다루는 학문이다. 증기 기관에서 일을 가장 많이 얻어 내려면 어떻게 해야 하는가라는 실용적인 물음에서 1800년대에 자라났다.</p>
+<div class="box vid"><h3>영상으로 보기 · 책 밖의 영상</h3><p><a href="https://www.youtube.com/watch?v=4i1MUWJoI0U" target="_blank" rel="noopener">Thermodynamics: Crash Course Physics #23</a> · <a href="https://www.youtube.com/watch?v=p1woKh2mdVQ" target="_blank" rel="noopener">Engines: Crash Course Physics #24</a> (CrashCourse, 유튜브, 영어). 이 장과 같은 주제를 각각 10분쯤에 다룬다. 진행이 빠르고 이 책에서 쓰지 않는 수학이 군데군데 나오므로, 그런 부분은 넘기고 생각과 예시를 중심으로 본다.</p></div>
+</div></section>
+
+<section class="band pale" id="c13-2"><div class="in"><h2>2. 열역학 제1법칙</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>내부 에너지를 통장에 든 돈이라고 생각하자. 들어오는 열은 입금이다. 기체가 바깥에 하는 일은 출금이다. 잔액은 들어온 것에서 나간 것을 뺀 만큼 변한다. 없던 것이 생기지도, 있던 것이 사라지지도 않는다.</p></div>
+<p><b>열역학 제1법칙</b>: 계의 내부 에너지 변화는 계로 들어온 열에서 계가 바깥에 한 일을 뺀 것과 같다.</p>
+<div class="eq">\[\Delta U=Q-W\]</div>
+<p>이것은 5장의 에너지 보존에 열을 포함시킨 것이다. "계"는 통 속의 기체처럼 우리가 지켜보기로 정한 대상이다.</p>
+<div class="box"><h3>필요한 수학 · 부호 정하기</h3><p>\(Q\)는 열이 계로 <b>들어올</b> 때 양수이고, 나갈 때 음수다. \(W\)는 계가 바깥에 일을 <b>할</b> 때 양수다. 기체가 피스톤을 밀어내는 경우가 그렇다. 바깥이 계에 일을 할 때, 예를 들어 피스톤이 기체를 누를 때 \(W\)는 음수다.</p></div>
+<div class="scroll"><table><thead><tr><th>기체에 일어나는 일</th><th>\(Q\)</th><th>\(W\)</th><th>\(\Delta U=Q-W\)</th><th>온도</th></tr></thead><tbody>
+<tr><td>열 500 J을 받고 피스톤을 밀어 200 J의 일을 한다</td><td>+500 J</td><td>+200 J</td><td>+300 J</td><td>오른다</td></tr>
+<tr><td>열이 빠져나갈 틈 없이 빠르게 150 J의 일로 눌린다</td><td>0</td><td>−150 J</td><td>+150 J</td><td>오른다</td></tr>
+<tr><td>단단한 용기 안에서 열 400 J을 잃는다</td><td>−400 J</td><td>0</td><td>−400 J</td><td>내린다</td></tr>
+<tr><td>열 300 J을 받고 300 J의 일을 한다</td><td>+300 J</td><td>+300 J</td><td>0</td><td>변하지 않는다</td></tr>
+</tbody></table></div>
+<p>제1법칙은 사람들이 몇백 년 동안 만들려고 애쓴 기계도 불가능하다고 말한다. 에너지를 공급받지 않고 영원히 일을 하는 기계다. 아무것도 들어오지 않으면 \(Q=0\)이고, 기계는 자기 내부 에너지를 써서만 일을 할 수 있는데 그것은 언젠가 바닥난다.</p>
+</div></section>
+
+<section class="band" id="c13-3"><div class="in"><h2>3. 기체가 하는 일</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>뚜껑을 살짝 덮은 냄비에 팝콘을 튀기면 뚜껑이 들썩인다. 안의 뜨거운 기체가 바깥 공기와 뚜껑의 무게를 이기고 뚜껑을 밀어 올린 것이다. 기체가 일을 했고, 많이 팽창할수록 일을 많이 한다.</p></div>
+<div class="mo" data-mo="piston"></div>
+<p class="note">원자 하나로 된 기체를 자유롭게 움직이는 피스톤 아래에서 데운다. 압력은 100 kPa로 유지된다. 부피는 2 L에서 4 L로, 온도는 300 K에서 600 K로 두 배가 된다. 받은 열 500 J 가운데 200 J은 피스톤을 들어 올리는 데 쓰이고 300 J은 내부 에너지로 기체에 남는다.</p>
+<p>압력이 \(P\)인 기체가 넓이 \(A\)인 피스톤을 바깥으로 거리 \(d\)만큼 민다고 하자. 피스톤에 작용하는 힘은 \(P\times A\)이므로(10장) 일은 \(P\times A\times d\)이다. 그런데 \(A\times d\)는 기체가 새로 차지한 부피다. 따라서 압력이 일정한 동안에는</p>
+<div class="eq">\[W=P\,\Delta V\]</div>
+<p>말로 하면, 기체가 한 일은 압력에 부피 변화를 곱한 것이다. 압력은 Pa, 부피는 m³로 쓴다. 100 000 Pa에서 0.002 m³에서 0.005 m³로 팽창한 기체는 \(100\,000\times0.003=300\) J의 일을 한다. 눌리는 기체는 \(\Delta V\)가 음수이므로 \(W\)도 음수다. 기체가 일을 받는다는 뜻이다.</p>
+<svg viewBox="0 0 600 275" role="img" aria-label="압력과 부피의 그래프. 기체가 100킬로파스칼의 일정한 압력에서 2리터에서 5리터로 팽창한다. 선 아래 색칠한 직사각형의 넓이가 기체가 한 일 300줄이다."><rect x="250" y="120.0" width="240" height="120.0" fill="var(--mark)" opacity=".22"/><path d="M90 30V240H560" fill="none" stroke="currentColor" stroke-width="2"/><path d="M250 120.0H490" stroke="var(--mark)" stroke-width="4"/><circle cx="250" cy="120.0" r="6" fill="var(--red)"/><circle cx="490" cy="120.0" r="6" fill="var(--red)"/><g transform="translate(310 104.0) rotate(0.00)" fill="var(--red)"><path d="M0 -1.5H108.0v3H0Z"/><path transform="translate(120.0)" d="M0 0L-15 -7V7Z"/></g><text x="370.0" y="186.0" text-anchor="middle" fill="currentColor">넓이 = 일 = 300 J</text><text x="82" y="126.0" text-anchor="end" fill="currentColor">100 kPa</text><text x="250" y="262" text-anchor="middle" fill="currentColor">2 L</text><text x="490" y="262" text-anchor="middle" fill="currentColor">5 L</text><text x="560" y="228" text-anchor="end" fill="currentColor">부피</text><text x="98" y="26" text-anchor="start" fill="currentColor">압력</text></svg>
+<p>압력과 부피의 그래프에서 이 일은 선 아래의 넓이다. 1장에서 속력-시간 그래프 아래의 넓이가 거리였던 것과 같다. 팽창하는 동안 압력이 변해도 마찬가지다. 일은 여전히 곡선 아래의 넓이이고, 모눈의 칸을 세어 구할 수 있다.</p>
+<p>이상 기체는 \(PV=nRT\)이므로 압력이 일정하면 \(P\,\Delta V=nR\,\Delta T\)이다. 움직이는 그림에서 \(W=100\,000\times0.002=200\) J이다. 원자 하나로 된 기체의 내부 에너지는 \(\tfrac32nRT\)이고 이는 \(\tfrac32PV\)와 같다. 내부 에너지는 \(\tfrac32\times100\,000\times0.002=300\) J에서 600 J로 300 J 늘어난다. 제1법칙으로 필요한 열을 구하면 \(Q=\Delta U+W=300+200=500\) J이다.</p>
+</div></section>
+
+<section class="band pale" id="c13-4"><div class="in"><h2>4. 네 가지 간단한 과정</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>타이어에서 공기를 빼면 밸브가 차갑게 느껴진다. 타이어에 공기를 넣으면 펌프가 뜨겁게 느껴진다. 두 경우 모두 열이 드나들 틈이 없을 만큼 빠르게 일어난다. 그래서 기체는 한 일의 값을 내부 에너지로 치르거나, 받은 일을 내부 에너지로 받는다.</p></div>
+<p>기체를 한 상태에서 다른 상태로 옮기는 길은 여러 가지다. 그중 네 가지는 한 가지 양이 고정되어 있어서 간단하다.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>과정</th><th>고정된 것</th><th>제1법칙</th><th>예</th></tr></thead><tbody>
+<tr><td><b>등적 과정</b> (부피 일정)</td><td>\(V\). 일을 하지 않는다.</td><td>\(Q=\Delta U\)</td><td>햇볕에 데워지는 밀폐된 스프레이 통.</td></tr>
+<tr><td><b>등압 과정</b> (압력 일정)</td><td>\(P\). 일은 \(P\,\Delta V\)이다.</td><td>\(Q=\Delta U+P\,\Delta V\)</td><td>데워지는 풍선 속 공기. 3절의 피스톤.</td></tr>
+<tr><td><b>등온 과정</b> (온도 일정)</td><td>\(T\). 이상 기체는 \(\Delta U=0\)이다.</td><td>\(Q=W\)</td><td>금속 통 속에서 아주 천천히 눌리는 기체. 일이 들어오는 만큼 열이 새어 나간다.</td></tr>
+<tr><td><b>단열 과정</b> (열의 출입 없음)</td><td>\(Q=0\)</td><td>\(\Delta U=-W\)</td><td>자전거 펌프. 산을 타고 오르는 공기. 디젤 기관.</td></tr>
+</tbody></table></div>
+<h3>부피가 일정할 때와 압력이 일정할 때의 가열</h3>
+<p>헬륨 1몰을 300 K에서 400 K로 데운다. 어떻게 데우든 내부 에너지는 \(\tfrac32\times8.31\times100\approx1250\) J 늘어난다.</p>
+<p>단단한 용기 안에서는 일을 하지 않으므로 열 1250 J이면 된다. 자유로운 피스톤 아래에서는 기체가 팽창하며 \(nR\,\Delta T=8.31\times100\approx830\) J의 일도 하므로 \(1250+830=2080\) J이 필요하다. <b>기체를 데울 때 압력이 일정하면 부피가 일정할 때보다 열이 더 든다.</b> 열의 일부가 일이 되어 다시 나가기 때문이다.</p>
+<h3>열의 출입이 없을 때: 단열 변화</h3>
+<p>기체를 빠르게 누르거나 단열이 잘된 곳에서 누르면 열이 흐를 시간이 없다. 기체에 해 준 일이 모두 내부 에너지가 되어 기체가 뜨거워진다. 디젤 기관에는 점화 플러그가 없다. 공기를 부피의 20분의 1쯤으로 눌러 500 °C가 넘게 데우고, 거기에 연료를 뿌리면 저절로 불이 붙는다.</p>
+<p>열이 들어오지 않는 채로 기체가 팽창하면, 기체는 자기 내부 에너지를 써서 일을 하고 식는다. 산비탈을 타고 오르는 공기는 압력이 낮은 곳으로 가면서 팽창하고, 100 m 오를 때마다 약 1 °C씩 식는다. 충분히 식으면 수증기가 응결한다. 대부분의 구름이 이렇게 생긴다.</p>
+<svg viewBox="0 0 600 275" role="img" aria-label="같은 점에서 시작한 두 팽창의 압력과 부피 그래프. 온도가 일정하면 압력이 곡선을 따라 내려간다. 열이 들어오지 않으면 팽창하면서 기체가 식으므로 압력이 더 가파른 곡선을 따라 내려간다."><path d="M90 30V240H560" fill="none" stroke="currentColor" stroke-width="2"/><path d="M180.0 54.0L184.5 62.9L189.0 70.9L193.5 78.3L198.0 85.0L202.5 91.2L207.0 96.9L211.5 102.2L216.0 107.1L220.5 111.7L225.0 116.0L229.5 120.0L234.0 123.8L238.5 127.3L243.0 130.6L247.5 133.7L252.0 136.7L256.5 139.5L261.0 142.1L265.5 144.6L270.0 147.0L274.5 149.3L279.0 151.4L283.5 153.5L288.0 155.5L292.5 157.3L297.0 159.1L301.5 160.9L306.0 162.5L310.5 164.1L315.0 165.6L319.5 167.1L324.0 168.5L328.5 169.8L333.0 171.1L337.5 172.4L342.0 173.6L346.5 174.7L351.0 175.9L355.5 176.9L360.0 178.0L364.5 179.0L369.0 180.0L373.5 181.0L378.0 181.9L382.5 182.8L387.0 183.6L391.5 184.5L396.0 185.3L400.5 186.1L405.0 186.9L409.5 187.6L414.0 188.3L418.5 189.0L423.0 189.7L427.5 190.4L432.0 191.1L436.5 191.7L441.0 192.3L445.5 192.9L450.0 193.5L454.5 194.1L459.0 194.6L463.5 195.2L468.0 195.7L472.5 196.2L477.0 196.7L481.5 197.2L486.0 197.7L490.5 198.2L495.0 198.7L499.5 199.1L504.0 199.6L508.5 200.0L513.0 200.4L517.5 200.8L522.0 201.2L526.5 201.6L531.0 202.0L535.5 202.4L540.0 202.8" fill="none" stroke="var(--mark)" stroke-width="3"/><path d="M180.0 54.0L184.5 68.5L189.0 81.3L193.5 92.7L198.0 102.7L202.5 111.8L207.0 119.9L211.5 127.2L216.0 133.8L220.5 139.9L225.0 145.4L229.5 150.4L234.0 155.0L238.5 159.3L243.0 163.2L247.5 166.8L252.0 170.2L256.5 173.3L261.0 176.2L265.5 178.9L270.0 181.4L274.5 183.8L279.0 186.0L283.5 188.1L288.0 190.0L292.5 191.9L297.0 193.6L301.5 195.2L306.0 196.8L310.5 198.2L315.0 199.6L319.5 200.9L324.0 202.2L328.5 203.3L333.0 204.5L337.5 205.5L342.0 206.6L346.5 207.5L351.0 208.5L355.5 209.3L360.0 210.2L364.5 211.0L369.0 211.8L373.5 212.5L378.0 213.2L382.5 213.9L387.0 214.6L391.5 215.2L396.0 215.8L400.5 216.4L405.0 216.9L409.5 217.5L414.0 218.0L418.5 218.5L423.0 219.0L427.5 219.5L432.0 219.9L436.5 220.3L441.0 220.8L445.5 221.2L450.0 221.5L454.5 221.9L459.0 222.3L463.5 222.6L468.0 223.0L472.5 223.3L477.0 223.6L481.5 224.0L486.0 224.3L490.5 224.6L495.0 224.8L499.5 225.1L504.0 225.4L508.5 225.6L513.0 225.9L517.5 226.1L522.0 226.4L526.5 226.6L531.0 226.8L535.5 227.1L540.0 227.3" fill="none" stroke="var(--red)" stroke-width="3"/><circle cx="180" cy="54.0" r="6" fill="currentColor"/><text x="378.0" y="167.875" text-anchor="start" fill="var(--mark)">온도 일정</text><text x="193.5" y="228" text-anchor="start" fill="var(--red)">열의 출입 없음</text><text x="560" y="262" text-anchor="end" fill="currentColor">부피</text><text x="98" y="26" text-anchor="start" fill="currentColor">압력</text></svg>
+<p>두 곡선은 같은 점에서 시작해 팽창하는 기체다. 온도가 일정하면 \(PV\)가 변하지 않는다(보일 법칙). 열이 들어오지 않으면 팽창하면서 기체가 식으므로 압력이 더 빨리 떨어지고 곡선이 더 가파르다.</p>
+</div></section>
+
+<section class="band" id="c13-5"><div class="in"><h2>5. 열기관</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>자동차 기관은 연료를 태워 뜨거운 기체를 만들고, 그 기체가 피스톤을 밀고, 피스톤이 바퀴를 돌린다. 그런데 배기관과 방열기를 만져 보면 많은 열이 그냥 버려지고 있다. 열을 일로 바꾸는 기관은 모두 그렇다. 높은 온도에서 열을 받아 일부를 일로 바꾸고, 나머지는 낮은 온도에서 내보낸다.</p></div>
+<svg viewBox="0 0 600 340" role="img" aria-label="열기관의 에너지 흐름. 뜨거운 곳에서 열 1000줄이 나온다. 기관은 그중 300줄을 일로 바꾸고 700줄을 차가운 곳으로 내보낸다."><rect x="170" y="20" width="260" height="50" rx="6" fill="var(--red)" opacity=".18" stroke="var(--red)" stroke-width="2"/><rect x="170" y="270" width="260" height="50" rx="6" fill="var(--mark)" opacity=".18" stroke="var(--mark)" stroke-width="2"/><circle cx="300" cy="170" r="44" fill="none" stroke="currentColor" stroke-width="3"/><text x="300" y="51" text-anchor="middle" fill="currentColor">뜨거운 곳</text><text x="300" y="301" text-anchor="middle" fill="currentColor">차가운 곳</text><text x="300" y="176" text-anchor="middle" fill="currentColor">기관</text><g transform="translate(300 72) rotate(90.00)" fill="var(--red)"><path d="M0 -5.0H40.0v10H0Z"/><path transform="translate(52.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(300 216) rotate(90.00)" fill="var(--mark)"><path d="M0 -3.5H40.0v7H0Z"/><path transform="translate(52.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(346 170) rotate(0.00)" fill="currentColor"><path d="M0 -2.0H82.0v4H0Z"/><path transform="translate(94.0)" d="M0 0L-15 -7V7Z"/></g><text x="316" y="104" text-anchor="start" fill="currentColor">1000 J</text><text x="316" y="250" text-anchor="start" fill="currentColor">700 J</text><text x="450" y="176" text-anchor="start" fill="currentColor">일 300 J</text></svg>
+<p>기관은 <b>순환 과정</b>으로 작동한다. 계속 돌 수 있도록 기체가 같은 상태로 거듭 돌아온다. 한 순환이 끝나면 기체의 내부 에너지는 처음으로 돌아오므로 \(\Delta U=0\)이다. 그러면 제1법칙에 따라 한 일은 받은 열에서 내보낸 열을 뺀 것과 같다.</p>
+<div class="eq">\[W=Q_H-Q_C\]</div>
+<p>여기서 \(Q_H\)는 뜨거운 곳에서 받은 열, \(Q_C\)는 차가운 곳으로 내보낸 열이고, 둘 다 양수로 센다. <b>열효율</b>은 받은 열 가운데 일이 된 비율이다.</p>
+<div class="eq">\[e=\frac{W}{Q_H}=1-\frac{Q_C}{Q_H}\]</div>
+<p>그림의 기관은 1000 J을 받아 300 J의 일을 하고 700 J을 내보낸다. 열효율은 \(300\div1000=0.3\), 곧 30퍼센트다. 휘발유 자동차 기관은 연료 에너지의 4분의 1에서 3분의 1쯤을 일로 바꾼다. 큰 발전소는 약 40퍼센트다.</p>
+<h3>압력-부피 그래프 위의 순환</h3>
+<div class="mo" data-mo="cycle"></div>
+<p class="note">기체가 네 단계의 순환을 돈다. 300 kPa에서 팽창하는 동안 600 J의 일을 한다. 100 kPa에서 눌리는 동안 200 J의 일을 받는다. 한 순환의 알짜 일은 400 J이고, 직사각형의 넓이와 같다.</p>
+<p>팽창할 때 기체가 한 일은 윗변 아래의 넓이로 \(300\,000\times0.002=600\) J이다. 눌릴 때 기체가 받은 일은 아랫변 아래의 넓이로 \(100\,000\times0.002=200\) J이다. 그 차이 400 J이 고리가 둘러싼 넓이다. <b>한 순환의 알짜 일은 압력-부피 그래프에서 고리가 둘러싼 넓이다.</b></p>
+<p>모든 기관의 요령이 여기에 있다. 기체가 뜨겁고 압력이 높을 때 팽창시키고, 식어서 압력이 낮을 때 다시 누른다. 그러면 누르는 데 드는 일이 팽창으로 얻은 일보다 적다.</p>
+<p>원자 하나로 된 기체라면 1단계와 2단계에 열이 300 J과 1500 J, 모두 1800 J 든다. 따라서 이 순환의 열효율은 \(400\div1800\approx0.22\)이다. 나머지 1400 J은 3단계와 4단계에서 빼내야 기체가 처음 상태로 돌아온다.</p>
+</div></section>
+
+<section class="band pale" id="c13-6"><div class="in"><h2>6. 열역학 제2법칙</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>탁자에 둔 뜨거운 차는 방의 온도까지 식는다. 식은 차가 방을 조금 더 식히면서 스스로 뜨거워지는 것을 본 사람은 없다. 그렇게 되어도 에너지 보존에는 어긋나지 않는데도 그렇다. 어떤 일은 한 방향으로만 일어난다.</p></div>
+<p>제1법칙은 에너지가 얼마나 있는지를 말한다. 일이 어느 방향으로 일어나는지는 말하지 않는다. 그것은 제2법칙의 몫이다. 제2법칙은 두 가지로 표현할 수 있고, 둘은 같은 뜻임이 밝혀져 있다.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>표현</th><th>내용</th><th>불가능하다고 하는 것</th></tr></thead><tbody>
+<tr><td><b>열의 흐름</b> (클라우지우스)</td><td>열은 저절로 차가운 물체에서 뜨거운 물체로 흐르지 않는다.</td><td>전기가 필요 없는 냉장고.</td></tr>
+<tr><td><b>기관</b> (켈빈)</td><td>순환하며 작동하는 어떤 기관도 받은 열을 모두 일로 바꿀 수 없다. 일부는 더 차가운 곳으로 내보내야 한다.</td><td>열효율이 100퍼센트인 기관.</td></tr>
+</tbody></table></div>
+<p>바닷물에서 열을 뽑아 기관을 돌리고 뒤에 조금 식은 물을 남기는 배가 있다면, 제1법칙에는 어긋나지 않는다. 바다에는 엄청난 내부 에너지가 있다. 그런 배가 없는 까닭은 제2법칙이다. 열을 내보낼 더 차가운 곳이 없다.</p>
+<h3>냉장고와 열펌프</h3>
+<svg viewBox="0 0 600 340" role="img" aria-label="냉장고의 에너지 흐름. 일 100줄이 들어간다. 차가운 곳에서 열 300줄을 빼내어 뜨거운 곳에 400줄을 내보낸다."><rect x="170" y="20" width="260" height="50" rx="6" fill="var(--red)" opacity=".18" stroke="var(--red)" stroke-width="2"/><rect x="170" y="270" width="260" height="50" rx="6" fill="var(--mark)" opacity=".18" stroke="var(--mark)" stroke-width="2"/><circle cx="300" cy="170" r="44" fill="none" stroke="currentColor" stroke-width="3"/><text x="300" y="51" text-anchor="middle" fill="currentColor">뜨거운 곳</text><text x="300" y="301" text-anchor="middle" fill="currentColor">차가운 곳</text><text x="300" y="176" text-anchor="middle" fill="currentColor">냉장고</text><g transform="translate(300 124) rotate(-90.00)" fill="var(--red)"><path d="M0 -4.0H40.0v8H0Z"/><path transform="translate(52.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(300 268) rotate(-90.00)" fill="var(--mark)"><path d="M0 -3.0H40.0v6H0Z"/><path transform="translate(52.0)" d="M0 0L-15 -7V7Z"/></g><g transform="translate(440 170) rotate(180.00)" fill="currentColor"><path d="M0 -1.5H82.0v3H0Z"/><path transform="translate(94.0)" d="M0 0L-15 -7V7Z"/></g><text x="316" y="104" text-anchor="start" fill="currentColor">400 J</text><text x="316" y="250" text-anchor="start" fill="currentColor">300 J</text><text x="450" y="176" text-anchor="start" fill="currentColor">일 100 J</text></svg>
+<p>열을 차가운 곳에서 뜨거운 곳으로 흐르게 할 수는 있지만 반드시 일을 해 주어야 한다. 냉장고는 거꾸로 돌리는 열기관이다. 전동기가 일 \(W\)를 하고, 차가운 안쪽에서 열 \(Q_C\)를 빼내어, 뒤쪽의 관에서 \(Q_H=Q_C+W\)를 내보낸다. 냉장고 뒤가 따뜻한 것은 이 때문이다.</p>
+<p>그림의 냉장고는 전기가 한 일 100 J마다 음식에서 열 300 J을 빼내고, 부엌에 400 J을 내보낸다. 냉장고 문을 열어 두어도 부엌은 시원해지지 않는다. 방에서 가져간 300 J이 100 J을 더해 도로 나오기 때문이다.</p>
+<p><b>열펌프</b>는 같은 기계를 난방에 쓰는 것이다. 바깥의 찬 공기에서 열을 가져와 실내에 내놓는다. 위의 숫자라면 전기 100 J로 400 J의 난방을 한다. 보통의 전기난로는 100 J만 낸다. 에어컨은 방향을 반대로 놓은 열펌프다.</p>
+</div></section>
+
+<section class="band" id="c13-7"><div class="in"><h2>7. 가장 좋은 기관</h2><p class="lv"><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>기술자들은 이백 년 동안 기관을 개량해 왔다. 끝이 있을까? 1824년 프랑스의 젊은 기술자 사디 카르노가 끝이 있음을 보였다. 아무리 솜씨 좋게 만든 기관이라도 열효율은 두 온도만으로 정해지는 한계를 넘지 못한다. 열을 받는 곳이 얼마나 뜨거운가, 그리고 열을 내보내는 곳이 얼마나 차가운가다.</p></div>
+<p>카르노는 마찰도 없고 헛되이 흐르는 열도 없는 이상적인 기관을 생각했다. 이 기관에서 열은 온도가 같은 것들 사이에서만 옮겨 간다. 그런 기관은 정확히 거꾸로 돌려 냉장고로 쓸 수 있다. 그는 같은 두 온도 사이에서 작동하는 어떤 기관도 이 기관보다 열효율이 높을 수 없음을 증명했다. 더 높은 기관이 있다면, 그것으로 이상적인 기관을 거꾸로 돌릴 수 있고, 두 기관을 합치면 일을 하지 않고도 열이 차가운 곳에서 뜨거운 곳으로 흐르게 된다. 제2법칙이 금지하는 일이다.</p>
+<p>이상적인 기관의 열효율은 켈빈 온도 \(T_H\)와 \(T_C\)로만 정해진다.</p>
+<div class="eq">\[e_{\max}=1-\frac{T_C}{T_H}\]</div>
+<div class="scroll"><table><thead><tr><th>기관</th><th>\(T_H\)</th><th>\(T_C\)</th><th>한계</th><th>실제 값</th></tr></thead><tbody>
+<tr><td>예</td><td>600 K</td><td>300 K</td><td>\(1-\tfrac{300}{600}=0.50\)</td><td></td></tr>
+<tr><td>증기 발전소</td><td>850 K</td><td>300 K</td><td>\(1-\tfrac{300}{850}\approx0.65\)</td><td>약 0.40</td></tr>
+<tr><td>따뜻한 바다 표면의 물과 찬 깊은 물을 쓰는 기관</td><td>298 K</td><td>278 K</td><td>\(1-\tfrac{278}{298}\approx0.07\)</td><td>약 0.03</td></tr>
+</tbody></table></div>
+<p>세 가지를 알 수 있다. 한계를 높이려면 뜨거운 쪽을 더 뜨겁게 하거나 차가운 쪽을 더 차갑게 해야 한다. 발전소가 관이 견딜 수 있는 가장 높은 온도와 압력의 증기를 쓰는 까닭이다. 열효율 100퍼센트에는 절대 영도인 차가운 곳이 필요한데, 그런 곳은 없다. 그리고 실제 기관은 마찰이 있고 온도 차이를 따라 열이 새므로 언제나 한계에 못 미친다.</p>
+</div></section>
+
+<section class="band pale" id="c13-8"><div class="in"><h2>8. 엔트로피와 시간의 방향</h2><p class="lv"><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>유리잔을 떨어뜨리면 산산이 깨진다. 그 장면을 거꾸로 돌리면 조각들이 튀어 올라 온전한 잔으로 모인다. 누구나 영상이 거꾸로 돌고 있음을 바로 안다. 그런데 원자 사이의 충돌 하나하나는 어느 방향으로 돌려도 똑같이 가능해 보인다. 시간의 방향을 알려 주는 것은 사건 하나가 아니라 전체의 모습이다.</p></div>
+<h3>경우의 수 세기</h3>
+<p>동전 10개를 던진다. 모두 앞면이 나오는 경우는 한 가지뿐이다. 앞면 5개와 뒷면 5개가 나오는 경우는 252가지다. 어느 다섯 개가 앞면인지 고르는 방법이 그만큼 있기 때문이다.</p>
+<svg viewBox="0 0 600 300" role="img" aria-label="동전 10개에서 앞면의 수마다 가능한 경우의 수를 나타낸 막대그래프. 앞면 0개는 1가지, 1개는 10가지, 2개는 45가지, 3개는 120가지, 4개는 210가지, 5개는 252가지이고 그 뒤는 거꾸로 같다. 절반이 앞면인 경우가 가장 많다."><path d="M50 250H570" stroke="currentColor" stroke-width="2"/><rect x="62" y="249.2" width="34" height="0.8" fill="var(--mark)"/><text x="79" y="243.2" text-anchor="middle" fill="currentColor">1</text><text x="79" y="270" text-anchor="middle" fill="currentColor">0</text><rect x="108" y="242.0" width="34" height="8.0" fill="var(--mark)"/><text x="125" y="236.0" text-anchor="middle" fill="currentColor">10</text><text x="125" y="270" text-anchor="middle" fill="currentColor">1</text><rect x="154" y="214.0" width="34" height="36.0" fill="var(--mark)"/><text x="171" y="208.0" text-anchor="middle" fill="currentColor">45</text><text x="171" y="270" text-anchor="middle" fill="currentColor">2</text><rect x="200" y="154.0" width="34" height="96.0" fill="var(--mark)"/><text x="217" y="148.0" text-anchor="middle" fill="currentColor">120</text><text x="217" y="270" text-anchor="middle" fill="currentColor">3</text><rect x="246" y="82.0" width="34" height="168.0" fill="var(--mark)"/><text x="263" y="76.0" text-anchor="middle" fill="currentColor">210</text><text x="263" y="270" text-anchor="middle" fill="currentColor">4</text><rect x="292" y="48.4" width="34" height="201.6" fill="var(--red)"/><text x="309" y="42.39999999999998" text-anchor="middle" fill="currentColor">252</text><text x="309" y="270" text-anchor="middle" fill="currentColor">5</text><rect x="338" y="82.0" width="34" height="168.0" fill="var(--mark)"/><text x="355" y="76.0" text-anchor="middle" fill="currentColor">210</text><text x="355" y="270" text-anchor="middle" fill="currentColor">6</text><rect x="384" y="154.0" width="34" height="96.0" fill="var(--mark)"/><text x="401" y="148.0" text-anchor="middle" fill="currentColor">120</text><text x="401" y="270" text-anchor="middle" fill="currentColor">7</text><rect x="430" y="214.0" width="34" height="36.0" fill="var(--mark)"/><text x="447" y="208.0" text-anchor="middle" fill="currentColor">45</text><text x="447" y="270" text-anchor="middle" fill="currentColor">8</text><rect x="476" y="242.0" width="34" height="8.0" fill="var(--mark)"/><text x="493" y="236.0" text-anchor="middle" fill="currentColor">10</text><text x="493" y="270" text-anchor="middle" fill="currentColor">9</text><rect x="522" y="249.2" width="34" height="0.8" fill="var(--mark)"/><text x="539" y="243.2" text-anchor="middle" fill="currentColor">1</text><text x="539" y="270" text-anchor="middle" fill="currentColor">10</text><text x="310" y="292" text-anchor="middle" fill="currentColor">동전 10개 가운데 앞면의 수</text></svg>
+<p>경우는 모두 \(2^{10}=1024\)가지이고 어느 것이나 같은 확률로 나온다. 모두 앞면은 1024번에 한 번 나온다. 앞면이 4개, 5개, 6개인 경우는 1024번 가운데 \(210+252+210=672\)번, 약 3분의 2다. 고르게 섞인 결과가 잘 나오는 까닭은 그것을 만드는 방법이 더 많기 때문일 뿐이다.</p>
+<p>이제 동전 하나를 상자 속 기체 분자 하나로 보고, 앞면은 "왼쪽 절반에 있다", 뒷면은 "오른쪽 절반에 있다"로 하자. 분자가 100개이면 어느 순간 모두 왼쪽 절반에 있을 확률은 \(2^{100}\)분의 1, 약 \(10^{30}\)분의 1이다. 실제 상자에 든 \(10^{22}\)개의 분자라면 결코 일어나지 않는다. 빈 상자에 들어간 기체는 퍼져서 상자를 채우고, 스스로 한쪽 절반에 다시 모이지 않는다. 금지하는 법칙이 있어서가 아니다. 압도적으로 일어나기 어려울 뿐이다.</p>
+<h3>엔트로피</h3>
+<p><b>엔트로피</b> \(S\)는 밖에서 볼 때 같아 보이는 채로 계의 분자들을 배열할 수 있는 방법의 수를 나타내는 양이다. 퍼지고 섞인 상태는 만드는 방법이 더 많으므로 엔트로피가 더 크다. 1865년에 이 개념을 만든 루돌프 클라우지우스는 아무것도 세지 않고 엔트로피의 변화를 재는 방법을 찾았다. 켈빈 온도가 \(T\)인 물체에 열 \(Q\)가 들어갈 때</p>
+<div class="eq">\[\Delta S=\frac{Q}{T}\]</div>
+<p>말로 하면, 엔트로피의 증가는 받은 열을 켈빈 온도로 나눈 것이다. 단위는 J/K이다. 나가는 열은 음수로 센다. 273 K에서 녹는 얼음 1 kg은 334 000 J을 받으므로(11장) 엔트로피가 \(334\,000\div273\approx1220\) J/K 늘어난다. 액체의 분자는 결정의 분자보다 훨씬 많은 방법으로 배열될 수 있다.</p>
+<h3>다시 제2법칙</h3>
+<p>500 K의 뜨거운 덩어리에서 250 K의 차가운 덩어리로 열 1000 J이 흐른다고 하자.</p>
+<div class="scroll"><table><thead><tr><th>덩어리</th><th>열</th><th>온도</th><th>엔트로피 변화</th></tr></thead><tbody>
+<tr><td>뜨거운 쪽</td><td>−1000 J</td><td>500 K</td><td>\(-1000\div500=-2\) J/K</td></tr>
+<tr><td>차가운 쪽</td><td>+1000 J</td><td>250 K</td><td>\(+1000\div250=+4\) J/K</td></tr>
+<tr><td>둘을 합쳐서</td><td></td><td></td><td>\(+2\) J/K</td></tr>
+</tbody></table></div>
+<p>같은 열을 더 작은 온도로 나누므로, 차가운 덩어리가 얻는 엔트로피가 뜨거운 덩어리가 잃는 엔트로피보다 크다. 열이 반대로 흘렀다면 전체는 2 J/K 줄었을 것이다. 그래서 열의 흐름에 관한 규칙을 더 일반적으로 말할 수 있다.</p>
+<p><b>열역학 제2법칙</b>: 계와 그 주위를 합친 전체 엔트로피는 결코 줄어들지 않는다. 정확히 거꾸로 돌릴 수 있는 이상적인 과정에서만 그대로이고, 실제의 모든 과정에서는 늘어난다.</p>
+<p>기관이 열을 내보내야 하는 까닭이 여기에 있다. 뜨거운 곳에서 \(Q_H\)를 가져오면 그곳의 엔트로피가 \(Q_H\div T_H\)만큼 줄어든다. 일은 엔트로피를 실어 나르지 않는다. 그러므로 기관은 차가운 곳에 적어도 그만큼의 엔트로피 \(Q_C\div T_C\)를 주어야 하고, 이는 열을 얼마쯤 내보내야 한다는 뜻이다. 이상적인 경우 둘이 정확히 같고, 카르노의 한계 \(1-T_C\div T_H\)가 거기서 나온다.</p>
+<p>엔트로피는 다른 곳에서 더 많이 늘어나기만 하면 한 곳에서는 줄어들 수 있다. 냉장고는 음식의 엔트로피를 낮추고 부엌의 엔트로피를 그보다 더 높인다. 생물은 음식을 먹고 열을 내보내면서 질서 있는 몸을 만든다.</p>
+<p>1부의 운동 법칙은 시간을 앞으로 돌려도 뒤로 돌려도 똑같이 성립한다. 제2법칙은 그렇지 않다. 과거란 세상의 엔트로피가 더 낮았던 방향이다. 에너지는 결코 없어지지 않지만, 열이 뜨거운 곳에서 차가운 곳으로 흐를 때마다 더 퍼지고 일을 할 수 있는 능력은 줄어든다.</p>
+</div></section>
+
+<section class="band" id="c13-9"><div class="in"><h2>9. 자주 하는 오해</h2><p class="lv"><span>고등학교 · 수능</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>사람들은 "에너지가 바닥나고 있다"고 말한다. 에너지는 바닥날 수 없다. 제1법칙이 금지한다. 바닥나는 것은 쓸모 있게 모여 있는 형태의 에너지다. 그것이 제2법칙이다. 많은 오해가 이 둘을 섞는 데서 생긴다.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>오해</th><th>올바른 이해</th></tr></thead><tbody>
+<tr><td><b>마찰이 없는 완벽한 기관은 열을 모두 일로 바꾼다.</b></td><td>이상적인 기관도 더 차가운 곳으로 열을 내보내야 한다. 한계는 \(1-T_C\div T_H\)이다.</td></tr>
+<tr><td><b>기체는 열을 받아야만 뜨거워진다.</b></td><td>기체를 누르면 일을 해 주는 것이므로 열이 전혀 없어도 온도가 오른다.</td></tr>
+<tr><td><b>"단열"은 온도가 변하지 않는다는 뜻이다.</b></td><td>열이 드나들지 않는다는 뜻이다. 온도는 보통 크게 변한다. 온도가 일정한 것은 "등온"이다.</td></tr>
+<tr><td><b>냉장고 문을 열어 두면 부엌이 시원해진다.</b></td><td>냉장고는 앞에서 빼낸 열보다 많은 열을 뒤에서 내보낸다. 부엌은 더워진다.</td></tr>
+<tr><td><b>전기 100 J로 400 J을 내놓는 열펌프는 에너지 보존에 어긋난다.</b></td><td>나머지 300 J은 바깥에서 옮겨 온 열이다. 새로 생긴 것은 없다.</td></tr>
+<tr><td><b>엔트로피는 어디에서도 줄어들 수 없다.</b></td><td>다른 곳에서 그만큼 이상 늘어나면 한 곳에서는 줄어들 수 있다. 줄어들지 않는 것은 전체뿐이다.</td></tr>
+<tr><td><b>에너지는 쓰면 없어진다.</b></td><td>에너지의 양은 그대로다. 퍼져서 쓸모가 줄어들 뿐이다.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band pale" id="c13-10"><div class="in"><h2>10. 연습 문제</h2><p class="lv"><span>중학교</span><span>고등학교 · 수능</span><span>대학</span></p>
+<div class="lead"><p class="lk">먼저 읽기</p><p>먼저 무엇을 계로 볼지 정한다. 그다음 열과 일마다 부호를 붙인다. 들어온 열은 양수, 계가 한 일은 양수다. 온도는 모두 켈빈 온도로 쓴다.</p></div>
+<p>\(R=8.31\) (1몰, 1 K당 J)을 쓴다.</p>
+<h3>기본</h3>
+<p><b>문제 1.</b> 기체가 열 800 J을 받고 피스톤에 300 J의 일을 했다. 내부 에너지의 변화를 구하라.</p>
+<details><summary>풀이</summary>
+<p>\(\Delta U=Q-W=800-300=500\) J이다. 내부 에너지가 500 J 늘어난다.</p>
+</details>
+<p><b>문제 2.</b> 기체가 200 000 Pa의 일정한 압력에서 0.01 m³에서 0.04 m³로 팽창했다. 기체가 한 일을 구하라.</p>
+<details><summary>풀이</summary>
+<p>\(W=P\,\Delta V=200\,000\times0.03=6000\) J이다.</p>
+</details>
+<h3>고등학교와 수능 수준</h3>
+<p><b>문제 3.</b> 어떤 기관이 한 순환마다 열 2000 J을 받고 1500 J을 내보낸다. 한 순환에 한 일과 열효율을 구하라. 1초에 40번 순환한다면 일률은 얼마인가?</p>
+<details><summary>풀이</summary>
+<p>\(W=2000-1500=500\) J이다. 열효율은 \(500\div2000=0.25\)이다. 일률은 \(500\times40=20\,000\) W, 곧 20 kW이다.</p>
+</details>
+<p><b>문제 4.</b> 기체가 압력-부피 그래프에서 직사각형 순환을 돈다. 400 kPa에서 2 L에서 5 L로 팽창하고, 100 kPa에서 5 L에서 2 L로 눌린다. 나머지 두 단계는 부피가 일정하다. 한 순환의 알짜 일을 구하라.</p>
+<details><summary>풀이</summary>
+<p>기체가 한 일은 \(400\,000\times0.003=1200\) J이다. 기체가 받은 일은 \(100\,000\times0.003=300\) J이다. 알짜 일은 \(1200-300=900\) J이고, 직사각형의 넓이와 같다.</p>
+</details>
+<h3>대학 수준</h3>
+<p><b>문제 5.</b> 이상적인 기관이 500 K와 300 K 사이에서 작동하며 한 순환마다 열 1000 J을 받는다. (가) 열효율, 한 일, 내보낸 열을 구하라. (나) 뜨거운 곳, 차가운 곳, 둘을 합친 전체의 엔트로피 변화를 구하라.</p>
+<details><summary>풀이</summary>
+<p>(가) \(e=1-300\div500=0.4\)이다. 일은 \(0.4\times1000=400\) J, 내보낸 열은 \(1000-400=600\) J이다.</p>
+<p>(나) 뜨거운 곳은 \(-1000\div500=-2\) J/K, 차가운 곳은 \(+600\div300=+2\) J/K이다. 합은 0이다. 이상적인 기관은 전체 엔트로피를 바꾸지 않으며, 그래서 거꾸로 돌릴 수 있다.</p>
+</details>
+<p><b>문제 6.</b> (가) 헬륨 1몰을 자유로운 피스톤 아래에서 300 K에서 500 K로 데운다. 기체가 한 일, 내부 에너지의 증가량, 공급한 열을 구하라. (나) 400 K인 물체에서 300 K인 물체로 열 600 J이 흐른다. 전체 엔트로피의 변화를 구하라.</p>
+<details><summary>풀이</summary>
+<p>(가) \(W=nR\,\Delta T=1\times8.31\times200\approx1660\) J이다. \(\Delta U=\tfrac32\times8.31\times200\approx2490\) J이다. \(Q=\Delta U+W\approx4150\) J이다.</p>
+<p>(나) \(-600\div400+600\div300=-1.5+2=+0.5\) J/K이다. 전체 엔트로피는 늘어나며, 그래야만 한다.</p>
+</details>
+</div></section>
+</template>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
 <script>{
@@ -5607,6 +5973,18 @@ const MO={
   return s+clock(t)}},
  gasvol:{d:10,h:300,f:t=>{const ko=L=='ko';return gasbox(40,240,20,90,t,ko?'부피 V':'volume V')+gasbox(370,120,20,90,t,ko?'부피 V ÷ 2':'volume V ÷ 2')}},
  gastemp:{d:10,h:300,f:t=>gasbox(50,200,16,55,t,'150 K')+gasbox(350,200,16,110,t,'600 K')},
+ piston:{d:9,h:320,f:t=>{const ko=L=='ko',k=Math.max(0,Math.min(1,t/7)),y=200-k*90,B=(x,v,c,n)=>`<rect x="${x}" y="${270-v*.4}" width="64" height="${v*.4}" fill="${c}"/>`+tx(x+32,262-v*.4,nn(v,0)+' J')+tx(x+32,292,n);
+  return `<path d="M60 40V270H200V40" fill="none" stroke="currentColor" stroke-width="3"/><rect x="63" y="${y}" width="134" height="${268-y}" fill="var(--red)" opacity="${(.1+.18*k).toFixed(2)}"/><rect x="63" y="${y-14}" width="134" height="14" fill="var(--mark)"/><rect x="105" y="${y-40}" width="50" height="26" fill="var(--bg)" stroke="var(--mark)" stroke-width="3"/>`
+   +(k<1?ar(130,312,130,278)+tx(146,306,ko?'열':'heat','start','var(--red)'):'')
+   +tx(130,246,nn(2+2*k)+' L')+tx(130,224,nn(300+300*k,0)+' K')+tx(210,y-2,'100 kPa','start')
+   +B(300,500*k,'var(--red)',ko?'열 Q':'heat Q')+B(405,200*k,'var(--mark)',ko?'일 W':'work W')+B(510,300*k,'currentColor','ΔU')}},
+ cycle:{d:12,h:320,f:t=>{const ko=L=='ko',X=v=>60+v*70,Y=p=>270-p*.7,q=Math.max(0,Math.min(3.999,t/3)),i=Math.floor(q),f=q-i,
+   C=[[1,100],[1,300],[3,300],[3,100],[1,100]],v=C[i][0]+(C[i+1][0]-C[i][0])*f,p=C[i][1]+(C[i+1][1]-C[i][1])*f,
+   S=ko?['1 부피 일정, 가열: 압력이 오른다','2 팽창: 기체가 피스톤을 민다 (일 600 J)','3 부피 일정, 냉각: 압력이 내린다','4 압축: 피스톤이 기체를 민다 (일 200 J)']:['1 heated at fixed volume: pressure rises','2 expands: the gas pushes the piston (600 J)','3 cooled at fixed volume: pressure falls','4 squeezed: the piston pushes the gas (200 J)'],px=360+v*60;
+  return `<path d="M60 30V270H300" fill="none" stroke="currentColor" stroke-width="2"/><rect x="${X(1)}" y="${Y(300)}" width="${X(3)-X(1)}" height="${Y(100)-Y(300)}" fill="var(--mark)" opacity=".2" stroke="var(--mark)" stroke-width="3"/><circle cx="${X(v).toFixed(1)}" cy="${Y(p).toFixed(1)}" r="8" fill="var(--red)"/>`
+   +tx(X(2),Y(200)+6,ko?'알짜 일 400 J':'net work 400 J')+tx(52,Y(100)+5,'100','end')+tx(52,Y(300)+5,'300','end')+tx(52,34,'kPa','end')+tx(X(1),290,'1 L')+tx(X(3),290,'3 L')
+   +`<path d="M560 110H360V190H560" fill="none" stroke="currentColor" stroke-width="3"/><rect x="363" y="113" width="${(px-363).toFixed(1)}" height="74" fill="var(--red)" opacity="${(.08+p/1200).toFixed(2)}"/><rect x="${px.toFixed(1)}" y="113" width="12" height="74" fill="var(--mark)"/><path d="M${(px+12).toFixed(1)} 150H585" stroke="var(--mark)" stroke-width="5"/>`
+   +tx(460,90,nn(v)+' L, '+nn(p,0)+' kPa')+tx(330,312,S[i])}},
  pend2:{d:8,h:320,f:t=>clock(t)+[[170,60,1,'0.25 m'],[420,240,2,'1 m']].map(([px,l,T,lab])=>{const a=Math.PI/9*Math.cos(2*Math.PI*t/T),x=px+l*Math.sin(a),y=30+l*Math.cos(a);
    return `<path d="M${px-50} 30H${px+50}" stroke="currentColor" stroke-width="3"/><path d="M${px} 30L${x} ${y}" stroke="currentColor" stroke-width="2"/><circle cx="${x}" cy="${y}" r="13" fill="var(--mark)"/>`+tx(px,306,lab+',  '+T+' s')}).join('')},
  cannon:{d:10,h:340,f:t=>{const R=90,cx=300,cy=185,r0=1.25,vc=Math.sqrt(1/r0),T=t*.95;
